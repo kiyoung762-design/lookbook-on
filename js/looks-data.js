@@ -1,7 +1,7 @@
-/* 룩북ON — AI 오리지널 화보 데이터 (21장 · 5개 카테고리 · 4가지 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (42장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
-  categories: ['fashion', 'hanbok', 'street', 'art', 'arch'],
+  categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
   seasons: ['spring', 'summer', 'autumn', 'winter', 'all'],
   colors: [
     { key: 'black', hex: '#1B1B1C' },
@@ -351,6 +351,342 @@ window.LOOKBOOK = {
         ko: ['베드룸', '리넨', '라탄', '조용한 사치'],
         en: ['bedroom', 'linen', 'rattan', 'quiet luxury'],
         ja: ['ベッドルーム', 'リネン', 'ラタン', '静かな贅沢']
+      }
+    },
+    {
+      id: 'l22', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['blue', 'ivory', 'gold'],
+      palette: ['#B9B4DA', '#F0EAF7', '#E9D9A8', '#6E6A9E'],
+      title: { ko: '달빛 정원의 수채화 소녀', en: 'Watercolor Girl in the Moonlit Garden', ja: '月明かりの庭の水彩少女' },
+      caption: {
+        ko: '보랏빛 등나무가 흐드러진 달빛 정원, 은발의 소녀가 손끝에 반딧불을 모은다. 번지는 물감처럼 부드러운 밤의 판타지.',
+        en: 'Under a canopy of wisteria and moonlight, a silver-haired girl gathers fireflies at her fingertips — a night fantasy soft as bleeding watercolor.',
+        ja: '藤の花が咲き誇る月明かりの庭で、銀髪の少女が指先に蛍を集める。にじむ水彩のようにやわらかな夜のファンタジー。'
+      },
+      tags: {
+        ko: ['판타지', '수채화', '달빛', '소녀'],
+        en: ['fantasy', 'watercolor', 'moonlight', 'girl'],
+        ja: ['ファンタジー', '水彩', '月光', '少女']
+      }
+    },
+    {
+      id: 'l23', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'green'],
+      palette: ['#F4C6CE', '#DCEEE4', '#EFE6DA', '#B9838E'],
+      title: { ko: '벚꽃 담장 아래, 봄 한복 소녀', en: 'Spring Hanbok Girl under Cherry Blossoms', ja: '桜の塀の下、春の韓服の少女' },
+      caption: {
+        ko: '기와 담장 너머로 벚꽃이 쏟아진다. 연분홍 치마와 민트 저고리를 입은 소녀가 꽃잎을 받으며 미소 짓는다.',
+        en: 'Cherry blossoms spill over a tiled wall. A girl in a blush-pink skirt and mint jeogori smiles as the petals fall around her.',
+        ja: '瓦の塀から桜がこぼれ落ちる。桃色のチマとミントのチョゴリを着た少女が、花びらを受け止めながらほほえむ。'
+      },
+      tags: {
+        ko: ['한복', '벚꽃', '봄', '소녀'],
+        en: ['hanbok', 'cherry blossom', 'spring', 'girl'],
+        ja: ['韓服', '桜', '春', '少女']
+      }
+    },
+    {
+      id: 'l24', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'brown', 'ivory'],
+      palette: ['#C9A77E', '#6E4B33', '#EFE3D0', '#3B3530'],
+      title: { ko: '창가의 카페, 크림 니트', en: 'Window Café, Cream Knit', ja: '窓辺のカフェ、クリームニット' },
+      caption: {
+        ko: '큰 창으로 거리 불빛이 들어오는 골목 카페. 크림 니트를 입은 그녀가 따뜻한 라테를 두 손으로 감싼다.',
+        en: 'Street lights drift through the big window of a corner café. Wrapped in a cream knit, she cups a warm latte with both hands.',
+        ja: '大きな窓から街の灯りが差し込む路地のカフェ。クリーム色のニットを着た彼女が、温かいラテを両手で包む。'
+      },
+      tags: {
+        ko: ['카페', '니트', '가을', '감성'],
+        en: ['cafe', 'knit', 'autumn', 'cozy'],
+        ja: ['カフェ', 'ニット', '秋', '情緒']
+      }
+    },
+    {
+      id: 'l25', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['navy', 'gold', 'blue'],
+      palette: ['#1C2A52', '#E7C46A', '#3B4C7E', '#DCE6F5'],
+      title: { ko: '별빛 등불을 든 요정 마법사', en: 'Starlight Fairy Mage', ja: '星明かりのランタンを持つ妖精魔導士' },
+      caption: {
+        ko: '눈 덮인 언덕 위, 별빛 등불을 든 요정이 투명한 날개를 펼친다. 짙은 남색 망토에 금빛 별가루가 흩날린다.',
+        en: 'Above a snow-covered hill, a fairy mage with luminous wings lifts a star lantern. Gold stardust drifts from her midnight-blue cape.',
+        ja: '雪の丘の上、星明かりのランタンを掲げた妖精が透き通る翼を広げる。紺のマントから金色の星屑が舞う。'
+      },
+      tags: {
+        ko: ['요정', '마법사', '별빛', '겨울'],
+        en: ['fairy', 'mage', 'starlight', 'winter'],
+        ja: ['妖精', '魔導士', '星明かり', '冬']
+      }
+    },
+    {
+      id: 'l26', w: 1152, h: 864, cat: 'character', season: 'summer',
+      colors: ['green', 'brown', 'beige'],
+      palette: ['#7FA36B', '#C99A62', '#EADFC6', '#8C6A45'],
+      title: { ko: '숲속 티파티, 동물 친구들', en: 'Forest Tea Party with Animal Friends', ja: '森のティーパーティー、どうぶつたち' },
+      caption: {
+        ko: '햇살 드는 숲속 공터, 곰과 여우와 토끼와 고슴도치가 돗자리를 펴고 티파티를 연다. 따뜻한 동화책 한 장면.',
+        en: 'In a sunlit forest clearing, a bear, a fox, a rabbit and a hedgehog spread a blanket for a tea party — a page from a warm storybook.',
+        ja: '陽だまりの森の空地で、くま・きつね・うさぎ・はりねずみがレジャーシートを広げてティーパーティー。温かな絵本の一頁。'
+      },
+      tags: {
+        ko: ['동물', '동화', '숲', '티파티'],
+        en: ['animals', 'storybook', 'forest', 'tea party'],
+        ja: ['動物', '童話', '森', 'ティーパーティー']
+      }
+    },
+    {
+      id: 'l27', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['gold', 'brown', 'red'],
+      palette: ['#E2B33C', '#8B4A2B', '#F2E3B8', '#5A4632'],
+      title: { ko: '은행잎 비 오는 가을 길', en: 'Ginkgo Leaves on an Autumn Avenue', ja: '銀杏の葉が舞う秋の道' },
+      caption: {
+        ko: '노란 은행나무가 터널을 이룬 길. 러스트빛 코트를 입은 그녀가 바람에 흩날리는 잎 사이를 걷는다.',
+        en: 'Golden ginkgo trees form a tunnel overhead. In a rust-colored coat, she walks through leaves scattered by the wind.',
+        ja: '黄色い銀杏がトンネルを作る道。ラスト色のコートを着た彼女が、風に舞う葉の間を歩く。'
+      },
+      tags: {
+        ko: ['은행나무', '가을', '코트', '산책'],
+        en: ['ginkgo', 'autumn', 'coat', 'walk'],
+        ja: ['銀杏', '秋', 'コート', '散歩']
+      }
+    },
+    {
+      id: 'l28', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'blue', 'grey'],
+      palette: ['#E8EEF2', '#9FB8CC', '#FFFFFF', '#B24A3F'],
+      title: { ko: '눈 내리는 소나무 숲의 소녀', en: 'Girl in the Snowy Pine Forest', ja: '雪降る松林の少女' },
+      caption: {
+        ko: '소리 없이 눈이 쌓이는 소나무 숲. 흰 코트와 빨간 장갑을 한 소녀가 눈송이를 두 손에 받는다.',
+        en: 'Snow settles silently in a pine forest. A girl in a white coat and red mittens catches snowflakes in her cupped hands.',
+        ja: '静かに雪が積もる松林。白いコートと赤いミトンの少女が、両手に雪の花を受け止める。'
+      },
+      tags: {
+        ko: ['겨울', '눈', '소나무', '소녀'],
+        en: ['winter', 'snow', 'pine', 'girl'],
+        ja: ['冬', '雪', '松', '少女']
+      }
+    },
+    {
+      id: 'l29', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'ivory', 'beige'],
+      palette: ['#5FA8D3', '#F4EFE3', '#D9C29A', '#FFFFFF'],
+      title: { ko: '여름 바다, 밀짚모자', en: 'Summer Sea, Straw Hat', ja: '夏の海、麦わら帽子' },
+      caption: {
+        ko: '하얀 파도가 밀려오는 해변 산책로. 린넨 원피스에 밀짚모자를 눌러쓴 그녀의 여름이 반짝인다.',
+        en: 'White waves roll in along the boardwalk. In a linen dress and straw hat, her summer gleams under a bright blue sky.',
+        ja: '白い波が寄せる海辺の遊歩道。リネンのワンピースに麦わら帽子の彼女の夏がきらめく。'
+      },
+      tags: {
+        ko: ['바다', '여름', '밀짚모자', '린넨'],
+        en: ['sea', 'summer', 'straw hat', 'linen'],
+        ja: ['海', '夏', '麦わら帽子', 'リネン']
+      }
+    },
+    {
+      id: 'l30', w: 1024, h: 1024, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'gold'],
+      palette: ['#8C6A45', '#D8B77C', '#F1E5CF', '#4E3B2C'],
+      title: { ko: '햇살 드는 책방의 독서 소녀', en: 'Reading Girl in the Sunlit Bookshop', ja: '陽だまりの書店で読書する少女' },
+      caption: {
+        ko: '작은 책방의 창가 자리. 노란 단풍이 창밖에 물들고, 그녀는 무릎 위의 책장을 천천히 넘긴다.',
+        en: 'A window seat in a tiny bookshop, golden leaves glowing outside. She turns the pages slowly on her lap, a cup of tea steaming beside her.',
+        ja: '小さな書店の窓際の席。外は金色の紅葉、彼女は膝の上の本をゆっくりめくる。そばには湯気の立つ紅茶。'
+      },
+      tags: {
+        ko: ['독서', '책방', '가을', '창가'],
+        en: ['reading', 'bookshop', 'autumn', 'window'],
+        ja: ['読書', '書店', '秋', '窓辺']
+      }
+    },
+    {
+      id: 'l31', w: 756, h: 1344, cat: 'character', season: 'spring',
+      colors: ['green', 'ivory', 'beige'],
+      palette: ['#9DB79A', '#E8EFE4', '#F6F4EC', '#6E8A6A'],
+      title: { ko: '안개 숲의 수채화 정령', en: 'Watercolor Spirit of the Misty Forest', ja: '霧の森の水彩の精霊' },
+      caption: {
+        ko: '안개가 머문 숲 한가운데, 이끼와 야생화로 머리를 장식한 숲의 정령이 조용히 고개를 든다. 연한 녹색 수채의 여운.',
+        en: 'Deep in a misty forest, a gentle spirit crowned with branches and wildflowers lifts her head — a whisper of pale green watercolor.',
+        ja: '霧の残る森の奥で、枝と野の花を冠にした精霊が静かに顔を上げる。淡い緑の水彩の余韻。'
+      },
+      tags: {
+        ko: ['정령', '수채화', '숲', '요정'],
+        en: ['spirit', 'watercolor', 'forest', 'ethereal'],
+        ja: ['精霊', '水彩', '森', '幻想']
+      }
+    },
+    {
+      id: 'l32', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['red', 'black'],
+      palette: ['#9E1B2E', '#2A2224', '#D9A7A0', '#5B4A3E'],
+      title: { ko: '밀라노 황혼, 레드 이브닝', en: 'Crimson Evening in Milan', ja: 'ミラノの夕暮れ、赤のイブニングドレス' },
+      caption: {
+        ko: '비 내린 뒤 젖은 밀라노의 돌길, 심홍빛 실크 드레스가 가로등 불빛을 끌어안는다. 어둠이 흐르는 실루엣.',
+        en: 'On rain-wet cobblestones in Milan at dusk, a crimson silk evening gown gathers the glow of street lamps — a silhouette that lets the dark flow around it.',
+        ja: '雨上がりのミラノの石畳、深紅のシルクドレスが街灯の光をまとう。闇が流れるようなシルエット。'
+      },
+      tags: {
+        ko: ['레드드레스', '이브닝', '밀라노', '가을밤'],
+        en: ['red dress', 'evening gown', 'milan', 'autumn night'],
+        ja: ['レッドドレス', 'イブニング', 'ミラノ', '秋の夜']
+      }
+    },
+    {
+      id: 'l33', w: 1152, h: 864, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'blue', 'beige'],
+      palette: ['#F3EFE4', '#5A9BC9', '#D7C49E', '#FBF8F1'],
+      title: { ko: '리비에라의 화이트 린넨 수트', en: 'White Linen Suit, Riviera', ja: 'リヴィエラの白いリネンスーツ' },
+      caption: {
+        ko: '레몬 나무와 흰 발코니, 그 너머로 지중해가 반짝인다. 크리스프한 화이트 린넨 수트와 밀짚 햇.',
+        en: 'Lemon trees and a white balustrade, the Mediterranean glittering beyond. A crisp white linen suit and a wide-brim straw hat.',
+        ja: 'レモンの木と白いバルコニー、その向こうに地中海がきらめく。白いリネンスーツと麦わらのつば広ハット。'
+      },
+      tags: {
+        ko: ['화이트수트', '린넨', '리조트', '여름'],
+        en: ['white suit', 'linen', 'resort', 'summer'],
+        ja: ['ホワイトスーツ', 'リネン', 'リゾート', '夏']
+      }
+    },
+    {
+      id: 'l34', w: 832, h: 1248, cat: 'hanbok', season: 'spring',
+      colors: ['pink', 'green', 'red'],
+      palette: ['#F2B5BC', '#9BC0AE', '#B4463B', '#E9DFD0'],
+      title: { ko: '단청 아래, 봄 한복', en: 'Spring Hanbok under Dancheong', ja: '丹青の下、春の韓服' },
+      caption: {
+        ko: '단청 물든 궁궐 처마 아래, 연분홍 치마와 연둣빛 저고리. 꽃잎이 돌계단 위로 한 잎 두 잎 내려앉는다.',
+        en: 'Beneath the painted dancheong eaves of a palace, a blush skirt and jade jeogori. Petals settle one by one on the stone steps.',
+        ja: '丹青に彩られた宮殿の軒下、桃色のチマと若草のチョゴリ。花びらが石段にひとひら、またひとひら舞い降りる。'
+      },
+      tags: {
+        ko: ['한복', '단청', '궁궐', '봄'],
+        en: ['hanbok', 'dancheong', 'palace', 'spring'],
+        ja: ['韓服', '丹青', '宮殿', '春']
+      }
+    },
+    {
+      id: 'l35', w: 1024, h: 1024, cat: 'hanbok', season: 'summer',
+      colors: ['green', 'ivory', 'beige'],
+      palette: ['#BCD3B4', '#EFE9DC', '#7FA36B', '#5C6B55'],
+      title: { ko: '연못가 부채, 여름 한복', en: 'Folding Fan by the Lotus Pond', ja: '蓮池の扇、夏の韓服' },
+      caption: {
+        ko: '초록 연잎이 가득한 연못가 정자. 연두빛 여름 한복 차림으로 부채를 펼쳐 더위를 식힌다.',
+        en: 'A pavilion beside a pond brimming with lotus leaves. In a pale green summer hanbok, she opens a folding fan against the midday heat.',
+        ja: '緑の蓮の葉が茂る池のほとりの東屋。淡い緑の夏の韓服姿で、扇を広げて暑さをしのぐ。'
+      },
+      tags: {
+        ko: ['한복', '부채', '연꽃', '여름'],
+        en: ['hanbok', 'folding fan', 'lotus', 'summer'],
+        ja: ['韓服', '扇', '蓮', '夏']
+      }
+    },
+    {
+      id: 'l36', w: 832, h: 1248, cat: 'street', season: 'summer',
+      colors: ['black', 'navy', 'red'],
+      palette: ['#1B1D22', '#3B4B63', '#C4576A', '#7C8AA0'],
+      title: { ko: '비 오는 골목, 블랙 레인코트', en: 'Black Raincoat in the Rainy Alley', ja: '雨の路地、黒のレインコート' },
+      caption: {
+        ko: '해 질 무렵 골목에 비가 내린다. 네온 간판이 물웅덩이에 번지고, 투명 우산과 블랙 레인코트가 그 속을 걷는다.',
+        en: 'Rain falls on a narrow alley at blue hour. Neon signs bleed into the puddles as a clear umbrella and black raincoat pass through.',
+        ja: '夕暮れの路地に雨が降る。ネオンの看板が水たまりににじみ、透明な傘と黒のレインコートがその中を歩く。'
+      },
+      tags: {
+        ko: ['레인코트', '우산', '비', '골목'],
+        en: ['raincoat', 'umbrella', 'rain', 'alley'],
+        ja: ['レインコート', '傘', '雨', '路地']
+      }
+    },
+    {
+      id: 'l37', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ['blue', 'brown', 'ivory'],
+      palette: ['#5E7FA3', '#B56B4A', '#E6D8C3', '#3B4A5C'],
+      title: { ko: '뮤럴 벽 앞, 데님 온 데님', en: 'Denim on Denim by the Mural', ja: '壁画の前のデニム・オン・デニム' },
+      caption: {
+        ko: '벽화가 가득한 뉴욕의 골목. 데님 재킷과 데님 팬츠를 매치한 스트릿 스타일이 봄 햇살을 받는다.',
+        en: 'A mural-covered New York wall. Denim jacket over denim jeans, sunglasses on, caught in the bright spring afternoon.',
+        ja: '壁画に彩られたニューヨークの路地。デニムジャケットとデニムパンツを合わせたストリートスタイルが、春の日差しを浴びる。'
+      },
+      tags: {
+        ko: ['데님', '뮤럴', '뉴욕', '스트릿'],
+        en: ['denim', 'mural', 'new york', 'street style'],
+        ja: ['デニム', '壁画', 'ニューヨーク', 'ストリート']
+      }
+    },
+    {
+      id: 'l38', w: 1152, h: 864, cat: 'art', season: 'all',
+      colors: ['navy', 'gold', 'blue'],
+      palette: ['#1E3A8A', '#D4A441', '#2F4FA3', '#F0D58C'],
+      title: { ko: '금빛 흐름, 울트라마린', en: 'Golden Flow on Ultramarine', ja: '金の流れ、ウルトラマリン' },
+      caption: {
+        ko: '짙은 울트라마린 캔버스 위를 금박의 물결이 휘감아 흐른다. 빛을 따라 굴절되는 두께감의 추상 회화.',
+        en: 'Ribbons of gold leaf curl across a deep ultramarine canvas — an abstract painting of thick, light-catching currents.',
+        ja: '深いウルトラマリンのカンバスの上を、金箔の波がうねり流れる。光に屈折する厚みの抽象画。'
+      },
+      tags: {
+        ko: ['추상', '금박', '블루', '캔버스'],
+        en: ['abstract', 'gold leaf', 'blue', 'canvas'],
+        ja: ['抽象', '金箔', 'ブルー', 'カンバス']
+      }
+    },
+    {
+      id: 'l39', w: 864, h: 1152, cat: 'art', season: 'all',
+      colors: ['ivory', 'grey', 'beige'],
+      palette: ['#F2F0EB', '#BFBDB8', '#8F8D88', '#3A3936'],
+      title: { ko: '조각과 그림자의 갤러리', en: 'Gallery of Sculpture and Shadow', ja: '彫刻と影のギャラリー' },
+      caption: {
+        ko: '비어 있는 화이트 큐브 갤러리, 대리석 조각이 바닥에 길고 고요한 그림자를 드리운다. 멀리 관객의 실루엣 하나.',
+        en: 'An empty white-cube gallery where a marble sculpture casts a long, quiet shadow across the floor, a lone visitor beyond.',
+        ja: '静かなホワイトキューブのギャラリー。大理石の彫刻が床に長く静かな影を落とし、遠くに観客の影がひとつ。'
+      },
+      tags: {
+        ko: ['조각', '갤러리', '그림자', '미니멀'],
+        en: ['sculpture', 'gallery', 'shadow', 'minimal'],
+        ja: ['彫刻', 'ギャラリー', '影', 'ミニマル']
+      }
+    },
+    {
+      id: 'l40', w: 1152, h: 864, cat: 'arch', season: 'summer',
+      colors: ['ivory', 'beige', 'blue'],
+      palette: ['#F4F1EA', '#D8C4A2', '#9DC0DA', '#E8DCC4'],
+      title: { ko: '사막의 흰 파빌리온', en: 'White Pavilion in the Desert', ja: '砂漠の白いパビリオン' },
+      caption: {
+        ko: '끝없이 펼쳐진 모래언덕 위, 기하학적 창을 낸 흰 건물이 하나. 그림자가 사막의 능선을 그린다.',
+        en: 'A single white pavilion with sharp geometric apertures stands on endless dunes, its shadows tracing the ridges of the sand.',
+        ja: 'どこまでも続く砂丘の上、幾何学の窓を穿った白い建物がひとつ。影が砂漠の稜線を描く。'
+      },
+      tags: {
+        ko: ['파빌리온', '사막', '미니멀', '건축'],
+        en: ['pavilion', 'desert', 'minimal', 'architecture'],
+        ja: ['パビリオン', '砂漠', 'ミニマル', '建築']
+      }
+    },
+    {
+      id: 'l41', w: 832, h: 1248, cat: 'arch', season: 'autumn',
+      colors: ['red', 'brown', 'gold'],
+      palette: ['#8E4A36', '#C68A52', '#E3C48E', '#3D2E28'],
+      title: { ko: '붉은 벽돌 아케이드', en: 'Red Brick Arcade', ja: '赤レンガのアーケード' },
+      caption: {
+        ko: '아치가 끝없이 이어지는 붉은 벽돌 회랑. 가을 햇살이 아치 창을 지나 바닥에 낙엽과 함께 쏟아진다.',
+        en: 'A red brick arcade of endless arches. Autumn light pours through the arched windows, pooling on fallen leaves below.',
+        ja: 'アーチがどこまでも続く赤レンガの回廊。秋の日差しがアーチ窓を通り抜け、落ち葉の上に降り注ぐ。'
+      },
+      tags: {
+        ko: ['아케이드', '벽돌', '아치', '가을'],
+        en: ['arcade', 'brick', 'arch', 'autumn'],
+        ja: ['アーケード', 'レンガ', 'アーチ', '秋']
+      }
+    },
+    {
+      id: 'l42', w: 1536, h: 2048, cat: 'character', season: 'summer',
+      colors: ['navy', 'pink', 'gold', 'blue'],
+      palette: ['#1F2C55', '#E79AA6', '#F2C15C', '#F4E3CF'],
+      title: { ko: '여름 밤축제의 불꽃놀이', en: 'Sparkler at Summer Night Festival', ja: '夏祭りの線香花火' },
+      caption: {
+        ko: '여름 밤축제 등불 아래, 네이비 꽃무늬 유카타 차림으로 스파클러 불꽃을 든 소녀. 따뜻한 수채화풍 오리지널 일러스트 (Gemini AI Original).',
+        en: 'Under the lanterns of a summer night festival, a girl in a navy floral yukata holds a glowing sparkler — a warm watercolor-style original illustration (Gemini AI Original).',
+        ja: '夏祭りの提灯の下、紺地の花柄浴衣で線香花火を手にする少女。温かな水彩風のオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['여름밤', '축제', '유카타', '스파클러', 'Gemini AI Original'],
+        en: ['summer night', 'festival', 'yukata', 'sparkler', 'Gemini AI Original'],
+        ja: ['夏の夜', '夏祭り', '浴衣', '線香花火', 'Gemini AI Original']
       }
     }
   ].map(function (l, i) {
