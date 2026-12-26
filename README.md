@@ -1,75 +1,88 @@
-# 룩북ON (LOOKBOOK ON) v2
+# 룩북ON (LOOKBOOK ON) v3 — 실루엣 · 컬러 · 무드 레퍼런스
 
-**AI 오리지널 화보 · 캐릭터 일러스트 104점 + 세계 CC0 아카이브 16,671점을 흐르는 핀 위에** — 다온소프트
-
-패션 · 한복 · 스트릿 · 아트 · 건축에 **캐릭터·일러스트**를 더한 6개 카테고리,
-**100% AI 오리지널 화보·일러스트 104장**과 **The Met · Cleveland Museum of Art가 CC0(퍼블릭 도메인)으로 공개한 16,671점**을
-핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다.
+**패션·스타일 레퍼런스 무드보드** — AI 오리지널 104장 + Unsplash 인물·패션 화보 1,583장 + 세계 CC0 명화 16,671점을
+핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
 
 - 라이브: https://kiyoung762-design.github.io/lookbook-on/
 - 저장소: https://github.com/kiyoung762-design/lookbook-on
 
-## v2의 핵심
+## 4대 분류 (상단 탭)
 
-- **세 가지 모드** — `전체`(AI 오리지널 → 세계 아카이브) · `✨ AI 오리지널`(104) · `🏛 세계 아카이브`(16,671)
-- **이미지 1만 장을 저장소에 넣지 않는다** — 미술관 공식 오픈 액세스 API가 제공하는 이미지 CDN을 직접 불러오고,
-  저장소에는 가벼운 메타데이터 인덱스 `data/archive/*.json`(약 2.8MB)만 둔다.
-- **저작권 클린** — 아카이브는 `share_license_status = CC0` / `isPublicDomain = true` 작품만. 상세 모달에
-  `Public Domain · CC0 1.0` 라이선스 배지, 출처 미술관, 원천 페이지 링크 표기.
-- **무한 스크롤** — `IntersectionObserver`(1,500px 앞당김) + `더 보기` 버튼, 24장씩 추가 렌더.
-- **깨진 이미지 0** — 로드 실패한 카드는 자동 숨김, 상세 이미지는 썸네일로 폴백.
-- **AI 오리지널 104장** — 자체 제작 41장(기존 화보 21 + 신작 20: 캐릭터 일러스트 10·새 화보 10) + 기영님이 Gemini로 생성해 보내 주신 63장(l42~l104: 캐릭터 일러스트 40 + 리조트·서울 패션·스트릿 룩 23). 보내 주신 63장은 원본 JPG(`/workspace/assets/lookbook_raw/l42.jpg ~ l104.jpg`)와 webp 모두 ✦ 표식을 지우거나 크롭하지 않고 그대로 두었고, 제목·캡션·태그에 `Gemini AI Original` 출처를 투명하게 표기한다.
-- 기존 기능 그대로 — 메이슨리, 카테고리/시즌/컬러/검색/셔플, 상세 모달(확대·이전/다음·비슷한 무드·저장),
-  `📌 내 보드`(v1 localStorage `lookbookon.boards.v1` 그대로 호환, 아카이브 작품도 저장 가능), `▶ 슬라이드쇼`, KO/EN/JA, 라이트/다크, PWA(`sw.js` `lookbookon-shell-v2`).
-
-## 아카이브 소스 (실측)
-
-| 소스 | 라이선스 | 인덱스 점수 | 비고 |
+| 탭 | 내용 | 개수 | 출처 표기 |
 |---|---|---|---|
-| Cleveland Museum of Art (CMA) | CC0 1.0 | 16,639 | `openaccess-api.clevelandart.org` · `web`(748~1250px) / `print`(원본) |
-| The Metropolitan Museum of Art (The Met) | CC0 1.0 | 32 | `collectionapi.metmuseum.org` v1.1 + objects · Costume Institute 중심 |
+| **전체** | 세 세계를 섞은 믹스 피드 (AI 오리지널 → 인물·패션 화보 → 세계 명화) | 18,358 | 카드 하단 캡션 줄 |
+| **✨ AI 오리지널** | 자체 제작 41장 + 기영님 제공 Gemini AI Original 63장 | 104 | `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` (원본 ✦ 표식 유지) |
+| **📸 인물·패션 화보** | Unsplash 공식 API 고화질 인물·패션·스트릿 화보 | 1,583 | 카드 `📷 {작가} · Unsplash` · 상세 `Photo by {작가} on Unsplash` (작가 프로필 링크 + Unsplash 링크, utm) |
+| **🏛️ 세계 명화** | The Met · Cleveland Museum of Art CC0 오픈 액세스 | 16,671 | 카드 `🏛 Cleveland Museum of Art · CC0 · {작가|작자 미상}` · 상세 라이선스/소장처/작가/원문 페이지 링크 |
+
+### 보조 필터 (탭 아래 칩)
+
+- 카테고리: `패션` · `스트릿` · `인물` · `뷰티` · `무드` · `캐릭터·일러스트` · `한복·전통` · `명화·아트` · `건축` (탭에 맞는 것만 표시)
+- 실전 무드 태그: `미니멀` · `아우터·겨울` · `리조트·여름` (전체 · AI 오리지널 · 인물·패션 화보 탭)
+- 시즌(봄/여름/가을/겨울/올시즌) · 컬러 도트 11색 — AI 오리지널 + Unsplash 화보에 적용
+- 검색 · 셔플 · 슬라이드쇼 · 📌 내 보드 · KO/EN/JA · 라이트/다크 · PWA
+
+## Unsplash 인물·패션 화보 (v3 신규)
+
+- **공식 API**: `https://api.unsplash.com/search/photos` (Demo 한도 50회/시간, `per_page=30`).
+- **핫링크**: 이미지는 저장소에 복사하지 않고 API가 준 `images.unsplash.com` CDN URL(`urls.small` 피드 / `urls.regular` 상세)을 `<img>`에 그대로 연결합니다.
+- **출처 표기**: 상세 모달에 `Photo by {user.name} on Unsplash` 문구 + 작가 프로필 링크 + Unsplash 링크가 **모두** `utm_source=lookbook_on&utm_medium=referral`, `target="_blank"`, `rel="noopener noreferrer"`로 들어갑니다. 피드 카드 하단에도 `📷 {작가} · Unsplash` 캡션 줄이 항상 보입니다. `links.download_location`은 키 없이 호출하면 401이므로 정적 사이트에서 호출하지 않습니다(상세의 "↗ Unsplash 원본 보기" 외부 링크로 대체).
+- **유료 제외**: `plus === true` / `premium === true` / URL에 `plus.unsplash.com`이 있는 사진은 전량 제외.
+- **명품 브랜드 제외 필터**: 제목·설명·슬러그에 브랜드명(샤넬·구찌·루이비통·에르메스·프라다·디올·발렌시아가·버버리·펜디·셀린느·생로랑·롤렉스·까르띠에·나이키·아디다스 등)이 보이면 수집/병합 시 제외합니다. 1차 수집분에서 17장을 걸러냈고, UI에는 특정 브랜드명 대신 `미니멀` · `아우터·겨울` · `리조트·여름` 같은 일반 무드 표현만 씁니다.
+- **분포 (1,583장)**: 패션 520 · 스트릿 345 · 인물 340 · 뷰티 215 · 무드 163.
+  무드 태그(중복 허용): 미니멀 107 · 아우터·겨울 307 · 리조트·여름 335.
+- **데이터 구조**: `data/unsplash_meta.json`(인덱스: 총수·샤드 목록·카테고리 분포·쿼리 커서) + `data/unsplash_001.json` ~ `data/unsplash_008.json`(200장 단위 샤드). 프론트엔드는 `js/unsplash.js`가 메타 → 샤드를 병렬 로드합니다. 이미지 핫링크 실패 시 상세용(regular)으로 한 번 자동 재시도합니다.
+
+### 수집 스크립트 — 매일 새벽 자동 누적용
+
+```bash
+# 금고의 UNSPLASH_ACCESS_KEY 를 환경변수로 받아 실행 (키는 출력·저장하지 않음)
+UNSPLASH_ACCESS_KEY="$UNSPLASH_ACCESS_KEY" python3 lookbook-on/scripts/fetch_unsplash.py
+#   기본값: --max-calls 42 --per-page 30 --min-remaining 5
+#   X-Ratelimit-Remaining 이 5 이하가 되면 즉시 중단한다.
+
+python3 lookbook-on/scripts/fetch_unsplash.py --summary       # API 호출 없이 현황만
+python3 lookbook-on/scripts/fetch_unsplash.py --purge-brands  # 기존 데이터에 브랜드 필터 재적용
+```
+
+- 재실행할 때마다 기존 샤드 ID를 불러와 **중복을 제거하고 병합**하며, 쿼리별 페이지 커서(`meta.queries[].page`)가 남아 다음 페이지부터 이어서 누적합니다.
+- 새 사진은 같은 브랜드 필터 · 유료 제외 · `styles`(미니멀/아우터/리조트) 태그 · 4색 팔레트 · 컬러 키 매핑을 거쳐 샤드에 다시 쓰입니다.
+- 쿼리 56개(패션·스트릿·인물·뷰티·무드)를 페이지 커서가 작은 순서대로 라운드로빈 호출합니다.
+
+## AI 오리지널 104장 (v2 유지)
+
+- 자체 제작 41장 + 기영님이 Gemini로 생성해 보내 주신 63장(l42~l104).
+- 상세 모달에 `✨ AI Original · 룩북ON` 또는 `✦ Gemini AI Original` 출처 표기가 들어가며, 이미지의 ✦ 표식은 지우거나 크롭하지 않았습니다.
+
+## 세계 명화 16,671점 (CC0)
+
+| 소스 | 라이선스 | 점수 | 비고 |
+|---|---|---|---|
+| Cleveland Museum of Art (CMA) | CC0 1.0 | 16,639 | `openaccess-api.clevelandart.org` |
+| The Metropolitan Museum of Art (The Met) | CC0 1.0 | 32 | `collectionapi.metmuseum.org` |
 | **합계** | | **16,671** | |
 
-카테고리 분포(아카이브): 명화·아트 5,087 · 한복·동양 4,577 · 캐릭터·일러스트 4,428 · 패션 1,485(+메트 32) · 스트릿 658 · 건축 404.
-
-> 제작 메모: Art Institute of Chicago(AIC) API는 CC0 6,621점의 메타데이터를 확보했으나,
-> `www.artic.edu` IIIF 이미지가 Cloudflare 봇 챌린지로 크로스오리진 `<img>` 임베드를 차단해
-> (`ERR_BLOCKED_BY_RESPONSE` / 챌린지 페이지) 엑박 없음 원칙에 따라 연동에서 제외했습니다.
-> The Met Open Access API는 `v1/search`가 2026-10-01 폐지되어 `v1.1/search`(departmentId·offset·limit)를 사용하며,
-> 짧은 시간에 대량 호출하면 Incapsula가 403으로 차단해 32점만 확보했습니다. (자세한 내용은 `tmp/lookbook_archive/build_archive.py`)
+- 피드 카드: `🏛 Cleveland Museum of Art · CC0 · {작가}` (작가 미상은 `작자 미상`), 소장처는 원문 페이지로 링크.
+- 상세 모달: 라이선스(`Public Domain · CC0 1.0`) · 출처(소장처 + CC0) · 작가 · 재료·분류 · `🏛 원문 페이지 보기` 링크.
 
 ## 구조
 
 ```
-index.html            앱 셸 (모드 탭 · 아카이브 스트립 · 더 보기 · 상세 아카이브 박스)
-css/app.css           웜 아이보리 매거진 테마 + v2 스타일
+index.html            앱 셸 (4대 분류 탭 · 보조 필터 · Unsplash 스트립 · 상세 출처 박스)
+css/app.css           웜 아이보리 매거진 테마 + v3 출처 캡션/상세 스타일
 js/looks-data.js      AI 오리지널 104장 메타데이터 (제목·캡션·태그 KO/EN/JA, 팔레트, 카테고리·시즌·컬러·비율)
-js/archive.js         세계 CC0 아카이브 로더 (manifest → 미리보기 90 → 소스 인덱스 2종)
+js/archive.js         세계 CC0 명화 로더 (manifest → 미리보기 90 → 소스 인덱스)
+js/unsplash.js        Unsplash 화보 로더 (meta → 샤드 병렬 로드)
 js/i18n.js            KO / EN / JA 문구
-js/app.js             모드·필터·메이슨리·무한 스크롤·상세 모달·비슷한 작품·내 보드·슬라이드쇼
+js/app.js             4탭 · 필터(카테고리/무드/시즌/컬러) · 메이슨리 · 무한 스크롤 · 출처 캡션 · 상세 모달 · 내 보드 · 슬라이드쇼
 data/archive/         manifest.json · cma.json · met.json (메타데이터만, 이미지 URL은 템플릿 조립)
+data/unsplash_*.json  Unsplash 화보 메타데이터 샤드 + meta 인덱스 (이미지 미포함)
+scripts/fetch_unsplash.py  Unsplash 수집·병합·브랜드 필터·스타일 태그 스크립트 (환경변수 UNSPLASH_ACCESS_KEY)
 assets/looks/         AI 오리지널 원본 webp 104장 (l01~l104) · t/ 썸네일(가로 560)
 icons/                PWA·파비콘 아이콘 8종
-og-cover.jpg          1200×630 OG 커버
-manifest.json · sw.js sw.js v2: lookbookon-shell-v2 (앱 껍데기 + AI 104장, 아카이브 JSON은 네트워크 우선)
-tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷 4장
+manifest.json · sw.js sw.js v3: lookbookon-shell-v3 (앱 껍데기 + AI 104장, 아카이브·Unsplash JSON은 네트워크 우선)
+tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷
 ```
-
-원본 PNG는 저장소 밖 `/workspace/assets/lookbook_raw/l22.png ~ l41.png`에 보관.
-
-## AI 오리지널 104장
-
-| 카테고리 | 장수 | 작품 |
-|---|---|---|
-| 캐릭터·일러스트 (character) | 50 | l22~l31 자체 신작 10 (달빛 정원의 수채화 소녀 · 봄 한복 소녀 · 창가의 카페 · 별빛 요정 마법사 · 숲속 동물 친구들 · 은행나무 가을 길 · 눈 내리는 소나무 숲 · 여름 바다 · 책방의 독서 소녀 · 안개 숲의 수채화 정령) + l42~l81 기영님 제공 Gemini 작품 40 (여름 밤축제의 불꽃놀이 · 창가의 오후 고전 독서 · LP 방의 통기타 오후 · 비 오는 파리 빨간 베레모 · 심해의 해파리 왈츠 · 눈 오는 한옥의 등불 · 유리 돔 온실의 식물학자 · 크루아상의 아침 · 노을 해변 서핑보드 · 햇살 아틀리에의 화가 · 핑크 니트와 아기 고양이 · 딸기 케이크 카페 · 들길 자전거 · 빗속 수국과 개구리 우산 · 놀이공원 솜사탕 · 딸기 우유 피크닉 · 다꾸 책상과 고양이 · 단풍 숲 곰돌이 귀마개 · 별밤 캠핑 · 눈 오는 밤 붕어빵 · 초록 숲 비눗방울 · 햇살 온실의 작은 정원 · 곰인형과 잠든 고양이 · 눈 오는 밤 아이스링크 · 꽃 들판 시냇가 스케치 · 파스텔 풍선 해변 산책 · 야시장 어묵과 떡볶이 · 크리스마스 진저브레드 · 단풍 창가의 서재 · 벚꽃 고궁 봄밤 한복 · 여름 바캉스 10종) |
-| 패션 (fashion) | 25 | l01~l04 + l32·l33 자체 신작 + l82~l96 리조트 패션 15 + l98·l99·l101·l104 서울 데일리·오피스·루프탑 룩 4 (모두 Gemini AI Original) |
-| 한복 (hanbok) | 6 | l05~l08 + l34 단청 아래 봄 한복 · l35 연못가 부채, 여름 한복 |
-| 스트릿 (street) | 10 | l09~l12 + l36 비 오는 골목 레인코트 · l37 뮤럴 벽 데님 + l97 성수 차콜 블레이저 · l100 DDP 브라운 레더 · l102 한강 노을 데님 · l103 을지로 스웨이드 (l97~l103은 Gemini AI Original) |
-| 아트 (art) | 6 | l13~l16 + l38 금빛 흐름, 울트라마린 · l39 조각과 그림자의 갤러리 |
-| 건축 (arch) | 7 | l17~l21 + l40 사막의 흰 파빌리온 · l41 붉은 벽돌 아케이드 |
-
-모든 AI 화보·일러스트는 이미지 생성 모델로 새로 만든 오리지널이며 기존 캐릭터·작품을 모방하지 않았습니다.
-모든 이미지는 건전한 패션·아트·건축·일러스트 에디토리얼입니다.
 
 ## 로컬 실행
 
@@ -78,7 +91,7 @@ python3 -m http.server 8000 --directory lookbook-on
 # http://localhost:8000
 ```
 
-## 검증 (Playwright 51개 체크)
+## 검증 (Playwright)
 
 ```bash
 LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/tools/verify.py
@@ -86,6 +99,9 @@ LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/
 LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/tools/verify.py https://kiyoung762-design.github.io/lookbook-on/
 ```
 
-검증 스크린샷: `downloads/lookbook_v2_ai_chars_m.png` · `lookbook_v2_archive_m.png` · `lookbook_v2_detail_m.png` · `lookbook_v2_d.png`
+검증 항목에는 4대 분류 탭 · Unsplash 1,583장 무한 스크롤 · 명품 브랜드명 0건 · 세 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
+팔레트 HEX 원클릭 복사 · 내 보드 저장 · 모바일/데스크톱 콘솔·페이지 에러 0 · 오버플로 0 · 저장소 전체 API 키 문자열 0건이 포함됩니다.
+
+검증 스크린샷: `downloads/lookbook_v3_unsplash_m.png` · `lookbook_v3_detail_m.png` · `lookbook_v3_d.png`
 
 배포: `main` 소스 → `gh-pages` 브랜치 → GitHub Pages.

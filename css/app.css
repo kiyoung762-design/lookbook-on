@@ -351,3 +351,41 @@ a{color:inherit}
 body[data-tab="archive"] #seasonChips,
 body[data-tab="archive"] #colorChips,
 body[data-tab="archive"] .filters .fdiv{display:none}
+
+/* ============ v3 — 4대 분류 · 출처 표기 · 실전 무드 태그 ============ */
+.cred{display:flex;align-items:center;gap:4px;min-height:26px;padding:5px 8px 6px;background:var(--card);font-size:10px;font-weight:600;line-height:1.25;color:var(--tx2);white-space:nowrap;overflow:hidden;letter-spacing:.01em}
+.cred a{color:var(--tx);font-weight:700;text-decoration:none;cursor:pointer}
+.cred a:hover{text-decoration:underline}
+.cred .cr-a{min-width:0;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}
+.cred .cr-src{color:var(--gold);flex:none}
+.cred .cr-mus{color:var(--tx);flex:0 1 auto}
+.cred .cr-dot{opacity:.45;flex:none}
+.cred .cr-au{min-width:0;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;color:var(--tx2)}
+.cred-ai .cr-ai{font-weight:700;color:var(--tx2);letter-spacing:.02em;overflow:hidden;text-overflow:ellipsis}
+.cred-ai.is-gem .cr-ai{color:var(--gold)}
+.card .cred{position:relative;z-index:2}
+.card .ov-grad,.card .c-info{z-index:1}
+.chip-style{border-style:dashed}
+.chip-style.on{border-style:solid}
+.note-link{color:var(--gold);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(212,164,65,.45)}
+.us-strip{border-color:rgba(212,164,65,.35)}
+.d-us{border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin:0 0 18px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.d-us[hidden],.d-ai-credit[hidden]{display:none}
+.d-us-credit{font-size:15px;font-weight:600;color:var(--tx);line-height:1.45;word-break:keep-all}
+.d-us-credit a{color:var(--gold);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.d-us-rows{display:flex;flex-direction:column;gap:5px}
+.d-us-note{margin:0;font-size:11px;line-height:1.55;color:var(--tx2);word-break:keep-all}
+.d-ai-credit{border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin:0 0 18px;background:var(--card);display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--tx2);line-height:1.5}
+.d-ai-credit b{font-size:13px;color:var(--tx);font-weight:800;letter-spacing:.01em}
+.d-ai-credit.is-gem b{color:var(--gold)}
+.d-arch-row a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+#styleChips[hidden],#seasonChips[hidden],#colorChips[hidden],#styleDiv[hidden],#seasonDiv[hidden],#colorDiv[hidden],#usStrip[hidden]{display:none}
+@media (max-width:600px){
+  .modes{padding:2px 16px 5px;gap:5px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+  .mode{height:33px;padding:0 10px;font-size:11.5px;gap:4px;scroll-snap-align:start}
+  .mode .m-ico{font-size:12px}
+  .mode i{font-size:10px}
+  .us-strip .arch-note{display:block}
+  .cred{font-size:9.5px;padding:4px 7px 5px;min-height:24px}
+  .d-us-credit{font-size:14px}
+}
