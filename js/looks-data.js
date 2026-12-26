@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (42장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (104장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -687,6 +687,998 @@ window.LOOKBOOK = {
         ko: ['여름밤', '축제', '유카타', '스파클러', 'Gemini AI Original'],
         en: ['summer night', 'festival', 'yukata', 'sparkler', 'Gemini AI Original'],
         ja: ['夏の夜', '夏祭り', '浴衣', '線香花火', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l43', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'brown', 'green'],
+      palette: ['#EFE3D0', '#8C6A45', '#7F9A6B', '#D9C3A3'],
+      title: { ko: '창가의 오후, 고전 독서', en: 'Classic Reading by the Window', ja: '窓辺の午後、古典を読む' },
+      caption: {
+        ko: '아치형 창으로 봄볕이 드는 오래된 서재. 크림빛 원피스를 입은 소녀가 소파에 기대어 고전을 읽는다. 화분과 책장이 가득한 고요한 오후 (Gemini AI Original).',
+        en: 'Spring light pours through an arched window into an old study. In a cream dress, a girl leans back on the sofa with a classic novel — a quiet afternoon of plants and bookshelves (Gemini AI Original).',
+        ja: 'アーチ窓から春の光が差し込む古い書斎。クリーム色のワンピースの少女がソファに寄りかかり古典を読む。観葉植物と本棚に囲まれた静かな午後（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['독서', '서재', '아치창', '봄', 'Gemini AI Original'],
+        en: ['reading', 'study', 'arched window', 'spring', 'Gemini AI Original'],
+        ja: ['読書', '書斎', 'アーチ窓', '春', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l44', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'blue', 'green'],
+      palette: ['#A9744E', '#D9C3A3', '#4E6A8A', '#6E8A6A'],
+      title: { ko: 'LP 방의 통기타 오후', en: 'Acoustic Guitar Afternoon in the LP Room', ja: 'LP部屋のアコースティックギターの午後' },
+      caption: {
+        ko: 'LP 레코드와 화분이 늘어선 방, 창가 햇살 아래 스트라이프 니트를 입은 소녀가 통기타를 튕긴다. 인디 음악이 흐르는 듯한 가을 오후 (Gemini AI Original).',
+        en: 'A room lined with vinyl records and plants. Under the window light, a girl in a striped knit strums an acoustic guitar — an autumn afternoon that feels like an indie song (Gemini AI Original).',
+        ja: 'LPレコードと観葉植物が並ぶ部屋、窓辺の日差しの下でボーダーニットの少女がアコースティックギターを奏でる。インディーミュージックが流れるような秋の午後（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['기타', 'LP', '음악', '가을', 'Gemini AI Original'],
+        en: ['guitar', 'vinyl', 'music', 'autumn', 'Gemini AI Original'],
+        ja: ['ギター', 'LP', '音楽', '秋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l45', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['red', 'beige', 'blue', 'grey'],
+      palette: ['#B23A3A', '#D8C4A2', '#6E9BC4', '#9A9A98'],
+      title: { ko: '비 오는 파리, 빨간 베레모', en: 'Red Beret in Rainy Paris', ja: '雨のパリ、赤いベレー帽' },
+      caption: {
+        ko: '비 내린 파리 거리를 투명 우산과 빨간 베레모로 걷는다. 크림 트렌치코트 자락 아래 에펠탑이 흐릿하게 서 있다 (Gemini AI Original).',
+        en: 'Walking a rain-slicked Paris street with a clear umbrella and a red beret, cream trench coat swaying, the Eiffel Tower soft in the distance (Gemini AI Original).',
+        ja: '雨上がりのパリの街を透明な傘と赤いベレー帽で歩く。クリーム色のトレンチコートの向こうにエッフェル塔がぼんやり立つ（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['파리', '베레모', '우산', '봄비', 'Gemini AI Original'],
+        en: ['paris', 'beret', 'umbrella', 'spring rain', 'Gemini AI Original'],
+        ja: ['パリ', 'ベレー帽', '傘', '春の雨', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l46', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'green', 'pink', 'ivory'],
+      palette: ['#1E5F7A', '#63B8B0', '#E8A6B8', '#E9F2F0'],
+      title: { ko: '심해의 빛과 해파리 왈츠', en: 'Light of the Deep and the Jellyfish Waltz', ja: '深海の光とクラゲのワルツ' },
+      caption: {
+        ko: '푸른 심해를 가로질러 해파리들이 춤춘다. 물결처럼 흩날리는 드레스를 입고 헤엄치는 소녀의 머리칼이 빛을 머금는다 (Gemini AI Original).',
+        en: 'Jellyfish drift through a deep blue sea as a girl in a flowing gown glides by, her hair catching the light — an underwater waltz (Gemini AI Original).',
+        ja: '青い深海をクラゲたちが舞う。波のように揺れるドレスの少女が泳ぎ、髪が光をまとう。海の中のワルツ（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['바다', '해파리', '여름', '판타지', 'Gemini AI Original'],
+        en: ['sea', 'jellyfish', 'summer', 'fantasy', 'Gemini AI Original'],
+        ja: ['海', 'クラゲ', '夏', 'ファンタジー', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l47', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['blue', 'ivory', 'pink', 'brown'],
+      palette: ['#3B5C8A', '#F0ECE2', '#E7B7C0', '#8C6A4E'],
+      title: { ko: '눈 오는 한옥의 등불', en: 'Lantern in the Snowy Hanok', ja: '雪の韓屋の灯籠' },
+      caption: {
+        ko: '눈 내리는 한옥 마당, 연한 하늘빛 한복을 입은 소녀가 따뜻한 등불을 들어 길을 밝힌다. 처마 끝에 홍매화가 곱게 내려앉았다 (Gemini AI Original).',
+        en: 'In a snow-covered hanok courtyard, a girl in a pale blue hanbok lifts a warm lantern. Red plum blossoms rest on the tiled eaves above (Gemini AI Original).',
+        ja: '雪の降る韓屋の庭、淡い水色の韓服を着た少女が温かい灯籠を掲げる。瓦の軒先に紅梅がひっそり咲く（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['한복', '한옥', '눈', '등불', '겨울', 'Gemini AI Original'],
+        en: ['hanbok', 'hanok', 'snow', 'lantern', 'winter', 'Gemini AI Original'],
+        ja: ['韓服', '韓屋', '雪', '灯籠', '冬', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l48', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['navy', 'green', 'blue', 'grey'],
+      palette: ['#1F3358', '#4E8A5F', '#5A9BC9', '#8F9AA2'],
+      title: { ko: '유리 돔 온실의 식물학자', en: 'Botanist in the Glass Dome Conservatory', ja: 'ガラスドーム温室の植物学者' },
+      caption: {
+        ko: '유리 돔 온실 한가운데, 테라리움을 든 식물학자가 초록 이끼와 잎 사이에 서 있다. 푸른 빛이 돔 천장을 타고 흐른다 (Gemini AI Original).',
+        en: 'At the heart of a glass-domed conservatory, a botanist holding a terrarium stands among moss and leaves as blue light slides down the dome (Gemini AI Original).',
+        ja: 'ガラスドームの温室の真ん中で、テラリウムを手にした植物学者が苔と葉の間に立つ。青い光がドームの天井を伝って流れる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['온실', '식물학자', '테라리움', 'SF', 'Gemini AI Original'],
+        en: ['greenhouse', 'botanist', 'terrarium', 'sci-fi', 'Gemini AI Original'],
+        ja: ['温室', '植物学者', 'テラリウム', 'SF', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l49', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['gold', 'beige', 'brown', 'ivory'],
+      palette: ['#E2B24A', '#D9C3A0', '#8C5A3B', '#F4EEE2'],
+      title: { ko: '갓 구운 크루아상의 아침', en: 'Morning of Fresh Croissants', ja: '焼きたてクロワッサンの朝' },
+      caption: {
+        ko: '햇살 드는 주방, 갓 구운 크루아상이 담긴 쟁반을 든 소녀가 환하게 웃는다. 밀가루 날린 작업대와 구리 냄비가 아침을 부른다 (Gemini AI Original).',
+        en: 'In a sunlit kitchen, a girl smiles with a tray of freshly baked croissants. Flour-dusted counters and copper pans call out the morning (Gemini AI Original).',
+        ja: '陽の差すキッチン、焼きたてのクロワッサンを載せたトレイを持つ少女がほほえむ。小麦粉の舞う作業台と銅の鍋が朝を告げる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['크루아상', '베이커리', '아침', '주방', 'Gemini AI Original'],
+        en: ['croissant', 'bakery', 'morning', 'kitchen', 'Gemini AI Original'],
+        ja: ['クロワッサン', 'ベーカリー', '朝', 'キッチン', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l50', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'gold', 'blue', 'ivory'],
+      palette: ['#E4CFA6', '#F2C15C', '#5A9BC9', '#F6F1E6'],
+      title: { ko: '노을 해변과 서핑보드', en: 'Sunset Beach and Surfboard', ja: '夕焼けの浜辺とサーフボード' },
+      caption: {
+        ko: '노을빛으로 물든 해변, 서핑보드를 낀 소녀가 맨발로 파도 자락을 걷는다. 저 멀리 캠핑카와 갈매기가 지평선을 함께 누빈다 (Gemini AI Original).',
+        en: 'On a sunset beach, a girl walks barefoot along the surf with a surfboard under her arm. A camper van and gulls dot the glowing horizon (Gemini AI Original).',
+        ja: '夕焼けに染まる浜辺、サーフボードを抱えた少女が素足で波打ち際を歩く。遠くのキャンピングカーとカモメが水平線に添う（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['서핑', '해변', '노을', '여름', 'Gemini AI Original'],
+        en: ['surfing', 'beach', 'sunset', 'summer', 'Gemini AI Original'],
+        ja: ['サーフィン', '浜辺', '夕焼け', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l51', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['blue', 'beige', 'gold', 'red'],
+      palette: ['#6E9FC4', '#D8C4A2', '#D4A441', '#B5522F'],
+      title: { ko: '햇살 아틀리에의 화가', en: 'Painter in the Sunlit Atelier', ja: '陽だまりのアトリエの画家' },
+      caption: {
+        ko: '큰 창으로 햇살이 쏟아지는 아틀리에, 앞치마를 두른 화가가 팔레트를 들고 캔버스 앞에 선다. 물감과 화분, 이젤이 가득한 작업실 (Gemini AI Original).',
+        en: 'In a sunlit atelier, a painter in an apron holds a palette before her easel — paint tubes, plants and canvases fill the bright studio (Gemini AI Original).',
+        ja: '大きな窓から日差しが降り注ぐアトリエで、エプロン姿の画家がパレットを手にイーゼルの前に立つ。絵の具と植物、カンバスに満ちた作業室（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['화가', '아틀리에', '팔레트', '창작', 'Gemini AI Original'],
+        en: ['painter', 'atelier', 'palette', 'creative', 'Gemini AI Original'],
+        ja: ['画家', 'アトリエ', 'パレット', '創作', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l52', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['pink', 'beige', 'green', 'brown'],
+      palette: ['#E9A6B4', '#D9C3A0', '#7FA36B', '#8C6A45'],
+      title: { ko: '핑크 니트와 아기 고양이', en: 'Pink Knit and a Kitten', ja: 'ピンクのニットと子猫' },
+      caption: {
+        ko: '햇살 드는 창가 소파 위, 핑크 니트를 입은 소녀가 아기 고양이를 품에 안고 웃는다. 화분과 따뜻한 차 한 잔이 곁들여진 포근한 오후 (Gemini AI Original).',
+        en: 'On a sunlit sofa by the window, a girl in a pink knit cuddles an orange kitten and smiles — plants and a warm cup of tea complete the cozy afternoon (Gemini AI Original).',
+        ja: '陽の差す窓辺のソファで、ピンクのニットを着た少女が子猫を抱いてほほえむ。観葉植物と温かい一杯の紅茶が添えられたぬくもりの午後（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['고양이', '니트', '겨울', '포근함', 'Gemini AI Original'],
+        en: ['kitten', 'knit', 'winter', 'cozy', 'Gemini AI Original'],
+        ja: ['子猫', 'ニット', '冬', 'ぬくもり', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l53', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'red', 'blue', 'ivory'],
+      palette: ['#F0A8B4', '#C8423C', '#6E9BC4', '#F4EEE2'],
+      title: { ko: '딸기 케이크 카페의 오후', en: 'Afternoon with Strawberry Cake', ja: 'イチゴのケーキとカフェの午後' },
+      caption: {
+        ko: '파스텔 카페 테이블, 딸기 케이크를 한 입 떠먹는 소녀의 볼이 발그레하다. 딸기 우유와 핑크 소품이 가득한 상큼한 봄 오후 (Gemini AI Original).',
+        en: 'At a pastel cafe table a girl lifts a bite of strawberry cake, cheeks glowing — strawberry milk and pink accents all around on a fresh spring afternoon (Gemini AI Original).',
+        ja: 'パステルカラーのカフェのテーブルで、少女がイチゴのケーキをひと口すくう。イチゴミルクとピンクの小物があふれる春の午後（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['딸기케이크', '카페', '봄', '디저트', 'Gemini AI Original'],
+        en: ['strawberry cake', 'cafe', 'spring', 'dessert', 'Gemini AI Original'],
+        ja: ['イチゴケーキ', 'カフェ', '春', 'デザート', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l54', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['gold', 'green', 'ivory', 'blue'],
+      palette: ['#E2B24A', '#7FA36B', '#F4EEE2', '#6E9BC4'],
+      title: { ko: '들길 자전거와 강아지 바구니', en: 'Bicycle on a Country Lane with a Puppy in the Basket', ja: 'あぜ道の自転車と子犬のバスケット' },
+      caption: {
+        ko: '꽃밭 사이 오솔길, 밀짚모자 소녀가 바구니에 흰 강아지를 태우고 자전거 페달을 밟는다. 들꽃과 초록이 물든 봄날 (Gemini AI Original).',
+        en: 'On a country lane between wildflowers, a girl in a straw hat pedals a bicycle with a white puppy riding in the basket — a green spring day (Gemini AI Original).',
+        ja: '花畑のあぜ道、麦わら帽子の少女がバスケットに白い子犬を乗せて自転車をこぐ。野の花と緑に彩られた春の日（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['자전거', '강아지', '들길', '봄', 'Gemini AI Original'],
+        en: ['bicycle', 'puppy', 'country lane', 'spring', 'Gemini AI Original'],
+        ja: ['自転車', '子犬', 'あぜ道', '春', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l55', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['gold', 'blue', 'pink', 'green'],
+      palette: ['#F2C15C', '#5A8FC4', '#E7A6BE', '#5E8F6A'],
+      title: { ko: '빗속 수국과 개구리 우산', en: 'Hydrangeas in the Rain and a Frog Umbrella', ja: '雨の紫陽花とカエルの傘' },
+      caption: {
+        ko: '수국이 핀 골목에 장대비가 쏟아진다. 개구리 모양 노란 우산을 쓰고 장화를 신은 소녀가 강아지와 함께 물웅덩이를 첨벙인다 (Gemini AI Original).',
+        en: 'Rain pours down a lane of hydrangeas. Under a frog-shaped yellow umbrella and in bright rain boots, a girl splashes through puddles with her puppy (Gemini AI Original).',
+        ja: '紫陽花の咲く路地に土砂降りの雨。カエルの形をした黄色い傘と長靴の少女が、子犬と一緒に水たまりをはねる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['수국', '장마', '우산', '여름', 'Gemini AI Original'],
+        en: ['hydrangea', 'rainy season', 'umbrella', 'summer', 'Gemini AI Original'],
+        ja: ['紫陽花', '梅雨', '傘', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l56', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['pink', 'ivory', 'beige', 'gold'],
+      palette: ['#F0A8C0', '#F4EEE2', '#D9C3A0', '#E2B24A'],
+      title: { ko: '놀이공원의 핑크 솜사탕', en: 'Pink Cotton Candy at the Amusement Park', ja: '遊園地のピンクの綿あめ' },
+      caption: {
+        ko: '해 질 무렵 놀이공원, 회전목마와 관람차 불빛 아래 소녀가 폭신한 핑크 솜사탕을 들고 환하게 웃는다. 곰돌이 귀마개가 포인트 (Gemini AI Original).',
+        en: 'At dusk in an amusement park, under the lights of the carousel and Ferris wheel, a girl beams with a fluffy pink cotton candy — bear-ear earmuffs for a touch of charm (Gemini AI Original).',
+        ja: '夕暮れの遊園地、メリーゴーランドと観覧車の灯りの下で、少女がふわふわのピンクの綿あめを手に笑う。くまの耳当てがアクセント（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['놀이공원', '솜사탕', '회전목마', '가을밤', 'Gemini AI Original'],
+        en: ['amusement park', 'cotton candy', 'carousel', 'autumn night', 'Gemini AI Original'],
+        ja: ['遊園地', '綿あめ', 'メリーゴーランド', '秋の夜', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l57', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['pink', 'gold', 'green', 'red'],
+      palette: ['#F0A8B4', '#E2B24A', '#7FA36B', '#C8423C'],
+      title: { ko: '딸기 우유와 들꽃 피크닉', en: 'Strawberry Milk and Wildflower Picnic', ja: 'イチゴミルクと野の花のピクニック' },
+      caption: {
+        ko: '푸른 하늘 아래 체크무늬 돗자리, 노란 원피스 소녀가 딸기 우유를 두 손으로 들고 웃는다. 바구니와 앵두, 들꽃이 소담하다 (Gemini AI Original).',
+        en: 'Under a blue sky on a checkered picnic blanket, a girl in a yellow dress smiles with strawberry milk in both hands — a basket, cherries and wildflowers all around (Gemini AI Original).',
+        ja: '青空の下のチェック柄のレジャーシート、黄色いワンピースの少女がイチゴミルクを両手に持って笑う。バスケットとさくらんぼ、野の花がかわいい（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['피크닉', '딸기우유', '들꽃', '여름', 'Gemini AI Original'],
+        en: ['picnic', 'strawberry milk', 'wildflowers', 'summer', 'Gemini AI Original'],
+        ja: ['ピクニック', 'イチゴミルク', '野の花', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l58', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['pink', 'beige', 'brown', 'green'],
+      palette: ['#F0B4C4', '#D9C3A0', '#8C6A45', '#7FA36B'],
+      title: { ko: '다꾸 책상과 잠든 고양이', en: 'Journaling Desk and a Sleeping Cat', ja: 'ダイアリー机と眠る猫' },
+      caption: {
+        ko: '스티커와 마스킹테이프가 가득한 책상, 안경 쓴 소녀가 다이어리를 꾸미고 있고 옆에선 고양이가 잠들었다. 보글보글 버블티 한 잔과 함께 (Gemini AI Original).',
+        en: 'At a desk full of stickers and washi tape, a girl in glasses decorates her diary while a cat sleeps beside her, bubble tea at hand (Gemini AI Original).',
+        ja: 'シールとマスキングテープであふれた机で、眼鏡の少女がダイアリーを飾る。そばでは猫が眠り、タピオカティーが添えられている（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['다꾸', '다이어리', '고양이', '책상', 'Gemini AI Original'],
+        en: ['journaling', 'diary', 'cat', 'desk', 'Gemini AI Original'],
+        ja: ['ダイアリー', '手帳', '猫', '机', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l59', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'gold', 'red'],
+      palette: ['#1F2C55', '#8C5A3B', '#E2B24A', '#B5522F'],
+      title: { ko: '단풍 숲과 곰돌이 귀마개', en: 'Maple Forest and Bear-Ear Earmuffs', ja: '紅葉の森とくまの耳当て' },
+      caption: {
+        ko: '붉게 물든 단풍 숲길, 곰돌이 귀마개와 노란 목도리를 한 소녀가 낙엽을 들어 보이며 웃는다. 나무 위 다람쥐가 함께 가을을 즐긴다 (Gemini AI Original).',
+        en: 'On a maple-lined path, a girl in bear-ear earmuffs and a yellow scarf holds up a fallen leaf and smiles while a squirrel watches from a branch (Gemini AI Original).',
+        ja: '紅く染まる紅葉の森の道、くまの耳当てと黄色いマフラーの少女が落ち葉を掲げて笑う。木の上のリスも一緒に秋を楽しむ（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['단풍', '가을', '귀마개', '다람쥐', 'Gemini AI Original'],
+        en: ['maple leaves', 'autumn', 'earmuffs', 'squirrel', 'Gemini AI Original'],
+        ja: ['紅葉', '秋', '耳当て', 'リス', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l60', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'gold', 'brown', 'green'],
+      palette: ['#1C2A52', '#E2B24A', '#8C5A3B', '#2F5A4A'],
+      title: { ko: '별밤 캠핑과 마시멜로', en: 'Starry Night Camping and Marshmallows', ja: '星空キャンプとマシュマロ' },
+      caption: {
+        ko: '초승달과 별이 쏟아지는 밤, 텐트 앞 모닥불 곁에서 담요를 두른 소녀가 마시멜로를 구운다. 랜턴 불빛이 숲을 따뜻하게 물들인다 (Gemini AI Original).',
+        en: 'Under a crescent moon and a sky full of stars, a girl wrapped in a blanket toasts marshmallows by the campfire in front of her tent, lantern light warming the forest (Gemini AI Original).',
+        ja: '三日月と満天の星の夜、テントの前の焚き火のそばで毛布を巻いた少女がマシュマロを焼く。ランタンの灯りが森を温かく照らす（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['캠핑', '별밤', '마시멜로', '모닥불', 'Gemini AI Original'],
+        en: ['camping', 'starry night', 'marshmallow', 'campfire', 'Gemini AI Original'],
+        ja: ['キャンプ', '星空', 'マシュマロ', '焚き火', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l61', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['pink', 'ivory', 'brown', 'gold'],
+      palette: ['#F0A8B4', '#F4EEE2', '#8C5A3B', '#E2B24A'],
+      title: { ko: '눈 오는 밤의 호호 붕어빵', en: 'Hot Fish-Shaped Pastry on a Snowy Night', ja: '雪の夜のふうふうたい焼き' },
+      caption: {
+        ko: '눈이 소복이 쌓인 겨울 골목, 흰 니트 모자에 핑크 목도리를 한 소녀가 갓 구운 붕어빵을 호호 불며 웃는다. 뒤편 노점 불빛이 아련하다 (Gemini AI Original).',
+        en: 'On a snow-covered winter street, a girl in a white knit beanie and pink scarf blows on a hot fish-shaped pastry and grins, market stall lights glowing behind her (Gemini AI Original).',
+        ja: '雪の積もる冬の路地、白いニット帽とピンクのマフラーの少女が焼きたてのたい焼きをふうふう冷まして笑う。奥の屋台の灯りがやさしい（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['붕어빵', '겨울', '눈', '골목', 'Gemini AI Original'],
+        en: ['fish pastry', 'winter', 'snow', 'alley', 'Gemini AI Original'],
+        ja: ['たい焼き', '冬', '雪', '路地', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l62', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['green', 'blue', 'gold', 'ivory'],
+      palette: ['#7FA36B', '#6E9BC4', '#E2B24A', '#F4EEE2'],
+      title: { ko: '초록 숲의 무지개 비눗방울', en: 'Rainbow Soap Bubbles in the Green Forest', ja: '緑の森の虹色しゃぼん玉' },
+      caption: {
+        ko: '햇살 드는 초록 숲, 밀짚모자와 멜빵바지를 입은 소녀가 비눗방울을 불어 하늘로 띄운다. 무지개빛 방울이 잎새 사이로 반짝인다 (Gemini AI Original).',
+        en: 'In a sunlit green forest, a girl in a straw hat and overalls blows soap bubbles into the air — rainbow-tinted spheres glinting between the leaves (Gemini AI Original).',
+        ja: '陽の差す緑の森、麦わら帽子とオーバーオールの少女がしゃぼん玉を吹いて空へ放つ。虹色の玉が葉の間できらめく（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['비눗방울', '숲', '여름', '무지개', 'Gemini AI Original'],
+        en: ['soap bubbles', 'forest', 'summer', 'rainbow', 'Gemini AI Original'],
+        ja: ['しゃぼん玉', '森', '夏', '虹', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l63', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['green', 'brown', 'beige', 'ivory'],
+      palette: ['#7FA36B', '#8C5A3B', '#D9C3A0', '#F4EEE2'],
+      title: { ko: '햇살 온실의 작은 정원', en: 'Little Garden in the Sunlit Greenhouse', ja: '陽だまり温室の小さな庭' },
+      caption: {
+        ko: '유리지붕 온실에 아침 햇살이 쏟아진다. 앞치마를 두른 소녀가 물뿌리개로 작은 화분들에 물을 주며 미소 짓는다 (Gemini AI Original).',
+        en: 'Morning sun pours through the glass roof of a greenhouse as a girl in an apron waters little pots with a watering can and smiles (Gemini AI Original).',
+        ja: 'ガラス屋根の温室に朝の日差しが降り注ぐ。エプロン姿の少女がじょうろで小さな鉢に水をやり、ほほえむ（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['온실', '정원', '식물', '봄', 'Gemini AI Original'],
+        en: ['greenhouse', 'garden', 'plants', 'spring', 'Gemini AI Original'],
+        ja: ['温室', '庭', '植物', '春', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l64', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['pink', 'brown', 'beige', 'ivory'],
+      palette: ['#F0B4C8', '#B58A62', '#D9C3A0', '#F4EEE2'],
+      title: { ko: '곰인형과 잠든 고양이의 밤', en: 'Night with a Teddy Bear and a Sleeping Cat', ja: 'テディベアと眠る猫の夜' },
+      caption: {
+        ko: '따뜻한 조명 아래 침대 위, 곰인형을 꼭 안은 소녀가 포근한 파자마 차림으로 웃는다. 발치엔 고양이 한 마리가 새근새근 잠들었다 (Gemini AI Original).',
+        en: 'Under warm string lights on a bed, a girl in cozy pajamas hugs a big teddy bear, a cat curled up asleep at her feet (Gemini AI Original).',
+        ja: '温かい灯りの下のベッドの上、ぬいぐるみのくまを抱きしめた少女がパジャマ姿でほほえむ。足元では猫がすやすや眠る（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['곰인형', '고양이', '파자마', '겨울밤', 'Gemini AI Original'],
+        en: ['teddy bear', 'cat', 'pajamas', 'winter night', 'Gemini AI Original'],
+        ja: ['テディベア', '猫', 'パジャマ', '冬の夜', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l65', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['blue', 'green', 'ivory', 'beige'],
+      palette: ['#4E7FB0', '#5E9E86', '#F4EEE2', '#D9C3A0'],
+      title: { ko: '눈 오는 밤의 아이스링크', en: 'Ice Rink on a Snowy Night', ja: '雪の夜のアイスリンク' },
+      caption: {
+        ko: '눈 내리는 밤의 야외 아이스링크, 머리띠와 따뜻한 니트 차림의 소녀가 두 팔을 벌리고 빙판 위를 미끄러진다. 전구가 줄지어 빛난다 (Gemini AI Original).',
+        en: 'At an outdoor ice rink on a snowy night, a girl in earmuffs and a cozy knit glides across the ice with arms wide, strings of bulbs glowing overhead (Gemini AI Original).',
+        ja: '雪の降る夜の屋外アイスリンク、イヤーマフと暖かなニット姿の少女が両手を広げて氷の上を滑る。電球が連なって輝く（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['아이스링크', '겨울', '눈', '스케이트', 'Gemini AI Original'],
+        en: ['ice rink', 'winter', 'snow', 'skating', 'Gemini AI Original'],
+        ja: ['アイスリンク', '冬', '雪', 'スケート', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l66', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['blue', 'green', 'ivory', 'navy'],
+      palette: ['#6E9BC4', '#7FA36B', '#F4EEE2', '#1F2C55'],
+      title: { ko: '꽃 들판 시냇가의 야외 스케치', en: 'Outdoor Sketch by a Stream in a Flower Field', ja: '花の野原と小川のスケッチ' },
+      caption: {
+        ko: '꽃 피는 들판과 시냇가, 베레모를 쓴 화가가 이젤 앞에서 수채화를 그린다. 팔레트 위 물감과 멀리 흐르는 구름이 봄날 같다 (Gemini AI Original).',
+        en: 'By a stream in a field of flowers, a painter in a beret works at an easel. Paint on the palette, clouds drifting beyond — a spring day out of doors (Gemini AI Original).',
+        ja: '花咲く野原と小川のそば、ベレー帽の画家がイーゼルの前で水彩を描く。パレットの絵の具と遠く流れる雲が春の日らしい（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['스케치', '들판', '시냇가', '봄', 'Gemini AI Original'],
+        en: ['sketching', 'flower field', 'stream', 'spring', 'Gemini AI Original'],
+        ja: ['スケッチ', '野原', '小川', '春', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l67', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'pink', 'gold', 'ivory'],
+      palette: ['#6E9BC4', '#F0A8B8', '#E2B24A', '#F4EEE2'],
+      title: { ko: '파스텔 풍선과 해변 산책', en: 'Pastel Balloons and a Seaside Stroll', ja: 'パステルの風船と海辺の散歩' },
+      caption: {
+        ko: '파란 바다가 보이는 해변 산책로, 하늘거리는 연파랑 원피스의 소녀가 파스텔 풍선 다발을 들고 웃는다. 갈매기와 흰 구름이 함께 (Gemini AI Original).',
+        en: 'On a seaside boardwalk with the blue sea behind, a girl in a floaty sky-blue dress laughs with a bunch of pastel balloons — gulls and white clouds drift by (Gemini AI Original).',
+        ja: '青い海が見える海辺の遊歩道、ふわりとした水色のワンピースの少女がパステルの風船を束ねて笑う。カモメと白い雲がいっしょに（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['풍선', '해변', '여름', '산책', 'Gemini AI Original'],
+        en: ['balloons', 'seaside', 'summer', 'stroll', 'Gemini AI Original'],
+        ja: ['風船', '海辺', '夏', '散歩', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l68', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['red', 'pink', 'brown', 'gold'],
+      palette: ['#C8423C', '#E7A6BE', '#8C5A3B', '#E2B24A'],
+      title: { ko: '야시장 어묵과 떡볶이 한 컵', en: 'Fishcakes and Tteokbokki at the Night Market', ja: '夜市のおでんとトッポッキ' },
+      caption: {
+        ko: '등불이 줄지은 겨울 밤 야시장, 핑크 목도리를 두른 소녀가 어묵 꼬치와 떡볶이 컵을 양손에 들고 호호 분다. 따뜻한 김이 모락모락 (Gemini AI Original).',
+        en: 'At a lantern-lit night market, a girl in a pink scarf holds a fishcake skewer and a cup of tteokbokki in both hands, blowing on the steam (Gemini AI Original).',
+        ja: '提灯の連なる夜の屋台街、ピンクのマフラーの少女がおでん串とトッポッキのカップを両手に持ち、ふうふう冷ます（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['야시장', '어묵', '떡볶이', '겨울', 'Gemini AI Original'],
+        en: ['night market', 'fishcake', 'tteokbokki', 'winter', 'Gemini AI Original'],
+        ja: ['夜市', 'おでん', 'トッポッキ', '冬', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l69', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['red', 'brown', 'ivory', 'green'],
+      palette: ['#C8423C', '#8C5A3B', '#F4EEE2', '#5E8F6A'],
+      title: { ko: '크리스마스 진저브레드 쿠키', en: 'Christmas Gingerbread Cookies', ja: 'クリスマスのジンジャーブレッドクッキー' },
+      caption: {
+        ko: '크리스마스 장식이 걸린 주방, 체크 앞치마를 두른 소녀가 갓 구운 진저브레드 쿠키 쟁반을 들고 환하게 웃는다. 반죽과 쿠키 틀이 수북하다 (Gemini AI Original).',
+        en: 'In a kitchen trimmed for Christmas, a girl in a checkered apron beams with a tray of freshly baked gingerbread cookies — dough and cutters scattered around (Gemini AI Original).',
+        ja: 'クリスマスの飾りが付いたキッチン、チェックのエプロンの少女が焼きたてのジンジャーブレッドクッキーのトレイを持って笑う（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['크리스마스', '진저브레드', '쿠키', '겨울', 'Gemini AI Original'],
+        en: ['christmas', 'gingerbread', 'cookies', 'winter', 'Gemini AI Original'],
+        ja: ['クリスマス', 'ジンジャーブレッド', 'クッキー', '冬', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l70', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'gold', 'ivory'],
+      palette: ['#8C5A3B', '#D9C3A0', '#E2B24A', '#F4EEE2'],
+      title: { ko: '단풍 창가의 작은 서재', en: 'Little Study by the Autumn Window', ja: '紅葉の窓辺の小さな書斎' },
+      caption: {
+        ko: '단풍 든 창가 책상에 기대어, 소녀가 무릎 위 책을 읽다 창밖을 바라본다. 작은 전구와 책장, 양말 신은 발끝이 아늑하다 (Gemini AI Original).',
+        en: 'Leaning at a window desk framed by autumn leaves, a girl looks up from the book on her lap — fairy lights, bookshelves and socked feet, all cozy (Gemini AI Original).',
+        ja: '紅葉の窓辺の机にもたれ、少女が膝の本から顔を上げて窓の外を眺める。小さな電球と本棚、靴下の足先がぬくもりを添える（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['서재', '단풍', '독서', '가을', 'Gemini AI Original'],
+        en: ['study', 'autumn leaves', 'reading', 'autumn', 'Gemini AI Original'],
+        ja: ['書斎', '紅葉', '読書', '秋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l71', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'gold', 'navy'],
+      palette: ['#F0A8B8', '#F4EEE2', '#E2B24A', '#1F2C55'],
+      title: { ko: '벚꽃 고궁의 봄밤 한복', en: 'Spring Night Hanbok at the Blossoming Palace', ja: '桜の宮殿の春の夜の韓服' },
+      caption: {
+        ko: '벚꽃과 연등이 어우러진 고궁의 봄밤, 연분홍 한복 차림의 소녀가 따뜻한 청사초롱을 들어 길을 밝힌다. 전각 지붕 위로 꽃잎이 흩날린다 (Gemini AI Original).',
+        en: 'On a spring night at the palace, cherry blossoms and lanterns mingle as a girl in pale pink hanbok lifts a warm lantern to light the path (Gemini AI Original).',
+        ja: '桜と提灯が調和する宮殿の春の夜、桃色の韓服姿の少女が温かい青紗灯籠を掲げて道を照らす。屋根の上に花びらが舞う（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['한복', '고궁', '벚꽃', '봄밤', 'Gemini AI Original'],
+        en: ['hanbok', 'palace', 'cherry blossom', 'spring night', 'Gemini AI Original'],
+        ja: ['韓服', '宮殿', '桜', '春の夜', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l72', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'beige', 'ivory', 'green'],
+      palette: ['#5A9BC9', '#D9C3A0', '#F4EEE2', '#6E9B78'],
+      title: { ko: '선베드와 코코넛 음료', en: 'Sunbed and Coconut Drink', ja: 'ビーチベッドとココナッツドリンク' },
+      caption: {
+        ko: '파라솔 그늘 아래 선베드에 기대어, 파란 체크 원피스 차림의 소녀가 시원한 코코넛 음료를 든다. 모자와 바구니가 해변 산책을 부른다 (Gemini AI Original).',
+        en: 'Lounging on a sunbed under a striped parasol, a girl in a blue gingham dress sips a chilled coconut drink — a straw hat and basket wait for the beach walk (Gemini AI Original).',
+        ja: 'パラソルの日陰のビーチベッドに寄りかかり、青いチェックワンピースの少女が冷たいココナッツドリンクを手にする。麦わら帽子とバスケットが浜辺の散歩を誘う（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['선베드', '코코넛', '해변', '여름', 'Gemini AI Original'],
+        en: ['sunbed', 'coconut', 'beach', 'summer', 'Gemini AI Original'],
+        ja: ['ビーチベッド', 'ココナッツ', '浜辺', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l73', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['pink', 'blue', 'red', 'green'],
+      palette: ['#F08A9A', '#5A9BC9', '#C8423C', '#5E9E86'],
+      title: { ko: '수영장의 플라밍고 튜브', en: 'Flamingo Float in the Pool', ja: 'プールのフラミンゴ浮き輪' },
+      caption: {
+        ko: '호텔 수영장 물보라 속, 빨간 물방울무늬 수영복의 소녀가 핑크 플라밍고 튜브에 기대어 환하게 웃는다. 야자수와 파라솔이 여름을 더한다 (Gemini AI Original).',
+        en: 'Amid splashes in a hotel pool, a girl in a red polka-dot swimsuit leans on a pink flamingo float and laughs, palms and parasols in the background (Gemini AI Original).',
+        ja: 'ホテルのプールの水しぶきの中で、赤い水玉の水着の少女がピンクのフラミンゴ浮き輪にもたれて笑う。ヤシの木とパラソルが夏を添える（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['수영장', '플라밍고', '튜브', '여름', 'Gemini AI Original'],
+        en: ['pool', 'flamingo', 'float', 'summer', 'Gemini AI Original'],
+        ja: ['プール', 'フラミンゴ', '浮き輪', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l74', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['navy', 'pink', 'blue', 'beige'],
+      palette: ['#1F2C55', '#F0A8B8', '#5A9BC9', '#D9C3A0'],
+      title: { ko: '파스텔 서핑보드와 해변 산책', en: 'Pastel Surfboard Beach Walk', ja: 'パステルのサーフボードと浜辺の散歩' },
+      caption: {
+        ko: '하얀 모래 해변을 파스텔빛 서핑보드를 안고 걷는 소녀. 플라워 래시가드와 푸른 바다가 여름 햇살을 받는다 (Gemini AI Original).',
+        en: 'Walking a white-sand beach with a pastel surfboard under her arm, a girl in a floral rash guard meets the summer sun and a blue sea (Gemini AI Original).',
+        ja: '白い砂浜をパステルカラーのサーフボードを抱えて歩く少女。花柄のラッシュガードと青い海が夏の日差しを浴びる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['서핑보드', '해변', '산책', '여름', 'Gemini AI Original'],
+        en: ['surfboard', 'beach', 'walk', 'summer', 'Gemini AI Original'],
+        ja: ['サーフボード', '浜辺', '散歩', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l75', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'green', 'pink', 'beige'],
+      palette: ['#2F8FB8', '#5E9E86', '#F0A8B8', '#D9C3A0'],
+      title: { ko: '산호초 바다 스노클링', en: 'Snorkeling the Coral Sea', ja: 'サンゴの海でシュノーケリング' },
+      caption: {
+        ko: '보트 갑판 위, 스노클 마스크를 이마에 올린 소녀가 오리발을 들고 산호초 바다로 향한다. 에메랄드빛 물속이 훤히 들여다보인다 (Gemini AI Original).',
+        en: 'On the deck of a boat, a girl with a snorkel mask pushed up on her forehead holds her fins, poised for a coral sea — emerald water clear to the reef below (Gemini AI Original).',
+        ja: 'ボートのデッキで、シュノーケルマスクを額に上げた少女がフィンを持ち、サンゴの海へ向かう。エメラルド色の海が透き通る（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['스노클링', '산호초', '바다', '여름', 'Gemini AI Original'],
+        en: ['snorkeling', 'coral reef', 'sea', 'summer', 'Gemini AI Original'],
+        ja: ['シュノーケリング', 'サンゴ礁', '海', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l76', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['gold', 'red', 'blue', 'beige'],
+      palette: ['#E2B24A', '#C8423C', '#5A9BC9', '#D9C3A0'],
+      title: { ko: '해변 피크닉과 수박 한 조각', en: 'Beach Picnic and a Slice of Watermelon', ja: '浜辺のピクニックとスイカ一切れ' },
+      caption: {
+        ko: '밀짚모자 챙 아래로 웃음이 번지는 해변 피크닉. 노란 줄무늬 원피스 소녀가 시원한 수박 한 조각을 베어 문다. 갈매기와 파도가 함께 (Gemini AI Original).',
+        en: 'A beach picnic under a straw hat brim: a girl in a yellow striped dress takes a bite of cold watermelon, gulls wheeling over the waves (Gemini AI Original).',
+        ja: '麦わら帽子のつばの下で笑う海辺のピクニック。黄色のボーダーワンピースの少女が冷たいスイカをかじる。カモメと波がいっしょに（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['피크닉', '수박', '해변', '여름', 'Gemini AI Original'],
+        en: ['picnic', 'watermelon', 'beach', 'summer', 'Gemini AI Original'],
+        ja: ['ピクニック', 'スイカ', '浜辺', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l77', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['gold', 'green', 'pink', 'blue'],
+      palette: ['#E2B24A', '#5E9E86', '#F0A8B8', '#4E7FB0'],
+      title: { ko: '노을 인피니티 풀의 휴식', en: 'Sunset Rest at the Infinity Pool', ja: '夕焼けのインフィニティプールで休息' },
+      caption: {
+        ko: '노을이 번지는 인피니티 풀 가장자리, 소녀가 팔을 기대고 노을 바다를 바라본다. 잔잔한 수면이 하늘을 그대로 담았다 (Gemini AI Original).',
+        en: 'At the edge of an infinity pool as sunset spreads, a girl rests her arms on the rim and gazes at the glowing sea — the still water mirrors the sky (Gemini AI Original).',
+        ja: '夕焼けが広がるインフィニティプールの縁で、少女が腕を置いて海を見つめる。静かな水面が空をそのまま映している（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['인피니티풀', '노을', '휴식', '여름', 'Gemini AI Original'],
+        en: ['infinity pool', 'sunset', 'rest', 'summer', 'Gemini AI Original'],
+        ja: ['インフィニティプール', '夕焼け', '休息', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l78', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['gold', 'blue', 'green', 'pink'],
+      palette: ['#E2B24A', '#5A9BC9', '#5E9E86', '#F08A9A'],
+      title: { ko: '야자수 워터파크 유수풀', en: 'Lazy River at the Palm Water Park', ja: 'ヤシのウォーターパークの流れるプール' },
+      caption: {
+        ko: '야자수 그늘 워터파크, 알록달록한 래시가드를 입은 소녀가 노란 튜브를 타고 유수풀을 따라 흘러간다. 폭포와 미끄럼틀이 멀리 보인다 (Gemini AI Original).',
+        en: 'In a palm-shaded water park, a girl in a colourful rash guard floats along the lazy river in a yellow tube, waterfalls and slides in the distance (Gemini AI Original).',
+        ja: 'ヤシの木陰のウォーターパーク、カラフルなラッシュガードの少女が黄色い浮き輪に乗って流れるプールを進む。滝とスライダーが遠くに見える（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['워터파크', '유수풀', '튜브', '여름', 'Gemini AI Original'],
+        en: ['water park', 'lazy river', 'tube', 'summer', 'Gemini AI Original'],
+        ja: ['ウォーターパーク', '流れるプール', '浮き輪', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l79', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'green', 'navy', 'beige'],
+      palette: ['#2F8FB8', '#5E9E86', '#1F2C55', '#D9C3A0'],
+      title: { ko: '투명 바다 패들보드', en: 'Paddleboard on Crystal-Clear Water', ja: '透き通る海のパドルボード' },
+      caption: {
+        ko: '유리처럼 맑은 바다 위, 패들보드 위에 선 소녀가 노를 저어 섬 사이를 누빈다. 물속 모래와 산호가 발밑으로 보인다 (Gemini AI Original).',
+        en: 'On glass-clear water, a girl stands on a paddleboard and strokes toward distant islands — sand and coral visible beneath her board (Gemini AI Original).',
+        ja: 'ガラスのように澄んだ海の上、パドルボードに立った少女がオールを漕いで島々へ向かう。足元に砂とサンゴが見える（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['패들보드', '투명한 바다', '섬', '여름', 'Gemini AI Original'],
+        en: ['paddleboard', 'clear sea', 'island', 'summer', 'Gemini AI Original'],
+        ja: ['パドルボード', '澄んだ海', '島', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l80', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'ivory', 'gold', 'beige'],
+      palette: ['#4E7FB0', '#F4EEE2', '#E2B24A', '#D9C3A0'],
+      title: { ko: '한여름 해변 비치발리볼', en: 'Midsummer Beach Volleyball', ja: '真夏のビーチバレーボール' },
+      caption: {
+        ko: '백사장 위 네트 앞, 점프한 소녀의 손끝으로 배구공이 날아오른다. 쨍한 하늘과 파라솔이 한여름을 가득 담았다 (Gemini AI Original).',
+        en: 'Before the net on a white-sand beach, a leaping girl reaches for the volleyball as it rises — a bright sky and parasols in high summer (Gemini AI Original).',
+        ja: '白い砂浜のネットの前、ジャンプした少女の指先へバレーボールが上がる。抜けるような青空とパラソルが真夏を彩る（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['비치발리볼', '해변', '한여름', '스포츠', 'Gemini AI Original'],
+        en: ['beach volleyball', 'beach', 'midsummer', 'sport', 'Gemini AI Original'],
+        ja: ['ビーチバレー', '浜辺', '真夏', 'スポーツ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l81', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['pink', 'blue', 'green', 'beige'],
+      palette: ['#F0A8B8', '#5A9BC9', '#5E9E86', '#D9C3A0'],
+      title: { ko: '리조트 풀사이드의 오후', en: 'Resort Poolside Afternoon', ja: 'リゾートのプールサイドの午後' },
+      caption: {
+        ko: '리조트 수영장 가장자리에 앉아 발끝을 담그고, 플라워 원피스의 소녀가 밀짚모자를 무릎에 올려 두고 미소 짓는다. 부겐빌레아와 야자수가 반긴다 (Gemini AI Original).',
+        en: 'Sitting poolside with her toes in the water, a girl in a floral dress rests a straw hat on her knee and smiles as bougainvillea and palms frame the afternoon (Gemini AI Original).',
+        ja: 'リゾートのプールサイドに座って足先を水に浸し、花柄ワンピースの少女が膝に麦わら帽子を置いてほほえむ。ブーゲンビリアとヤシの木が午後を彩る（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['리조트', '풀사이드', '휴양', '여름', 'Gemini AI Original'],
+        en: ['resort', 'poolside', 'vacation', 'summer', 'Gemini AI Original'],
+        ja: ['リゾート', 'プールサイド', '休暇', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l82', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'blue', 'beige', 'navy'],
+      palette: ['#EFE8DC', '#5A9BC9', '#D9C3A0', '#1F2C55'],
+      title: { ko: '린넨 셔츠와 해변 산책', en: 'Linen Shirt and a Beach Stroll', ja: 'リネンシャツと浜辺の散歩' },
+      caption: {
+        ko: '하얀 린넨 셔츠를 열어 입고 밀짚모자를 손에 든 채, 맑은 여름 바닷가를 천천히 걷는다. 파도 소리와 햇살이 어울리는 리조트 산책 룩 (Gemini AI Original).',
+        en: 'An open white linen shirt and a straw hat in hand while strolling a bright summer shore — a resort walk look of sea breeze and sunlight (Gemini AI Original).',
+        ja: '白いリネンシャツを羽織り、麦わら帽子を手に澄んだ夏の浜辺をゆっくり歩く。波音と日差しが似合うリゾート散歩ルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['린넨셔츠', '해변', '리조트', '여름', 'Gemini AI Original'],
+        en: ['linen shirt', 'beach', 'resort', 'summer', 'Gemini AI Original'],
+        ja: ['リネンシャツ', '浜辺', 'リゾート', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l83', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['green', 'blue', 'beige', 'grey'],
+      palette: ['#5E9E86', '#5A9BC9', '#D9C3A0', '#9A9A98'],
+      title: { ko: '풀사이드 아이스 라떼', en: 'Poolside Iced Latte', ja: 'プールサイドのアイスラテ' },
+      caption: {
+        ko: '리조트 수영장 가장자리에 앉아 발끝을 물에 담그고, 올리브 그린 원피스 차림으로 아이스 라떼를 한 모금. 야자수 그림자가 시원하다 (Gemini AI Original).',
+        en: 'Sitting at the edge of a resort pool with toes dipped, sipping an iced latte in an olive-green one-piece, palm shadows cool across the tiles (Gemini AI Original).',
+        ja: 'リゾートのプールサイドに座って足先を水に浸し、オリーブグリーンのワンピースでアイスラテをひと口。ヤシの影が涼しい（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['풀사이드', '아이스라떼', '올리브그린', '여름', 'Gemini AI Original'],
+        en: ['poolside', 'iced latte', 'olive green', 'summer', 'Gemini AI Original'],
+        ja: ['プールサイド', 'アイスラテ', 'オリーブグリーン', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l84', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['navy', 'blue', 'beige', 'grey'],
+      palette: ['#1F2C55', '#3F7FB0', '#D9C3A0', '#9A9A98'],
+      title: { ko: '네이비 래시가드와 서핑', en: 'Navy Rash Guard and Surf', ja: 'ネイビーのラッシュガードとサーフィン' },
+      caption: {
+        ko: '네이비 래시가드와 숏 팬츠 차림으로 흰 서핑보드를 팔에 끼고 파도 앞에 선다. 짙은 남색과 하늘색이 대비되는 액티브 리조트 룩 (Gemini AI Original).',
+        en: 'In a navy rash guard and shorts, carrying a white surfboard toward the waves — a navy-and-sky active resort look (Gemini AI Original).',
+        ja: 'ネイビーのラッシュガードとショートパンツ姿で、白いサーフボードを腕に抱えて波へ。紺と空色が映えるアクティブなリゾートルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['래시가드', '서핑', '네이비', '여름', 'Gemini AI Original'],
+        en: ['rash guard', 'surf', 'navy', 'summer', 'Gemini AI Original'],
+        ja: ['ラッシュガード', 'サーフィン', 'ネイビー', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l85', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['black', 'ivory', 'blue', 'beige'],
+      palette: ['#1B1B1C', '#EFE8DC', '#5A9BC9', '#D9C3A0'],
+      title: { ko: '선베드 위 여름 독서', en: 'Summer Reading on the Sunbed', ja: 'ビーチベッドの上の夏の読書' },
+      caption: {
+        ko: '바다가 한눈에 내려다보이는 선베드에 기대어, 화이트 셔츠를 걸친 블랙 수영복 차림으로 책장을 넘긴다. 조용히 쉬어 가는 여름 오후 (Gemini AI Original).',
+        en: 'Reclining on a sunbed overlooking the sea, a black swimsuit under an open white shirt, she turns a page — a slow summer afternoon at rest (Gemini AI Original).',
+        ja: '海を見下ろすビーチベッドにもたれ、白いシャツを羽織った黒の水着姿でページをめくる。静かに休む夏の午後（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['선베드', '독서', '블랙수영복', '여름', 'Gemini AI Original'],
+        en: ['sunbed', 'reading', 'black swimsuit', 'summer', 'Gemini AI Original'],
+        ja: ['ビーチベッド', '読書', '黒の水着', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l86', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['gold', 'blue', 'black', 'beige'],
+      palette: ['#E2B24A', '#4E7FB0', '#1B1B1C', '#D9C3A0'],
+      title: { ko: '인피니티 풀의 골든 아워', en: 'Golden Hour at the Infinity Pool', ja: 'インフィニティプールのゴールデンアワー' },
+      caption: {
+        ko: '해 질 녘 인피니티 풀의 물빛이 금빛으로 물든다. 어깨를 드러낸 패턴 원피스 차림으로 풀 가장자리에 기대어 노을을 바라본다 (Gemini AI Original).',
+        en: 'At golden hour the infinity pool turns to gold. In a patterned sundress, she leans at the pool edge and watches the sun go down (Gemini AI Original).',
+        ja: '夕暮れのインフィニティプールが金色に染まる。肩を出した柄ワンピース姿で縁にもたれ、夕日を眺める（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['인피니티풀', '골든아워', '노을', '여름', 'Gemini AI Original'],
+        en: ['infinity pool', 'golden hour', 'sunset', 'summer', 'Gemini AI Original'],
+        ja: ['インフィニティプール', 'ゴールデンアワー', '夕焼け', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l87', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['brown', 'green', 'blue', 'beige'],
+      palette: ['#8C5A3B', '#3FA08E', '#4E7FB0', '#D9C3A0'],
+      title: { ko: '에메랄드 바다와 목선 휴식', en: 'Resting on a Wooden Boat, Emerald Sea', ja: 'エメラルドの海と木のボートで休息' },
+      caption: {
+        ko: '나무 목선 가장자리에 앉아 밀짚모자 챙을 잡고 환하게 웃는다. 에메랄드빛 바다와 초록 섬이 펼쳐진 한여름 바캉스 (Gemini AI Original).',
+        en: 'Perched on the edge of a wooden boat, holding a straw hat brim with a bright smile — an emerald sea and green islands spread behind (Gemini AI Original).',
+        ja: '木のボートの縁に座り、麦わら帽子のつばを押さえて明るく笑う。エメラルドの海と緑の島が広がる真夏のバカンス（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['보트', '에메랄드바다', '바캉스', '여름', 'Gemini AI Original'],
+        en: ['boat', 'emerald sea', 'vacation', 'summer', 'Gemini AI Original'],
+        ja: ['ボート', 'エメラルドの海', 'バカンス', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l88', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'navy', 'blue', 'beige'],
+      palette: ['#F4EEE2', '#1F2C55', '#5A9BC9', '#D9C3A0'],
+      title: { ko: '제주 해변의 스트라이프 리조트룩', en: 'Striped Resort Look on a Jeju Beach', ja: '済州の浜辺のボーダーリゾートルック' },
+      caption: {
+        ko: '검은 현무암이 늘어선 제주 해변, 스트라이프 원피스에 화이트 셔츠를 걸치고 밀짚모자를 든 시원한 리조트 스타일 (Gemini AI Original).',
+        en: 'On a Jeju shore lined with dark basalt, a striped dress worn under a white shirt and a straw hat in hand — a breezy island resort style (Gemini AI Original).',
+        ja: '黒い玄武岩が並ぶ済州の浜辺、ボーダーワンピースに白いシャツを羽織り麦わら帽子を手にした涼やかなリゾートスタイル（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['제주', '스트라이프', '리조트룩', '여름', 'Gemini AI Original'],
+        en: ['jeju', 'striped', 'resort look', 'summer', 'Gemini AI Original'],
+        ja: ['済州', 'ボーダー', 'リゾートルック', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l89', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['green', 'blue', 'beige', 'grey'],
+      palette: ['#5E9E86', '#5A9BC9', '#D9C3A0', '#9A9A98'],
+      title: { ko: '리조트 수영장과 아이스 커피', en: 'Resort Pool and Iced Coffee', ja: 'リゾートプールとアイスコーヒー' },
+      caption: {
+        ko: '야자수 그늘 리조트 수영장, 카키그린 원피스 차림으로 아이스 커피를 들고 물가에 앉아 여유를 즐긴다 (Gemini AI Original).',
+        en: 'By a palm-shaded resort pool, sitting at the water with an iced coffee in a khaki-green one-piece, taking her time (Gemini AI Original).',
+        ja: 'ヤシの木陰のリゾートプール、カーキグリーンのワンピース姿でアイスコーヒーを手に水辺へ座り、のんびり過ごす（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['리조트', '수영장', '아이스커피', '여름', 'Gemini AI Original'],
+        en: ['resort', 'pool', 'iced coffee', 'summer', 'Gemini AI Original'],
+        ja: ['リゾート', 'プール', 'アイスコーヒー', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l90', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['navy', 'blue', 'beige', 'ivory'],
+      palette: ['#1F2C55', '#3F7FB0', '#D9C3A0', '#F4EEE2'],
+      title: { ko: '서핑보드와 오후의 파도', en: 'Surfboard and the Afternoon Waves', ja: 'サーフボードと午後の波' },
+      caption: {
+        ko: '오후의 파도를 등지고 네이비 래시가드 차림으로 크림빛 서핑보드를 안고 해변을 걸어 나온다. 젖은 모래에 햇살이 번진다 (Gemini AI Original).',
+        en: 'Walking out of the afternoon surf with a cream surfboard under her arm, navy rash guard glistening, sunlight spilling over wet sand (Gemini AI Original).',
+        ja: '午後の波を背に、ネイビーのラッシュガード姿でクリーム色のサーフボードを抱えて浜辺へ歩み出る。濡れた砂に日差しが広がる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['서핑보드', '파도', '네이비', '여름', 'Gemini AI Original'],
+        en: ['surfboard', 'waves', 'navy', 'summer', 'Gemini AI Original'],
+        ja: ['サーフボード', '波', 'ネイビー', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l91', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['red', 'beige', 'blue', 'ivory'],
+      palette: ['#C8423C', '#D9C3A0', '#5A9BC9', '#F4EEE2'],
+      title: { ko: '백사장 피크닉과 수박 한 조각', en: 'White-Sand Picnic and a Slice of Watermelon', ja: '白砂のピクニックとスイカ一切れ' },
+      caption: {
+        ko: '백사장 돗자리에 앉아 붉은 원피스 차림으로 시원한 수박을 베어 문다. 밀짚모자와 바구니가 여름 피크닉을 완성한다 (Gemini AI Original).',
+        en: 'Sitting on a striped blanket on white sand in a brick-red swim dress, she bites into a slice of cold watermelon — straw hat and basket complete the summer picnic (Gemini AI Original).',
+        ja: '白い砂浜のレジャーシートに座り、赤いワンピース姿で冷たいスイカをかじる。麦わら帽子とバスケットが夏のピクニックを彩る（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['피크닉', '수박', '백사장', '여름', 'Gemini AI Original'],
+        en: ['picnic', 'watermelon', 'white sand', 'summer', 'Gemini AI Original'],
+        ja: ['ピクニック', 'スイカ', '白砂', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l92', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['gold', 'blue', 'red', 'brown'],
+      palette: ['#E2B24A', '#4E7FB0', '#8C3A44', '#8C5A3B'],
+      title: { ko: '해질녘 루프탑 인피니티 풀', en: 'Rooftop Infinity Pool at Dusk', ja: '夕暮れのルーフトップ・インフィニティプール' },
+      caption: {
+        ko: '해 질 녘 루프탑 인피니티 풀 가장자리에 기대어, 와인빛 수영복 차림으로 노을 지는 바다를 바라본다. 수면 위로 금빛 햇살이 번진다 (Gemini AI Original).',
+        en: 'Leaning at the edge of a rooftop infinity pool at dusk, in a wine-red swimsuit she watches the glowing sea — gold sunlight spreading over the water (Gemini AI Original).',
+        ja: '夕暮れのルーフトップ・インフィニティプールの縁にもたれ、ワインレッドの水着姿で夕日の海を眺める。水面に金色の光が広がる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['루프탑', '인피니티풀', '노을', '여름', 'Gemini AI Original'],
+        en: ['rooftop', 'infinity pool', 'sunset', 'summer', 'Gemini AI Original'],
+        ja: ['ルーフトップ', 'インフィニティプール', '夕焼け', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l93', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['blue', 'navy', 'grey', 'green'],
+      palette: ['#3F7FB0', '#1F2C55', '#9A9A98', '#5E9E86'],
+      title: { ko: '제주 바다와 투명 카약', en: 'Clear Kayak on the Jeju Sea', ja: '済州の海と透明カヤック' },
+      caption: {
+        ko: '에메랄드빛 제주 바다 위, 투명 카약에 올라 노를 저으며 환하게 웃는다. 블루 래시가드와 바다색이 하나처럼 어울린다 (Gemini AI Original).',
+        en: 'On the emerald sea of Jeju, a bright smile as she paddles a clear kayak — a blue rash guard blending into the water (Gemini AI Original).',
+        ja: 'エメラルドの済州の海で、透明なカヤックに乗りオールを漕いで明るく笑う。青いラッシュガードと海の色が一つに溶け合う（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['제주', '투명카약', '바다', '여름', 'Gemini AI Original'],
+        en: ['jeju', 'clear kayak', 'sea', 'summer', 'Gemini AI Original'],
+        ja: ['済州', '透明カヤック', '海', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l94', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['black', 'ivory', 'green', 'brown'],
+      palette: ['#1B1B1C', '#F4EEE2', '#5E9E86', '#8C5A3B'],
+      title: { ko: '정원 풀사이드 독서 오후', en: 'Garden Poolside Reading Afternoon', ja: '庭のプールサイドで読書の午後' },
+      caption: {
+        ko: '정원이 보이는 수영장 곁 라탄 선베드에 앉아, 블랙 수영복 위에 화이트 셔츠를 걸치고 책을 읽는다. 아이스 음료와 초록 그림자가 시원하다 (Gemini AI Original).',
+        en: 'On a rattan lounger beside a garden pool, a black swimsuit under an open white shirt, she reads a book — an iced drink and green shade keeping the afternoon cool (Gemini AI Original).',
+        ja: '庭の見えるプール脇のラタンのベッドに座り、黒の水着に白いシャツを羽織って本を読む。アイスドリンクと緑の木陰が涼しい（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['풀사이드', '독서', '정원', '여름', 'Gemini AI Original'],
+        en: ['poolside', 'reading', 'garden', 'summer', 'Gemini AI Original'],
+        ja: ['プールサイド', '読書', '庭', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l95', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['navy', 'ivory', 'beige', 'pink'],
+      palette: ['#1F2C55', '#F4EEE2', '#D9C3A0', '#F0A8B8'],
+      title: { ko: '제주 현무암 해변 플로럴 룩', en: 'Floral Look on the Jeju Basalt Shore', ja: '済州の玄武岩の浜辺のフローラルルック' },
+      caption: {
+        ko: '검은 현무암 해변을 플로럴 수영복에 화이트 셔츠를 걸치고 밀짚모자를 손에 들어 걷는다. 남색 꽃무늬와 하얀 셔츠가 대비되는 리조트 룩 (Gemini AI Original).',
+        en: 'Walking a black-basalt Jeju shore in a floral swimsuit with a white shirt open and straw hat in hand — a navy floral resort look against white cotton (Gemini AI Original).',
+        ja: '黒い玄武岩の済州の浜辺を、花柄の水着に白いシャツを羽織り麦わら帽子を手に歩く。紺の花柄と白シャツが映えるリゾートルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['제주', '플로럴', '현무암해변', '여름', 'Gemini AI Original'],
+        en: ['jeju', 'floral', 'basalt shore', 'summer', 'Gemini AI Original'],
+        ja: ['済州', 'フローラル', '玄武岩の浜辺', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l96', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['blue', 'pink', 'gold', 'ivory'],
+      palette: ['#5A9BC9', '#F0A8B8', '#E2B24A', '#F4EEE2'],
+      title: { ko: '파도 속 비치볼과 여름 웃음', en: 'Beach Ball and Summer Laughter in the Waves', ja: '波の中のビーチボールと夏の笑顔' },
+      caption: {
+        ko: '파도가 밀려오는 해변, 블루 래시가드와 쇼츠 차림으로 알록달록한 비치볼을 안고 웃음 짓는다. 튀는 물보라가 한여름을 반짝인다 (Gemini AI Original).',
+        en: 'In the rushing surf, a blue rash guard and shorts, she hugs a colourful beach ball and laughs as spray sparkles around her (Gemini AI Original).',
+        ja: '波の打ち寄せる浜辺、青いラッシュガードとショートパンツ姿でカラフルなビーチボールを抱えて笑う。水しぶきが真夏にきらめく（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['비치볼', '파도', '래시가드', '여름', 'Gemini AI Original'],
+        en: ['beach ball', 'waves', 'rash guard', 'summer', 'Gemini AI Original'],
+        ja: ['ビーチボール', '波', 'ラッシュガード', '夏', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l97', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['grey', 'ivory', 'brown', 'black'],
+      palette: ['#4A4A4C', '#EFE8DC', '#7A5236', '#1B1B1C'],
+      title: { ko: '성수 골목의 차콜 블레이저', en: 'Charcoal Blazer in a Seongsu Alley', ja: '聖水の路地のチャコールブレザー' },
+      caption: {
+        ko: '성수의 붉은 벽돌 골목, 차콜 블레이저와 와이드 슬랙스를 매치하고 테이크아웃 커피를 든 도심 출근 룩. 가방을 어깨에 멘 채 빠르게 걷는다 (Gemini AI Original).',
+        en: 'A brick alley in Seongsu: charcoal blazer, wide slacks and a takeaway coffee — an urban commute look, bag on shoulder, mid-stride (Gemini AI Original).',
+        ja: '聖水の赤レンガの路地、チャコールのブレザーとワイドスラックスにテイクアウトコーヒー。バッグを肩に掛けて歩く都会の通勤ルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['성수', '블레이저', '차콜', '가을', 'Gemini AI Original'],
+        en: ['seongsu', 'blazer', 'charcoal', 'autumn', 'Gemini AI Original'],
+        ja: ['聖水', 'ブレザー', 'チャコール', '秋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l98', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['beige', 'blue', 'black', 'grey'],
+      palette: ['#D9C3A0', '#5A9BC9', '#1B1B1C', '#9A9A98'],
+      title: { ko: '서울 도심의 베이지 트렌치', en: 'Beige Trench in Downtown Seoul', ja: 'ソウル都心のベージュトレンチ' },
+      caption: {
+        ko: '서울 도심의 횡단보도, 클래식한 베이지 트렌치코트를 어깨에 걸치고 선글라스를 낀 도시적인 가을 룩. 하늘빛 청바지가 포인트 (Gemini AI Original).',
+        en: 'At a Seoul city crosswalk, a classic beige trench coat draped over the shoulders and sunglasses — an urban autumn look anchored by blue denim (Gemini AI Original).',
+        ja: 'ソウル都心の横断歩道、クラシックなベージュのトレンチコートを肩に掛けサングラスを合わせた都会的な秋のルック。青いデニムがアクセント（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['트렌치코트', '서울', '가을', '선글라스', 'Gemini AI Original'],
+        en: ['trench coat', 'seoul', 'autumn', 'sunglasses', 'Gemini AI Original'],
+        ja: ['トレンチコート', 'ソウル', '秋', 'サングラス', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l99', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['navy', 'blue', 'brown', 'ivory'],
+      palette: ['#1F2C55', '#4E7FB0', '#8C5A3B', '#F4EEE2'],
+      title: { ko: '테라스 카페의 트위드 재킷', en: 'Tweed Jacket at a Terrace Cafe', ja: 'テラスカフェのツイードジャケット' },
+      caption: {
+        ko: '테라스 카페의 금속 의자에 앉아 네이비 트위드 재킷 차림으로 따뜻한 한 잔을 든다. 데님과 브라운 가죽백이 어우러진 봄날 오후 (Gemini AI Original).',
+        en: 'Seated at a terrace cafe in a navy tweed jacket, holding a warm cup — denim and a brown leather bag come together on a spring afternoon (Gemini AI Original).',
+        ja: 'テラスカフェの椅子に座り、ネイビーのツイードジャケット姿で温かい一杯を手にする。デニムと茶色のレザーバッグが調和する春の午後（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['트위드', '테라스카페', '네이비', '봄', 'Gemini AI Original'],
+        en: ['tweed', 'terrace cafe', 'navy', 'spring', 'Gemini AI Original'],
+        ja: ['ツイード', 'テラスカフェ', 'ネイビー', '春', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l100', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['black', 'brown', 'grey', 'ivory'],
+      palette: ['#1B1B1C', '#7A5236', '#8F8F8D', '#B8B8BC'],
+      title: { ko: 'DDP 외벽의 브라운 레더 룩', en: 'Brown Leather Look at the DDP', ja: 'DDPの外壁のブラウンレザールック' },
+      caption: {
+        ko: 'DDP의 곡면 외벽 앞, 브라운 레더 재킷과 롱 스커트를 매치한 시크한 가을 스트릿 룩. 블랙 부츠가 실루엣을 잡아준다 (Gemini AI Original).',
+        en: 'Before the curved wall of DDP, a brown leather jacket over a long black skirt — a chic autumn street look finished with black boots (Gemini AI Original).',
+        ja: 'DDPの曲線の外壁の前、ブラウンのレザージャケットとロングスカートを合わせたシックな秋のストリートルック。黒いブーツがシルエットを締める（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['DDP', '레더자켓', '스트릿', '가을', 'Gemini AI Original'],
+        en: ['DDP', 'leather jacket', 'street', 'autumn', 'Gemini AI Original'],
+        ja: ['DDP', 'レザージャケット', 'ストリート', '秋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l101', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['beige', 'grey', 'black', 'ivory'],
+      palette: ['#C9B79C', '#8F8F8D', '#1B1B1C', '#F4EEE2'],
+      title: { ko: '오피스 거리의 토프 수트', en: 'Taupe Suit on the Office Street', ja: 'オフィス街のトープスーツ' },
+      caption: {
+        ko: '유리 빌딩이 늘어선 오피스 거리, 토프 컬러 수트에 블랙 백을 들고 당당하게 걷는다. 실내외 모두 어울리는 도시적인 오피스 룩 (Gemini AI Original).',
+        en: 'On an office street of glass towers, striding confidently in a taupe suit with a black bag — a city office look that works indoors and out (Gemini AI Original).',
+        ja: 'ガラスビルの並ぶオフィス街、トープのスーツに黒いバッグを持って堂々と歩く。屋内でも屋外でも似合う都会的なオフィスルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['수트', '오피스룩', '토프', '가을', 'Gemini AI Original'],
+        en: ['suit', 'office look', 'taupe', 'autumn', 'Gemini AI Original'],
+        ja: ['スーツ', 'オフィスルック', 'トープ', '秋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l102', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ['blue', 'grey', 'black', 'gold'],
+      palette: ['#5A8FC4', '#8F8F8D', '#1B1B1C', '#E2B24A'],
+      title: { ko: '한강 노을의 데님 캐주얼', en: 'Denim Casual at Han River Sunset', ja: '漢江の夕暮れのデニムカジュアル' },
+      caption: {
+        ko: '한강 둔치의 노을, 데님 재킷과 블랙 팬츠에 캡 모자를 눌러쓴 편안한 데님 캐주얼. 강바람이 머리칼을 스친다 (Gemini AI Original).',
+        en: 'Sunset on the Han River bank: a denim jacket, black trousers and a cap — relaxed denim casual as the river breeze lifts her hair (Gemini AI Original).',
+        ja: '漢江の夕暮れ、デニムジャケットに黒パンツ、キャップをかぶった気楽なデニムカジュアル。川風が髪をなでる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['한강', '데님', '캐주얼', '노을', 'Gemini AI Original'],
+        en: ['han river', 'denim', 'casual', 'sunset', 'Gemini AI Original'],
+        ja: ['漢江', 'デニム', 'カジュアル', '夕焼け', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l103', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['brown', 'blue', 'navy', 'grey'],
+      palette: ['#8C5A3B', '#4E7FB0', '#1F2C55', '#8F8F8D'],
+      title: { ko: '을지로 골목의 스웨이드 재킷', en: 'Suede Jacket in an Euljiro Alley', ja: '乙支路の路地のスウェードジャケット' },
+      caption: {
+        ko: '을지로의 오래된 골목, 스트라이프 니트에 브라운 스웨이드 재킷을 걸치고 청바지를 매치했다. 레트로 감성의 을지로 스트릿 룩 (Gemini AI Original).',
+        en: 'In an old alley of Euljiro, a striped knit under a brown suede jacket with blue jeans — a retro-flavoured Euljiro street look (Gemini AI Original).',
+        ja: '乙支路の古い路地、ボーダーニットにブラウンのスウェードジャケット、青いジーンズを合わせたレトロな乙支路ストリートルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['을지로', '스웨이드', '스트릿', '가을', 'Gemini AI Original'],
+        en: ['euljiro', 'suede', 'street', 'autumn', 'Gemini AI Original'],
+        ja: ['乙支路', 'スウェード', 'ストリート', '秋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l104', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ['black', 'navy', 'grey', 'gold'],
+      palette: ['#1B1B1C', '#1F2C55', '#8F8F8D', '#D4A441'],
+      title: { ko: '서울 야경 루프탑 블랙 수트', en: 'Black Suit on a Seoul Rooftop at Night', ja: 'ソウル夜景のルーフトップ・ブラックスーツ' },
+      caption: {
+        ko: '서울 야경이 펼쳐진 루프탑, 블랙 수트 차림으로 난간에 기대어 와인잔을 든다. 도시 불빛이 배경이 되는 우아한 올블랙 룩 (Gemini AI Original).',
+        en: 'On a rooftop above Seoul night lights, leaning on the railing in an all-black suit with a wine glass — an elegant evening look with the city as backdrop (Gemini AI Original).',
+        ja: 'ソウルの夜景が広がるルーフトップ、黒いスーツ姿で手すりにもたれワイングラスを手にする。街の灯りを背景にした優雅なオールブラックルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['루프탑', '블랙수트', '서울야경', '올블랙', 'Gemini AI Original'],
+        en: ['rooftop', 'black suit', 'seoul night', 'all black', 'Gemini AI Original'],
+        ja: ['ルーフトップ', '黒スーツ', 'ソウル夜景', 'オールブラック', 'Gemini AI Original']
       }
     }
   ].map(function (l, i) {

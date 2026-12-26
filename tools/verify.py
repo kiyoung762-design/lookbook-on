@@ -44,8 +44,9 @@ def http_status(url):
             time.sleep(0.8 * (attempt + 1))
     return 0, str(last).encode()
 
-LOOK_IDS = ['l%02d' % i for i in range(1, 43)]
-CHAR_IDS = ['l%02d' % i for i in range(22, 32)] + ['l42']
+LOOK_IDS = ['l%02d' % i for i in range(1, 105)]
+CHAR_IDS = ['l%02d' % i for i in range(22, 32)] + ['l%02d' % i for i in range(42, 82)]
+FASHION_NEW = ['l%02d' % i for i in range(82, 105)]
 NEW_LOOK_IDS = ['l%02d' % i for i in range(32, 42)]
 
 def attach(page, bag):
@@ -114,8 +115,8 @@ def main():
         st, body = http_status(base + p)
         if st != 200: bad.append(f'{p} -> {st}')
         if p == 'sw.js': sw_body = body
-    check('모든 에셋 HTTP 200 (AI 42장 원본+썸네일 84 + 앱/데이터 20 = %d)' % len(paths), not bad, '; '.join(bad) or 'all 200')
-    check('sw.js v2 캐시(lookbookon-shell-v2, 42장 루프)', b'lookbookon-shell-v2' in sw_body and b'<= 42' in sw_body, len(sw_body))
+    check('모든 에셋 HTTP 200 (AI 104장 원본+썸네일 208 + 앱/데이터 20 = %d)' % len(paths), not bad, '; '.join(bad) or 'all 200')
+    check('sw.js v2 캐시(lookbookon-shell-v2, 104장 루프)', b'lookbookon-shell-v2' in sw_body and b'<= 104' in sw_body, len(sw_body))
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -135,18 +136,18 @@ def main():
         wait_img_settle(pm)
 
         gi = feed_info(pm)
-        check('모바일: AI 오리지널 42장 + 아카이브 16,671점 = 16,713점 로드', gi['modes'] == ['16,713', '42', '16,671'], gi['modes'])
+        check('모바일: AI 오리지널 104장 + 아카이브 16,671점 = 16,775점 로드', gi['modes'] == ['16,775', '104', '16,671'], gi['modes'])
         check('모바일: 첫 화면이 AI 오리지널부터 시작 (전체 탭)', gi['ids'][0] == 'l01' and gi['n'] == 24, (gi['ids'], gi['n']))
         check('모바일: 메이슨리 2열', gi['cols'] == 2, gi['cols'])
         check('모바일: 첫 화면 이미지 깨짐 0 · 미로드 0', gi['broken'] == 0 and gi['unloaded'] == 0, (gi['broken'], gi['unloaded']))
         check('모바일: 가로 오버플로 0', gi['overflow'] <= 0, gi['overflow'])
         check('모바일: 금지어(피클) 0', gi['forbidden'] == 0, gi['forbidden'])
-        check('모바일: 결과 문구 16,713점의 화보', gi['count'].strip() == '16,713점의 화보', gi['count'])
+        check('모바일: 결과 문구 16,775점의 화보', gi['count'].strip() == '16,775점의 화보', gi['count'])
         check('모바일: v1 내 보드(l01,l05) 마이그레이션 유지 (배지 2)', pm.locator('#boardCount').inner_text().strip() == '2', pm.locator('#boardCount').inner_text())
 
         # ---- 전체 탭 스크롤: AI 다음 아카이브로 자연스럽게 이어지는지 ----
-        pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(900)
-        pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(900)
+        for _i in range(6):
+            pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(700)
         gi2 = feed_info(pm)
         ids_mid = pm.evaluate("() => [...document.querySelectorAll('#masonry .card')].map(c => c.dataset.id)")
         has_arch = any(not i.startswith('l') for i in ids_mid)
@@ -155,23 +156,26 @@ def main():
 
         # ---- AI 오리지널 탭 ----
         pm.click('.mode[data-tab="ai"]'); pm.wait_for_timeout(600)
-        for _ in range(3):
+        for _ in range(8):
+            pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(450)
+        pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
+        wait_img_settle(pm)
+        try: pm.wait_for_function("() => document.querySelectorAll('#masonry .card').length === 104", timeout=8000)
+        except Exception: pass
+        ai = feed_info(pm)
+        check('AI 탭: 104장 모두 렌더 · 결과 문구 104장의 AI 오리지널', ai['n'] == 104 and ai['count'].strip() == '104장의 AI 오리지널', (ai['n'], ai['count']))
+        check('AI 탭: 이미지 깨짐 0', ai['broken'] == 0, ai['broken'])
+        ai_ids = pm.evaluate("() => [...document.querySelectorAll('#masonry .card')].map(c => c.dataset.id)")
+        check('AI 탭: 자체 신작 20장(l22~l41) + 기영님 제공 63장(l42~l104) 포함', all(x in ai_ids for x in CHAR_IDS + NEW_LOOK_IDS + FASHION_NEW), [x for x in CHAR_IDS + NEW_LOOK_IDS + FASHION_NEW if x not in ai_ids])
+        # 캐릭터·일러스트 필터
+        pm.click('#catChips [data-cat="character"]'); pm.wait_for_timeout(700)
+        for _i in range(4):
             pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(500)
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
         wait_img_settle(pm)
-        try: pm.wait_for_function("() => document.querySelectorAll('#masonry .card').length === 42", timeout=8000)
-        except Exception: pass
-        ai = feed_info(pm)
-        check('AI 탭: 42장 모두 렌더 · 결과 문구 42장의 AI 오리지널', ai['n'] == 42 and ai['count'].strip() == '42장의 AI 오리지널', (ai['n'], ai['count']))
-        check('AI 탭: 이미지 깨짐 0', ai['broken'] == 0, ai['broken'])
-        ai_ids = pm.evaluate("() => [...document.querySelectorAll('#masonry .card')].map(c => c.dataset.id)")
-        check('AI 탭: 신작 20장(l22~l41) + 기영님 제공 l42 포함', all(x in ai_ids for x in CHAR_IDS + NEW_LOOK_IDS), [x for x in CHAR_IDS + NEW_LOOK_IDS if x not in ai_ids])
-        # 캐릭터·일러스트 필터
-        pm.click('#catChips [data-cat="character"]'); pm.wait_for_timeout(700)
-        wait_img_settle(pm)
         ch = feed_info(pm)
         ch_ids = pm.evaluate("() => [...document.querySelectorAll('#masonry .card')].map(c => c.dataset.id)")
-        check('AI 탭: 캐릭터·일러스트 필터 → 11장(l22~l31 + l42)', ch['n'] == 11 and sorted(ch_ids) == CHAR_IDS and ch['count'].strip() == '11점 찾음', (ch['n'], ch_ids, ch['count']))
+        check('AI 탭: 캐릭터·일러스트 필터 → 50장(l22~l31 + l42~l81)', ch['n'] == 50 and sorted(ch_ids) == CHAR_IDS and ch['count'].strip() == '50점 찾음', (ch['n'], ch_ids, ch['count']))
         check('AI 탭: 캐릭터 이미지 깨짐 0 · 미로드 0', ch['broken'] == 0 and ch['unloaded'] == 0, (ch['broken'], ch['unloaded']))
         # l42(기영님 제공 Gemini 일러스트)가 화면에 들어오도록 살짝 내려서 촬영
         pm.evaluate("() => { const c = document.querySelector('#masonry .card[data-id=\"l42\"]'); if (c) window.scrollTo(0, Math.max(0, c.getBoundingClientRect().top + window.scrollY - 470)); }")
@@ -186,7 +190,7 @@ def main():
             for sub in ('assets/looks/%s.webp' % lid, 'assets/looks/t/%s.webp' % lid):
                 st, _ = http_status(base + sub)
                 if st != 200: badc.append(f'{sub}->{st}')
-        check('캐릭터 11장(l22~l31·l42) 원본·썸네일 HTTP 200', not badc, badc)
+        check('캐릭터 50장(l22~l31·l42~l81) 원본·썸네일 HTTP 200', not badc, badc)
         # 캐릭터 상세 모달 (AI 오리지널 모달: 팔레트 보이고 아카이브 박스 숨김)
         pm.click('#masonry .card[data-id="l25"]'); wait_show(pm, '#detail')
         dm = pm.evaluate("""() => ({ t: document.querySelector('#dTitle').textContent, aiExtra: !document.querySelector('#dAiExtra').hidden,
@@ -347,7 +351,7 @@ def main():
         wait_img_settle(pd)
         dg = feed_info(pd)
         check('데스크톱 1280: 4열 메이슨리', dg['cols'] == 4, dg['cols'])
-        check('데스크톱: 16,713점 카운터 · 깨짐 0 · 오버플로 0', dg['modes'] == ['16,713', '42', '16,671'] and dg['broken'] == 0 and dg['overflow'] <= 0, (dg['modes'], dg['broken'], dg['overflow']))
+        check('데스크톱: 16,775점 카운터 · 깨짐 0 · 오버플로 0', dg['modes'] == ['16,775', '104', '16,671'] and dg['broken'] == 0 and dg['overflow'] <= 0, (dg['modes'], dg['broken'], dg['overflow']))
         # AI 오리지널 뒤로 첫 아카이브 카드가 보이는 지점까지 내려서 '전체' 믹스 피드를 담는다
         pd.evaluate("() => { const a = document.querySelector('#masonry .card.is-arch'); if (a) window.scrollTo(0, Math.max(0, a.getBoundingClientRect().top + window.scrollY - 170)); }")
         pd.wait_for_timeout(900); wait_img_settle(pd)

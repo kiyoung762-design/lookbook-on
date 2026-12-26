@@ -1,4 +1,4 @@
-/* 룩북ON v2 서비스 워커 — 앱 껍데기, AI 오리지널 42장, 아카이브 인덱스를 캐시해 오프라인에서도 열린다.
+/* 룩북ON v2 서비스 워커 — 앱 껍데기, AI 오리지널 104장, 아카이브 인덱스를 캐시해 오프라인에서도 열린다.
    세계 아카이브 이미지는 각 미술관 CDN에서 직접 불러온다.
    저장한 보드(핀)는 이 기기의 localStorage에만 남는다. */
 const CACHE = 'lookbookon-shell-v2';
@@ -20,7 +20,7 @@ const FILES = [
   './icons/icon-192-maskable.png',
   './icons/icon-512-maskable.png'
 ];
-for (let i = 1; i <= 42; i++) {
+for (let i = 1; i <= 104; i++) {
   const id = 'l' + String(i).padStart(2, '0');
   FILES.push('./assets/looks/' + id + '.webp');
   FILES.push('./assets/looks/t/' + id + '.webp');
