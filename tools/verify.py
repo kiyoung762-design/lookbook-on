@@ -33,12 +33,16 @@ def serve():
     return httpd, port
 
 def http_status(url):
-    try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 lookbook-on-verify'})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            return r.status, r.read()
-    except Exception as e:
-        return 0, str(e).encode()
+    last = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 lookbook-on-verify'})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, r.read()
+        except Exception as e:
+            last = e
+            time.sleep(0.8 * (attempt + 1))
+    return 0, str(last).encode()
 
 LOOK_IDS = ['l%02d' % i for i in range(1, 43)]
 CHAR_IDS = ['l%02d' % i for i in range(22, 32)] + ['l42']
