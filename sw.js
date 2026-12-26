@@ -1,0 +1,72 @@
+/* 룩북ON 서비스 워커 — 앱 껍데기와 화보 이미지를 캐시해 오프라인에서도 열린다.
+   저장한 보드(핀)는 이 기기의 localStorage에만 남는다. */
+const CACHE = 'lookbookon-shell-v1';
+const FILES = [
+  './',
+  './index.html',
+  './css/app.css?v=1',
+  './js/i18n.js?v=1',
+  './js/looks-data.js?v=1',
+  './js/app.js?v=1',
+  './manifest.json',
+  './og-cover.jpg',
+  './icons/favicon-32.png',
+  './icons/favicon.png',
+  './icons/apple-touch-icon.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-192-maskable.png',
+  './icons/icon-512-maskable.png'
+];
+for (let i = 1; i <= 21; i++) {
+  const id = 'l' + String(i).padStart(2, '0');
+  FILES.push('./assets/looks/' + id + '.webp');
+  FILES.push('./assets/looks/t/' + id + '.webp');
+}
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(
+    caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+
+  if (req.mode === 'navigate') {
+    e.respondWith(
+      fetch(req)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put('./index.html', copy));
+          return res;
+        })
+        .catch(() => caches.match('./index.html'))
+    );
+    return;
+  }
+
+  e.respondWith(
+    caches.match(req, { ignoreSearch: true }).then((hit) => {
+      if (hit) return hit;
+      return fetch(req).then((res) => {
+        if (res && res.status === 200 && res.type === 'basic') {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(req, copy));
+        }
+        return res;
+      }).catch(() => hit);
+    })
+  );
+});
