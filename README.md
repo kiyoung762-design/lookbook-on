@@ -1,6 +1,6 @@
 # 룩북ON (LOOKBOOK ON) v3 — 실루엣 · 컬러 · 무드 레퍼런스
 
-**패션·스타일 레퍼런스 무드보드** — AI 오리지널 104장 + Unsplash 인물·패션 화보 1,583장 + 세계 CC0 명화 16,671점을
+**패션·스타일 레퍼런스 무드보드** — AI 오리지널 104장 + Unsplash 인물·패션 화보 2,521장 + 세계 CC0 명화 16,671점을
 핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
 
 - 라이브: https://kiyoung762-design.github.io/lookbook-on/
@@ -10,9 +10,9 @@
 
 | 탭 | 내용 | 개수 | 출처 표기 |
 |---|---|---|---|
-| **전체** | 세 세계를 섞은 믹스 피드 (AI 오리지널 → 인물·패션 화보 → 세계 명화) | 18,358 | 카드 하단 캡션 줄 |
+| **전체** | 세 세계를 섞은 믹스 피드 (AI 오리지널 → 인물·패션 화보 → 세계 명화) | 19,296 | 카드 하단 캡션 줄 |
 | **✨ AI 오리지널** | 자체 제작 41장 + 기영님 제공 Gemini AI Original 63장 | 104 | `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` (원본 ✦ 표식 유지) |
-| **📸 인물·패션 화보** | Unsplash 공식 API 고화질 인물·패션·스트릿 화보 | 1,583 | 카드 `📷 {작가} · Unsplash` · 상세 `Photo by {작가} on Unsplash` (작가 프로필 링크 + Unsplash 링크, utm) |
+| **📸 인물·패션 화보** | Unsplash 공식 API 고화질 인물·패션·스트릿 화보 | 2,521 | 카드 `📷 {작가} · Unsplash` · 상세 `Photo by {작가} on Unsplash` (작가 프로필 링크 + Unsplash 링크, utm) |
 | **🏛️ 세계 명화** | The Met · Cleveland Museum of Art CC0 오픈 액세스 | 16,671 | 카드 `🏛 Cleveland Museum of Art · CC0 · {작가|작자 미상}` · 상세 라이선스/소장처/작가/원문 페이지 링크 |
 
 ### 보조 필터 (탭 아래 칩)
@@ -28,10 +28,10 @@
 - **핫링크**: 이미지는 저장소에 복사하지 않고 API가 준 `images.unsplash.com` CDN URL(`urls.small` 피드 / `urls.regular` 상세)을 `<img>`에 그대로 연결합니다.
 - **출처 표기**: 상세 모달에 `Photo by {user.name} on Unsplash` 문구 + 작가 프로필 링크 + Unsplash 링크가 **모두** `utm_source=lookbook_on&utm_medium=referral`, `target="_blank"`, `rel="noopener noreferrer"`로 들어갑니다. 피드 카드 하단에도 `📷 {작가} · Unsplash` 캡션 줄이 항상 보입니다. `links.download_location`은 키 없이 호출하면 401이므로 정적 사이트에서 호출하지 않습니다(상세의 "↗ Unsplash 원본 보기" 외부 링크로 대체).
 - **유료 제외**: `plus === true` / `premium === true` / URL에 `plus.unsplash.com`이 있는 사진은 전량 제외.
-- **명품 브랜드 제외 필터**: 제목·설명·슬러그에 브랜드명(샤넬·구찌·루이비통·에르메스·프라다·디올·발렌시아가·버버리·펜디·셀린느·생로랑·롤렉스·까르띠에·나이키·아디다스 등)이 보이면 수집/병합 시 제외합니다. 1차 수집분에서 17장을 걸러냈고, UI에는 특정 브랜드명 대신 `미니멀` · `아우터·겨울` · `리조트·여름` 같은 일반 무드 표현만 씁니다.
-- **분포 (1,583장)**: 패션 520 · 스트릿 345 · 인물 340 · 뷰티 215 · 무드 163.
-  무드 태그(중복 허용): 미니멀 107 · 아우터·겨울 307 · 리조트·여름 335.
-- **데이터 구조**: `data/unsplash_meta.json`(인덱스: 총수·샤드 목록·카테고리 분포·쿼리 커서) + `data/unsplash_001.json` ~ `data/unsplash_008.json`(200장 단위 샤드). 프론트엔드는 `js/unsplash.js`가 메타 → 샤드를 병렬 로드합니다. 이미지 핫링크 실패 시 상세용(regular)으로 한 번 자동 재시도합니다.
+- **명품 브랜드 제외 필터**: 제목·설명·슬러그에 브랜드명(샤넬·구찌·루이비통·에르메스·프라다·디올·발렌시아가·버버리·펜디·셀린느·생로랑·롤렉스·까르띠에·나이키·아디다스 등)이 보이면 수집/병합 시 제외합니다. 지금까지 총 27장을 걸러냈고, UI에는 특정 브랜드명 대신 `미니멀` · `아우터·겨울` · `리조트·여름` 같은 일반 무드 표현만 씁니다.
+- **분포 (2,521장)**: 패션 1,035 · 스트릿 684 · 인물 424 · 뷰티 215 · 무드 163.
+  무드 태그(중복 허용): 미니멀 246 · 아우터·겨울 598 · 리조트·여름 603.
+- **데이터 구조**: `data/unsplash_meta.json`(인덱스: 총수·샤드 목록·카테고리 분포·쿼리 커서) + `data/unsplash_001.json` ~ `data/unsplash_013.json`(200장 단위 샤드). 프론트엔드는 `js/unsplash.js`가 메타 → 샤드를 병렬 로드합니다. 이미지 핫링크 실패 시 상세용(regular)으로 한 번 자동 재시도합니다.
 
 ### 수집 스크립트 — 매일 새벽 자동 누적용
 
@@ -99,7 +99,7 @@ LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/
 LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/tools/verify.py https://kiyoung762-design.github.io/lookbook-on/
 ```
 
-검증 항목에는 4대 분류 탭 · Unsplash 1,583장 무한 스크롤 · 명품 브랜드명 0건 · 세 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
+검증 항목에는 4대 분류 탭 · Unsplash 2,521장 무한 스크롤 · 명품 브랜드명 0건 · 세 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 모바일/데스크톱 콘솔·페이지 에러 0 · 오버플로 0 · 저장소 전체 API 키 문자열 0건이 포함됩니다.
 
 검증 스크린샷: `downloads/lookbook_v3_unsplash_m.png` · `lookbook_v3_detail_m.png` · `lookbook_v3_d.png`
