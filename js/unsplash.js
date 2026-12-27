@@ -1,4 +1,4 @@
-/* 룩북ON v3 — Unsplash 인물·패션·스트릿 화보 로더
+/* 룩북ON v5 — Unsplash 인물·패션·스트릿 화보 로더
    Unsplash 공식 API로 수집한 메타데이터(data/unsplash_meta.json + data/unsplash_NNN.json 샤드)만 저장소에 두고,
    이미지는 Unsplash 공식 CDN(images.unsplash.com)을 그대로 핫링크한다.
    각 사진의 저작권은 작가에게 있으며, 화면에는 항상 "Photo by {작가} on Unsplash" 출처를 표시한다. */

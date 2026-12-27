@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""룩북ON v4 — 로컬 서버 + Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720).
+"""룩북ON v5 — 로컬 서버 + Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720).
+
+v5(2026-12-27) 버그 수정 검증:
+  · sw.js v5 — 앱 껍데기만 프리캐시(이미지 226장 루프 제거 · ~0.1초 설치) · 옛 캐시 v1~v4 삭제 · ignoreSearch 0
+  · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · clients.navigate 자동 새로고침
+  · index.html·SW 등록 ?v=5 · 첫 화면 상위 12장 loading="eager" 즉시 로드
+  · v3(SW 캐시가 남은 폰) → v5 업그레이드 시뮬레이션: 새로고침 한 번에 자동 복구 · v5 신규 설치 시간 측정
 
 검증 범위:
   · 3대 분류 탭(전체 2,634 = AI 오리지널 113 + 인물·패션 화보 2,521) + 보조 필터(카테고리·무드·시즌·컬러)
@@ -7,7 +13,7 @@
   · 두 분류 각각의 카드/상세 출처 표기와 외부 링크(href · utm_source=lookbook_on · rel="noopener noreferrer")
   · AI 오리지널 113장(자체 41 · Gemini 72, 2026-12-27 신규 9장 l105~l113 포함) · 카테고리/무드 필터
   · Unsplash 2,521장 무한 스크롤 · 브랜드명 0건 · 유료(plus) 0건 · 이미지 핫링크(images.unsplash.com) 실제 로드
-  · 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 다크/라이트 · PWA(sw v4)
+  · 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 다크/라이트 · PWA(sw v5)
   · 모바일 상단 ISSUE 줄 말줄임 0 (KO/EN/JA)
   · 모바일/데스크톱 콘솔·페이지 에러 0 · 가로 오버플로 0 · 저장소 전체 API 키 문자열 0건
 
@@ -15,7 +21,7 @@
   LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu UNSPLASH_ACCESS_KEY="$UNSPLASH_ACCESS_KEY" python3 lookbook-on/tools/verify.py
   LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/tools/verify.py https://kiyoung762-design.github.io/lookbook-on/
 """
-import sys, os, re, json, time, threading, functools, urllib.request, urllib.parse
+import sys, os, re, json, time, threading, functools, subprocess, urllib.request, urllib.parse
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from playwright.sync_api import sync_playwright
 
@@ -24,7 +30,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 WS = os.path.abspath(os.path.join(ROOT, '..'))
 SHOTS = os.path.join(WS, 'downloads')
 os.makedirs(SHOTS, exist_ok=True)
-REPORT_DIR = os.path.join(WS, 'tmp', 'lookbook_v4')
+REPORT_DIR = os.path.join(WS, 'tmp', 'lookbook_v5')
 os.makedirs(REPORT_DIR, exist_ok=True)
 LIVE = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].startswith('http') else None
 UTM = 'utm_source=lookbook_on&utm_medium=referral'
@@ -210,6 +216,146 @@ def issue_info(page):
     return page.evaluate("() => { const e = document.querySelector('.issue'); return { t: (e.textContent || '').trim(), sw: e.scrollWidth, cw: e.clientWidth, cut: e.scrollWidth > e.clientWidth + 1 }; }")
 
 
+# ---------- v3 → v5 업그레이드 시뮬레이션 (구버전 SW 캐시가 남은 폰 상태) ----------
+class _ToggleState:
+    dir = None
+
+class _ToggleHandler(SimpleHTTPRequestHandler):
+    """요청마다 _ToggleState.dir 에서 서빙 — 같은 origin 에서 v3 → v5 배포 전환을 재현한다."""
+    def log_message(self, *a): pass
+    def __init__(self, *a, **kw):
+        super().__init__(*a, directory=_ToggleState.dir, **kw)
+    def end_headers(self):
+        if self.path.split('?')[0].endswith('sw.js'):
+            self.send_header('Cache-Control', 'no-cache')
+        super().end_headers()
+
+def _make_v3_snapshot():
+    """v3(bb9fd23) 커밋을 git archive 로 꺼내 옛 폰 상태 재현용 스냅샷을 만든다."""
+    d = os.path.join(REPORT_DIR, 'v3_snapshot')
+    ok = os.path.exists(os.path.join(d, 'sw.js')) and 'lookbookon-shell-v3' in open(os.path.join(d, 'sw.js'), encoding='utf-8').read()
+    if not ok:
+        os.makedirs(d, exist_ok=True)
+        tar = os.path.join(REPORT_DIR, 'v3_snapshot.tar')
+        with open(tar, 'wb') as fh:
+            r = subprocess.run(['git', '-C', ROOT, 'archive', 'bb9fd23'], stdout=fh, stderr=subprocess.PIPE)
+        if r.returncode != 0:
+            return None
+        subprocess.run(['tar', '-xf', tar, '-C', d], check=True)
+        os.remove(tar)
+    return d
+
+def run_upgrade_sim(browser):
+    """기영님 폰처럼 구버전 SW(v3) 캐시가 이미 있는 상태에서 v5 배포 후 재접속 → 자동 복구 검증."""
+    v3 = _make_v3_snapshot()
+    if not v3:
+        check('업그레이드 시뮬레이션 준비: v3 스냅샷(git archive bb9fd23)', False, 'v3 스냅샷 생성 실패')
+        return
+    _ToggleState.dir = v3
+    httpd = ThreadingHTTPServer(('127.0.0.1', 0), _ToggleHandler)
+    port = httpd.server_address[1]
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    origin = 'http://127.0.0.1:%d' % port
+    ctx = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
+    pg = ctx.new_page()
+    simlog = {'pageerror': [], 'console': [], 'reqfail': [], 'bad': []}
+    attach(pg, simlog)
+    try:
+        # 1) v3 시절: v3 SW가 설치·활성화되어 lookbookon-shell-v3 캐시를 들고 있는 폰
+        pg.goto(origin + '/', wait_until='networkidle', timeout=60000)
+        pg.wait_for_function("() => window.LB_UNSPLASH && window.LB_UNSPLASH.loaded === true", timeout=40000)
+        pg.wait_for_function("async () => (await caches.keys()).includes('lookbookon-shell-v3')", timeout=30000)
+        pg.wait_for_timeout(400)
+        pg.reload(wait_until='networkidle', timeout=60000)   # v3 SW가 페이지를 제어하게 한 번 새로고침
+        pg.wait_for_function("() => navigator.serviceWorker.controller && navigator.serviceWorker.controller.scriptURL.indexOf('/sw.js') >= 0", timeout=15000)
+        s0 = pg.evaluate("""async () => { const ks = await caches.keys(); const im = [...document.querySelectorAll('#masonry .card img')];
+          return { keys: ks, ctl: navigator.serviceWorker.controller.scriptURL.replace(location.origin, ''),
+                   cards: document.querySelectorAll('#masonry .card').length, loaded: im.filter(i => i.naturalWidth > 0).length }; }""")
+        check('업그레이드 0) v3 SW 캐시(lookbookon-shell-v3)가 남은 폰 상태 재현 — v3 화면 정상(카드 24 · 이미지 로드)',
+              s0['keys'] == ['lookbookon-shell-v3'] and s0['ctl'] == '/sw.js' and s0['cards'] == 24 and s0['loaded'] == 24, s0)
+
+        # 2) v5 배포: 같은 주소가 이제 v5 파일을 내려 준다. 폰에서 다시 앱을 연다(새로고침 한 번)
+        _ToggleState.dir = ROOT
+        t0 = time.time()
+        simlog['pageerror'].clear(); simlog['console'].clear()
+        try:
+            pg.reload(wait_until='domcontentloaded', timeout=60000)  # 이 순간 옛 v3 SW가 v5 index + 캐시된 v3 app.js를 물려줘 화면이 깨진다
+        except Exception:
+            pass  # v5 SW가 곧바로 새로고침(navigate)을 걸면 이 reload 는 끊길 수 있다
+
+        # 3) 아무것도 누르지 않아도: v5 SW install(껍데기만) → skipWaiting → activate(옛 캐시 삭제 → claim → 새 화면으로 navigate)
+        pg.wait_for_function("""async () => {
+          if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) return false;
+          if (navigator.serviceWorker.controller.scriptURL.indexOf('sw.js?v=5') < 0) return false;
+          const ks = await caches.keys();
+          if (ks.length !== 1 || ks[0] !== 'lookbookon-shell-v5') return false;
+          return document.querySelectorAll('#masonry .card').length >= 24;
+        }""", timeout=45000)
+        pg.wait_for_function("() => window.LB_UNSPLASH && window.LB_UNSPLASH.loaded === true", timeout=40000)
+        pg.wait_for_timeout(800)
+        wait_img_settle(pg)
+        elapsed = time.time() - t0
+        s1 = pg.evaluate("""async () => {
+          const im = [...document.querySelectorAll('#masonry .card img')];
+          const ks = await caches.keys();
+          const c = await caches.open('lookbookon-shell-v5');
+          const ck = (await c.keys()).map(r => new URL(r.url).pathname + new URL(r.url).search);
+          return { keys: ks, ctl: navigator.serviceWorker.controller.scriptURL.replace(location.origin, ''),
+                   cards: document.querySelectorAll('#masonry .card').length, imgs: im.length,
+                   loaded: im.filter(i => i.naturalWidth > 0).length, ld: im.filter(i => i.classList.contains('ld')).length,
+                   eager: im.length === 24 && im.slice(0, 12).every(i => i.loading === 'eager') && im.slice(12).every(i => i.loading === 'lazy'),
+                   shell: ck.filter(x => /index\\.html|app\\.css|i18n\\.js|looks-data\\.js|unsplash\\.js|app\\.js/.test(x)).sort(),
+                   stale: ck.filter(x => x.indexOf('v=3') >= 0 || x.indexOf('v=4') >= 0),
+                   njson: ck.filter(x => x.indexOf('/data/') >= 0 && x.endsWith('.json')).length,
+                   overflow: document.documentElement.scrollWidth - window.innerWidth };
+        }""")
+        check('v3 → v5 업그레이드: 새로고침 한 번으로 v5 SW(sw.js?v=5) 교체 · 옛 v3 캐시 전부 삭제 · 캐시는 lookbookon-shell-v5 만',
+              s1['keys'] == ['lookbookon-shell-v5'] and s1['ctl'] == '/sw.js?v=5', (s1['keys'], s1['ctl']))
+        check('v3 → v5 업그레이드: 깨졌던 화면이 스스로 복구 — 카드 24장 · 이미지 24장 모두 naturalWidth>0 · .ld · eager 상위 12 (%.2f초)' % elapsed,
+              s1['cards'] == 24 and s1['imgs'] == 24 and s1['loaded'] == 24 and s1['ld'] == 24 and s1['eager'] and s1['overflow'] <= 0,
+              (s1['cards'], s1['imgs'], s1['loaded'], s1['ld'], s1['eager'], round(elapsed, 2)))
+        need = ['/index.html', '/css/app.css?v=5', '/js/i18n.js?v=5', '/js/looks-data.js?v=5', '/js/unsplash.js?v=5', '/js/app.js?v=5']
+        check('v3 → v5 업그레이드: v5 껍데기(?v=5) 프리캐시 완비 · ?v=3/?v=4 잔존 0 · Unsplash JSON %d개도 SW를 거쳐 캐시(네트워크 우선 후 저장)' % s1['njson'],
+              all(n in s1['shell'] for n in need) and not s1['stale'] and s1['njson'] >= 14, (s1['shell'], s1['stale'], s1['njson']))
+    except Exception as e:
+        check('v3 → v5 업그레이드 시뮬레이션 완료', False, repr(e)[:300])
+    finally:
+        ctx.close()
+        httpd.shutdown()
+
+def run_fresh_sw_check(browser):
+    """신규 기기: SW 껍데기 프리캐시 설치가 0.3초 안에 끝나는지(226장 27MB addAll 제거 효과) 측정."""
+    httpd, port = serve()
+    origin = 'http://127.0.0.1:%d' % port
+    ctx = browser.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
+    pg = ctx.new_page()
+    pg.add_init_script("""
+      window.__swT = { load: null, ctrl: null, cacheAt: null };
+      window.addEventListener('load', () => { window.__swT.load = performance.now(); });
+      if (navigator.serviceWorker) navigator.serviceWorker.addEventListener('controllerchange', () => { window.__swT.ctrl = performance.now(); });
+      window.__swPoll = setInterval(async () => {
+        try {
+          const ks = await caches.keys();
+          if (ks.indexOf('lookbookon-shell-v5') >= 0) {
+            const c = await caches.open('lookbookon-shell-v5');
+            if ((await c.keys()).length >= 15) { window.__swT.cacheAt = performance.now(); clearInterval(window.__swPoll); }
+          }
+        } catch (e) {}
+      }, 20);
+    """)
+    try:
+        pg.goto(origin + '/', wait_until='load', timeout=60000)
+        pg.wait_for_function("() => window.__swT.cacheAt != null && window.__swT.ctrl != null && window.__swT.load != null", timeout=20000)
+        t = pg.evaluate("() => window.__swT")
+        install_ms = t['cacheAt'] - t['load']
+        check('신규 기기: SW 껍데기 프리캐시 설치·제어권 획득 %.0fms (load→캐시 완료 · 목표 ≤300ms · 이미지 226장 루프 없음)' % install_ms,
+              0 < install_ms <= 300 and t['ctrl'] <= t['cacheAt'] + 5, t)
+    except Exception as e:
+        check('신규 기기: SW 껍데기 프리캐시 설치 시간 측정', False, repr(e)[:300])
+    finally:
+        ctx.close()
+        httpd.shutdown()
+
 def main():
     httpd = None
     if LIVE:
@@ -287,16 +433,36 @@ def main():
     for lid in ['l%02d' % i for i in range(1, 100)] + ['l%d' % i for i in range(100, AI_TOTAL + 1)]:
         paths.append(f'assets/looks/{lid}.webp')
         paths.append(f'assets/looks/t/{lid}.webp')
-    bad = []; sw_body = b''; css_body = b''; i18n_body = b''
+    bad = []; sw_body = b''; css_body = b''; i18n_body = b''; idx_body = b''; app_body = b''
     for p in paths:
         st, body = http_status(base + p)
         if st != 200: bad.append(f'{p} -> {st}')
         if p == 'sw.js': sw_body = body
         if p == 'css/app.css': css_body = body
         if p == 'js/i18n.js': i18n_body = body
+        if p == 'index.html': idx_body = body
+        if p == 'js/app.js': app_body = body
     check('모든 에셋 HTTP 200 (AI 113장 원본+썸네일 226 + Unsplash 샤드 %d + 앱/데이터 = %d)' % (len(meta.get('shards', [])) if meta else 0, len(paths)), not bad, '; '.join(bad) or 'all 200')
-    check('sw.js v4 캐시(lookbookon-shell-v4, 113장 루프, archive.js 없음, Unsplash JSON 네트워크 우선)',
-          b'lookbookon-shell-v4' in sw_body and b'<= 113' in sw_body and b'archive.js' not in sw_body and b'unsplash' in sw_body and b'data/archive' not in sw_body, len(sw_body))
+    # ---------- 2-1. v5 SW · 자산 버전 정적 검사 ----------
+    m_files = re.search(rb'const FILES = \[(.*?)\];', sw_body, re.S)
+    files_block = m_files.group(1) if m_files else b''
+    files_n = files_block.count(b"'./")
+    check('sw.js v5 프리캐시: lookbookon-shell-v5 · 앱 껍데기 %d개만(.webp 이미지 0건 · FILES.push 루프 0 · 한 파일 실패해도 설치 지속 · skipWaiting)' % files_n,
+          b'lookbookon-shell-v5' in sw_body and m_files is not None and b'.webp' not in files_block and b'FILES.push' not in sw_body
+          and 8 <= files_n <= 20 and b'skipWaiting' in sw_body and b'clients.claim' in sw_body and b'cache.put' in sw_body, (files_n, len(files_block)))
+    check('sw.js v5 전략: HTML(navigate)·.js·.css·.json 네트워크 우선 / assets/looks 캐시 우선 / 외부 CDN 직접 로드 / ignoreSearch 옵션 0건',
+          b'ignoreSearch:' not in sw_body and b'{ ignoreSearch' not in sw_body and b'networkFirst' in sw_body and b"indexOf('/assets/looks/') >= 0" in sw_body
+          and b'url.origin !== self.location.origin' in sw_body and b'\\.(?:js|css|json)$' in sw_body
+          and b"req.mode === 'navigate'" in sw_body and b'networkFirst(req).catch' in sw_body,
+          'nf=%s looks=%s origin=%s ignoreSearchOpt=%s' % (b'networkFirst' in sw_body, b"indexOf('/assets/looks/') >= 0" in sw_body, b'url.origin !== self.location.origin' in sw_body, b'ignoreSearch:' in sw_body))
+    check('sw.js v5 업그레이드: activate 에서 v5 외 모든 캐시 삭제 · clients.claim · 옛 캐시가 있던 기기는 clients.navigate 자동 새로고침',
+          b'caches.keys()' in sw_body and b'clients.matchAll' in sw_body and b'c.navigate(c.url)' in sw_body and b'lookbookon-' in sw_body, '')
+    check('index.html 자산 버전 일괄 ?v=5 (css 1 + js 4 = 5곳 · ?v=4 잔존 0) · SW 등록 sw.js?v=5 + updateViaCache none + update()',
+          idx_body.count(b'?v=5') == 5 and b'?v=4' not in idx_body
+          and b"register('./sw.js?v=5'" in app_body and b"updateViaCache: 'none'" in app_body and b'.then(function (r) { return r.update(); })' in app_body,
+          (idx_body.count(b'?v=5'), b'?v=4' in idx_body))
+    check('app.js 첫 화면 상위 12장 loading="eager" 즉시 로드(상위 4장 fetchpriority="high") · 나머지 lazy',
+          b'loading="eager"' in app_body and b'fetchpriority="high"' in app_body and b'o.abs < 12' in app_body and b'loading="lazy"' in app_body, '')
     check('i18n 3개 언어에 113장·2,521장 문구 반영 · 박물관 문구 0건',
           i18n_body.count('113'.encode()) >= 6 and i18n_body.count('tabArchive'.encode()) == 0 and '세계 명화'.encode() not in i18n_body)
 
@@ -329,6 +495,10 @@ def main():
         check('모바일: 첫 화면이 AI 오리지널부터 시작 (전체 탭 · 24장)', gi['ids'][0] == 'l01' and gi['n'] == 24, (gi['ids'], gi['n']))
         check('모바일: 메이슨리 2열', gi['cols'] == 2, gi['cols'])
         check('모바일: 첫 화면 이미지 깨짐 0 · 미로드 0', gi['broken'] == 0 and gi['unloaded'] == 0, (gi['broken'], gi['unloaded']))
+        eg = pm.evaluate("() => { const im = [...document.querySelectorAll('#masonry .card img')]; return { n: im.length, eager: im.slice(0, 12).map(i => i.loading), lazy: im.slice(12).map(i => i.loading), nw: im.slice(0, 12).map(i => i.naturalWidth), ld: im.filter(i => i.classList.contains('ld')).length }; }")
+        check('모바일 첫 화면: 상위 12장 loading=eager 즉시 로드(naturalWidth>0) · 13~24장 lazy · .ld %d장' % eg['ld'],
+              eg['n'] == 24 and eg['eager'] == ['eager'] * 12 and all(x > 0 for x in eg['nw']) and eg['lazy'] == ['lazy'] * 12 and eg['ld'] == 24,
+              {'eager': eg['eager'][:2], 'lazy': eg['lazy'][:2], 'nw': eg['nw'], 'ld': eg['ld']})
         check('모바일: 가로 오버플로 0', gi['overflow'] <= 0, gi['overflow'])
         check('모바일: 금지어(피클) 0', gi['forbidden'] == 0, gi['forbidden'])
         check('모바일: 박물관/명화/CC0/The Met/CMA 텍스트 0건 (전체 탭 화면)', gi['museumTxt'] == 0, gi['museumTxt'])
@@ -345,8 +515,8 @@ def main():
 
         # 스크린샷 — 모바일 전체 탭 첫 화면
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300); wait_img_settle(pm)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_m.png'))
-        print('shot lookbook_v4_m.png')
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v5_check_m.png'))
+        print('shot lookbook_v5_check_m.png')
 
         # ---- 전체 탭 스크롤: AI 다음 인물·패션 화보(Unsplash)로 자연스럽게 이어지는지 ----
         for _i in range(6):
@@ -428,8 +598,8 @@ def main():
         check('AI 탭: 캐릭터 이미지 깨짐 0 · 미로드 0', ch['broken'] == 0 and ch['unloaded'] == 0, (ch['broken'], ch['unloaded']))
         pm.evaluate("() => { const c = document.querySelector('#masonry .card[data-id=\"l42\"]'); if (c) window.scrollTo(0, Math.max(0, c.getBoundingClientRect().top + window.scrollY - 470)); }")
         pm.wait_for_timeout(600); wait_img_settle(pm)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_ai_chars_m.png'))
-        print('shot lookbook_v4_ai_chars_m.png')
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v5_ai_chars_m.png'))
+        print('shot lookbook_v5_ai_chars_m.png')
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
 
         # AI 상세 (자체 제작 l25)
@@ -455,7 +625,7 @@ def main():
         pm.keyboard.press('Escape'); wait_gone(pm, '#detail')
         pm.click('#resetBtn'); pm.wait_for_timeout(500)
 
-        # 신규 9장(l105~l113) 카드·상세 확인 + 스크린샷 lookbook_v4_ai_m.png
+        # 신규 9장(l105~l113) 카드·상세 확인 + 스크린샷 lookbook_v5_ai_m.png
         # (필터 초기화 후에는 첫 24장만 그려지므로 끝까지 스크롤해 113장을 다시 채운다)
         for _ in range(11):
             pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(380)
@@ -467,8 +637,8 @@ def main():
           return { n: cards.length, ids: cards.map(c => c.dataset.id), imgsOk: cards.every(c => { const i = c.querySelector('img'); return i && i.complete && i.naturalWidth > 0; }),
                    creds: cards.map(c => (c.querySelector('.cred-ai .cr-ai') || {}).textContent || '') }; }""")
         check('신규 9장 카드: 9장 모두 렌더 · 썸네일 로드 · 카드 하단 ✦ Gemini AI Original', new_view['n'] == 9 and new_view['imgsOk'] and all(x == '✦ Gemini AI Original' for x in new_view['creds']), new_view)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_ai_m.png'))
-        print('shot lookbook_v4_ai_m.png')
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v5_ai_m.png'))
+        print('shot lookbook_v5_ai_m.png')
         pm.click('#masonry .card[data-id="l105"]'); wait_show(pm, '#detail')
         pm.wait_for_function("() => document.querySelector('#dImg').complete && document.querySelector('#dImg').naturalWidth > 0", timeout=15000)
         pm.wait_for_timeout(400)
@@ -529,8 +699,8 @@ def main():
               card_cred)
 
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(400); wait_img_settle(pm)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_unsplash_m.png'))
-        print('shot lookbook_v4_unsplash_m.png')
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v5_unsplash_m.png'))
+        print('shot lookbook_v5_unsplash_m.png')
 
         # 인물·패션 화보 상세 모달
         first_uid = pm.evaluate("() => document.querySelector('#masonry .card').dataset.id")
@@ -576,8 +746,8 @@ def main():
         check('Unsplash 상세: 팔레트 스와치 탭 → #HEX 클립보드 복사 + 토스트 안내', hex0 in t2 and '복사됨' in t2 and (clip == hex0 or clip == ''), (hex0, t2, clip))
         pm.evaluate("() => { const el = document.querySelector('#dUnsplash'); if (el) el.scrollIntoView({ block: 'center' }); }")
         pm.wait_for_timeout(500)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_detail_m.png'))
-        print('shot lookbook_v4_detail_m.png')
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v5_detail_m.png'))
+        print('shot lookbook_v5_detail_m.png')
         pm.click('#dSave'); wait_show(pm, '#boardSheet')
         pm.click('#bsList .board-opt[data-board="default"]'); pm.wait_for_timeout(300)
         pm.click('#bsDone'); wait_gone(pm, '#boardSheet')
@@ -659,16 +829,21 @@ def main():
         pwa = pm.evaluate("() => ({ man: !!document.querySelector('link[rel=manifest]'), apple: !!document.querySelector('link[rel=apple-touch-icon]') })")
         check('PWA manifest · apple-touch-icon 링크', pwa['man'] and pwa['apple'], pwa)
         pm.wait_for_timeout(600)
-        swc = pm.evaluate("async () => { if(!navigator.serviceWorker) return -1; const r = await navigator.serviceWorker.getRegistrations(); return r.length; }")
-        check('서비스 워커 등록 (v4)', swc >= 1, swc)
-        cache_info = {'keys': [], 'n': 0}
+        swregs = pm.evaluate("async () => { if(!navigator.serviceWorker) return []; const r = await navigator.serviceWorker.getRegistrations(); return r.map(x => ({ url: (x.active || x.installing || x.waiting || {}).scriptURL || '', active: !!x.active, ctl: navigator.serviceWorker.controller ? navigator.serviceWorker.controller.scriptURL : '' })); }")
+        check('서비스 워커 등록 (sw.js?v=5 · active · 페이지 제어 중)',
+              len(swregs) == 1 and swregs[0]['url'].endswith('/sw.js?v=5') and swregs[0]['active'] and swregs[0]['ctl'].endswith('/sw.js?v=5'), swregs)
+        cache_info = {'keys': [], 'n': 0, 'urls': []}
         for _ in range(30):
-            cache_info = pm.evaluate("""async () => { const ks = await caches.keys(); let n = 0; for (const k of ks) { const c = await caches.open(k); n += (await c.keys()).length; } return { keys: ks, n }; }""")
-            if 'lookbookon-shell-v4' in cache_info['keys'] and cache_info['n'] >= 200:
+            cache_info = pm.evaluate("""async () => { const ks = await caches.keys(); let n = 0, urls = []; for (const k of ks) { const c = await caches.open(k); const rk = await c.keys(); n += rk.length; urls = urls.concat(rk.map(r => new URL(r.url).pathname + new URL(r.url).search)); } return { keys: ks, n, urls }; }""")
+            if 'lookbookon-shell-v5' in cache_info['keys'] and cache_info['n'] >= 15:
                 break
             pm.wait_for_timeout(500)
-        check('캐시: lookbookon-shell-v4 만 남고 옛 v3 캐시 삭제 · AI 113장+앱 껍데기 캐시(%d개 항목)' % cache_info['n'],
-              cache_info['keys'] == ['lookbookon-shell-v4'] and cache_info['n'] >= 200, cache_info)
+        shell_need = ['/index.html', '/css/app.css?v=5', '/js/i18n.js?v=5', '/js/looks-data.js?v=5', '/js/unsplash.js?v=5', '/js/app.js?v=5']
+        shell_miss = [s for s in shell_need if s not in cache_info['urls']]
+        n_webp = len([u for u in cache_info['urls'] if u.endswith('.webp')])
+        n_json = len([u for u in cache_info['urls'] if '/data/' in u and u.endswith('.json')])
+        check('캐시: lookbookon-shell-v5 만 남음(옛 캐시 0) · 앱 껍데기 ?v=5 프리캐시 완비 · 웹피 %d장 캐시(%d개 항목) — JS/CSS/이미지 모두 SW를 거쳐 캐시됨' % (n_webp, cache_info['n']),
+              cache_info['keys'] == ['lookbookon-shell-v5'] and not shell_miss and n_webp >= 113, (cache_info['keys'], cache_info['n'], shell_miss, n_webp))
 
         # ---- 최종 상태 ----
         fin = feed_info(pm)
@@ -711,11 +886,11 @@ def main():
         pd.click('.mode[data-tab="unsplash"]'); pd.wait_for_timeout(900); wait_img_settle(pd)
         pd.evaluate("() => { const m = document.querySelector('#masonry'); const tb = document.querySelector('#toolbar'); const off = tb ? tb.getBoundingClientRect().height : 0; window.scrollTo(0, Math.max(0, m.getBoundingClientRect().top + window.scrollY - off - 10)); }")
         pd.wait_for_timeout(500); wait_img_settle(pd)
-        pd.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_d.png'))
-        print('shot lookbook_v4_d.png')
+        pd.screenshot(path=os.path.join(SHOTS, 'lookbook_v5_d.png'))
+        print('shot lookbook_v5_d.png')
         pd.evaluate("window.scrollTo(0, 0)"); pd.wait_for_timeout(300)
-        pd.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_d_top.png'))
-        print('shot lookbook_v4_d_top.png')
+        pd.screenshot(path=os.path.join(SHOTS, 'lookbook_v5_d_top.png'))
+        print('shot lookbook_v5_d_top.png')
         pd.click('#masonry .card .ph'); wait_show(pd, '#detail'); pd.wait_for_timeout(900)
         dd = pd.evaluate("""() => { const c = document.querySelector('.detail-card'); const cs = getComputedStyle(c);
           const a = document.querySelector('#dUnsplash .us-author'); const pg = document.querySelector('#dPage');
@@ -733,6 +908,10 @@ def main():
         check('데스크톱 EN: ISSUE 줄 말줄임 없음 (넓은 화면)', iss_den['t'] == 'ISSUE 03 · COLOR · MOOD' and not iss_den['cut'], iss_den)
         check('데스크톱: pageerror 0 · 콘솔 에러 0 · 실패 요청 0', len(dbag['pageerror']) == 0 and len(dbag['console']) == 0 and len(dbag['reqfail']) == 0 and len(dbag['bad']) == 0, (dbag['pageerror'][:2], dbag['console'][:2], dbag['reqfail'][:2], dbag['bad'][:2]))
         dctx.close()
+
+        # ================= v5 SW 검증: 신규 설치 시간 · v3 → v5 업그레이드 시뮬레이션 =================
+        run_fresh_sw_check(browser)
+        run_upgrade_sim(browser)
         browser.close()
 
     if httpd: httpd.shutdown()

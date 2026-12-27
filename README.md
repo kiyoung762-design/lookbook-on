@@ -1,4 +1,4 @@
-# 룩북ON (LOOKBOOK ON) v4 — 실루엣 · 컬러 · 무드 레퍼런스
+# 룩북ON (LOOKBOOK ON) v5 — 실루엣 · 컬러 · 무드 레퍼런스
 
 **인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 113장 + Unsplash 인물·패션 화보 2,521장(합계 2,634장)을
 핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
@@ -8,6 +8,11 @@
 
 > v4(2026-12-27): v3까지 함께 있던 16,671점의 외부 오픈 컬렉션 데이터와 전용 로더·스크립트를 전부 삭제하고,
 > 인물·일러스트·패션 화보만 남기는 3탭 구조로 정리했습니다.
+>
+> v5(2026-12-27): "사진이 안 나온다" 제보를 근본 수정했습니다 — 서비스 워커 v5(`lookbookon-shell-v5`):
+> 앱 껍데기만 프리캐시(이미지 226장 27MB addAll 루프 제거 → 약 0.1초 설치) · activate 때 옛 캐시(v1~v4) 전부 삭제 +
+> 구버전 캐시가 있던 기기는 새 껍데기로 자동 새로고침 · HTML/JS/CSS/JSON 네트워크 우선(`ignoreSearch` 제거) ·
+> `assets/looks/*` 캐시 우선 · 외부 CDN(images.unsplash.com 등) 직접 로드. 자산 `?v=5`, 첫 화면 상위 12장은 `loading="eager"` 즉시 로드.
 
 ## 3대 분류 (상단 탭)
 
@@ -71,7 +76,7 @@ data/unsplash_*.json  Unsplash 화보 메타데이터 샤드 + meta 인덱스 (�
 scripts/fetch_unsplash.py  Unsplash 수집·병합·브랜드 필터·스타일 태그 스크립트 (환경변수 UNSPLASH_ACCESS_KEY)
 assets/looks/         AI 오리지널 원본 webp 113장 (l01~l113) · t/ 썸네일(가로 560)
 icons/                PWA·파비콘 아이콘 8종
-manifest.json · sw.js sw.js v4: lookbookon-shell-v4 (앱 껍데기 + AI 113장, Unsplash JSON은 네트워크 우선)
+manifest.json · sw.js sw.js v5: lookbookon-shell-v5 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시 삭제 + 자동 새로고침)
 tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷
 ```
 
@@ -94,6 +99,6 @@ LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/
 Unsplash 2,521장 무한 스크롤 · 명품 브랜드명 0건 · 두 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 모바일 ISSUE 줄 말줄임 0 · 모바일/데스크톱 콘솔·페이지 에러 0 · 오버플로 0 · 저장소 전체 API 키 문자열 0건이 포함됩니다.
 
-검증 스크린샷: `downloads/lookbook_v4_m.png` · `downloads/lookbook_v4_ai_m.png` · `downloads/lookbook_v4_d.png`
+검증 스크린샷: `downloads/lookbook_v5_check_m.png` · `downloads/lookbook_v5_unsplash_m.png` · `downloads/lookbook_v5_ai_m.png` · `downloads/lookbook_v5_d.png`
 
 배포: `main` 소스 → `gh-pages` 브랜치 → GitHub Pages.

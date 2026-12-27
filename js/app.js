@@ -1,4 +1,5 @@
-/* 룩북ON v4 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭) */
+/* 룩북ON v5 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v5: 서비스 워커 v5(껍데기만 프리캐시·네트워크 우선) 등록 · 첫 화면 상위 12장은 loading="eager" 즉시 로드 */
 (function () {
   'use strict';
 
@@ -415,9 +416,13 @@
     var ratio = (it.w && it.h) ? (it.w + '/' + it.h) : '3/4';
     var dim = (it.w && it.h && it.w <= 6000 && it.h <= 6000)
       ? ' width="' + it.w + '" height="' + it.h + '"' : '';
+    // 첫 화면(피드 맨 위) 12장은 지연 로딩 없이 즉시 로드 — 상위 4장은 우선순위 high
+    var eager = mode === 'main' && o.abs != null && o.abs < 12;
+    var loadAttrs = eager
+      ? ' loading="eager"' + (o.abs < 4 ? ' fetchpriority="high"' : '') + ' decoding="async" referrerpolicy="no-referrer">'
+      : ' loading="lazy" decoding="async" referrerpolicy="no-referrer">';
     var html = '<div class="ph" style="aspect-ratio:' + ratio + '">' +
-      '<img src="' + esc(it.thumb) + '" alt="' + esc(itemTitle(it)) + '"' + dim +
-      ' loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+      '<img src="' + esc(it.thumb) + '" alt="' + esc(itemTitle(it)) + '"' + dim + loadAttrs +
       (mode === 'main' ? '<div class="ov-grad"></div>' +
         '<div class="c-info"><h3>' + esc(itemTitle(it)) + '</h3><p>' + esc(itemSub(it)) + '</p></div>' : '') +
       '</div>' + creditHtml(it);
@@ -497,7 +502,7 @@
     for (var i = S.shown; i < end; i++) {
       var it = S.filtered[i];
       if (!it || it.dead) continue;
-      var c = buildCard(it, { i: i - S.shown, list: S.filtered });
+      var c = buildCard(it, { i: i - S.shown, abs: i, list: S.filtered });
       cards.push(c);
       frag.appendChild(c);
     }
@@ -1239,11 +1244,15 @@
   }
 
   function registerSW() {
-    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-      window.addEventListener('load', function () {
-        navigator.serviceWorker.register('./sw.js').catch(function () {});
-      });
+    if (!('serviceWorker' in navigator)) return;
+    if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
+    function go() {
+      // v5: 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다
+      navigator.serviceWorker.register('./sw.js?v=5', { updateViaCache: 'none' })
+        .then(function (r) { return r.update(); })
+        .catch(function () {});
     }
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
   }
 
   function init() {
