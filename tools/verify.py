@@ -839,7 +839,8 @@ def main():
                 break
             pm.wait_for_timeout(500)
         shell_need = ['/index.html', '/css/app.css?v=5', '/js/i18n.js?v=5', '/js/looks-data.js?v=5', '/js/unsplash.js?v=5', '/js/app.js?v=5']
-        shell_miss = [s for s in shell_need if s not in cache_info['urls']]
+        # 경로 접두(/ 또는 /lookbook-on/)를 가리지 않고 끝부분으로 비교한다
+        shell_miss = [s for s in shell_need if not any(u.endswith(s) for u in cache_info['urls'])]
         n_webp = len([u for u in cache_info['urls'] if u.endswith('.webp')])
         n_json = len([u for u in cache_info['urls'] if '/data/' in u and u.endswith('.json')])
         check('캐시: lookbookon-shell-v5 만 남음(옛 캐시 0) · 앱 껍데기 ?v=5 프리캐시 완비 · 웹피 %d장 캐시(%d개 항목) — JS/CSS/이미지 모두 SW를 거쳐 캐시됨' % (n_webp, cache_info['n']),
