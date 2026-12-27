@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (380장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (390장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -6095,6 +6095,166 @@ window.LOOKBOOK = {
         ko: ['트렌치코트', '우산', '비', '도시', 'AI Original · 룩북ON'],
         en: ['trench coat', 'umbrella', 'rain', 'city', 'AI Original · LOOKBOOK ON'],
         ja: ['トレンチコート', '傘', '雨', '街', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l381', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['navy', 'green', 'beige', 'grey'],
+      palette: ['#252B3B', '#57565D', '#C8BFB8', '#908681'],
+      title: { ko: '눈 내리는 밤거리, 네이비 더블 코트', en: 'Navy Double-Breasted Coat on a Snowy Night Street', ja: '雪の夜の街、ネイビーのダブルコート' },
+      caption: {
+        ko: '눈송이 흩날리는 겨울 밤 거리, 가로등 불빛 아래 검정 터틀넥에 네이비 더블 롱코트를 입고 양손을 주머니에 넣은 채 서 있는 남성. 어깨와 소매에 눈이 소복이 쌓였다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a snowy winter night under a street lamp, a man stands with both hands in his pockets, a black turtleneck under a navy double-breasted overcoat dusted with snow on the shoulders and sleeves. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪の舞う冬の夜の街、街灯の光の下で黒のタートルネックにネイビーのダブルコートを羽織り、両手をポケットに入れて立つ男性。肩と袖に雪がうっすら積もる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['롱코트', '터틀넥', '눈', '겨울밤', 'AI Original · 룩북ON'],
+        en: ['overcoat', 'turtleneck', 'snow', 'winter night', 'AI Original · LOOKBOOK ON'],
+        ja: ['コート', 'タートルネック', '雪', '冬の夜', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l382', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'beige', 'navy'],
+      palette: ['#8D667A', '#D77C7C', '#D4BCB0', '#44363F'],
+      title: { ko: '노을 해변, 크림 수트와 레트로 카', en: 'Cream Suit & Retro Coupe at a Sunset Coast', ja: '夕焼けの海岸、クリームスーツとレトロカー' },
+      caption: {
+        ko: '보랏빛 노을이 번지는 해변 도로, 야자수 사이로 멈춘 화이트 레트로 쿠페에 기대어 선글라스를 고쳐 쓴 남성. 크림 블레이저와 화이트 티셔츠, 크림 슬랙스 차림. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Leaning on a white retro coupe parked beside palm trees under a violet and pink sunset, a man adjusts his sunglasses, in a cream blazer, white tee and cream pleated trousers. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫とピンクの夕焼けが広がる海沿いの道、ヤシの木のそばに停まった白いレトロカーにもたれてサングラスを直す男性。クリームのブレザーに白Tシャツ、クリームのスラックス。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['블레이저', '선글라스', '노을', '레트로카', 'AI Original · 룩북ON'],
+        en: ['blazer', 'sunglasses', 'sunset', 'retro car', 'AI Original · LOOKBOOK ON'],
+        ja: ['ブレザー', 'サングラス', '夕焼け', 'レトロカー', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l383', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'ivory', 'brown', 'black'],
+      palette: ['#C9AE89', '#EEE0C6', '#967858', '#25211C'],
+      title: { ko: '햇살 드는 창가, 블랙 수트의 커피 한 잔', en: 'Black Suit & Coffee by a Sunlit Window', ja: '陽差しの窓辺、黒スーツと一杯のコーヒー' },
+      caption: {
+        ko: '도시가 내려다보이는 큰 창가, 긴 그림자가 드리운 바닥에 다리를 꼬고 앉아 커피잔을 든 남성. 화이트 셔츠에 블랙 타이, 군더더기 없는 블랙 수트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Seated on a chair beside a tall window overlooking the city, a man with legs crossed holds a cup of coffee in golden afternoon light — a crisp black suit, white shirt and black tie. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '街を見下ろす大きな窓辺、長い影が落ちる床に脚を組んで座りコーヒーカップを手にする男性。白いシャツに黒ネクタイ、無駄のない黒いスーツ。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['수트', '커피', '창가', '도시', 'AI Original · 룩북ON'],
+        en: ['suit', 'coffee', 'window', 'city', 'AI Original · LOOKBOOK ON'],
+        ja: ['スーツ', 'コーヒー', '窓辺', '街', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l384', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['black', 'navy', 'brown', 'gold'],
+      palette: ['#191A20', '#36323B', '#665158', '#CF7A72'],
+      title: { ko: '붉은 보름달 아래, 블랙 레더 가운', en: 'Black Leather beneath the Blood Moon', ja: '赤い満月の下、黒のレザーコート' },
+      caption: {
+        ko: '붉게 타오르는 거대한 보름달이 뜬 밤하늘, 고딕 첨탑이 솟은 도시 옥상에 서서 쇠사슬을 감은 블랙 레더 코트의 깃을 매만지는 긴 흑발의 남성. 은빛 반지와 검은 장갑이 달빛에 번뜩인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a rooftop above a gothic city under a massive blood-red full moon, a long-haired man in a black leather coat wrapped in chains lifts its collar, silver rings glinting; sparks drift on the wind. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '赤く燃える巨大な満月の夜空、ゴシックの尖塔がそびえる街の屋上に立ち、鎖を巻いた黒いレザーコートの襟を整える長い黒髪の男性。銀の指輪が月明かりに光る。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['레더코트', '붉은달', '판타지', '고딕', 'AI Original · 룩북ON'],
+        en: ['leather coat', 'blood moon', 'fantasy', 'gothic', 'AI Original · LOOKBOOK ON'],
+        ja: ['レザーコート', '赤い月', 'ファンタジー', 'ゴシック', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l385', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'brown', 'black', 'beige'],
+      palette: ['#A28870', '#77604C', '#453225', '#CEBCA3'],
+      title: { ko: '비 오는 창가, 가사를 쓰는 오후', en: 'Writing Lyrics by a Rainy Window', ja: '雨の窓辺、歌詞を書く午後' },
+      caption: {
+        ko: '빗물 맺힌 창가의 나무 책상에 앉아 공책에 가사를 적는 남성. 크림 케이블 니트에 헤드폰을 목에 걸고, 등에는 어쿠스틱 기타를 멘 채 김 오르는 커피를 곁들인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a wooden desk by a rain-streaked window, a man in a cream cable-knit sweater writes lyrics in a notebook, headphones around his neck and an acoustic guitar slung across his back, a steaming coffee beside him. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雨粒のついた窓辺の木の机で、ノートに歌詞を書きつける男性。クリームのケーブルニットにヘッドホンを首に掛け、背中にアコースティックギターを背負い、湯気の立つコーヒーを添える。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['니트', '헤드폰', '기타', '작사', 'AI Original · 룩북ON'],
+        en: ['cable knit', 'headphones', 'guitar', 'songwriting', 'AI Original · LOOKBOOK ON'],
+        ja: ['ニット', 'ヘッドホン', 'ギター', '作詞', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l386', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['brown', 'beige', 'navy', 'pink'],
+      palette: ['#936B4B', '#C9A175', '#39373F', '#EED5B3'],
+      title: { ko: '햇살 드는 체육관, 농구 소년', en: 'Basketball Boy in a Sunlit Gym', ja: '陽差しの体育館、バスケットボールの少年' },
+      caption: {
+        ko: '오후 햇살이 창으로 쏟아지는 체육관, 네이비 농구 유니폼에 화이트 손목밴드를 두른 소년이 수건으로 이마의 땀을 닦으며 볼을 품에 안고 웃는다. 뒤로 농구 골대와 나무 바닥이 길게 뻗는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a school gym flooded with afternoon light, a boy in a navy basketball jersey with white wristbands wipes his brow with a towel and cradles the ball with a grin, the hoop and polished floorboards stretching behind him. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '午後の陽差しが差し込む体育館、ネイビーのバスケットユニフォームに白いリストバンドをした少年がタオルで額の汗を拭い、ボールを抱えて笑う。背後にゴールと床が長く伸びる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['농구', '유니폼', '체육관', '스포츠', 'AI Original · 룩북ON'],
+        en: ['basketball', 'jersey', 'gym', 'sport', 'AI Original · LOOKBOOK ON'],
+        ja: ['バスケ', 'ユニフォーム', '体育館', 'スポーツ', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l387', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'green', 'ivory', 'navy'],
+      palette: ['#A3A494', '#6D6F65', '#DAD8CB', '#32363B'],
+      title: { ko: '대숲의 검객, 푸른 도포', en: 'Swordsman in Indigo Robes in the Bamboo Grove', ja: '竹林の剣客、藍の道袍' },
+      caption: {
+        ko: '물안개 자욱한 대숲 길, 검은 갓을 쓰고 흰 깃과 짙은 남색 띠를 두른 푸른 도포 차림으로 장검의 자루에 손을 얹은 긴 머리 검객. 수채화 붓결로 그려진 무협 장면. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a misty path through a bamboo grove, a long-haired swordsman in a black gat and indigo durumagi with a white collar and dark sash rests his hand on the hilt of a sword — a watercolor martial-arts scene. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '水霧の立ちこめる竹林の道、黒い笠に白い襟と濃紺の帯を合わせた藍の道袍姿で長剣の柄に手を置く長髪の剣客。水彩の筆致で描かれた武俠の場面。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['한복', '검객', '대숲', '무협', 'AI Original · 룩북ON'],
+        en: ['hanbok', 'swordsman', 'bamboo forest', 'martial arts', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓服', '剣客', '竹林', '武俠', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l388', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'black', 'beige', 'brown'],
+      palette: ['#A37F75', '#252221', '#DFB38F', '#5F5049'],
+      title: { ko: '노을 고가도로, 블랙 바이커', en: 'Black Biker on a Sunset Overpass', ja: '夕焼けの高架道路、黒のバイカー' },
+      caption: {
+        ko: '보랏빛과 주황빛 구름이 물든 노을 아래 고가도로, 클래식 오토바이 곁에 서서 헬멧을 손에 든 남성. 블랙 레더 재킷에 화이트 티셔츠, 짙은 데님 팬츠 차림. 수채화 붓결. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'By a classic motorcycle on an overpass under violet and orange sunset clouds, a man with a helmet in hand wears a black leather jacket over a white tee and dark denim — a watercolor scene with the city skyline behind. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫とオレンジの雲が広がる夕焼けの高架道路、クラシックバイクのそばに立ちヘルメットを手に持つ男性。黒のレザージャケットに白Tシャツ、濃いデニム姿。水彩の筆致。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['가죽재킷', '모터사이클', '헬멧', '노을', 'AI Original · 룩북ON'],
+        en: ['leather jacket', 'motorcycle', 'helmet', 'sunset', 'AI Original · LOOKBOOK ON'],
+        ja: ['レザージャケット', 'バイク', 'ヘルメット', '夕焼け', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l389', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['grey', 'beige', 'brown', 'ivory'],
+      palette: ['#9E7A5A', '#CEAE8A', '#6E4D36', '#F2E8D4'],
+      title: { ko: '서점의 크림 카디건, 책 읽는 미소', en: 'Cream Cardigan & a Smile in the Bookshop', ja: '書店のクリームカーディガン、読書の微笑み' },
+      caption: {
+        ko: '책이 빼곡한 서점 복도 한가운데, 둥근 안경과 크림색 케이블 카디건 차림으로 펼친 책을 들고 미소 짓는 남성. 좌우 책장의 벽등이 따뜻한 빛을 드리우고, 옆 탁자엔 김이 오르는 커피. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In the aisle of a book-lined bookshop, a man in round glasses and a cream cable-knit cardigan holds an open book with a gentle smile; wall lamps glow along the shelves and a coffee steams on the side table. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '本がぎっしり並ぶ書店の通路の真ん中で、丸眼鏡にクリーム色のケーブルカーディガン姿で開いた本を手に微笑む男性。左右の書架の壁灯が暖かな光を落とし、脇の机には湯気の立つコーヒー。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['카디건', '안경', '서점', '독서', 'AI Original · 룩북ON'],
+        en: ['cardigan', 'glasses', 'bookshop', 'reading', 'AI Original · LOOKBOOK ON'],
+        ja: ['カーディガン', '眼鏡', '書店', '読書', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l390', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['black', 'navy', 'green', 'grey'],
+      palette: ['#1B1D26', '#383745', '#655B73', '#A099B3'],
+      title: { ko: '네온 빗길, 실버 헤어 테크웨어', en: 'Silver-Haired Techwear in a Neon Rain Alley', ja: 'ネオンの雨路地、銀髪テックウェア' },
+      caption: {
+        ko: '청록과 분홍 네온이 젖은 골목에 번지는 비 오는 밤, 은발을 휘날리며 투명한 시안빛 바이저를 쓴 남성. 시안 라인이 흐르는 블랙 테크웨어 재킷에 하네스 스트랩과 백팩을 멨다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a rainy alley where cyan and pink neon bleeds across the wet pavement, a silver-haired man wears a translucent cyan visor and a black techwear jacket traced with glowing cyan lines, harnessed to a backpack. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'シアンとピンクのネオンが濡れた路地ににじむ雨の夜、銀髪をなびかせ透明なシアンのバイザーを着けた男性。シアンのラインが走る黒いテックウェアジャケットにハーネスストラップとバックパックを背負う。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
+      },
+      tags: {
+        ko: ['테크웨어', '네온', '바이저', '사이버펑크', 'AI Original · 룩북ON'],
+        en: ['techwear', 'neon', 'visor', 'cyberpunk', 'AI Original · LOOKBOOK ON'],
+        ja: ['テックウェア', 'ネオン', 'バイザー', 'サイバーパンク', 'AI Original · ルックブックON']
       }
     }
   ].map(function (l, i) {
