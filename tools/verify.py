@@ -24,11 +24,11 @@ v5(2026-12-27) 버그 수정(유지):
   · sw.js — 앱 껍데기만 프리캐시 · 옛 캐시 전부 삭제 · ignoreSearch 0 · HTML/JS/CSS/JSON 네트워크 우선
 
 검증 범위:
-  · 3대 분류 탭(전체 6,074 = AI 오리지널 390 + 인물·패션 화보 5,684) + 보조 필터(카테고리·무드·시즌·컬러)
+  · 3대 분류 탭(전체 7,054 = AI 오리지널 390 + 인물·패션 화보 6,664) + 보조 필터(카테고리·무드·시즌·컬러)
   · 삭제한 외부 컬렉션(박물관·세계 명화) 잔존 데이터·코드·화면 텍스트 0건
   · 두 분류 각각의 카드/상세 출처 표기와 외부 링크(href · utm_source=lookbook_on · rel="noopener noreferrer")
   · AI 오리지널 390장(✨ AI Original · 룩북ON 261 · ✦ Gemini AI Original 129) · 카테고리/무드 필터
-  · Unsplash 5,684장 무한 스크롤 · 브랜드명 0건 · 유료(plus) 0건 · 이미지 핫링크(images.unsplash.com) 실제 로드
+  · Unsplash 6,664장 무한 스크롤 · 브랜드명 0건 · 유료(plus) 0건 · 이미지 핫링크(images.unsplash.com) 실제 로드
   · 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 다크/라이트 · PWA(sw v10)
   · 전환 시 자동 맨 위로 스크롤(탭·필터·검색·내 보드·홈) vs 위치 유지(상세 모달·핀·더 보기·무한 스크롤)
   · 모바일 상단 ISSUE 줄 말줄임 0 (KO/EN/JA)
@@ -56,8 +56,8 @@ AI_GEM = 129   # Gemini AI Original: 기존 72 + 채팅 대기 57
 AI_SANI = 220  # 메일로 받은 유래분(실사 50 + 일러스트 150 + 남성 일러스트 10 + 남자 일러스트 10) — v8에서 표기를 ✨ AI Original · 룩북ON으로 통일
 AI_LOOK = 261  # ✨ AI Original · 룩북ON = 자체 41(l01~l41) + 메일 유래 220
 AI_CHAR = 239  # 캐릭터·일러스트: 기존 50 + 메일 일러스트 145 + 채팅 24 + 남성 일러스트 10 + 남자 일러스트 10
-US_EXPECT = 5684  # 2026-12-28 06:10 매일 자동 수집(+1,117) 반영 · 누적 Unsplash 5,684장
-ALL_EXPECT = AI_TOTAL + US_EXPECT  # 전체 6,074장
+US_EXPECT = 6664  # 2026-12-28 07:15 매일 자동 수집(+980) 반영 · 누적 Unsplash 6,664장
+ALL_EXPECT = AI_TOTAL + US_EXPECT  # 전체 7,054장
 NEW9 = ['l%03d' % i for i in range(105, 114)]
 NEW10 = ['l%d' % i for i in range(371, 381)]  # 2026-12-27 「멋진 남성 일러스트 10장」 메일
 NEW10B = ['l%d' % i for i in range(381, 391)]  # 2026-12-27 17:09 「[산이] 멋진 남자 일러스트 1~10번」 메일
@@ -523,7 +523,7 @@ def run_scroll_tests(browser, base):
         check('스크롤 ⑦ 상세 모달 열기·닫기 → 피드 스크롤 위치 그대로 (1500 유지 · 튀지 않음)',
               bool(cid) and y0 > 800 and y_open == y0 and y_closed == y0 and d_hidden, (cid, y0, y_open, y_closed, d_hidden))
 
-        # 인물·패션 화보 탭(5,684장) — 「더 보기」 · 무한 스크롤 · 핀 저장
+        # 인물·패션 화보 탭(6,664장) — 「더 보기」 · 무한 스크롤 · 핀 저장
         pg.click('.mode[data-tab="unsplash"]'); pg.wait_for_timeout(900)
         pg.evaluate("() => window.scrollTo({ top: 0, behavior: 'instant' })"); pg.wait_for_timeout(250)
         y0 = jump_down(1200)
@@ -629,7 +629,7 @@ def main():
     US_TOTAL = len(us_items)
     ALL_TOTAL = AI_TOTAL + US_TOTAL
     if meta:
-        check('Unsplash 메타: 5,684장 · 중복 ID 0 · 5개 카테고리 모두 존재 · 샤드 합계 일치',
+        check('Unsplash 메타: 6,664장 · 중복 ID 0 · 5개 카테고리 모두 존재 · 샤드 합계 일치',
               US_TOTAL == US_EXPECT and len({i['id'] for i in us_items}) == US_TOTAL and meta.get('total') == US_TOTAL
               and all(meta.get('cats', {}).get(c, 0) > 0 for c in ['fashion', 'street', 'portrait', 'beauty', 'mood']),
               (US_TOTAL, meta.get('total'), meta.get('cats')))
@@ -701,9 +701,9 @@ def main():
           b"behavior: 'instant'" in app_body and b'window.scrollTo(0, 0)' in app_body and b'function scrollTopInstant()' in app_body
           and app_body.count(b'scrollTopInstant()') >= 14 and b'pushState' not in app_body and b'scrollRestoration' not in app_body,
           (app_body.count(b'scrollTopInstant()'), b'pushState' in app_body, b'scrollRestoration' in app_body))
-    check('i18n 3개 언어에 390장·5,684장 문구 반영 · 박물관 문구 0건',
-          i18n_body.count('390'.encode()) >= 6 and i18n_body.count('5,684'.encode()) >= 3 and i18n_body.count('tabArchive'.encode()) == 0 and '세계 명화'.encode() not in i18n_body,
-          (i18n_body.count('390'.encode()), i18n_body.count('5,684'.encode())))
+    check('i18n 3개 언어에 390장·6,664장 문구 반영 · 박물관 문구 0건',
+          i18n_body.count('390'.encode()) >= 6 and i18n_body.count('6,664'.encode()) >= 3 and i18n_body.count('tabArchive'.encode()) == 0 and '세계 명화'.encode() not in i18n_body,
+          (i18n_body.count('390'.encode()), i18n_body.count('6,664'.encode())))
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -1189,7 +1189,7 @@ def main():
         check('내 보드: Unsplash 핀 해제 → 2장 · 배지 2', bv2['n'] == 2 and bv2['badge'] == '2', bv2)
         pm.click('#boardsView .ov-x.sm'); wait_gone(pm, '#boardsView')
 
-        # ---- 슬라이드쇼 (인물·패션 화보 목록 5,684장) ----
+        # ---- 슬라이드쇼 (인물·패션 화보 목록 6,664장) ----
         pm.click('#ssBtn'); pm.wait_for_selector('#slideshow', state='visible', timeout=5000)
         pm.wait_for_timeout(900)
         ss1 = pm.evaluate("() => ({ c: document.querySelector('#ssCount').textContent, t: document.querySelector('#ssTitle').textContent, cat: document.querySelector('#ssCat').textContent, imgOk: document.querySelector('#ssA').complete && document.querySelector('#ssA').naturalWidth > 0 })")
@@ -1209,10 +1209,10 @@ def main():
         pm.click('.lang button[data-lang="en"]'); pm.wait_for_timeout(500)
         en = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=ai] .m-tx').textContent, tabUs: document.querySelector('.mode[data-tab=unsplash] .m-tx').textContent, cat: document.querySelector('#catChips [data-cat=portrait]').textContent, cred: ((document.querySelector('#masonry .cred') || {}).textContent || '').replace(/\\s+/g,' ').trim(), title: document.title, md: (document.querySelector('meta[name=description]') || {}).content || '', museum: (document.body.innerText.match(/박물관|명화|미술관|Cleveland|The Met|CMA|CC0/g) || []).length, tabs: document.querySelectorAll('.mode').length })")
         iss_en = issue_info(pm)
-        check('언어 EN: 문구 전환 (AI Originals · Fashion Editorials · Portrait · 5,684 fashion editorials)',
+        check('언어 EN: 문구 전환 (AI Originals · Fashion Editorials · Portrait · 6,664 fashion editorials)',
               en['rc'] == fmt_kr(US_TOTAL) + ' fashion editorials' and en['tab'] == 'AI Originals' and en['tabUs'] == 'Fashion Editorials' and en['cat'] == 'Portrait' and en['tabs'] == 3 and en['museum'] == 0, en)
         check('모바일 EN: 상단 ISSUE 줄 말줄임 없음 — "%s" (%s ≤ %s)' % (iss_en['t'], iss_en['sw'], iss_en['cw']), iss_en['t'] == 'ISSUE 03 · COLOR · MOOD' and not iss_en['cut'], iss_en)
-        check('언어 EN: title·meta description에 390 AI-original · 5,684 · 명화 문구 없음', ('390' in en['title'] + en['md'] or '390' in en['md']) and fmt_kr(US_TOTAL) in en['md'], (en['title'], en['md'][:90]))
+        check('언어 EN: title·meta description에 390 AI-original · 6,664 · 명화 문구 없음', ('390' in en['title'] + en['md'] or '390' in en['md']) and fmt_kr(US_TOTAL) in en['md'], (en['title'], en['md'][:90]))
         pm.click('.lang button[data-lang="ja"]'); pm.wait_for_timeout(500)
         ja = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=unsplash] .m-tx').textContent, museum: (document.body.innerText.match(/名画|美術館|박물관|Cleveland|The Met|CMA|CC0/g) || []).length })")
         iss_ja = issue_info(pm)
