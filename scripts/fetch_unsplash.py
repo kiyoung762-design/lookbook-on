@@ -117,7 +117,7 @@ QUERIES = [
 KOREAN_QUERIES = [
     # fashion — K-패션 룩·코디
     ("korean woman fashion", "fashion", "portrait"),
-    ("korean female model", "fashion", "portrait"),
+    ("korean woman daily outfit", "fashion", "portrait"),
     ("k-fashion lookbook", "fashion", "portrait"),
     ("korean outfit woman", "fashion", "portrait"),
     ("korean winter coat woman", "fashion", "portrait"),
@@ -125,7 +125,7 @@ KOREAN_QUERIES = [
     ("korean minimalist fashion", "fashion", "portrait"),
     ("korean denim outfit woman", "fashion", "portrait"),
     ("korean blazer outfit", "fashion", "portrait"),
-    ("korean office look woman", "fashion", "portrait"),
+    ("korean woman long coat", "fashion", "portrait"),
     ("korean cardigan look", "fashion", "portrait"),
     ("korean dress lookbook", "fashion", "portrait"),
     ("korean autumn fashion woman", "fashion", "portrait"),
@@ -139,12 +139,15 @@ KOREAN_QUERIES = [
     ("korean woman skirt outfit", "fashion", "portrait"),
     ("korean woman jeans outfit", "fashion", "portrait"),
     ("korean woman autumn outfit", "fashion", "portrait"),
+    ("korean woman winter jacket", "fashion", "portrait"),
+    ("korean woman ootd", "fashion", "portrait"),
+    ("east asian woman fashion", "fashion", "portrait"),
     # street — 서울 스트릿
     ("korean street fashion woman", "street", "portrait"),
-    ("seoul street style woman", "street", "portrait"),
+    ("seoul street fashion woman", "street", "portrait"),
     ("korean woman street style", "street", "portrait"),
     ("seongsu street style", "street", "portrait"),
-    ("seoul winter street style woman", "street", "portrait"),
+    ("seoul night street style", "street", "portrait"),
     ("seoul street portrait", "street", "portrait"),
     ("asian woman street style", "street", "portrait"),
     ("korean woman city street", "street", "portrait"),
@@ -152,20 +155,21 @@ KOREAN_QUERIES = [
     # portrait — 한국 여성 인물
     ("korean woman portrait", "portrait", "portrait"),
     ("korean beauty portrait woman", "portrait", "portrait"),
-    ("korean woman smiling portrait", "portrait", "portrait"),
+    ("korean woman cafe portrait", "portrait", "portrait"),
     ("korean girl portrait", "portrait", "portrait"),
     ("korean woman natural light", "portrait", "portrait"),
     ("korean woman long hair portrait", "portrait", "portrait"),
-    ("korean cafe outfit", "portrait", "portrait"),
+    ("korean woman coffee shop", "portrait", "portrait"),
     ("korean woman hanbok modern", "portrait", "portrait"),
-    ("korean woman face portrait", "portrait", "portrait"),
+    ("korean woman closeup portrait", "portrait", "portrait"),
     # beauty — K-뷰티
     ("korean makeup portrait", "beauty", "portrait"),
-    ("korean beauty skincare", "beauty", "portrait"),
+    ("korean woman glowing skin", "beauty", "portrait"),
     ("korean makeup woman", "beauty", "portrait"),
     ("korean hair style woman", "beauty", "portrait"),
     ("korean beauty editorial", "beauty", "portrait"),
     ("korean woman makeup look", "beauty", "portrait"),
+    ("korean woman makeup closeup", "beauty", "portrait"),
 ]
 
 CAT_ORDER = ["fashion", "street", "portrait", "beauty", "mood"]
