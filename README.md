@@ -1,4 +1,4 @@
-# 룩북ON (LOOKBOOK ON) v8 — 실루엣 · 컬러 · 무드 레퍼런스
+# 룩북ON (LOOKBOOK ON) v9 — 실루엣 · 컬러 · 무드 레퍼런스
 
 **인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 380장 + Unsplash 인물·패션 화보 4,567장(합계 4,947장)을
 핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
@@ -26,6 +26,8 @@
 > 메일 본문에 생성 모델 표기가 없어 `✦ AI Original · 산이`로 투명하게 표기합니다. `sw.js` 캐시 `lookbookon-shell-v7`, 자산 `?v=7`. (→ v8에서 `✨ AI Original · 룩북ON`으로 통일)
 >
 > v8(2026-12-27): **AI 오리지널 표기 통일** — 「산이」로 표기하던 메일 유래 210장(l114~l313 + l371~l380)을 자체 제작 41장과 같은 `✨ AI Original · 룩북ON`으로 일괄 통일했습니다(기영님 "산이도 내 AI라 룩북이라고 바꿔줘"). 표기는 2종: `✨ AI Original · 룩북ON`(251 = 자체 41 + 메일 유래 210) / `✦ Gemini AI Original`(129) = 380장. `sw.js` 캐시 `lookbookon-shell-v8`, 자산 `?v=8`.
+>
+> v9(2026-12-27): **스크롤 내리고 다른 것 고르면 자동 맨 위부터** — 기영님 실기기 피드백 "룩북 스크롤 내리고다른거선택하면 자동 위부터 보이게". 메인 탭(전체 / AI 오리지널 / 인물·패션 화보) · 카테고리 · 무드 · 시즌 · 컬러 · 검색 입력/확정/지우기 · 필터 초기화 · 셔플 · 내 보드 열기/닫기 · 로고(홈) · 언어 전환에서 `window.scrollTo({ top: 0, behavior: 'instant' })`(구형 폴백 `window.scrollTo(0, 0)`)로 CSS `scroll-behavior:smooth` 애니메이션 없이 즉시 맨 위로. 상세 모달 열기·닫기, 핀 저장, 「더 보기」·무한 스크롤 추가 로드는 스크롤 위치를 그대로 둡니다. `sw.js` 캐시 `lookbookon-shell-v9`, 자산 `?v=9`.
 
 ## 3대 분류 (상단 탭)
 
@@ -96,7 +98,7 @@ data/unsplash_*.json  Unsplash 화보 메타데이터 샤드 + meta 인덱스 (�
 scripts/fetch_unsplash.py  Unsplash 수집·병합·브랜드 필터·스타일 태그 스크립트 (환경변수 UNSPLASH_ACCESS_KEY)
 assets/looks/         AI 오리지널 원본 webp 380장 (l01~l380) · t/ 썸네일(가로 560)
 icons/                PWA·파비콘 아이콘 8종
-manifest.json · sw.js sw.js v8: lookbookon-shell-v8 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시(v1~v7) 삭제 + 자동 새로고침)
+manifest.json · sw.js sw.js v9: lookbookon-shell-v9 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시(v1~v8) 삭제 + 자동 새로고침)
 tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷
 ```
 

@@ -1,5 +1,7 @@
-/* 룩북ON v8 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
-   v8: AI 오리지널 380장(룩북ON 251장 + Gemini 129장) · 서비스 워커 v8(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✨ AI Original · 룩북ON / ✦ Gemini AI Original */
+/* 룩북ON v9 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v9: 스크롤을 내린 채 다른 메인 탭·카테고리·무드·시즌·컬러·검색·필터 초기화·셔플·언어·내 보드·홈(로고)을 고르면 피드가 즉시 맨 위부터 보인다 (scrollTopInstant)
+       — 상세 모달 열기·닫기, 핀 저장, 더 보기·무한 스크롤 추가 로드는 스크롤 위치를 그대로 유지한다
+   v8: AI 오리지널 380장(룩북ON 251장 + Gemini 129장) · 서비스 워커(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✨ AI Original · 룩북ON / ✦ Gemini AI Original */
 (function () {
   'use strict';
 
@@ -38,6 +40,25 @@
   }
   function slug(s) {
     return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'work';
+  }
+
+  /* ---------- v9: 전환 시 피드 맨 위로 ----------
+     CSS html{scroll-behavior:smooth} 때문에 behavior:'auto'나 scrollTo(0,0)은 부드럽게 굴러간다.
+     behavior:'instant'로 애니메이션 없이 즉시 맨 위로 보낸다. (구형 브라우저는 scrollTo(0, 0) 폴백) */
+  function scrollTopInstant() {
+    try { window.scrollTo({ top: 0, behavior: 'instant' }); }
+    catch (e) { window.scrollTo(0, 0); }
+    if (window.scrollY > 0) {
+      var root = document.documentElement;
+      var prev = root.style.scrollBehavior;
+      root.style.scrollBehavior = 'auto';
+      window.scrollTo(0, 0);
+      root.style.scrollBehavior = prev;
+    }
+  }
+  function boardBodyTop() {
+    var b = $('#bvBody');
+    if (b) b.scrollTop = 0;
   }
 
   var store = {
@@ -242,7 +263,7 @@
       b.type = 'button';
       b.dataset.cat = o.key;
       b.setAttribute('aria-pressed', S.cat === o.key ? 'true' : 'false');
-      b.addEventListener('click', function () { S.cat = o.key; S.order = null; renderChips(); applyFilter(); });
+      b.addEventListener('click', function () { S.cat = o.key; S.order = null; renderChips(); applyFilter(); scrollTopInstant(); });
       catWrap.appendChild(b);
     });
 
@@ -259,7 +280,7 @@
       b.dataset.style = s;
       b.setAttribute('aria-pressed', S.style === s ? 'true' : 'false');
       b.addEventListener('click', function () {
-        S.style = S.style === s ? null : s; S.order = null; renderChips(); applyFilter();
+        S.style = S.style === s ? null : s; S.order = null; renderChips(); applyFilter(); scrollTopInstant();
       });
       styleWrap.appendChild(b);
     });
@@ -276,7 +297,7 @@
       b.dataset.season = s;
       b.setAttribute('aria-pressed', S.season === s ? 'true' : 'false');
       b.addEventListener('click', function () {
-        S.season = S.season === s ? null : s; S.order = null; renderChips(); applyFilter();
+        S.season = S.season === s ? null : s; S.order = null; renderChips(); applyFilter(); scrollTopInstant();
       });
       seaWrap.appendChild(b);
     });
@@ -296,7 +317,7 @@
       b.setAttribute('aria-label', colorName(c.key));
       b.setAttribute('aria-pressed', S.color === c.key ? 'true' : 'false');
       b.addEventListener('click', function () {
-        S.color = S.color === c.key ? null : c.key; S.order = null; renderChips(); applyFilter();
+        S.color = S.color === c.key ? null : c.key; S.order = null; renderChips(); applyFilter(); scrollTopInstant();
       });
       colWrap.appendChild(b);
     });
@@ -330,7 +351,7 @@
         modesEl.scrollLeft = Math.max(0, target);
       }
     }
-    window.scrollTo({ top: 0, behavior: 'auto' });
+    scrollTopInstant();
   }
 
   function updateCounts() {
@@ -566,7 +587,20 @@
   function resetFilters() {
     S.cat = 'all'; S.style = null; S.season = null; S.color = null; S.q = ''; S.order = null;
     $('#q').value = ''; $('#qClear').hidden = true;
-    renderChips(); applyFilter();
+    renderChips(); applyFilter(); scrollTopInstant();
+  }
+
+  /* 로고(LOOKBOOK ON) 탭 = 홈: 전체 탭 · 필터 초기화 · 맨 위로 */
+  function goHome() {
+    S.tab = 'all';
+    S.cat = 'all'; S.style = null; S.season = null; S.color = null; S.q = ''; S.order = null;
+    var qi = $('#q'); if (qi) qi.value = '';
+    var qc = $('#qClear'); if (qc) qc.hidden = true;
+    updateModeUI();
+    renderChips();
+    renderUsStrip();
+    applyFilter();
+    scrollTopInstant();
   }
 
   /* ---------- overlays ---------- */
@@ -584,7 +618,11 @@
     node.classList.remove('show');
     setTimeout(function () {
       node.hidden = true;
-      if (!document.querySelector('.ov:not([hidden])')) document.body.classList.remove('lock');
+      if (!document.querySelector('.ov:not([hidden])')) {
+        document.body.classList.remove('lock');
+        // 내 보드 닫기 → 피드 맨 위부터 (상세 모달 닫기는 스크롤 위치 유지)
+        if (id === 'boardsView') scrollTopInstant();
+      }
     }, 260);
   }
 
@@ -877,6 +915,8 @@
       if (withItems) S.bvBoard = withItems.id;
     }
     if (!boards.some(function (b) { return b.id === S.bvBoard; })) S.bvBoard = boards[0].id;
+    scrollTopInstant();
+    boardBodyTop();
     renderBoardsView();
     showOverlay('boardsView');
   }
@@ -889,7 +929,7 @@
         esc(boardName(b)) + ' <i>' + b.items.length + '</i>');
       btn.type = 'button';
       btn.dataset.board = b.id;
-      btn.addEventListener('click', function () { S.bvBoard = b.id; renderBoardsView(); });
+      btn.addEventListener('click', function () { S.bvBoard = b.id; boardBodyTop(); renderBoardsView(); });
       tabs.appendChild(btn);
     });
     var cur = boards.filter(function (b) { return b.id === S.bvBoard; })[0] || boards[0];
@@ -1100,6 +1140,7 @@
         S.lang = b.dataset.lang;
         store.set(LS.lang, S.lang);
         applyLang();
+        scrollTopInstant();
       });
     });
     // theme
@@ -1114,9 +1155,13 @@
       S.q = q.value; S.order = null;
       $('#qClear').hidden = q.value === '';
       applyFilter();
+      scrollTopInstant();
+    });
+    q.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); S.q = q.value; S.order = null; applyFilter(); scrollTopInstant(); }
     });
     $('#qClear').addEventListener('click', function () {
-      q.value = ''; S.q = ''; S.order = null; $('#qClear').hidden = true; applyFilter(); q.focus();
+      q.value = ''; S.q = ''; S.order = null; $('#qClear').hidden = true; applyFilter(); scrollTopInstant(); q.focus();
     });
     // shuffle
     $('#shuffleBtn').addEventListener('click', function () {
@@ -1129,8 +1174,17 @@
       }
       S.order = ids;
       applyFilter();
+      scrollTopInstant();
       toast('🎲 ' + t('shuffle'));
     });
+    // 로고(LOOKBOOK ON) = 홈 (전체 탭 · 필터 초기화 · 맨 위로)
+    var brandEl = $('.brand');
+    if (brandEl) {
+      brandEl.addEventListener('click', goHome);
+      brandEl.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goHome(); }
+      });
+    }
     // reset
     $('#resetBtn').addEventListener('click', resetFilters);
     $('#emptyReset').addEventListener('click', resetFilters);
@@ -1182,6 +1236,7 @@
       S.bvBoard = 'default';
       toast(t('boardDeleted'));
       updatePinStates();
+      boardBodyTop();
       renderBoardsView();
     });
 
@@ -1249,8 +1304,8 @@
     if (!('serviceWorker' in navigator)) return;
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
-      // v5: 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다
-      navigator.serviceWorker.register('./sw.js?v=8', { updateViaCache: 'none' })
+      // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v9)
+      navigator.serviceWorker.register('./sw.js?v=9', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }
