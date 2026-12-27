@@ -11,6 +11,7 @@
 사용법(저장소 루트에서):
   UNSPLASH_ACCESS_KEY="$UNSPLASH_ACCESS_KEY" python3 lookbook-on/scripts/fetch_unsplash.py
   python3 lookbook-on/scripts/fetch_unsplash.py --max-calls 42 --min-remaining 5
+  python3 lookbook-on/scripts/fetch_unsplash.py --preset korean --max-calls 45 --min-remaining 5   # 한국 여성·서울 스트릿·K-패션 전용 쿼리만
   python3 lookbook-on/scripts/fetch_unsplash.py --summary      # API 호출 없이 현황만
 
 재실행하면:
@@ -111,7 +112,70 @@ QUERIES = [
     ("soft light aesthetic", "mood", "portrait"),
 ]
 
+# 한국 여성 · 서울 스트릿 · K-패션 전용 쿼리 (기영님 2026-12-27 "한국여자 2000장") — --preset korean 으로 우선 수집
+# 형식은 QUERIES와 동일 (쿼리, 카테고리, orientation). 기존 QUERIES와 같은 문자열은 넣지 않는다.
+KOREAN_QUERIES = [
+    # fashion — K-패션 룩·코디
+    ("korean woman fashion", "fashion", "portrait"),
+    ("korean female model", "fashion", "portrait"),
+    ("k-fashion lookbook", "fashion", "portrait"),
+    ("korean outfit woman", "fashion", "portrait"),
+    ("korean winter coat woman", "fashion", "portrait"),
+    ("korean summer fashion woman", "fashion", "portrait"),
+    ("korean minimalist fashion", "fashion", "portrait"),
+    ("korean denim outfit woman", "fashion", "portrait"),
+    ("korean blazer outfit", "fashion", "portrait"),
+    ("korean office look woman", "fashion", "portrait"),
+    ("korean cardigan look", "fashion", "portrait"),
+    ("korean dress lookbook", "fashion", "portrait"),
+    ("korean autumn fashion woman", "fashion", "portrait"),
+    ("korean spring dress woman", "fashion", "portrait"),
+    ("korean casual outfit", "fashion", "portrait"),
+    ("korean chic style", "fashion", "portrait"),
+    ("korean fashion editorial", "fashion", "portrait"),
+    ("korean woman outfit idea", "fashion", "portrait"),
+    # street — 서울 스트릿
+    ("korean street fashion woman", "street", "portrait"),
+    ("seoul street style woman", "street", "portrait"),
+    ("hongdae street fashion", "street", "portrait"),
+    ("seongsu street style", "street", "portrait"),
+    ("seoul fashion street", "street", "portrait"),
+    ("seoul street portrait", "street", "portrait"),
+    ("gangnam street fashion", "street", "portrait"),
+    ("korean woman city street", "street", "portrait"),
+    ("seoul street style", "street", "portrait"),
+    # portrait — 한국 여성 인물
+    ("korean woman portrait", "portrait", "portrait"),
+    ("korean beauty portrait woman", "portrait", "portrait"),
+    ("asian woman fashion seoul", "portrait", "portrait"),
+    ("korean girl portrait", "portrait", "portrait"),
+    ("korean woman natural light", "portrait", "portrait"),
+    ("seoul cafe woman", "portrait", "portrait"),
+    ("korean cafe outfit", "portrait", "portrait"),
+    ("korean woman hanbok modern", "portrait", "portrait"),
+    ("korean woman face portrait", "portrait", "portrait"),
+    # beauty — K-뷰티
+    ("korean makeup portrait", "beauty", "portrait"),
+    ("korean beauty skincare", "beauty", "portrait"),
+    ("korean makeup woman", "beauty", "portrait"),
+    ("korean hair style woman", "beauty", "portrait"),
+    ("korean beauty editorial", "beauty", "portrait"),
+    ("korean woman makeup look", "beauty", "portrait"),
+]
+
 CAT_ORDER = ["fashion", "street", "portrait", "beauty", "mood"]
+
+
+def all_queries():
+    """기본(QUERIES) + 한국 여성 전용(KOREAN_QUERIES) 전체 목록. 쿼리 문자열 중복은 한 번만."""
+    out, seen = [], set()
+    for preset, lst in (("base", QUERIES), ("korean", KOREAN_QUERIES)):
+        for q, cat, ori in lst:
+            if q in seen:
+                continue
+            seen.add(q)
+            out.append({"q": q, "cat": cat, "orientation": ori, "preset": preset})
+    return out
 
 # 명품·브랜드 로고 강조 사진 제외 필터 (기영님 지시 "빼고가자") — 제목·설명·슬러그에 아래 브랜드명이 보이면 수집/병합하지 않는다.
 # UI에는 특정 브랜드명을 쓰지 않고 '럭셔리 무드 · 클래식 룩 · 스트릿 패션' 같은 일반 표현만 쓴다.
@@ -310,7 +374,8 @@ def to_item(p, cat, orientation, added):
 
 def load_state():
     if not os.path.exists(META_PATH):
-        fresh = [{"q": q, "cat": cat, "orientation": ori, "page": 1, "done": False, "last_run": ""} for q, cat, ori in QUERIES]
+        fresh = [{"q": e["q"], "cat": e["cat"], "orientation": e["orientation"], "preset": e["preset"],
+                  "page": 1, "done": False, "last_run": ""} for e in all_queries()]
         return None, [], fresh
     with open(META_PATH, encoding="utf-8") as fh:
         meta = json.load(fh)
@@ -328,10 +393,10 @@ def load_state():
     # meta의 쿼리 커서를 현재 QUERIES 목록과 맞춘다
     old = {q["q"]: q for q in meta.get("queries", [])}
     queries = []
-    for q, cat, ori in QUERIES:
-        prev = old.get(q) or {}
+    for e in all_queries():
+        prev = old.get(e["q"]) or {}
         queries.append({
-            "q": q, "cat": cat, "orientation": ori,
+            "q": e["q"], "cat": e["cat"], "orientation": e["orientation"], "preset": e["preset"],
             "page": int(prev.get("page") or 1),
             "done": bool(prev.get("done") or False),
             "last_run": prev.get("last_run") or "",
@@ -415,11 +480,14 @@ def api_search(key, query, page, per_page, orientation, timeout=30):
         return {"ok": False, "status": 0, "remaining": None, "error": type(e).__name__ + ": " + str(e)[:200]}
 
 
-def pick_query(queries):
-    """아직 안 끝난 쿼리 중 페이지 커서가 가장 작은 것(같으면 앞 순서)을 고른다 → 라운드로빈 누적."""
+def pick_query(queries, preset="all"):
+    """아직 안 끝난 쿼리 중 페이지 커서가 가장 작은 것(같으면 앞 순서)을 고른다 → 라운드로빈 누적.
+    preset: all(전체) / korean(한국 여성 전용만) / base(기존 쿼리만)."""
     best = None
     for i, q in enumerate(queries):
         if q.get("done"):
+            continue
+        if preset != "all" and q.get("preset") != preset:
             continue
         if best is None or q["page"] < queries[best]["page"]:
             best = i
@@ -452,6 +520,8 @@ def main():
     ap.add_argument("--sleep", type=float, default=0.7, help="호출 사이 대기(초)")
     ap.add_argument("--summary", action="store_true", help="API 호출 없이 현재 저장 현황만 출력")
     ap.add_argument("--purge-brands", action="store_true", help="이미 수집된 데이터에서 브랜드명이 보이는 항목을 걸러내고 샤드를 다시 쓴다")
+    ap.add_argument("--preset", choices=["all", "korean", "base"], default="all",
+                    help="all=전체 쿼리 · korean=한국 여성·서울 스트릿·K-패션 전용 쿼리만 우선 수집 · base=기존 쿼리만")
     args = ap.parse_args()
     per_page = max(1, min(30, args.per_page))
 
@@ -495,9 +565,9 @@ def main():
     stop_reason = ""
 
     for _ in range(args.max_calls):
-        qi = pick_query(queries)
+        qi = pick_query(queries, args.preset)
         if qi is None:
-            stop_reason = "모든 쿼리 소진"
+            stop_reason = ("모든 쿼리 소진" if args.preset == "all" else "%s 프리셋 쿼리 소진" % args.preset)
             break
         q = queries[qi]
         res = api_search(key, q["q"], q["page"], per_page, q["orientation"])

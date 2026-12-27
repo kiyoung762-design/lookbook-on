@@ -8,11 +8,11 @@ v5(2026-12-27) 버그 수정 검증:
   · v3(SW 캐시가 남은 폰) → v5 업그레이드 시뮬레이션: 새로고침 한 번에 자동 복구 · v5 신규 설치 시간 측정
 
 검증 범위:
-  · 3대 분류 탭(전체 2,634 = AI 오리지널 113 + 인물·패션 화보 2,521) + 보조 필터(카테고리·무드·시즌·컬러)
+  · 3대 분류 탭(전체 3,321 = AI 오리지널 113 + 인물·패션 화보 3,208) + 보조 필터(카테고리·무드·시즌·컬러)
   · 삭제한 외부 컬렉션(박물관·세계 명화) 잔존 데이터·코드·화면 텍스트 0건
   · 두 분류 각각의 카드/상세 출처 표기와 외부 링크(href · utm_source=lookbook_on · rel="noopener noreferrer")
   · AI 오리지널 113장(자체 41 · Gemini 72, 2026-12-27 신규 9장 l105~l113 포함) · 카테고리/무드 필터
-  · Unsplash 2,521장 무한 스크롤 · 브랜드명 0건 · 유료(plus) 0건 · 이미지 핫링크(images.unsplash.com) 실제 로드
+  · Unsplash 3,208장 무한 스크롤 · 브랜드명 0건 · 유료(plus) 0건 · 이미지 핫링크(images.unsplash.com) 실제 로드
   · 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 다크/라이트 · PWA(sw v5)
   · 모바일 상단 ISSUE 줄 말줄임 0 (KO/EN/JA)
   · 모바일/데스크톱 콘솔·페이지 에러 0 · 가로 오버플로 0 · 저장소 전체 API 키 문자열 0건
@@ -35,6 +35,7 @@ os.makedirs(REPORT_DIR, exist_ok=True)
 LIVE = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].startswith('http') else None
 UTM = 'utm_source=lookbook_on&utm_medium=referral'
 AI_TOTAL = 113
+US_EXPECT = 3208  # 2026-12-27 10시 한국 여성 화보 1차(+687) 반영 · 누적 Unsplash 3,208장
 NEW9 = ['l%03d' % i for i in range(105, 114)]
 # 삭제한 외부 컬렉션(미술관 아카이브) 잔존 텍스트 검출 패턴 — 배포 파일·화면용
 MUSEUM_PAT = re.compile(r'박물관|명화|미술관|Cleveland|metmuseum|clevelandart|The Met|LB_ARCHIVE|archive\.js|data/archive|클리블랜드|메트로폴리탄|\bCMA\b|CC0')
@@ -400,8 +401,8 @@ def main():
     US_TOTAL = len(us_items)
     ALL_TOTAL = AI_TOTAL + US_TOTAL
     if meta:
-        check('Unsplash 메타: 2,521장 · 중복 ID 0 · 5개 카테고리 모두 존재 · 샤드 합계 일치',
-              US_TOTAL == 2521 and len({i['id'] for i in us_items}) == US_TOTAL and meta.get('total') == US_TOTAL
+        check('Unsplash 메타: 3,208장 · 중복 ID 0 · 5개 카테고리 모두 존재 · 샤드 합계 일치',
+              US_TOTAL == US_EXPECT and len({i['id'] for i in us_items}) == US_TOTAL and meta.get('total') == US_TOTAL
               and all(meta.get('cats', {}).get(c, 0) > 0 for c in ['fashion', 'street', 'portrait', 'beauty', 'mood']),
               (US_TOTAL, meta.get('total'), meta.get('cats')))
         req = ['id', 'source', 'cat', 'title', 'thumb', 'full', 'w', 'h', 'color', 'author', 'author_url', 'page_url', 'source_url', 'likes']
@@ -463,8 +464,9 @@ def main():
           (idx_body.count(b'?v=5'), b'?v=4' in idx_body))
     check('app.js 첫 화면 상위 12장 loading="eager" 즉시 로드(상위 4장 fetchpriority="high") · 나머지 lazy',
           b'loading="eager"' in app_body and b'fetchpriority="high"' in app_body and b'o.abs < 12' in app_body and b'loading="lazy"' in app_body, '')
-    check('i18n 3개 언어에 113장·2,521장 문구 반영 · 박물관 문구 0건',
-          i18n_body.count('113'.encode()) >= 6 and i18n_body.count('tabArchive'.encode()) == 0 and '세계 명화'.encode() not in i18n_body)
+    check('i18n 3개 언어에 113장·3,208장 문구 반영 · 박물관 문구 0건',
+          i18n_body.count('113'.encode()) >= 6 and i18n_body.count('3,208'.encode()) >= 3 and i18n_body.count('tabArchive'.encode()) == 0 and '세계 명화'.encode() not in i18n_body,
+          (i18n_body.count('113'.encode()), i18n_body.count('3,208'.encode())))
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -792,7 +794,7 @@ def main():
         check('내 보드: Unsplash 핀 해제 → 2장 · 배지 2', bv2['n'] == 2 and bv2['badge'] == '2', bv2)
         pm.click('#boardsView .ov-x.sm'); wait_gone(pm, '#boardsView')
 
-        # ---- 슬라이드쇼 (인물·패션 화보 목록 2,521장) ----
+        # ---- 슬라이드쇼 (인물·패션 화보 목록 3,208장) ----
         pm.click('#ssBtn'); pm.wait_for_selector('#slideshow', state='visible', timeout=5000)
         pm.wait_for_timeout(900)
         ss1 = pm.evaluate("() => ({ c: document.querySelector('#ssCount').textContent, t: document.querySelector('#ssTitle').textContent, cat: document.querySelector('#ssCat').textContent, imgOk: document.querySelector('#ssA').complete && document.querySelector('#ssA').naturalWidth > 0 })")
@@ -812,10 +814,10 @@ def main():
         pm.click('.lang button[data-lang="en"]'); pm.wait_for_timeout(500)
         en = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=ai] .m-tx').textContent, tabUs: document.querySelector('.mode[data-tab=unsplash] .m-tx').textContent, cat: document.querySelector('#catChips [data-cat=portrait]').textContent, cred: ((document.querySelector('#masonry .cred') || {}).textContent || '').replace(/\\s+/g,' ').trim(), title: document.title, md: (document.querySelector('meta[name=description]') || {}).content || '', museum: (document.body.innerText.match(/박물관|명화|미술관|Cleveland|The Met|CMA|CC0/g) || []).length, tabs: document.querySelectorAll('.mode').length })")
         iss_en = issue_info(pm)
-        check('언어 EN: 문구 전환 (AI Originals · Fashion Editorials · Portrait · 2,521 fashion editorials)',
+        check('언어 EN: 문구 전환 (AI Originals · Fashion Editorials · Portrait · 3,208 fashion editorials)',
               en['rc'] == fmt_kr(US_TOTAL) + ' fashion editorials' and en['tab'] == 'AI Originals' and en['tabUs'] == 'Fashion Editorials' and en['cat'] == 'Portrait' and en['tabs'] == 3 and en['museum'] == 0, en)
         check('모바일 EN: 상단 ISSUE 줄 말줄임 없음 — "%s" (%s ≤ %s)' % (iss_en['t'], iss_en['sw'], iss_en['cw']), iss_en['t'] == 'ISSUE 03 · COLOR · MOOD' and not iss_en['cut'], iss_en)
-        check('언어 EN: title·meta description에 113 AI-original · 2,521 · 명화 문구 없음', '113' in en['title'] + en['md'] or '113' in en['md'], (en['title'], en['md'][:90]))
+        check('언어 EN: title·meta description에 113 AI-original · 3,208 · 명화 문구 없음', ('113' in en['title'] + en['md'] or '113' in en['md']) and fmt_kr(US_TOTAL) in en['md'], (en['title'], en['md'][:90]))
         pm.click('.lang button[data-lang="ja"]'); pm.wait_for_timeout(500)
         ja = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=unsplash] .m-tx').textContent, museum: (document.body.innerText.match(/名画|美術館|박물관|Cleveland|The Met|CMA|CC0/g) || []).length })")
         iss_ja = issue_info(pm)
