@@ -1,4 +1,4 @@
-/* 룩북ON v7 — KO / EN / JA 문구 (3대 분류 · 출처 표기 · 실전 무드 태그) */
+/* 룩북ON v8 — KO / EN / JA 문구 (3대 분류 · 출처 표기 · 실전 무드 태그) */
 window.LB_I18N = {
   ko: {
     htmlTitle: '룩북ON — 실루엣 · 컬러 · 무드 레퍼런스 | AI 오리지널 · 인물·패션 화보',
@@ -33,7 +33,6 @@ window.LB_I18N = {
     unsplashLicense: 'Unsplash License · 무료 사용',
     likesLabel: '좋아요',
     aiCreditGem: '기영님이 Gemini로 생성해 보내 주신 오리지널 화보·일러스트입니다. 원본의 ✦ 표식을 그대로 두었습니다.',
-    aiCreditSani: '산이 메일([산이])로 받은 AI 오리지널 화보·일러스트입니다. 메일 본문에는 생성 모델이 명시되지 않아 제공처(산이)만 표기하며, 원본은 손대지 않고 그대로 옮겼습니다.',
     aiCreditSelf: '룩북ON이 AI로 새로 만든 자체 제작 오리지널 화보입니다.',
     reset: '필터 초기화',
     save: '저장', saved: '저장됨',
@@ -64,7 +63,7 @@ window.LB_I18N = {
     prev: '이전 화보', next: '다음 화보', close: '닫기',
     pause: '일시정지', play: '재생',
     licenseLabel: '라이선스',
-    footerNote: 'AI 오리지널 380장은 모두 새로 만든 오리지널입니다(기영님 제공 Gemini AI Original 129장 · 산이 메일 AI 오리지널 210장 포함). 인물·패션 화보는 Unsplash 공식 API와 각 작가의 사진(Photo by … on Unsplash)을 Unsplash CDN에서 직접 불러옵니다.',
+    footerNote: 'AI 오리지널 380장은 모두 새로 만든 오리지널입니다(기영님 제공 Gemini AI Original 129장 · 룩북ON AI 오리지널 251장 포함). 인물·패션 화보는 Unsplash 공식 API와 각 작가의 사진(Photo by … on Unsplash)을 Unsplash CDN에서 직접 불러옵니다.',
     footerCopy: '다온소프트 · 룩북ON',
     themeToDark: '다크 모드로 보기', themeToLight: '라이트 모드로 보기',
     savedBoardsLabel: '저장된 보드',
@@ -103,7 +102,6 @@ window.LB_I18N = {
     unsplashLicense: 'Unsplash License · free to use',
     likesLabel: 'Likes',
     aiCreditGem: 'An original editorial or illustration generated with Gemini and shared by the owner. The original ✦ mark is kept intact.',
-    aiCreditSani: 'An AI-original editorial or illustration received through Sani mail ([산이]). The email does not name the generating model, so only the provider (Sani) is credited; the original file is kept untouched.',
     aiCreditSelf: 'A self-made original editorial created with AI by LOOKBOOK ON.',
     reset: 'Reset filters',
     save: 'Save', saved: 'Saved',
@@ -134,7 +132,7 @@ window.LB_I18N = {
     prev: 'Previous', next: 'Next', close: 'Close',
     pause: 'Pause', play: 'Play',
     licenseLabel: 'License',
-    footerNote: 'The 380 AI originals are created from scratch (including 129 Gemini AI Originals shared by the owner and 210 Sani-mail AI originals). Fashion editorials come from the official Unsplash API — Photo by each photographer on Unsplash, hotlinked from the Unsplash CDN.',
+    footerNote: 'The 380 AI originals are created from scratch (including 129 Gemini AI Originals shared by the owner and 251 LOOKBOOK ON AI originals). Fashion editorials come from the official Unsplash API — Photo by each photographer on Unsplash, hotlinked from the Unsplash CDN.',
     footerCopy: 'DAONSOFT · LOOKBOOK ON',
     themeToDark: 'Switch to dark mode', themeToLight: 'Switch to light mode',
     savedBoardsLabel: 'Saved to',
@@ -173,7 +171,6 @@ window.LB_I18N = {
     unsplashLicense: 'Unsplash License · 無料利用可',
     likesLabel: 'いいね',
     aiCreditGem: 'オーナーがGeminiで生成して提供したオリジナル写真・イラストです。元の✦マークはそのまま残しています。',
-    aiCreditSani: 'サニのメール（[산이]）で受け取ったAIオリジナル写真・イラストです。メール本文に生成モデルの記載がないため提供元（サニ）のみ表記し、元ファイルはそのまま使っています。',
     aiCreditSelf: 'LOOKBOOK ONがAIで新しく制作したオリジナル写真です。',
     reset: 'フィルターをリセット',
     save: '保存', saved: '保存済み',
@@ -204,7 +201,7 @@ window.LB_I18N = {
     prev: '前の写真', next: '次の写真', close: '閉じる',
     pause: '一時停止', play: '再生',
     licenseLabel: 'ライセンス',
-    footerNote: 'AIオリジナル380枚はすべて新しく生み出したオリジナルです（オーナー提供のGemini AI Original 129枚・サニメールのAIオリジナル210枚を含む）。人物・ファッション写真はUnsplash公式APIと各撮影者の写真（Photo by … on Unsplash）をUnsplash CDNから直接配信しています。',
+    footerNote: 'AIオリジナル380枚はすべて新しく生み出したオリジナルです（オーナー提供のGemini AI Original 129枚・LOOKBOOK ONのAIオリジナル251枚を含む）。人物・ファッション写真はUnsplash公式APIと各撮影者の写真（Photo by … on Unsplash）をUnsplash CDNから直接配信しています。',
     footerCopy: 'ダオンソフト · ルックブックON',
     themeToDark: 'ダークモードに切り替え', themeToLight: 'ライトモードに切り替え',
     savedBoardsLabel: '保存済みボード',

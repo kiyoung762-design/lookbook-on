@@ -1,5 +1,5 @@
-/* 룩북ON v7 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
-   v7: AI 오리지널 380장([산이] 메일 210장 + Gemini 129장 + 자체 41장) · 서비스 워커 v7(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✦ AI Original · 산이 / ✦ Gemini AI Original / ✨ AI Original · 룩북ON */
+/* 룩북ON v8 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v8: AI 오리지널 380장(룩북ON 251장 + Gemini 129장) · 서비스 워커 v8(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✨ AI Original · 룩북ON / ✦ Gemini AI Original */
 (function () {
   'use strict';
 
@@ -95,7 +95,6 @@
     if (!it || it.kind !== 'look') return 'self';
     var all = ((it.tags && it.tags.ko) || []).concat((it.tags && it.tags.en) || [], (it.tags && it.tags.ja) || []).join(' ').toLowerCase();
     if (all.indexOf('gemini') >= 0) return 'gemini';
-    if (all.indexOf('sani') >= 0 || all.indexOf('산이') >= 0) return 'sani';
     return 'self';
   }
   function isGeminiLook(it) { return aiCreditKind(it) === 'gemini'; }
@@ -154,8 +153,8 @@
         '</div>';
     }
     var kind = aiCreditKind(it);
-    return '<div class="cred cred-ai' + (kind === 'gemini' ? ' is-gem' : (kind === 'sani' ? ' is-sani' : '')) + '"><span class="cr-ai">' +
-      (kind === 'gemini' ? '✦ Gemini AI Original' : (kind === 'sani' ? '✦ AI Original · 산이' : '✨ AI Original · 룩북ON')) + '</span></div>';
+    return '<div class="cred cred-ai' + (kind === 'gemini' ? ' is-gem' : '') + '"><span class="cr-ai">' +
+      (kind === 'gemini' ? '✦ Gemini AI Original' : '✨ AI Original · 룩북ON') + '</span></div>';
   }
 
   /* ---------- toast ---------- */
@@ -703,12 +702,10 @@
     aiCredit.hidden = !isLook;
     if (isLook) {
       var kind = aiCreditKind(it);
-      aiCredit.className = 'd-ai-credit' + (kind === 'gemini' ? ' is-gem' : (kind === 'sani' ? ' is-sani' : ''));
+      aiCredit.className = 'd-ai-credit' + (kind === 'gemini' ? ' is-gem' : '');
       aiCredit.innerHTML = kind === 'gemini'
         ? '<b>✦ Gemini AI Original</b><span>' + esc(t('aiCreditGem')) + '</span>'
-        : (kind === 'sani'
-          ? '<b>✦ AI Original · 산이</b><span>' + esc(t('aiCreditSani')) + '</span>'
-          : '<b>✨ AI Original · 룩북ON</b><span>' + esc(t('aiCreditSelf')) + '</span>');
+        : '<b>✨ AI Original · 룩북ON</b><span>' + esc(t('aiCreditSelf')) + '</span>';
     }
 
     // 팔레트 (AI 오리지널 + Unsplash) — 탭하면 HEX 복사
@@ -1253,7 +1250,7 @@
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
       // v5: 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다
-      navigator.serviceWorker.register('./sw.js?v=7', { updateViaCache: 'none' })
+      navigator.serviceWorker.register('./sw.js?v=8', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }

@@ -1831,14 +1831,14 @@ window.LOOKBOOK = {
       palette: ['#312516', '#73583D', '#AB937B', '#D8CCC2'],
       title: { ko: '카페 창가 라테 한 잔', en: 'Latte by the Café Window', ja: 'カフェの窓辺でラテを一杯' },
       caption: {
-        ko: '부드러운 베이지 니트를 입고 햇살 드는 카페 창가에서 따뜻한 라테를 든 미소. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'In a soft beige knit, smiling over a warm latte at a sunlit café window. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '柔らかなベージュのニットで、日差しの差すカフェの窓辺で温かいラテを手に微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '부드러운 베이지 니트를 입고 햇살 드는 카페 창가에서 따뜻한 라테를 든 미소. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'In a soft beige knit, smiling over a warm latte at a sunlit café window. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '柔らかなベージュのニットで、日差しの差すカフェの窓辺で温かいラテを手に微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['카페', '라테', '베이지 니트', '가을', '산이 AI Original'],
-        en: ['Latte', 'cafe', 'window', 'Sani AI Original'],
-        ja: ['カフェ', '窓辺', 'ラテ', '一杯', 'Sani AI Original']
+        ko: ['카페', '라테', '베이지 니트', '가을', 'AI Original · 룩북ON'],
+        en: ['Latte', 'cafe', 'window', 'AI Original · LOOKBOOK ON'],
+        ja: ['カフェ', '窓辺', 'ラテ', '一杯', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1847,14 +1847,14 @@ window.LOOKBOOK = {
       palette: ['#77675D', '#AB9A8F', '#332923', '#E0DEDD'],
       title: { ko: '가을 골목 코트와 니트 머플러', en: 'Coat and Knit Scarf in an Autumn Alley', ja: '秋の路地にコートとニットマフラー' },
       caption: {
-        ko: '캐멀 코트에 아이보리 니트 머플러를 두르고 활기찬 상점가 골목을 걷는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A camel coat and ivory knit scarf while walking a lively shopping alley. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'キャメルのコートにアイボリーのニットマフラーを巻いて、活気ある商店街の路地を歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '캐멀 코트에 아이보리 니트 머플러를 두르고 활기찬 상점가 골목을 걷는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A camel coat and ivory knit scarf while walking a lively shopping alley. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'キャメルのコートにアイボリーのニットマフラーを巻いて、活気ある商店街の路地を歩く。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['코트', '머플러', '골목', '가을', '산이 AI Original'],
-        en: ['Coat', 'knit', 'scarf', 'autumn', 'Sani AI Original'],
-        ja: ['路地', 'コート', 'ニットマフラー', 'Sani AI Original']
+        ko: ['코트', '머플러', '골목', '가을', 'AI Original · 룩북ON'],
+        en: ['Coat', 'knit', 'scarf', 'autumn', 'AI Original · LOOKBOOK ON'],
+        ja: ['路地', 'コート', 'ニットマフラー', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1863,14 +1863,14 @@ window.LOOKBOOK = {
       palette: ['#756452', '#F0E4D6', '#AC927D', '#1B180F'],
       title: { ko: '한강 노을 산책', en: 'Sunset Walk Along the Han River', ja: '漢江の夕暮れを散歩' },
       caption: {
-        ko: '노을 지는 강변 길을 오트밀 재킷에 화이트 티로 가볍게 걷는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Strolling the riverside at sunset in an oatmeal jacket and white tee. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '夕焼けの川辺をオートミール色のジャケットと白Tで軽やかに歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '노을 지는 강변 길을 오트밀 재킷에 화이트 티로 가볍게 걷는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Strolling the riverside at sunset in an oatmeal jacket and white tee. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けの川辺をオートミール色のジャケットと白Tで軽やかに歩く。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한강', '노을', '재킷', '산책', '산이 AI Original'],
-        en: ['Sunset', 'walk', 'along', 'han', 'Sani AI Original'],
-        ja: ['漢江', '夕暮れ', '散歩', 'Sani AI Original']
+        ko: ['한강', '노을', '재킷', '산책', 'AI Original · 룩북ON'],
+        en: ['Sunset', 'walk', 'along', 'han', 'AI Original · LOOKBOOK ON'],
+        ja: ['漢江', '夕暮れ', '散歩', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1879,14 +1879,14 @@ window.LOOKBOOK = {
       palette: ['#101215', '#2B292B', '#5E504A', '#BC9886'],
       title: { ko: '야경 루프탑 블랙 레더', en: 'Black Leather on a Night Rooftop', ja: '夜景ルーフトップの黒レザー' },
       caption: {
-        ko: '서울 야경이 펼쳐진 루프탑에서 블랙 레더 재킷과 터틀넥으로 선 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Standing on a rooftop above the city night lights in a black leather jacket and turtleneck. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '街の夜景が広がるルーフトップで、黒レザージャケットとタートルネックで立つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '서울 야경이 펼쳐진 루프탑에서 블랙 레더 재킷과 터틀넥으로 선 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Standing on a rooftop above the city night lights in a black leather jacket and turtleneck. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '街の夜景が広がるルーフトップで、黒レザージャケットとタートルネックで立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['루프탑', '야경', '레더', '겨울', '산이 AI Original'],
-        en: ['Black', 'leather', 'night', 'rooftop', 'Sani AI Original'],
-        ja: ['夜景ルーフトップ', '黒レザー', 'ファッション', 'Sani AI Original']
+        ko: ['루프탑', '야경', '레더', '겨울', 'AI Original · 룩북ON'],
+        en: ['Black', 'leather', 'night', 'rooftop', 'AI Original · LOOKBOOK ON'],
+        ja: ['夜景ルーフトップ', '黒レザー', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1895,14 +1895,14 @@ window.LOOKBOOK = {
       palette: ['#BBB0A4', '#9B8771', '#E3DED9', '#634028'],
       title: { ko: '아침 침실 화이트 셔츠', en: 'White Shirt Morning in Bed', ja: '朝の寝室の白シャツ' },
       caption: {
-        ko: '흰 커튼 사이로 아침 햇살이 드는 침실, 화이트 셔츠 차림으로 머그잔을 든 나른한 순간. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A lazy morning in a sunlit bedroom, holding a mug in an oversized white shirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '白いカーテンから朝日が差す寝室、白シャツ姿でマグカップを手にする穏やかな瞬間。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '흰 커튼 사이로 아침 햇살이 드는 침실, 화이트 셔츠 차림으로 머그잔을 든 나른한 순간. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A lazy morning in a sunlit bedroom, holding a mug in an oversized white shirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '白いカーテンから朝日が差す寝室、白シャツ姿でマグカップを手にする穏やかな瞬間。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['침실', '화이트 셔츠', '아침', '머그컵', '산이 AI Original'],
-        en: ['White', 'shirt', 'morning', 'bed', 'Sani AI Original'],
-        ja: ['寝室', '白シャツ', 'ファッション', 'Sani AI Original']
+        ko: ['침실', '화이트 셔츠', '아침', '머그컵', 'AI Original · 룩북ON'],
+        en: ['White', 'shirt', 'morning', 'bed', 'AI Original · LOOKBOOK ON'],
+        ja: ['寝室', '白シャツ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1911,14 +1911,14 @@ window.LOOKBOOK = {
       palette: ['#AEA59A', '#DBD6D0', '#837869', '#3A3A2F'],
       title: { ko: '횡단보도 트렌치코트', en: 'Trench Coat on the Crosswalk', ja: '横断歩道のトレンチコート' },
       caption: {
-        ko: '도심 교차로 횡단보도를 베이지 트렌치코트와 데님, 화이트 스니커즈로 당당하게 건너는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Crossing a busy city crosswalk in a beige trench coat, denim and white sneakers. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '都心の交差点の横断歩道を、ベージュのトレンチコートとデニム、白スニーカーで颯爽と渡る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '도심 교차로 횡단보도를 베이지 트렌치코트와 데님, 화이트 스니커즈로 당당하게 건너는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Crossing a busy city crosswalk in a beige trench coat, denim and white sneakers. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '都心の交差点の横断歩道を、ベージュのトレンチコートとデニム、白スニーカーで颯爽と渡る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['트렌치코트', '횡단보도', '데님', '도심', '산이 AI Original'],
-        en: ['Trench', 'coat', 'crosswalk', 'Sani AI Original'],
-        ja: ['横断歩道', 'トレンチコート', 'ファッション', 'Sani AI Original']
+        ko: ['트렌치코트', '횡단보도', '데님', '도심', 'AI Original · 룩북ON'],
+        en: ['Trench', 'coat', 'crosswalk', 'AI Original · LOOKBOOK ON'],
+        ja: ['横断歩道', 'トレンチコート', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1927,14 +1927,14 @@ window.LOOKBOOK = {
       palette: ['#2D1C0E', '#64472D', '#957B62', '#C6BAB1'],
       title: { ko: '서점에서 책 넘기는 니트', en: 'Flipping a Book in the Bookstore', ja: '書店でページをめくるニット' },
       caption: {
-        ko: '책이 빼곡한 서점에서 아이보리 카디건을 입고 책장을 넘기는 차분한 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'In an ivory cardigan, quietly turning pages in a bookstore packed with books. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '本がぎっしり並ぶ書店で、アイボリーのカーディガン姿でページをめくる落ち着いた表情。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '책이 빼곡한 서점에서 아이보리 카디건을 입고 책장을 넘기는 차분한 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'In an ivory cardigan, quietly turning pages in a bookstore packed with books. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '本がぎっしり並ぶ書店で、アイボリーのカーディガン姿でページをめくる落ち着いた表情。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['서점', '책', '카디건', '가을', '산이 AI Original'],
-        en: ['Flipping', 'book', 'bookstore', 'Sani AI Original'],
-        ja: ['書店', 'ページ', 'めくるニット', 'Sani AI Original']
+        ko: ['서점', '책', '카디건', '가을', 'AI Original · 룩북ON'],
+        en: ['Flipping', 'book', 'bookstore', 'AI Original · LOOKBOOK ON'],
+        ja: ['書店', 'ページ', 'めくるニット', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1943,14 +1943,14 @@ window.LOOKBOOK = {
       palette: ['#ACACAD', '#D1D6DC', '#85765E', '#424424'],
       title: { ko: '해변 리조트 화이트 셔츠', en: 'White Shirt at the Seaside Resort', ja: '海辺のリゾートで白シャツ' },
       caption: {
-        ko: '푸른 바다가 내려다보이는 열대 테라스에서 화이트 린넨 셔츠와 밀짚모자를 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'In a white linen shirt with a straw hat on a tropical terrace overlooking the sea. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '青い海を見下ろすトロピカルなテラスで、白いリネンシャツと麦わら帽子を手にする。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '푸른 바다가 내려다보이는 열대 테라스에서 화이트 린넨 셔츠와 밀짚모자를 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'In a white linen shirt with a straw hat on a tropical terrace overlooking the sea. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青い海を見下ろすトロピカルなテラスで、白いリネンシャツと麦わら帽子を手にする。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['리조트', '화이트 셔츠', '바다', '여름', '산이 AI Original'],
-        en: ['White', 'shirt', 'seaside', 'resort', 'Sani AI Original'],
-        ja: ['海辺', 'リゾート', '白シャツ', 'Sani AI Original']
+        ko: ['리조트', '화이트 셔츠', '바다', '여름', 'AI Original · 룩북ON'],
+        en: ['White', 'shirt', 'seaside', 'resort', 'AI Original · LOOKBOOK ON'],
+        ja: ['海辺', 'リゾート', '白シャツ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1959,14 +1959,14 @@ window.LOOKBOOK = {
       palette: ['#AE9B87', '#72624F', '#DFDDD8', '#33291C'],
       title: { ko: '필라테스 애슬레저 룩', en: 'Pilates Athleisure Look', ja: 'ピラティス・アスレジャールック' },
       caption: {
-        ko: '채광 좋은 스튜디오에서 세이지 컬러 스포츠 브라와 레깅스에 크림 셔츠를 걸친 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A sage sports bra and leggings layered with a cream shirt in a bright studio. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '採光の良いスタジオで、セージ色のスポーツブラとレギンスにクリーム色のシャツを羽織る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '채광 좋은 스튜디오에서 세이지 컬러 스포츠 브라와 레깅스에 크림 셔츠를 걸친 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A sage sports bra and leggings layered with a cream shirt in a bright studio. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '採光の良いスタジオで、セージ色のスポーツブラとレギンスにクリーム色のシャツを羽織る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['애슬레저', '필라테스', '스포티', '스튜디오', '산이 AI Original'],
-        en: ['Pilates', 'athleisure', 'look', 'Sani AI Original'],
-        ja: ['ピラティス', 'アスレジャールック', 'ファッション', 'Sani AI Original']
+        ko: ['애슬레저', '필라테스', '스포티', '스튜디오', 'AI Original · 룩북ON'],
+        en: ['Pilates', 'athleisure', 'look', 'AI Original · LOOKBOOK ON'],
+        ja: ['ピラティス', 'アスレジャールック', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1975,14 +1975,14 @@ window.LOOKBOOK = {
       palette: ['#DBD6CF', '#B8A997', '#171716', '#8A6C59'],
       title: { ko: '갤러리 블랙 블레이저', en: 'Black Blazer at the Gallery', ja: 'ギャラリーの黒ブレザー' },
       caption: {
-        ko: '갤러리 흰 벽 앞, 블랙 블레이저와 화이트 티셔츠로 단정하게 선 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Standing neatly before a gallery white wall in a black blazer and white tee. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '美術館の白い壁の前で、黒のブレザーと白Tシャツで端正に立つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '갤러리 흰 벽 앞, 블랙 블레이저와 화이트 티셔츠로 단정하게 선 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Standing neatly before a gallery white wall in a black blazer and white tee. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '美術館の白い壁の前で、黒のブレザーと白Tシャツで端正に立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['갤러리', '블레이저', '블랙', '미니멀', '산이 AI Original'],
-        en: ['Black', 'blazer', 'gallery', 'Sani AI Original'],
-        ja: ['ギャラリー', '黒ブレザー', 'ファッション', 'Sani AI Original']
+        ko: ['갤러리', '블레이저', '블랙', '미니멀', 'AI Original · 룩북ON'],
+        en: ['Black', 'blazer', 'gallery', 'AI Original · LOOKBOOK ON'],
+        ja: ['ギャラリー', '黒ブレザー', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -1991,14 +1991,14 @@ window.LOOKBOOK = {
       palette: ['#C9C7BC', '#DEE4E8', '#927762', '#3C3C2D'],
       title: { ko: '해변 화이트 비치 커버업', en: 'White Beach Cover-up', ja: '白いビーチカバーアップ' },
       caption: {
-        ko: '에메랄드빛 해변을 거니는 화이트 비치 셔츠와 화이트 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Walking an emerald beach in a white beach shirt over a white bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'エメラルドの海辺を、白いビーチシャツと白ビキニ姿で歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '에메랄드빛 해변을 거니는 화이트 비치 셔츠와 화이트 비키니 차림. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Walking an emerald beach in a white beach shirt over a white bikini. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'エメラルドの海辺を、白いビーチシャツと白ビキニ姿で歩く。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해변', '비키니', '화이트', '여름', '산이 AI Original'],
-        en: ['White', 'beach', 'cover-up', 'Sani AI Original'],
-        ja: ['白いビーチカバーアップ', 'ファッション', 'ルック', 'Sani AI Original']
+        ko: ['해변', '비키니', '화이트', '여름', 'AI Original · 룩북ON'],
+        en: ['White', 'beach', 'cover-up', 'AI Original · LOOKBOOK ON'],
+        ja: ['白いビーチカバーアップ', 'ファッション', 'ルック', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2007,14 +2007,14 @@ window.LOOKBOOK = {
       palette: ['#DADEDD', '#8B7059', '#AEB1A5', '#3C3426'],
       title: { ko: '풀사이드 블랙 비키니', en: 'Black Bikini Poolside', ja: 'プールサイドの黒ビキニ' },
       caption: {
-        ko: '리조트 수영장 가장자리에 기대어 선 블랙 트라이앵글 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Leaning on the edge of a resort pool in a black triangle bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'リゾートのプールサイドにもたれ、黒のトライアングルビキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '리조트 수영장 가장자리에 기대어 선 블랙 트라이앵글 비키니 차림. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Leaning on the edge of a resort pool in a black triangle bikini. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'リゾートのプールサイドにもたれ、黒のトライアングルビキニ姿。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['풀사이드', '비키니', '블랙', '여름', '산이 AI Original'],
-        en: ['Black', 'bikini', 'poolside', 'Sani AI Original'],
-        ja: ['プールサイド', '黒ビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['풀사이드', '비키니', '블랙', '여름', 'AI Original · 룩북ON'],
+        en: ['Black', 'bikini', 'poolside', 'AI Original · LOOKBOOK ON'],
+        ja: ['プールサイド', '黒ビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2023,14 +2023,14 @@ window.LOOKBOOK = {
       palette: ['#B6A090', '#E5CDB9', '#966B54', '#503B24'],
       title: { ko: '해변 파스텔 비키니', en: 'Pastel Bikini on the Beach', ja: 'ビーチのパステルビキニ' },
       caption: {
-        ko: '노을빛 해변에서 라벤더와 민트 파스텔 비키니로 머리카락을 넘기는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Brushing hair aside in a lavender and mint pastel bikini on a sunset beach. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '夕焼けのビーチで、ラベンダーとミントのパステルビキニで髪をかき上げる。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '노을빛 해변에서 라벤더와 민트 파스텔 비키니로 머리카락을 넘기는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Brushing hair aside in a lavender and mint pastel bikini on a sunset beach. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けのビーチで、ラベンダーとミントのパステルビキニで髪をかき上げる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해변', '비키니', '파스텔', '노을', '산이 AI Original'],
-        en: ['Pastel', 'bikini', 'beach', 'Sani AI Original'],
-        ja: ['ビーチ', 'パステルビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['해변', '비키니', '파스텔', '노을', 'AI Original · 룩북ON'],
+        en: ['Pastel', 'bikini', 'beach', 'AI Original · LOOKBOOK ON'],
+        ja: ['ビーチ', 'パステルビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2039,14 +2039,14 @@ window.LOOKBOOK = {
       palette: ['#DDE0E1', '#88634C', '#BDBCBD', '#82909A'],
       title: { ko: '요트 데크 스트라이프 비키니', en: 'Striped Bikini on a Yacht Deck', ja: 'ヨットデッキのストライプビキニ' },
       caption: {
-        ko: '푸른 바다 위 요트 갑판에서 밀짚모자와 스트라이프 비키니, 오픈 셔츠로 환하게 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Laughing on a yacht deck in a straw hat, striped bikini and open shirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '青い海のヨットのデッキで、麦わら帽子とストライプビキニ、開いたシャツで明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '푸른 바다 위 요트 갑판에서 밀짚모자와 스트라이프 비키니, 오픈 셔츠로 환하게 웃는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Laughing on a yacht deck in a straw hat, striped bikini and open shirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青い海のヨットのデッキで、麦わら帽子とストライプビキニ、開いたシャツで明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['요트', '비키니', '밀짚모자', '여름', '산이 AI Original'],
-        en: ['Striped', 'bikini', 'yacht', 'deck', 'Sani AI Original'],
-        ja: ['ヨットデッキ', 'ストライプビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['요트', '비키니', '밀짚모자', '여름', 'AI Original · 룩북ON'],
+        en: ['Striped', 'bikini', 'yacht', 'deck', 'AI Original · LOOKBOOK ON'],
+        ja: ['ヨットデッキ', 'ストライプビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2055,14 +2055,14 @@ window.LOOKBOOK = {
       palette: ['#866B47', '#AC9D8C', '#393519', '#DCCFC5'],
       title: { ko: '풀사이드 레드 비키니', en: 'Red Bikini Poolside', ja: 'プールサイドの赤ビキニ' },
       caption: {
-        ko: '야자수 그늘 선베드에 기대어 레드 비키니 차림으로 음료를 든 여유로운 순간. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Relaxing on a lounger under palms in a red bikini with a cold drink. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'ヤシの木陰のラウンジチェアで、赤ビキニ姿で冷たい飲み物を手にのんびり。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '야자수 그늘 선베드에 기대어 레드 비키니 차림으로 음료를 든 여유로운 순간. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Relaxing on a lounger under palms in a red bikini with a cold drink. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ヤシの木陰のラウンジチェアで、赤ビキニ姿で冷たい飲み物を手にのんびり。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['풀사이드', '비키니', '레드', '리조트', '산이 AI Original'],
-        en: ['Red', 'bikini', 'poolside', 'Sani AI Original'],
-        ja: ['プールサイド', '赤ビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['풀사이드', '비키니', '레드', '리조트', 'AI Original · 룩북ON'],
+        en: ['Red', 'bikini', 'poolside', 'AI Original · LOOKBOOK ON'],
+        ja: ['プールサイド', '赤ビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2071,14 +2071,14 @@ window.LOOKBOOK = {
       palette: ['#DAD0C7', '#353B29', '#937960', '#74ABB0'],
       title: { ko: '리조트 풀 민트 비키니', en: 'Mint Bikini at the Resort Pool', ja: 'リゾートプールのミントビキニ' },
       caption: {
-        ko: '리조트 수영장 옆, 민트 컬러 비키니 위에 화이트 셔츠를 걸치고 미소 짓는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'By the resort pool, a mint bikini under an open white shirt with a bright smile. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'リゾートプールのそば、ミント色のビキニに白シャツを羽織って微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '리조트 수영장 옆, 민트 컬러 비키니 위에 화이트 셔츠를 걸치고 미소 짓는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'By the resort pool, a mint bikini under an open white shirt with a bright smile. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'リゾートプールのそば、ミント色のビキニに白シャツを羽織って微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['리조트', '비키니', '민트', '여름', '산이 AI Original'],
-        en: ['Mint', 'bikini', 'resort', 'pool', 'Sani AI Original'],
-        ja: ['リゾートプール', 'ミントビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['리조트', '비키니', '민트', '여름', 'AI Original · 룩북ON'],
+        en: ['Mint', 'bikini', 'resort', 'pool', 'AI Original · LOOKBOOK ON'],
+        ja: ['リゾートプール', 'ミントビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2087,14 +2087,14 @@ window.LOOKBOOK = {
       palette: ['#A28F7B', '#CDBCA9', '#755F4A', '#2D261A'],
       title: { ko: '파리 골목 오프숄더 원피스', en: 'Off-shoulder Dress in a Paris Lane', ja: 'パリの路地でオフショルダーワンピ' },
       caption: {
-        ko: '파리 감성의 오래된 돌길에서 화이트 오프숄더 원피스와 라탄 백을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'In a white off-shoulder dress with a rattan bag on a cobbled Paris lane. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'パリ情緒の石畳の路地で、白いオフショルダーワンピとラタンバッグを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '파리 감성의 오래된 돌길에서 화이트 오프숄더 원피스와 라탄 백을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'In a white off-shoulder dress with a rattan bag on a cobbled Paris lane. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'パリ情緒の石畳の路地で、白いオフショルダーワンピとラタンバッグを持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['파리', '원피스', '오프숄더', '여름', '산이 AI Original'],
-        en: ['Off-shoulder', 'dress', 'paris', 'lane', 'Sani AI Original'],
-        ja: ['パリ', '路地', 'オフショルダーワンピ', 'Sani AI Original']
+        ko: ['파리', '원피스', '오프숄더', '여름', 'AI Original · 룩북ON'],
+        en: ['Off-shoulder', 'dress', 'paris', 'lane', 'AI Original · LOOKBOOK ON'],
+        ja: ['パリ', '路地', 'オフショルダーワンピ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2103,14 +2103,14 @@ window.LOOKBOOK = {
       palette: ['#21110A', '#513626', '#8F6953', '#C8AA98'],
       title: { ko: '호텔 라운지 샴페인 새틴 드레스', en: 'Champagne Satin Dress in the Lounge', ja: 'ホテルラウンジのシャンパンサテンドレス' },
       caption: {
-        ko: '클래식한 호텔 라운지에서 샴페인빛 새틴 슬립 드레스로 와인잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'In a champagne satin slip dress holding a wine glass in a classic hotel lounge. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'クラシックなホテルラウンジで、シャンパン色のサテンスリップドレス姿にワイングラス。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '클래식한 호텔 라운지에서 샴페인빛 새틴 슬립 드레스로 와인잔을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'In a champagne satin slip dress holding a wine glass in a classic hotel lounge. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'クラシックなホテルラウンジで、シャンパン色のサテンスリップドレス姿にワイングラス。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['새틴드레스', '호텔', '라운지', '샴페인', '산이 AI Original'],
-        en: ['Champagne', 'satin', 'dress', 'lounge', 'Sani AI Original'],
-        ja: ['ホテルラウンジ', 'シャンパンサテンドレス', 'ファッション', 'Sani AI Original']
+        ko: ['새틴드레스', '호텔', '라운지', '샴페인', 'AI Original · 룩북ON'],
+        en: ['Champagne', 'satin', 'dress', 'lounge', 'AI Original · LOOKBOOK ON'],
+        ja: ['ホテルラウンジ', 'シャンパンサテンドレス', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2119,14 +2119,14 @@ window.LOOKBOOK = {
       palette: ['#A09A88', '#C9CAC3', '#263017', '#696B4D'],
       title: { ko: '수국 화원 화이트 슬립 드레스', en: 'White Slip Dress Among Hydrangeas', ja: '紫陽花の庭の白スリップドレス' },
       caption: {
-        ko: '유리온실 가득 핀 푸른 수국 사이에서 화이트 슬립 드레스를 입고 수국을 만지는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Touching hydrangeas in a glasshouse full of blue blooms, wearing a white slip dress. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '青い紫陽花が咲き誇るガラス温室で、白いスリップドレス姿で花に触れる。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '유리온실 가득 핀 푸른 수국 사이에서 화이트 슬립 드레스를 입고 수국을 만지는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Touching hydrangeas in a glasshouse full of blue blooms, wearing a white slip dress. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青い紫陽花が咲き誇るガラス温室で、白いスリップドレス姿で花に触れる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['수국', '원피스', '온실', '여름', '산이 AI Original'],
-        en: ['White', 'slip', 'dress', 'among', 'Sani AI Original'],
-        ja: ['紫陽花', '白スリップドレス', 'ファッション', 'Sani AI Original']
+        ko: ['수국', '원피스', '온실', '여름', 'AI Original · 룩북ON'],
+        en: ['White', 'slip', 'dress', 'among', 'AI Original · LOOKBOOK ON'],
+        ja: ['紫陽花', '白スリップドレス', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2135,14 +2135,14 @@ window.LOOKBOOK = {
       palette: ['#A59585', '#DAD4CE', '#402E22', '#CBB3A0'],
       title: { ko: '내추럴 클로즈업 포트레이트', en: 'Natural Close-up Portrait', ja: 'ナチュラルなクローズアップポートレート' },
       caption: {
-        ko: '민소매 화이트 티셔츠 차림, 잔머리까지 자연스러운 가까운 클로즈업 인물 사진. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A close natural portrait in a sleeveless white tee, loose strands and all. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '袖なしの白Tシャツ姿、後れ毛まで自然な近いクローズアップ人物写真。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '민소매 화이트 티셔츠 차림, 잔머리까지 자연스러운 가까운 클로즈업 인물 사진. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A close natural portrait in a sleeveless white tee, loose strands and all. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '袖なしの白Tシャツ姿、後れ毛まで自然な近いクローズアップ人物写真。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['클로즈업', '포트레이트', '화이트 티', '내추럴', '산이 AI Original'],
-        en: ['Natural', 'close-up', 'portrait', 'Sani AI Original'],
-        ja: ['ナチュラルなクローズアップポートレート', 'ファッション', 'ルック', 'Sani AI Original']
+        ko: ['클로즈업', '포트레이트', '화이트 티', '내추럴', 'AI Original · 룩북ON'],
+        en: ['Natural', 'close-up', 'portrait', 'AI Original · LOOKBOOK ON'],
+        ja: ['ナチュラルなクローズアップポートレート', 'ファッション', 'ルック', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2151,14 +2151,14 @@ window.LOOKBOOK = {
       palette: ['#7B6549', '#D6CFC2', '#A69178', '#3F3422'],
       title: { ko: '해안 절벽 올리브 스포츠 비키니', en: 'Olive Sporty Bikini on the Cliffs', ja: '海岸の崖でオリーブ色スポーティービキニ' },
       caption: {
-        ko: '에메랄드빛 계곡 해안의 돌계단에 서서 올리브 스포츠 비키니와 라탄 가방을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Standing on stone steps above a turquoise cove in an olive sporty bikini with a straw bag. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'エメラルドの入り江を見下ろす石段に立ち、オリーブ色のスポーツビキニとラタンバッグを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '에메랄드빛 계곡 해안의 돌계단에 서서 올리브 스포츠 비키니와 라탄 가방을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Standing on stone steps above a turquoise cove in an olive sporty bikini with a straw bag. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'エメラルドの入り江を見下ろす石段に立ち、オリーブ色のスポーツビキニとラタンバッグを持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해안', '비키니', '올리브', '여름', '산이 AI Original'],
-        en: ['Olive', 'sporty', 'bikini', 'cliffs', 'Sani AI Original'],
-        ja: ['海岸', 'オリーブ色スポーティービキニ', 'ファッション', 'Sani AI Original']
+        ko: ['해안', '비키니', '올리브', '여름', 'AI Original · 룩북ON'],
+        en: ['Olive', 'sporty', 'bikini', 'cliffs', 'AI Original · LOOKBOOK ON'],
+        ja: ['海岸', 'オリーブ色スポーティービキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2167,14 +2167,14 @@ window.LOOKBOOK = {
       palette: ['#D1C6B8', '#735543', '#E6E3DE', '#9B928C'],
       title: { ko: '해변 진 보이쇼츠', en: 'Denim Shorts on the Beach', ja: 'ビーチのデニムショートパンツ' },
       caption: {
-        ko: '야자수 해변 피크닉 매트에 앉아 체크 비키니 탑과 진 보이쇼츠로 환하게 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Sitting on a beach blanket in a gingham bikini top and denim shorts, laughing. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'ヤシのビーチのピクニックマットに座り、チェックのビキニトップとデニムショートで明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '야자수 해변 피크닉 매트에 앉아 체크 비키니 탑과 진 보이쇼츠로 환하게 웃는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Sitting on a beach blanket in a gingham bikini top and denim shorts, laughing. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ヤシのビーチのピクニックマットに座り、チェックのビキニトップとデニムショートで明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해변', '데님 쇼츠', '비키니', '여름', '산이 AI Original'],
-        en: ['Denim', 'shorts', 'beach', 'Sani AI Original'],
-        ja: ['ビーチ', 'デニムショートパンツ', 'ファッション', 'Sani AI Original']
+        ko: ['해변', '데님 쇼츠', '비키니', '여름', 'AI Original · 룩북ON'],
+        en: ['Denim', 'shorts', 'beach', 'AI Original · LOOKBOOK ON'],
+        ja: ['ビーチ', 'デニムショートパンツ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2183,14 +2183,14 @@ window.LOOKBOOK = {
       palette: ['#E4B89E', '#865C48', '#AD846F', '#413424'],
       title: { ko: '선셋 테라스 그린 비키니', en: 'Green Bikini on the Sunset Terrace', ja: '夕暮れテラスのグリーンビキニ' },
       caption: {
-        ko: '바다로 지는 노을을 등진 테라스에서 에메랄드 비키니 위에 크림 니트를 걸친 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'On a terrace facing the ocean sunset, an emerald bikini layered with a cream knit. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '海に沈む夕日を背にしたテラスで、エメラルドのビキニにクリーム色のニットを羽織る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '바다로 지는 노을을 등진 테라스에서 에메랄드 비키니 위에 크림 니트를 걸친 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'On a terrace facing the ocean sunset, an emerald bikini layered with a cream knit. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '海に沈む夕日を背にしたテラスで、エメラルドのビキニにクリーム色のニットを羽織る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['테라스', '비키니', '선셋', '여름', '산이 AI Original'],
-        en: ['Green', 'bikini', 'sunset', 'terrace', 'Sani AI Original'],
-        ja: ['夕暮れテラス', 'グリーンビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['테라스', '비키니', '선셋', '여름', 'AI Original · 룩북ON'],
+        en: ['Green', 'bikini', 'sunset', 'terrace', 'AI Original · LOOKBOOK ON'],
+        ja: ['夕暮れテラス', 'グリーンビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2199,14 +2199,14 @@ window.LOOKBOOK = {
       palette: ['#6C7360', '#989A85', '#433928', '#CAC4B7'],
       title: { ko: '인피니티 풀 화이트 원피스 수영복', en: 'White One-piece at the Infinity Pool', ja: 'インフィニティプールの白ワンピース水着' },
       caption: {
-        ko: '숲을 바라보는 인피니티 풀에 기대어 화이트 원피스 수영복 차림으로 고개를 돌린 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Resting by an infinity pool above the forest in a white one-piece swimsuit. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '森を見渡すインフィニティプールにもたれ、白いワンピース水着姿で振り返る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '숲을 바라보는 인피니티 풀에 기대어 화이트 원피스 수영복 차림으로 고개를 돌린 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Resting by an infinity pool above the forest in a white one-piece swimsuit. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '森を見渡すインフィニティプールにもたれ、白いワンピース水着姿で振り返る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['인피니티풀', '수영복', '화이트', '리조트', '산이 AI Original'],
-        en: ['White', 'one-piece', 'infinity', 'pool', 'Sani AI Original'],
-        ja: ['インフィニティプール', '白ワンピース水着', 'ファッション', 'Sani AI Original']
+        ko: ['인피니티풀', '수영복', '화이트', '리조트', 'AI Original · 룩북ON'],
+        en: ['White', 'one-piece', 'infinity', 'pool', 'AI Original · LOOKBOOK ON'],
+        ja: ['インフィニティプール', '白ワンピース水着', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2215,14 +2215,14 @@ window.LOOKBOOK = {
       palette: ['#595937', '#282D15', '#8F8467', '#CABEB6'],
       title: { ko: '정글 리조트 화이트 셔츠 비키니', en: 'White Shirt Bikini at a Jungle Resort', ja: 'ジャングルリゾートの白シャツ×ビキニ' },
       caption: {
-        ko: '열대 정글 리조트에서 화이트 셔츠를 열어 입고 패턴 비키니 차림으로 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Laughing in a tropical jungle resort, an open white shirt over a patterned bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '熱帯ジャングルのリゾートで、白シャツをはおって柄物ビキニ姿で笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '열대 정글 리조트에서 화이트 셔츠를 열어 입고 패턴 비키니 차림으로 웃는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Laughing in a tropical jungle resort, an open white shirt over a patterned bikini. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '熱帯ジャングルのリゾートで、白シャツをはおって柄物ビキニ姿で笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['리조트', '비키니', '화이트 셔츠', '정글', '산이 AI Original'],
-        en: ['White', 'shirt', 'bikini', 'jungle', 'Sani AI Original'],
-        ja: ['ジャングルリゾート', '白シャツ×ビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['리조트', '비키니', '화이트 셔츠', '정글', 'AI Original · 룩북ON'],
+        en: ['White', 'shirt', 'bikini', 'jungle', 'AI Original · LOOKBOOK ON'],
+        ja: ['ジャングルリゾート', '白シャツ×ビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2231,14 +2231,14 @@ window.LOOKBOOK = {
       palette: ['#2D1A15', '#9F8269', '#6C513C', '#CCB195'],
       title: { ko: '카페 테라스 버건디 니트 원피스', en: 'Burgundy Knit Dress at the Café Terrace', ja: 'カフェテラスのボルドーニットワンピ' },
       caption: {
-        ko: '유럽 골목 카페 테라스에서 버건디 니트 원피스와 롱부츠로 커피를 마시는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Sipping coffee at a European café terrace in a burgundy knit dress and tall boots. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'ヨーロッパの路地のカフェテラスで、ボルドーのニットワンピとロングブーツでコーヒーを飲む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '유럽 골목 카페 테라스에서 버건디 니트 원피스와 롱부츠로 커피를 마시는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Sipping coffee at a European café terrace in a burgundy knit dress and tall boots. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ヨーロッパの路地のカフェテラスで、ボルドーのニットワンピとロングブーツでコーヒーを飲む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['카페', '니트원피스', '버건디', '가을', '산이 AI Original'],
-        en: ['Burgundy', 'knit', 'dress', 'cafe', 'Sani AI Original'],
-        ja: ['カフェテラス', 'ボルドーニットワンピ', 'ファッション', 'Sani AI Original']
+        ko: ['카페', '니트원피스', '버건디', '가을', 'AI Original · 룩북ON'],
+        en: ['Burgundy', 'knit', 'dress', 'cafe', 'AI Original · LOOKBOOK ON'],
+        ja: ['カフェテラス', 'ボルドーニットワンピ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2247,14 +2247,14 @@ window.LOOKBOOK = {
       palette: ['#B3AB61', '#7A7E46', '#E4E0DF', '#343F1E'],
       title: { ko: '유채꽃밭 아이보리 니트 원피스', en: 'Ivory Knit Dress in the Canola Field', ja: '菜の花畑でアイボリーニットワンピ' },
       caption: {
-        ko: '노란 유채꽃이 만발한 들판에서 아이보리 케이블 니트 원피스로 미소 짓는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Smiling in an ivory cable-knit dress amid a field of yellow canola blossoms. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '黄色い菜の花が咲く畑で、アイボリーのケーブルニットワンピで微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '노란 유채꽃이 만발한 들판에서 아이보리 케이블 니트 원피스로 미소 짓는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Smiling in an ivory cable-knit dress amid a field of yellow canola blossoms. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '黄色い菜の花が咲く畑で、アイボリーのケーブルニットワンピで微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['유채꽃', '니트원피스', '봄', '들판', '산이 AI Original'],
-        en: ['Ivory', 'knit', 'dress', 'canola', 'Sani AI Original'],
-        ja: ['花畑', 'アイボリーニットワンピ', 'ファッション', 'Sani AI Original']
+        ko: ['유채꽃', '니트원피스', '봄', '들판', 'AI Original · 룩북ON'],
+        en: ['Ivory', 'knit', 'dress', 'canola', 'AI Original · LOOKBOOK ON'],
+        ja: ['花畑', 'アイボリーニットワンピ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2263,14 +2263,14 @@ window.LOOKBOOK = {
       palette: ['#BCAE9C', '#877156', '#3D3829', '#E7E2DB'],
       title: { ko: '빈티지 카브리올레 데님 쇼츠', en: 'Vintage Convertible and Denim Shorts', ja: 'ヴィンテージカーとデニムショーツ' },
       caption: {
-        ko: '야자수 가로수길, 아이보리 빈티지 오픈카에 기대어 화이트 티와 데님 쇼츠를 입은 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Leaning on an ivory vintage convertible in a white tee and denim shorts. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'ヤシの並木道、アイボリーのヴィンテージオープンカーにもたれ、白Tとデニムショーツ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '야자수 가로수길, 아이보리 빈티지 오픈카에 기대어 화이트 티와 데님 쇼츠를 입은 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Leaning on an ivory vintage convertible in a white tee and denim shorts. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ヤシの並木道、アイボリーのヴィンテージオープンカーにもたれ、白Tとデニムショーツ姿。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['빈티지카', '데님 쇼츠', '스트릿', '여름', '산이 AI Original'],
-        en: ['Vintage', 'convertible', 'denim', 'shorts', 'Sani AI Original'],
-        ja: ['ヴィンテージカー', 'デニムショーツ', 'ファッション', 'Sani AI Original']
+        ko: ['빈티지카', '데님 쇼츠', '스트릿', '여름', 'AI Original · 룩북ON'],
+        en: ['Vintage', 'convertible', 'denim', 'shorts', 'AI Original · LOOKBOOK ON'],
+        ja: ['ヴィンテージカー', 'デニムショーツ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2279,14 +2279,14 @@ window.LOOKBOOK = {
       palette: ['#2B2B2B', '#0C0C0C', '#3E3E3D', '#B2B1AF'],
       title: { ko: '흑백 터틀넥 스튜디오 포트레이트', en: 'Monochrome Turtleneck Studio Portrait', ja: 'モノクロのタートルネック・スタジオポートレート' },
       caption: {
-        ko: '어두운 스튜디오 조명 아래 블랙 터틀넥 차림의 강렬한 흑백 인물 사진. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A striking black-and-white portrait in a black turtleneck under moody studio light. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '暗いスタジオ照明の下、黒タートルネック姿の力強いモノクロ人物写真。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '어두운 스튜디오 조명 아래 블랙 터틀넥 차림의 강렬한 흑백 인물 사진. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A striking black-and-white portrait in a black turtleneck under moody studio light. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '暗いスタジオ照明の下、黒タートルネック姿の力強いモノクロ人物写真。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['흑백', '터틀넥', '포트레이트', '스튜디오', '산이 AI Original'],
-        en: ['Monochrome', 'turtleneck', 'studio', 'portrait', 'Sani AI Original'],
-        ja: ['モノクロ', 'タートルネック', 'スタジオポートレート', 'Sani AI Original']
+        ko: ['흑백', '터틀넥', '포트레이트', '스튜디오', 'AI Original · 룩북ON'],
+        en: ['Monochrome', 'turtleneck', 'studio', 'portrait', 'AI Original · LOOKBOOK ON'],
+        ja: ['モノクロ', 'タートルネック', 'スタジオポートレート', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2295,14 +2295,14 @@ window.LOOKBOOK = {
       palette: ['#100B07', '#3A2412', '#66462E', '#C79064'],
       title: { ko: '홀리데이 블랙 미니 원피스', en: 'Holiday Black Mini Dress', ja: 'ホリデーの黒ミニワンピース' },
       caption: {
-        ko: '크리스마스 트리 불빛이 반짝이는 호텔 라운지, 블랙 벨벳 미니 원피스로 샴페인을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Holding champagne in a black velvet mini dress in a hotel lounge lit by Christmas trees. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'クリスマスツリーの灯りがまたたくホテルラウンジで、黒ベルベットのミニワンピでシャンパンを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '크리스마스 트리 불빛이 반짝이는 호텔 라운지, 블랙 벨벳 미니 원피스로 샴페인을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Holding champagne in a black velvet mini dress in a hotel lounge lit by Christmas trees. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'クリスマスツリーの灯りがまたたくホテルラウンジで、黒ベルベットのミニワンピでシャンパンを持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['미니원피스', '블랙', '홀리데이', '겨울', '산이 AI Original'],
-        en: ['Holiday', 'black', 'mini', 'dress', 'Sani AI Original'],
-        ja: ['ホリデー', '黒ミニワンピース', 'ファッション', 'Sani AI Original']
+        ko: ['미니원피스', '블랙', '홀리데이', '겨울', 'AI Original · 룩북ON'],
+        en: ['Holiday', 'black', 'mini', 'dress', 'AI Original · LOOKBOOK ON'],
+        ja: ['ホリデー', '黒ミニワンピース', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2311,14 +2311,14 @@ window.LOOKBOOK = {
       palette: ['#C3CCC4', '#ACB2A4', '#977155', '#4F3B25'],
       title: { ko: '해변 코랄 비키니', en: 'Coral Bikini in the Shallows', ja: '浅瀬のコーラルビキニ' },
       caption: {
-        ko: '에메랄드빛 얕은 바다에 서서 젖은 머리를 쓸어 올리며 코랄 비키니 차림으로 바라보는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Standing in emerald shallows, hair slick with sea spray, in a coral bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'エメラルドの浅瀬に立ち、濡れた髪をかき上げてコーラルビキニ姿で見つめる。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '에메랄드빛 얕은 바다에 서서 젖은 머리를 쓸어 올리며 코랄 비키니 차림으로 바라보는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Standing in emerald shallows, hair slick with sea spray, in a coral bikini. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'エメラルドの浅瀬に立ち、濡れた髪をかき上げてコーラルビキニ姿で見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해변', '비키니', '코랄', '여름', '산이 AI Original'],
-        en: ['Coral', 'bikini', 'shallows', 'Sani AI Original'],
-        ja: ['浅瀬', 'コーラルビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['해변', '비키니', '코랄', '여름', 'AI Original · 룩북ON'],
+        en: ['Coral', 'bikini', 'shallows', 'AI Original · LOOKBOOK ON'],
+        ja: ['浅瀬', 'コーラルビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2327,14 +2327,14 @@ window.LOOKBOOK = {
       palette: ['#7A7558', '#A6A89D', '#35402B', '#DDDAD5'],
       title: { ko: '열대 인피니티풀 올리브 비키니', en: 'Olive Bikini at the Tropical Pool', ja: '熱帯インフィニティプールのオリーブビキニ' },
       caption: {
-        ko: '열대 정글을 배경으로 한 인피니티 풀 가장자리에 기대 앉은 올리브 그린 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Sitting on the edge of a tropical infinity pool in an olive-green bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '熱帯のジャングルを背にしたインフィニティプールの縁に座り、オリーブグリーンのビキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '열대 정글을 배경으로 한 인피니티 풀 가장자리에 기대 앉은 올리브 그린 비키니 차림. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Sitting on the edge of a tropical infinity pool in an olive-green bikini. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '熱帯のジャングルを背にしたインフィニティプールの縁に座り、オリーブグリーンのビキニ姿。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['인피니티풀', '비키니', '올리브', '리조트', '산이 AI Original'],
-        en: ['Olive', 'bikini', 'tropical', 'pool', 'Sani AI Original'],
-        ja: ['熱帯インフィニティプール', 'オリーブビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['인피니티풀', '비키니', '올리브', '리조트', 'AI Original · 룩북ON'],
+        en: ['Olive', 'bikini', 'tropical', 'pool', 'AI Original · LOOKBOOK ON'],
+        ja: ['熱帯インフィニティプール', 'オリーブビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2343,14 +2343,14 @@ window.LOOKBOOK = {
       palette: ['#DBE0E3', '#A8B1B0', '#9E7D69', '#7A342A'],
       title: { ko: '요트 도트 비키니', en: 'Polka-dot Bikini on the Boat', ja: 'ボートの水玉ビキニ' },
       caption: {
-        ko: '푸른 바다 위 보트 갑판, 레드 도트 하이웨이스트 비키니로 미소 짓는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'On a boat deck over blue water, smiling in a red polka-dot high-waist bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '青い海のボートのデッキで、赤い水玉のハイウエストビキニで微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '푸른 바다 위 보트 갑판, 레드 도트 하이웨이스트 비키니로 미소 짓는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'On a boat deck over blue water, smiling in a red polka-dot high-waist bikini. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青い海のボートのデッキで、赤い水玉のハイウエストビキニで微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['요트', '비키니', '도트', '여름', '산이 AI Original'],
-        en: ['Polka-dot', 'bikini', 'boat', 'Sani AI Original'],
-        ja: ['ボート', '水玉ビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['요트', '비키니', '도트', '여름', 'AI Original · 룩북ON'],
+        en: ['Polka-dot', 'bikini', 'boat', 'AI Original · LOOKBOOK ON'],
+        ja: ['ボート', '水玉ビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2359,14 +2359,14 @@ window.LOOKBOOK = {
       palette: ['#12181C', '#383532', '#765D4D', '#BB947F'],
       title: { ko: '야경 풀사이드 실버 비키니', en: 'Silver Bikini by the Night Pool', ja: '夜景プールサイドのシルバービキニ' },
       caption: {
-        ko: '도시 야경이 내려다보이는 야간 수영장, 메탈릭 은색 비키니에 시스루 롱 셔츠를 걸친 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'At a night pool above the city lights, a metallic silver bikini with a sheer long shirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '街の夜景を見下ろす夜のプールで、メタリックシルバーのビキニにシアーなロングシャツを羽織る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '도시 야경이 내려다보이는 야간 수영장, 메탈릭 은색 비키니에 시스루 롱 셔츠를 걸친 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'At a night pool above the city lights, a metallic silver bikini with a sheer long shirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '街の夜景を見下ろす夜のプールで、メタリックシルバーのビキニにシアーなロングシャツを羽織る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['야경', '루프탑', '비키니', '시크', '산이 AI Original'],
-        en: ['Silver', 'bikini', 'night', 'pool', 'Sani AI Original'],
-        ja: ['夜景プールサイド', 'シルバービキニ', 'ファッション', 'Sani AI Original']
+        ko: ['야경', '루프탑', '비키니', '시크', 'AI Original · 룩북ON'],
+        en: ['Silver', 'bikini', 'night', 'pool', 'AI Original · LOOKBOOK ON'],
+        ja: ['夜景プールサイド', 'シルバービキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2375,14 +2375,14 @@ window.LOOKBOOK = {
       palette: ['#383421', '#786A50', '#B09B86', '#DDD1C5'],
       title: { ko: '한옥 마당 흰 니트 라운지', en: 'White Knit Lounge on a Hanok Porch', ja: '韓屋の中庭で白ニットのラウンジ' },
       caption: {
-        ko: '전통 한옥 마루에 앉아 흰 니트 카디건과 라운지웨어 차림으로 차 한 잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Sitting on a hanok porch in a white knit cardigan and loungewear with a cup of tea. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '伝統的な韓屋の縁側に座り、白いニットカーディガンとラウンジウェア姿でお茶を手にする。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '전통 한옥 마루에 앉아 흰 니트 카디건과 라운지웨어 차림으로 차 한 잔을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Sitting on a hanok porch in a white knit cardigan and loungewear with a cup of tea. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '伝統的な韓屋の縁側に座り、白いニットカーディガンとラウンジウェア姿でお茶を手にする。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한옥', '니트', '라운지', '가을', '산이 AI Original'],
-        en: ['White', 'knit', 'lounge', 'hanok', 'Sani AI Original'],
-        ja: ['韓屋', '中庭', '白ニット', 'ラウンジ', 'Sani AI Original']
+        ko: ['한옥', '니트', '라운지', '가을', 'AI Original · 룩북ON'],
+        en: ['White', 'knit', 'lounge', 'hanok', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓屋', '中庭', '白ニット', 'ラウンジ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2391,14 +2391,14 @@ window.LOOKBOOK = {
       palette: ['#252118', '#4D473F', '#78766E', '#B8B2AC'],
       title: { ko: '성수 편집숍 블랙 레더 재킷', en: 'Black Leather Jacket at the Concept Store', ja: '聖水のセレクトショップで黒レザージャケット' },
       caption: {
-        ko: '성수동 편집숍 유리문 앞, 블랙 레더 재킷과 와이드 데님으로 선 스트릿 룩. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A street look in a black leather jacket and wide denim outside a Seongsu concept store. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '聖水のセレクトショップのガラス戸の前、黒レザージャケットとワイドデニムのストリートルック。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '성수동 편집숍 유리문 앞, 블랙 레더 재킷과 와이드 데님으로 선 스트릿 룩. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A street look in a black leather jacket and wide denim outside a Seongsu concept store. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '聖水のセレクトショップのガラス戸の前、黒レザージャケットとワイドデニムのストリートルック。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['성수', '레더재킷', '데님', '스트릿', '산이 AI Original'],
-        en: ['Black', 'leather', 'jacket', 'concept', 'Sani AI Original'],
-        ja: ['聖水', 'セレクトショップ', '黒レザージャケット', 'Sani AI Original']
+        ko: ['성수', '레더재킷', '데님', '스트릿', 'AI Original · 룩북ON'],
+        en: ['Black', 'leather', 'jacket', 'concept', 'AI Original · LOOKBOOK ON'],
+        ja: ['聖水', 'セレクトショップ', '黒レザージャケット', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2407,14 +2407,14 @@ window.LOOKBOOK = {
       palette: ['#DAE2ED', '#BABBC1', '#82838A', '#2D2D31'],
       title: { ko: '눈 내리는 숲 화이트 퍼 코트', en: 'White Fur Coat in the Snowy Forest', ja: '雪の森で白ファーコート' },
       caption: {
-        ko: '눈 내린 소나무 숲을 배경으로 크림 비니와 화이트 퍼 코트로 포근하게 감싼 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A cream beanie and fluffy white fur coat against a snowy pine forest. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '雪の降る松の森を背に、クリーム色のビーニーと白いファーコートで包み込む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '눈 내린 소나무 숲을 배경으로 크림 비니와 화이트 퍼 코트로 포근하게 감싼 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A cream beanie and fluffy white fur coat against a snowy pine forest. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪の降る松の森を背に、クリーム色のビーニーと白いファーコートで包み込む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['겨울', '퍼코트', '눈', '비니', '산이 AI Original'],
-        en: ['White', 'fur', 'coat', 'snowy', 'Sani AI Original'],
-        ja: ['白ファーコート', 'ファッション', 'ルック', 'Sani AI Original']
+        ko: ['겨울', '퍼코트', '눈', '비니', 'AI Original · 룩북ON'],
+        en: ['White', 'fur', 'coat', 'snowy', 'AI Original · LOOKBOOK ON'],
+        ja: ['白ファーコート', 'ファッション', 'ルック', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2423,14 +2423,14 @@ window.LOOKBOOK = {
       palette: ['#CB885F', '#816B4D', '#CAC0C4', '#393C2B'],
       title: { ko: '클레이 코트 테니스 룩', en: 'Tennis Look on the Clay Court', ja: 'クレーコートのテニスルック' },
       caption: {
-        ko: '클레이 테니스 코트에서 화이트 폴로 셔츠와 플리츠 스커트로 라켓을 든 환한 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Holding a racket on a clay court in a white polo and pleated skirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'クレーコートで白いポロシャツとプリーツスカート姿、ラケットを手に明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '클레이 테니스 코트에서 화이트 폴로 셔츠와 플리츠 스커트로 라켓을 든 환한 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Holding a racket on a clay court in a white polo and pleated skirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'クレーコートで白いポロシャツとプリーツスカート姿、ラケットを手に明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['테니스', '폴로', '스포티', '여름', '산이 AI Original'],
-        en: ['Tennis', 'look', 'clay', 'court', 'Sani AI Original'],
-        ja: ['クレーコート', 'テニスルック', 'ファッション', 'Sani AI Original']
+        ko: ['테니스', '폴로', '스포티', '여름', 'AI Original · 룩북ON'],
+        en: ['Tennis', 'look', 'clay', 'court', 'AI Original · LOOKBOOK ON'],
+        ja: ['クレーコート', 'テニスルック', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2439,14 +2439,14 @@ window.LOOKBOOK = {
       palette: ['#342613', '#695A40', '#988A76', '#CBC7BE'],
       title: { ko: '한옥 마당 크림 한복', en: 'Cream Hanbok in a Hanok Courtyard', ja: '韓屋の中庭でクリーム色の韓服' },
       caption: {
-        ko: '고즈넉한 한옥 마루에 앉아 연두빛 크림 한복 차림으로 찻잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Sitting on a quiet hanok porch in a pale green-cream hanbok, holding a teacup. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '静かな韓屋の縁側に座り、淡い緑がかったクリーム色の韓服姿で湯呑みを手にする。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '고즈넉한 한옥 마루에 앉아 연두빛 크림 한복 차림으로 찻잔을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Sitting on a quiet hanok porch in a pale green-cream hanbok, holding a teacup. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '静かな韓屋の縁側に座り、淡い緑がかったクリーム色の韓服姿で湯呑みを手にする。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한복', '한옥', '전통', '봄', '산이 AI Original'],
-        en: ['Cream', 'hanbok', 'hanok', 'courtyard', 'Sani AI Original'],
-        ja: ['韓屋', '中庭', 'クリーム色', '韓服', 'Sani AI Original']
+        ko: ['한복', '한옥', '전통', '봄', 'AI Original · 룩북ON'],
+        en: ['Cream', 'hanbok', 'hanok', 'courtyard', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓屋', '中庭', 'クリーム色', '韓服', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2455,14 +2455,14 @@ window.LOOKBOOK = {
       palette: ['#170E09', '#471E18', '#C38E71', '#844E3C'],
       title: { ko: '와인바 버건디 슬립 원피스', en: 'Burgundy Slip Dress at the Wine Bar', ja: 'ワインバーのボルドースリップドレス' },
       caption: {
-        ko: '병이 빼곡한 와인바에서 버건디 새틴 슬립 원피스로 레드와인 잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Holding a glass of red wine in a burgundy satin slip dress at a wine bar. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'ボトルが並ぶワインバーで、ボルドーのサテンスリップドレス姿に赤ワインのグラス。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '병이 빼곡한 와인바에서 버건디 새틴 슬립 원피스로 레드와인 잔을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Holding a glass of red wine in a burgundy satin slip dress at a wine bar. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ボトルが並ぶワインバーで、ボルドーのサテンスリップドレス姿に赤ワインのグラス。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['와인바', '슬립드레스', '버건디', '가을', '산이 AI Original'],
-        en: ['Burgundy', 'slip', 'dress', 'wine', 'Sani AI Original'],
-        ja: ['ワインバー', 'ボルドースリップドレス', 'ファッション', 'Sani AI Original']
+        ko: ['와인바', '슬립드레스', '버건디', '가을', 'AI Original · 룩북ON'],
+        en: ['Burgundy', 'slip', 'dress', 'wine', 'AI Original · LOOKBOOK ON'],
+        ja: ['ワインバー', 'ボルドースリップドレス', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2471,14 +2471,14 @@ window.LOOKBOOK = {
       palette: ['#D3C8C1', '#9A6F54', '#718C9F', '#342D2A'],
       title: { ko: '산토리니 화이트 블루 비키니', en: 'White and Blue Bikini in Santorini', ja: 'サントリーニの白×青ビキニ' },
       caption: {
-        ko: '하얀 계단과 푸른 바다가 펼쳐진 산토리니에서 스카프를 두른 블루 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'In a blue bikini with a white scarf on the white steps of Santorini above the sea. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '白い階段と青い海が広がるサントリーニで、スカーフを巻いた青いビキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '하얀 계단과 푸른 바다가 펼쳐진 산토리니에서 스카프를 두른 블루 비키니 차림. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'In a blue bikini with a white scarf on the white steps of Santorini above the sea. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '白い階段と青い海が広がるサントリーニで、スカーフを巻いた青いビキニ姿。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['산토리니', '비키니', '바다', '여름', '산이 AI Original'],
-        en: ['White', 'blue', 'bikini', 'santorini', 'Sani AI Original'],
-        ja: ['サントリーニ', '白×青ビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['산토리니', '비키니', '바다', '여름', 'AI Original · 룩북ON'],
+        en: ['White', 'blue', 'bikini', 'santorini', 'AI Original · LOOKBOOK ON'],
+        ja: ['サントリーニ', '白×青ビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2487,14 +2487,14 @@ window.LOOKBOOK = {
       palette: ['#B9AB9C', '#DBD7D1', '#977559', '#4E3621'],
       title: { ko: '풀사이드 비치 패브릭 셰이드', en: 'Beach Fabric Shade Poolside', ja: 'プールサイドのビーチファブリックシェード' },
       caption: {
-        ko: '커튼이 드리운 카바나 데이베드에서 선글라스를 만지며 여유를 즐기는 아이보리 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Relaxing on a curtained cabana daybed in an ivory bikini, adjusting sunglasses. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'カーテンの掛かったカバナのデイベッドで、サングラスに手をやりながらくつろぐアイボリービキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '커튼이 드리운 카바나 데이베드에서 선글라스를 만지며 여유를 즐기는 아이보리 비키니 차림. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Relaxing on a curtained cabana daybed in an ivory bikini, adjusting sunglasses. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'カーテンの掛かったカバナのデイベッドで、サングラスに手をやりながらくつろぐアイボリービキニ姿。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['카바나', '비키니', '선글라스', '리조트', '산이 AI Original'],
-        en: ['Beach', 'fabric', 'shade', 'poolside', 'Sani AI Original'],
-        ja: ['プールサイド', 'ビーチファブリックシェード', 'ファッション', 'Sani AI Original']
+        ko: ['카바나', '비키니', '선글라스', '리조트', 'AI Original · 룩북ON'],
+        en: ['Beach', 'fabric', 'shade', 'poolside', 'AI Original · LOOKBOOK ON'],
+        ja: ['プールサイド', 'ビーチファブリックシェード', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2503,14 +2503,14 @@ window.LOOKBOOK = {
       palette: ['#DCDFE1', '#CEC5B9', '#9D593E', '#8FABA9'],
       title: { ko: '해변 코랄 레드 비키니', en: 'Coral-red Bikini in the Surf', ja: '波打ち際のコーラルレッドビキニ' },
       caption: {
-        ko: '하얀 파도가 밀려오는 해변을 코랄 레드 비키니와 타월로 걷는 활기찬 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Walking through the surf in a coral-red bikini with a towel, full of energy. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '白い波が寄せるビーチを、コーラルレッドのビキニとタオルで元気に歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '하얀 파도가 밀려오는 해변을 코랄 레드 비키니와 타월로 걷는 활기찬 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Walking through the surf in a coral-red bikini with a towel, full of energy. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '白い波が寄せるビーチを、コーラルレッドのビキニとタオルで元気に歩く。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해변', '비키니', '코랄', '여름', '산이 AI Original'],
-        en: ['Coral-red', 'bikini', 'surf', 'Sani AI Original'],
-        ja: ['波打ち際', 'コーラルレッドビキニ', 'ファッション', 'Sani AI Original']
+        ko: ['해변', '비키니', '코랄', '여름', 'AI Original · 룩북ON'],
+        en: ['Coral-red', 'bikini', 'surf', 'AI Original · LOOKBOOK ON'],
+        ja: ['波打ち際', 'コーラルレッドビキニ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2519,14 +2519,14 @@ window.LOOKBOOK = {
       palette: ['#F3E7D7', '#CAB49A', '#977358', '#5E422A'],
       title: { ko: '해변 그네 블랙 비키니', en: 'Black Bikini on the Beach Swing', ja: 'ビーチのブランコで黒ビキニ' },
       caption: {
-        ko: '노을 지는 바다를 등진 그네에 앉아 블랙 비키니 차림으로 발을 물에 담근 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Sitting on a swing before the sunset sea in a black bikini, feet in the water. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '夕焼けの海を背にしたブランコに座り、黒ビキニ姿で足を水に浸す。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '노을 지는 바다를 등진 그네에 앉아 블랙 비키니 차림으로 발을 물에 담근 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Sitting on a swing before the sunset sea in a black bikini, feet in the water. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けの海を背にしたブランコに座り、黒ビキニ姿で足を水に浸す。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해변', '비키니', '그네', '노을', '산이 AI Original'],
-        en: ['Black', 'bikini', 'beach', 'swing', 'Sani AI Original'],
-        ja: ['ビーチ', 'ブランコ', '黒ビキニ', 'Sani AI Original']
+        ko: ['해변', '비키니', '그네', '노을', 'AI Original · 룩북ON'],
+        en: ['Black', 'bikini', 'beach', 'swing', 'AI Original · LOOKBOOK ON'],
+        ja: ['ビーチ', 'ブランコ', '黒ビキニ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2535,14 +2535,14 @@ window.LOOKBOOK = {
       palette: ['#A1A89D', '#606D62', '#2C3624', '#E9E0D7'],
       title: { ko: '풀사이드 데님 오버롤', en: 'Denim Overalls Poolside', ja: 'プールサイドのデニムオーバーオール' },
       caption: {
-        ko: '수영장 가장자리에 앉아 노란 탑과 데님 오버롤 숏츠로 발을 담근 채 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Sitting on the pool edge in a yellow top and denim overall shorts, laughing. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'プールの縁に座り、黄色いトップスとデニムのオーバーオールショート姿で笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '수영장 가장자리에 앉아 노란 탑과 데님 오버롤 숏츠로 발을 담근 채 웃는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Sitting on the pool edge in a yellow top and denim overall shorts, laughing. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'プールの縁に座り、黄色いトップスとデニムのオーバーオールショート姿で笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['풀사이드', '데님', '오버롤', '여름', '산이 AI Original'],
-        en: ['Denim', 'overalls', 'poolside', 'Sani AI Original'],
-        ja: ['プールサイド', 'デニムオーバーオール', 'ファッション', 'Sani AI Original']
+        ko: ['풀사이드', '데님', '오버롤', '여름', 'AI Original · 룩북ON'],
+        en: ['Denim', 'overalls', 'poolside', 'AI Original · LOOKBOOK ON'],
+        ja: ['プールサイド', 'デニムオーバーオール', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2551,14 +2551,14 @@ window.LOOKBOOK = {
       palette: ['#756858', '#A69B8C', '#372F23', '#EBE9E8'],
       title: { ko: '파리 카페 트렌치코트', en: 'Trench Coat at a Paris Café', ja: 'パリのカフェでトレンチコート' },
       caption: {
-        ko: '파리 골목 카페 앞, 안경을 쓴 베이지 트렌치코트 차림으로 커피잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'In glasses and a beige trench coat, holding a coffee cup outside a Paris café. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: 'パリの路地のカフェの前、眼鏡をかけたベージュのトレンチコート姿でコーヒーカップを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '파리 골목 카페 앞, 안경을 쓴 베이지 트렌치코트 차림으로 커피잔을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'In glasses and a beige trench coat, holding a coffee cup outside a Paris café. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'パリの路地のカフェの前、眼鏡をかけたベージュのトレンチコート姿でコーヒーカップを持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['파리', '트렌치코트', '카페', '가을', '산이 AI Original'],
-        en: ['Trench', 'coat', 'paris', 'cafe', 'Sani AI Original'],
-        ja: ['パリ', 'カフェ', 'トレンチコート', 'Sani AI Original']
+        ko: ['파리', '트렌치코트', '카페', '가을', 'AI Original · 룩북ON'],
+        en: ['Trench', 'coat', 'paris', 'cafe', 'AI Original · LOOKBOOK ON'],
+        ja: ['パリ', 'カフェ', 'トレンチコート', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2567,14 +2567,14 @@ window.LOOKBOOK = {
       palette: ['#5D402B', '#C9AA9C', '#A47750', '#261E19'],
       title: { ko: '회전목마 핑크 가디건', en: 'Pink Cardigan at the Night Carousel', ja: '夜のメリーゴーランドでピンクカーディガン' },
       caption: {
-        ko: '불꽃놀이가 터지는 놀이공원 회전목마 앞, 핑크 가디건과 트위드 스커트로 환하게 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Laughing before a carousel as fireworks bloom, in a pink cardigan and tweed skirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '花火が上がる遊園地のメリーゴーランドの前、ピンクのカーディガンとツイードスカートで明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '불꽃놀이가 터지는 놀이공원 회전목마 앞, 핑크 가디건과 트위드 스커트로 환하게 웃는 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Laughing before a carousel as fireworks bloom, in a pink cardigan and tweed skirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '花火が上がる遊園地のメリーゴーランドの前、ピンクのカーディガンとツイードスカートで明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['놀이공원', '가디건', '불꽃놀이', '겨울', '산이 AI Original'],
-        en: ['Pink', 'cardigan', 'night', 'carousel', 'Sani AI Original'],
-        ja: ['メリーゴーランド', 'ピンクカーディガン', 'ファッション', 'Sani AI Original']
+        ko: ['놀이공원', '가디건', '불꽃놀이', '겨울', 'AI Original · 룩북ON'],
+        en: ['Pink', 'cardigan', 'night', 'carousel', 'AI Original · LOOKBOOK ON'],
+        ja: ['メリーゴーランド', 'ピンクカーディガン', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2583,14 +2583,14 @@ window.LOOKBOOK = {
       palette: ['#826B54', '#AF9E8B', '#DED7CD', '#4C3522'],
       title: { ko: '아틀리에 화가 셔츠', en: 'Painter’s Shirt in the Atelier', ja: 'アトリエの画家シャツ' },
       caption: {
-        ko: '햇살 드는 작업실에서 물감 묻은 화이트 셔츠 차림으로 팔레트와 붓을 든 화가의 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'An artist in a paint-flecked white shirt holding a palette and brush in a sunlit studio. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '日差しの差す作業場で、絵の具の付いた白シャツ姿でパレットと筆を手にする画家。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '햇살 드는 작업실에서 물감 묻은 화이트 셔츠 차림으로 팔레트와 붓을 든 화가의 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'An artist in a paint-flecked white shirt holding a palette and brush in a sunlit studio. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しの差す作業場で、絵の具の付いた白シャツ姿でパレットと筆を手にする画家。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['아틀리에', '화가', '셔츠', '작업실', '산이 AI Original'],
-        en: ['Painter', 'shirt', 'atelier', 'Sani AI Original'],
-        ja: ['アトリエ', '画家シャツ', 'ファッション', 'Sani AI Original']
+        ko: ['아틀리에', '화가', '셔츠', '작업실', 'AI Original · 룩북ON'],
+        en: ['Painter', 'shirt', 'atelier', 'AI Original · LOOKBOOK ON'],
+        ja: ['アトリエ', '画家シャツ', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2599,14 +2599,14 @@ window.LOOKBOOK = {
       palette: ['#0C0D0A', '#322014', '#6B442A', '#C6926F'],
       title: { ko: '호텔 라운지 다크 그린 드레스', en: 'Deep Green Dress in the Hotel Lounge', ja: 'ホテルラウンジのダークグリーンドレス' },
       caption: {
-        ko: '따뜻한 조명의 호텔 라운지에서 다크 그린 오프숄더 새틴 드레스로 우아하게 앉은 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'Seated gracefully in a deep green off-shoulder satin dress in a warmly lit hotel lounge. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '暖かな照明のホテルラウンジで、ダークグリーンのオフショルダーサテンドレス姿で優雅に座る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '따뜻한 조명의 호텔 라운지에서 다크 그린 오프숄더 새틴 드레스로 우아하게 앉은 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'Seated gracefully in a deep green off-shoulder satin dress in a warmly lit hotel lounge. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '暖かな照明のホテルラウンジで、ダークグリーンのオフショルダーサテンドレス姿で優雅に座る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['드레스', '호텔', '라운지', '우아', '산이 AI Original'],
-        en: ['Deep', 'green', 'dress', 'hotel', 'Sani AI Original'],
-        ja: ['ホテルラウンジ', 'ダークグリーンドレス', 'ファッション', 'Sani AI Original']
+        ko: ['드레스', '호텔', '라운지', '우아', 'AI Original · 룩북ON'],
+        en: ['Deep', 'green', 'dress', 'hotel', 'AI Original · LOOKBOOK ON'],
+        ja: ['ホテルラウンジ', 'ダークグリーンドレス', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2615,14 +2615,14 @@ window.LOOKBOOK = {
       palette: ['#9A8D58', '#545126', '#BDAF9B', '#E3D9D1'],
       title: { ko: '포도밭 피크닉 화이트 원피스', en: 'White Dress Picnic in the Vineyard', ja: 'ぶどう畑のピクニックで白ワンピ' },
       caption: {
-        ko: '초록 포도밭 잔디에 피크닉 매트를 펴고 밀짚모자와 화이트 니트 원피스로 와인잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
-        en: 'A straw hat and white knit dress, wine glass in hand on a picnic blanket in a vineyard. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
-        ja: '緑のぶどう畑の芝にピクニックマットを敷き、麦わら帽子と白ニットワンピでワイングラスを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+        ko: '초록 포도밭 잔디에 피크닉 매트를 펴고 밀짚모자와 화이트 니트 원피스로 와인잔을 든 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).',
+        en: 'A straw hat and white knit dress, wine glass in hand on a picnic blanket in a vineyard. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '緑のぶどう畑の芝にピクニックマットを敷き、麦わら帽子と白ニットワンピでワイングラスを持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['포도밭', '피크닉', '원피스', '여름', '산이 AI Original'],
-        en: ['White', 'dress', 'picnic', 'vineyard', 'Sani AI Original'],
-        ja: ['ぶどう畑', 'ピクニック', '白ワンピ', 'Sani AI Original']
+        ko: ['포도밭', '피크닉', '원피스', '여름', 'AI Original · 룩북ON'],
+        en: ['White', 'dress', 'picnic', 'vineyard', 'AI Original · LOOKBOOK ON'],
+        ja: ['ぶどう畑', 'ピクニック', '白ワンピ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2631,14 +2631,14 @@ window.LOOKBOOK = {
       palette: ['#F2E4D0', '#DAC0A5', '#BEA186', '#9A7860'],
       title: { ko: '창가 카페 딸기 케이크 소녀', en: 'Strawberry Cake by the Café Window', ja: '窓辺のカフェでいちごケーキの女の子' },
       caption: {
-        ko: '햇살 드는 창가 카페, 크림 카디건을 입고 딸기 케이크와 커피를 즐기는 갈색 단발 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'A brown-bob girl in a cream cardigan enjoying strawberry cake and coffee at a sunlit window café. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '日差しの窓辺カフェで、クリーム色のカーディガン姿にいちごケーキとコーヒーを楽しむ茶髪ボブの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살 드는 창가 카페, 크림 카디건을 입고 딸기 케이크와 커피를 즐기는 갈색 단발 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'A brown-bob girl in a cream cardigan enjoying strawberry cake and coffee at a sunlit window café. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しの窓辺カフェで、クリーム色のカーディガン姿にいちごケーキとコーヒーを楽しむ茶髪ボブの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['카페', '딸기케이크', '단발', '봄', '산이 AI Original'],
-        en: ['Strawberry', 'cake', 'cafe', 'window', 'Sani AI Original'],
-        ja: ['窓辺', 'カフェ', 'いちごケーキ', 'Sani AI Original']
+        ko: ['카페', '딸기케이크', '단발', '봄', 'AI Original · 룩북ON'],
+        en: ['Strawberry', 'cake', 'cafe', 'window', 'AI Original · LOOKBOOK ON'],
+        ja: ['窓辺', 'カフェ', 'いちごケーキ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2647,14 +2647,14 @@ window.LOOKBOOK = {
       palette: ['#F4E7DD', '#DFC9BE', '#B4A79C', '#7C6862'],
       title: { ko: '벚꽃길 세일러복 소녀', en: 'Sailor Uniform on the Cherry Blossom Path', ja: '桜並木のセーラー服の女の子' },
       caption: {
-        ko: '분홍 벚꽃이 흩날리는 길을 세일러복과 크림 카디건 차림으로 밀크티를 들고 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Walking a path of falling pink cherry blossoms in a sailor uniform and cream cardigan, milk tea in hand. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ピンクの桜が舞う道を、セーラー服とクリーム色のカーディガン姿でミルクティーを手に歩く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '분홍 벚꽃이 흩날리는 길을 세일러복과 크림 카디건 차림으로 밀크티를 들고 걷는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Walking a path of falling pink cherry blossoms in a sailor uniform and cream cardigan, milk tea in hand. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ピンクの桜が舞う道を、セーラー服とクリーム色のカーディガン姿でミルクティーを手に歩く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['벚꽃', '세일러복', '밀크티', '봄', '산이 AI Original'],
-        en: ['Sailor', 'uniform', 'cherry', 'blossom', 'Sani AI Original'],
-        ja: ['桜並木', 'セーラー服', 'イラスト', 'Sani AI Original']
+        ko: ['벚꽃', '세일러복', '밀크티', '봄', 'AI Original · 룩북ON'],
+        en: ['Sailor', 'uniform', 'cherry', 'blossom', 'AI Original · LOOKBOOK ON'],
+        ja: ['桜並木', 'セーラー服', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2663,14 +2663,14 @@ window.LOOKBOOK = {
       palette: ['#B59081', '#81665F', '#DEC0B5', '#3E3534'],
       title: { ko: '고양이 안고 포근 미소 소녀', en: 'Girl Hugging a Ginger Cat', ja: '茶トラ猫を抱いてにっこり' },
       caption: {
-        ko: '라벤더 후드에 헤드폰을 걸치고 골목에서 주황 고양이를 안고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a lavender hoodie and headphones, hugging an orange cat in an alley with a bright smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ラベンダーのパーカーにヘッドホンを掛け、路地で茶トラ猫を抱いて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '라벤더 후드에 헤드폰을 걸치고 골목에서 주황 고양이를 안고 환하게 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a lavender hoodie and headphones, hugging an orange cat in an alley with a bright smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ラベンダーのパーカーにヘッドホンを掛け、路地で茶トラ猫を抱いて明るく笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['고양이', '후드', '헤드폰', '골목', '산이 AI Original'],
-        en: ['Girl', 'hugging', 'ginger', 'cat', 'Sani AI Original'],
-        ja: ['茶トラ猫', '抱いて', 'っこり', 'Sani AI Original']
+        ko: ['고양이', '후드', '헤드폰', '골목', 'AI Original · 룩북ON'],
+        en: ['Girl', 'hugging', 'ginger', 'cat', 'AI Original · LOOKBOOK ON'],
+        ja: ['茶トラ猫', '抱いて', 'っこり', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2679,14 +2679,14 @@ window.LOOKBOOK = {
       palette: ['#88928E', '#596551', '#C1CACF', '#DFB461'],
       title: { ko: '노란 우비와 수국 빗길 소녀', en: 'Yellow Raincoat on a Hydrangea Rainy Path', ja: '黄色いレインコートと紫陽花の雨道' },
       caption: {
-        ko: '수국이 핀 비 오는 골목, 노란 우비와 빨간 장화, 투명 우산으로 웃으며 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a rainy hydrangea alley in a yellow raincoat, red boots and clear umbrella, walking with a smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紫陽花の咲く雨の路地を、黄色いレインコートと赤い長靴、透明傘で笑いながら歩く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '수국이 핀 비 오는 골목, 노란 우비와 빨간 장화, 투명 우산으로 웃으며 걷는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a rainy hydrangea alley in a yellow raincoat, red boots and clear umbrella, walking with a smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫陽花の咲く雨の路地を、黄色いレインコートと赤い長靴、透明傘で笑いながら歩く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['우비', '수국', '비', '장화', '산이 AI Original'],
-        en: ['Yellow', 'raincoat', 'hydrangea', 'rainy', 'Sani AI Original'],
-        ja: ['黄色いレインコート', '紫陽花', '雨道', 'Sani AI Original']
+        ko: ['우비', '수국', '비', '장화', 'AI Original · 룩북ON'],
+        en: ['Yellow', 'raincoat', 'hydrangea', 'rainy', 'AI Original · LOOKBOOK ON'],
+        ja: ['黄色いレインコート', '紫陽花', '雨道', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2695,14 +2695,14 @@ window.LOOKBOOK = {
       palette: ['#BCA892', '#967E6B', '#E2D1B9', '#574039'],
       title: { ko: '파리 거리 베레모 가을 코트', en: 'Red Beret on a Paris Autumn Street', ja: 'パリの街、赤ベレー帽と秋コート' },
       caption: {
-        ko: '빨간 베레모와 체크 스커트, 크림 카디건 차림으로 바게트를 담은 가방을 든 채 파리 거리를 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a red beret, plaid skirt and cream cardigan, carrying a baguette bag down a Paris street. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '赤いベレー帽とチェックのスカート、クリーム色のカーディガンでバゲット入りのバッグを持ちパリの街を歩く。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '빨간 베레모와 체크 스커트, 크림 카디건 차림으로 바게트를 담은 가방을 든 채 파리 거리를 걷는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a red beret, plaid skirt and cream cardigan, carrying a baguette bag down a Paris street. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '赤いベレー帽とチェックのスカート、クリーム色のカーディガンでバゲット入りのバッグを持ちパリの街を歩く。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['파리', '베레모', '체크스커트', '가을', '산이 AI Original'],
-        en: ['Red', 'beret', 'paris', 'autumn', 'Sani AI Original'],
-        ja: ['パリ', '赤ベレー帽', '秋コート', 'Sani AI Original']
+        ko: ['파리', '베레모', '체크스커트', '가을', 'AI Original · 룩북ON'],
+        en: ['Red', 'beret', 'paris', 'autumn', 'AI Original · LOOKBOOK ON'],
+        ja: ['パリ', '赤ベレー帽', '秋コート', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2711,14 +2711,14 @@ window.LOOKBOOK = {
       palette: ['#897593', '#B396AB', '#615373', '#E2C5C7'],
       title: { ko: '별빛 창가 보라 잠옷 소녀', en: 'Lavender Pajamas by the Starlit Window', ja: '星空の窓辺でラベンダーの部屋着' },
       caption: {
-        ko: '초승달이 뜬 밤 창가, 보라색 잠옷을 입고 토끼 인형을 안은 포근한 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'By a moonlit window in purple pajamas, hugging a bunny plush in a cozy night scene. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '三日月の夜の窓辺で、紫の部屋着を着てうさぎのぬいぐるみを抱く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '초승달이 뜬 밤 창가, 보라색 잠옷을 입고 토끼 인형을 안은 포근한 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'By a moonlit window in purple pajamas, hugging a bunny plush in a cozy night scene. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '三日月の夜の窓辺で、紫の部屋着を着てうさぎのぬいぐるみを抱く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['별빛', '잠옷', '토끼인형', '겨울', '산이 AI Original'],
-        en: ['Lavender', 'pajamas', 'starlit', 'window', 'Sani AI Original'],
-        ja: ['星空', '窓辺', 'ラベンダー', '部屋着', 'Sani AI Original']
+        ko: ['별빛', '잠옷', '토끼인형', '겨울', 'AI Original · 룩북ON'],
+        en: ['Lavender', 'pajamas', 'starlit', 'window', 'AI Original · LOOKBOOK ON'],
+        ja: ['星空', '窓辺', 'ラベンダー', '部屋着', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2727,14 +2727,14 @@ window.LOOKBOOK = {
       palette: ['#D2DFE0', '#4895C8', '#DEB99C', '#665A56'],
       title: { ko: '밀짚모자 수박 수영복 소녀', en: 'Watermelon by the Blue Sea', ja: '麦わら帽子にスイカと海' },
       caption: {
-        ko: '파란 하늘과 에메랄드 바다를 배경으로 밀짚모자와 화이트 세일러 원피스 차림에 수박을 베어 무는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Biting into watermelon in a straw hat and white sailor dress against blue sky and emerald sea. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '青空とエメラルドの海を背に、麦わら帽子と白いセーラードレス姿でスイカをかじる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '파란 하늘과 에메랄드 바다를 배경으로 밀짚모자와 화이트 세일러 원피스 차림에 수박을 베어 무는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Biting into watermelon in a straw hat and white sailor dress against blue sky and emerald sea. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青空とエメラルドの海を背に、麦わら帽子と白いセーラードレス姿でスイカをかじる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['밀짚모자', '수박', '바다', '여름', '산이 AI Original'],
-        en: ['Watermelon', 'blue', 'sea', 'Sani AI Original'],
-        ja: ['麦わら帽子', 'スイカ', 'イラスト', 'Sani AI Original']
+        ko: ['밀짚모자', '수박', '바다', '여름', 'AI Original · 룩북ON'],
+        en: ['Watermelon', 'blue', 'sea', 'AI Original · LOOKBOOK ON'],
+        ja: ['麦わら帽子', 'スイカ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2743,14 +2743,14 @@ window.LOOKBOOK = {
       palette: ['#6A5740', '#B19A74', '#81775C', '#E1D4B5'],
       title: { ko: '온실 정원 가드닝 소녀', en: 'Gardening in the Greenhouse', ja: '温室ガーデニングの女の子' },
       caption: {
-        ko: '식물이 가득한 온실에서 주황 안경과 초록 멜빵바지 차림으로 물뿌리개를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a plant-filled greenhouse, wearing round glasses and green overalls while holding a watering can. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '植物でいっぱいの温室で、オレンジの丸眼鏡と緑のオーバーオール姿でじょうろを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '식물이 가득한 온실에서 주황 안경과 초록 멜빵바지 차림으로 물뿌리개를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a plant-filled greenhouse, wearing round glasses and green overalls while holding a watering can. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '植物でいっぱいの温室で、オレンジの丸眼鏡と緑のオーバーオール姿でじょうろを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['온실', '가드닝', '멜빵바지', '봄', '산이 AI Original'],
-        en: ['Gardening', 'greenhouse', 'AI art', 'Sani AI Original'],
-        ja: ['温室ガーデニング', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['온실', '가드닝', '멜빵바지', '봄', 'AI Original · 룩북ON'],
+        en: ['Gardening', 'greenhouse', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['温室ガーデニング', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2759,14 +2759,14 @@ window.LOOKBOOK = {
       palette: ['#5B3228', '#8E4F3C', '#A2867A', '#D9BFAC'],
       title: { ko: '겨울 오두막 핫초코 소녀', en: 'Hot Cocoa in a Winter Cabin', ja: '冬の小屋でホットココア' },
       caption: {
-        ko: '반짝이는 트리와 눈 내리는 창가 오두막, 산타모자와 빨간 니트로 핫초코를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a snowy cabin with a twinkling tree, a Santa hat and red knit sweater, holding hot cocoa. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'きらめくツリーと雪の窓辺の小屋で、サンタ帽と赤いニット姿にホットココアを手にする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '반짝이는 트리와 눈 내리는 창가 오두막, 산타모자와 빨간 니트로 핫초코를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a snowy cabin with a twinkling tree, a Santa hat and red knit sweater, holding hot cocoa. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'きらめくツリーと雪の窓辺の小屋で、サンタ帽と赤いニット姿にホットココアを手にする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['핫초코', '산타모자', '오두막', '겨울', '산이 AI Original'],
-        en: ['Hot', 'cocoa', 'winter', 'cabin', 'Sani AI Original'],
-        ja: ['小屋', 'ホットココア', 'イラスト', 'Sani AI Original']
+        ko: ['핫초코', '산타모자', '오두막', '겨울', 'AI Original · 룩북ON'],
+        en: ['Hot', 'cocoa', 'winter', 'cabin', 'AI Original · LOOKBOOK ON'],
+        ja: ['小屋', 'ホットココア', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2775,14 +2775,14 @@ window.LOOKBOOK = {
       palette: ['#DFDCC9', '#BD9B83', '#7EC1D7', '#586C72'],
       title: { ko: '스케이트보드 스트리트 소녀', en: 'Skateboard Street Girl', ja: 'スケートボードのストリートガール' },
       caption: {
-        ko: '분홍 포니테일과 컬러 블록 윈드브레이커, 무릎 보호대 차림으로 스케이트보드를 든 스트리트 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'A pink ponytail and color-block windbreaker, knee pads on, holding a skateboard on a graffiti wall street. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ピンクのポニーテールにカラーブロックのウィンドブレーカー、ニーパッド姿でスケートボードを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '분홍 포니테일과 컬러 블록 윈드브레이커, 무릎 보호대 차림으로 스케이트보드를 든 스트리트 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'A pink ponytail and color-block windbreaker, knee pads on, holding a skateboard on a graffiti wall street. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ピンクのポニーテールにカラーブロックのウィンドブレーカー、ニーパッド姿でスケートボードを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['스케이트보드', '윈드브레이커', '스트릿', '여름', '산이 AI Original'],
-        en: ['Skateboard', 'street', 'girl', 'Sani AI Original'],
-        ja: ['スケートボード', 'ストリートガール', 'イラスト', 'Sani AI Original']
+        ko: ['스케이트보드', '윈드브레이커', '스트릿', '여름', 'AI Original · 룩북ON'],
+        en: ['Skateboard', 'street', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['スケートボード', 'ストリートガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2791,14 +2791,14 @@ window.LOOKBOOK = {
       palette: ['#8E6F8D', '#D4BBB6', '#D5857E', '#563F45'],
       title: { ko: '노을 팜트리 스트리트 소녀', en: 'Sunset Palm Street Girl', ja: '夕焼けとヤシの木のストリートガール' },
       caption: {
-        ko: '보라빛 노을과 야자수 길, 헤드폰을 목에 걸고 파스텔 윈드브레이커를 입은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a palm-lined street at purple sunset, headphones around her neck and a pastel windbreaker on. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紫の夕焼けとヤシ並木の道、ヘッドホンを首に掛けパステルのウィンドブレーカーを着た女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '보라빛 노을과 야자수 길, 헤드폰을 목에 걸고 파스텔 윈드브레이커를 입은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a palm-lined street at purple sunset, headphones around her neck and a pastel windbreaker on. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫の夕焼けとヤシ並木の道、ヘッドホンを首に掛けパステルのウィンドブレーカーを着た女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['노을', '야자수', '헤드폰', '팝', '산이 AI Original'],
-        en: ['Sunset', 'palm', 'street', 'girl', 'Sani AI Original'],
-        ja: ['夕焼け', 'ヤシ', 'ストリートガール', 'Sani AI Original']
+        ko: ['노을', '야자수', '헤드폰', '팝', 'AI Original · 룩북ON'],
+        en: ['Sunset', 'palm', 'street', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['夕焼け', 'ヤシ', 'ストリートガール', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2807,14 +2807,14 @@ window.LOOKBOOK = {
       palette: ['#F1D8C9', '#D3B2A0', '#A98C77', '#654F42'],
       title: { ko: '봄날 한복 소녀', en: 'Hanbok on a Spring Day', ja: '春の日、韓服の女の子' },
       caption: {
-        ko: '매화가 핀 한옥 마당, 연분홍 한복 차림으로 꽃가지를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a hanok courtyard with plum blossoms, holding a flowering branch in a soft pink hanbok. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '梅の花咲く韓屋の中庭で、淡いピンクの韓服姿で花の枝を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '매화가 핀 한옥 마당, 연분홍 한복 차림으로 꽃가지를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a hanok courtyard with plum blossoms, holding a flowering branch in a soft pink hanbok. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '梅の花咲く韓屋の中庭で、淡いピンクの韓服姿で花の枝を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한복', '한옥', '매화', '봄', '산이 AI Original'],
-        en: ['Hanbok', 'spring', 'day', 'Sani AI Original'],
-        ja: ['韓服', 'ファッション', 'ルック', 'Sani AI Original']
+        ko: ['한복', '한옥', '매화', '봄', 'AI Original · 룩북ON'],
+        en: ['Hanbok', 'spring', 'day', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓服', 'ファッション', 'ルック', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2823,14 +2823,14 @@ window.LOOKBOOK = {
       palette: ['#D0B28F', '#B18863', '#EBDDC1', '#835C3F'],
       title: { ko: '빵집 제빵사 소녀', en: 'Baker with a Tray of Croissants', ja: 'クロワッサンの焼き立てパン屋さん' },
       caption: {
-        ko: '따뜻한 빵집 주방에서 앞치마를 두르고 갓 구운 크루아상이 담긴 쟁반을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a warm bakery kitchen, wearing an apron and holding a tray of freshly baked croissants. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '温かなパン屋のキッチンで、エプロン姿で焼きたてクロワッサンの載ったトレーを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '따뜻한 빵집 주방에서 앞치마를 두르고 갓 구운 크루아상이 담긴 쟁반을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a warm bakery kitchen, wearing an apron and holding a tray of freshly baked croissants. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '温かなパン屋のキッチンで、エプロン姿で焼きたてクロワッサンの載ったトレーを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['빵집', '크루아상', '제빵사', '앞치마', '산이 AI Original'],
-        en: ['Baker', 'tray', 'croissants', 'Sani AI Original'],
-        ja: ['クロワッサン', '焼き立てパン屋さん', 'イラスト', 'Sani AI Original']
+        ko: ['빵집', '크루아상', '제빵사', '앞치마', 'AI Original · 룩북ON'],
+        en: ['Baker', 'tray', 'croissants', 'AI Original · LOOKBOOK ON'],
+        ja: ['クロワッサン', '焼き立てパン屋さん', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2839,14 +2839,14 @@ window.LOOKBOOK = {
       palette: ['#6D4C35', '#422D21', '#A07752', '#D4AF84'],
       title: { ko: '서재 책 더미 소녀', en: 'Book Pile in the Study', ja: '書斎の本の山と女の子' },
       caption: {
-        ko: '책이 가득한 서재에서 촛불 램프를 켜고 두툼한 책 더미에 기대어 쉬는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a book-filled study lit by a lamp, resting against a tall pile of books. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '本に囲まれた書斎で、ランプを灯し分厚い本の山にもたれて休む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '책이 가득한 서재에서 촛불 램프를 켜고 두툼한 책 더미에 기대어 쉬는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a book-filled study lit by a lamp, resting against a tall pile of books. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '本に囲まれた書斎で、ランプを灯し分厚い本の山にもたれて休む女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['서재', '책', '독서', '겨울', '산이 AI Original'],
-        en: ['Book', 'pile', 'study', 'Sani AI Original'],
-        ja: ['書斎', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['서재', '책', '독서', '겨울', 'AI Original · 룩북ON'],
+        en: ['Book', 'pile', 'study', 'AI Original · LOOKBOOK ON'],
+        ja: ['書斎', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2855,14 +2855,14 @@ window.LOOKBOOK = {
       palette: ['#A48A9F', '#635C85', '#DDC1BF', '#31325B'],
       title: { ko: '별빛 요정 소녀', en: 'Starlight Fairy Girl', ja: '星あかりの妖精さん' },
       caption: {
-        ko: '보랏빛 은하수 아래, 별무늬 망토와 반짝이는 요술봉을 든 은발 요정 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Under a violet galaxy, a silver-haired fairy in a starry cape holding a glowing wand. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紫の天の川の下、星柄のマントと光る魔法の杖を持つ銀髪の妖精の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '보랏빛 은하수 아래, 별무늬 망토와 반짝이는 요술봉을 든 은발 요정 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Under a violet galaxy, a silver-haired fairy in a starry cape holding a glowing wand. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫の天の川の下、星柄のマントと光る魔法の杖を持つ銀髪の妖精の女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['요정', '별', '은하수', '마법봉', '산이 AI Original'],
-        en: ['Starlight', 'fairy', 'girl', 'Sani AI Original'],
-        ja: ['星あかり', '妖精さん', 'イラスト', 'Sani AI Original']
+        ko: ['요정', '별', '은하수', '마법봉', 'AI Original · 룩북ON'],
+        en: ['Starlight', 'fairy', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['星あかり', '妖精さん', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2871,14 +2871,14 @@ window.LOOKBOOK = {
       palette: ['#DCD9D6', '#A3AA7A', '#D1C78D', '#7E7E57'],
       title: { ko: '벚꽃 피크닉 코기 강아지', en: 'Corgi Picnic Under Cherry Blossoms', ja: '桜の下でコーギーとピクニック' },
       caption: {
-        ko: '벚꽃이 흩날리는 잔디밭에서 코기 강아지를 꼬옥 안고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a lawn under falling cherry blossoms, hugging a corgi puppy tight with a big smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '桜が舞う芝生で、コーギーの子犬をぎゅっと抱きしめて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '벚꽃이 흩날리는 잔디밭에서 코기 강아지를 꼬옥 안고 환하게 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a lawn under falling cherry blossoms, hugging a corgi puppy tight with a big smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '桜が舞う芝生で、コーギーの子犬をぎゅっと抱きしめて明るく笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['코기', '벚꽃', '피크닉', '봄', '산이 AI Original'],
-        en: ['Corgi', 'picnic', 'cherry', 'blossoms', 'Sani AI Original'],
-        ja: ['コーギー', 'ピクニック', 'イラスト', 'Sani AI Original']
+        ko: ['코기', '벚꽃', '피크닉', '봄', 'AI Original · 룩북ON'],
+        en: ['Corgi', 'picnic', 'cherry', 'blossoms', 'AI Original · LOOKBOOK ON'],
+        ja: ['コーギー', 'ピクニック', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2887,14 +2887,14 @@ window.LOOKBOOK = {
       palette: ['#887669', '#BA9E82', '#584842', '#E1C8A5'],
       title: { ko: '골목 버스킹 기타 소녀', en: 'Street Busking Guitar Girl', ja: '路地の弾き語りギターガール' },
       caption: {
-        ko: '노을빛 골목에서 니트 비니와 데님 재킷 차림으로 어쿠스틱 기타를 연주하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a sunset alley, wearing a knit beanie and denim jacket while playing an acoustic guitar. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '夕焼けの路地で、ニット帽とデニムジャケット姿でアコースティックギターを弾く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노을빛 골목에서 니트 비니와 데님 재킷 차림으로 어쿠스틱 기타를 연주하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a sunset alley, wearing a knit beanie and denim jacket while playing an acoustic guitar. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けの路地で、ニット帽とデニムジャケット姿でアコースティックギターを弾く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['기타', '버스킹', '골목', '가을', '산이 AI Original'],
-        en: ['Street', 'busking', 'guitar', 'girl', 'Sani AI Original'],
-        ja: ['路地', '弾き語りギターガール', 'イラスト', 'Sani AI Original']
+        ko: ['기타', '버스킹', '골목', '가을', 'AI Original · 룩북ON'],
+        en: ['Street', 'busking', 'guitar', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['路地', '弾き語りギターガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2903,14 +2903,14 @@ window.LOOKBOOK = {
       palette: ['#665C68', '#353544', '#A97963', '#E5B68F'],
       title: { ko: '여름 축제 유카타 사과사탕', en: 'Candy Apple at the Summer Festival', ja: '夏祭りの浴衣とりんご飴' },
       caption: {
-        ko: '불꽃놀이가 터지는 여름 축제, 남색 꽃무늬 유카타 차림으로 사과사탕을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a summer festival with fireworks, in a navy floral yukata holding a candy apple. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '花火の上がる夏祭りで、紺の花柄浴衣姿でりんご飴を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '불꽃놀이가 터지는 여름 축제, 남색 꽃무늬 유카타 차림으로 사과사탕을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a summer festival with fireworks, in a navy floral yukata holding a candy apple. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '花火の上がる夏祭りで、紺の花柄浴衣姿でりんご飴を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['유카타', '사과사탕', '여름축제', '불꽃놀이', '산이 AI Original'],
-        en: ['Candy', 'apple', 'summer', 'festival', 'Sani AI Original'],
-        ja: ['夏祭り', '浴衣', 'りんご飴', 'Sani AI Original']
+        ko: ['유카타', '사과사탕', '여름축제', '불꽃놀이', 'AI Original · 룩북ON'],
+        en: ['Candy', 'apple', 'summer', 'festival', 'AI Original · LOOKBOOK ON'],
+        ja: ['夏祭り', '浴衣', 'りんご飴', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2919,14 +2919,14 @@ window.LOOKBOOK = {
       palette: ['#F7F3EC', '#D9D7D1', '#D28379', '#2F2F33'],
       title: { ko: '도시 산책 미니멀 라인 일러스트', en: 'Minimal Line-art City Walk', ja: 'ミニマルな線画の街歩き' },
       caption: {
-        ko: '새하얀 배경에 얇은 선으로 그린 레드 재킷, 커피, 횡단보도 — 도시를 걷는 미니멀 라인 일러스트. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'A red jacket, coffee cup and crosswalk drawn in thin lines on white — a minimal city-walk line illustration. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '真っ白な背景に細い線で描いたレッドジャケット、コーヒー、横断歩道 — 街を歩くミニマル線画イラスト。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '새하얀 배경에 얇은 선으로 그린 레드 재킷, 커피, 횡단보도 — 도시를 걷는 미니멀 라인 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'A red jacket, coffee cup and crosswalk drawn in thin lines on white — a minimal city-walk line illustration. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '真っ白な背景に細い線で描いたレッドジャケット、コーヒー、横断歩道 — 街を歩くミニマル線画イラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['미니멀', '라인일러스트', '도시', '산책', '산이 AI Original'],
-        en: ['Minimal', 'line-art', 'city', 'walk', 'Sani AI Original'],
-        ja: ['ミニマルな線画', '街歩き', 'イラスト', 'Sani AI Original']
+        ko: ['미니멀', '라인일러스트', '도시', '산책', 'AI Original · 룩북ON'],
+        en: ['Minimal', 'line-art', 'city', 'walk', 'AI Original · LOOKBOOK ON'],
+        ja: ['ミニマルな線画', '街歩き', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2935,14 +2935,14 @@ window.LOOKBOOK = {
       palette: ['#C38E46', '#E1C79E', '#89662C', '#493D1B'],
       title: { ko: '해바라기밭 여름 소녀', en: 'Summer Girl in the Sunflower Field', ja: 'ひまわり畑の夏の女の子' },
       caption: {
-        ko: '활짝 핀 해바라기밭에서 화이트 슬립 원피스를 입고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a field of blooming sunflowers, wearing a white slip dress and laughing brightly. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '満開のひまわり畑で、白いスリップワンピースを着て明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '활짝 핀 해바라기밭에서 화이트 슬립 원피스를 입고 환하게 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a field of blooming sunflowers, wearing a white slip dress and laughing brightly. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '満開のひまわり畑で、白いスリップワンピースを着て明るく笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['해바라기', '원피스', '여름', '들판', '산이 AI Original'],
-        en: ['Summer', 'girl', 'sunflower', 'field', 'Sani AI Original'],
-        ja: ['ひまわり畑', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['해바라기', '원피스', '여름', '들판', 'AI Original · 룩북ON'],
+        en: ['Summer', 'girl', 'sunflower', 'field', 'AI Original · LOOKBOOK ON'],
+        ja: ['ひまわり畑', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2951,14 +2951,14 @@ window.LOOKBOOK = {
       palette: ['#B8AAC8', '#E2D0D6', '#9385B3', '#565180'],
       title: { ko: '네온 고양이헤드폰 소녀', en: 'Neon Cat-ear Headphones Girl', ja: 'ネオンと猫耳ヘッドホンの女の子' },
       caption: {
-        ko: '분홍 트윈테일과 고양이 귀 헤드폰, 홀로그램 재킷 차림으로 네온 오락실에 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Pink twintails, cat-ear headphones and a holographic jacket in a neon-lit arcade. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ピンクのツインテールに猫耳ヘッドホン、ホログラムジャケット姿でネオンのゲーセンに立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '분홍 트윈테일과 고양이 귀 헤드폰, 홀로그램 재킷 차림으로 네온 오락실에 선 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Pink twintails, cat-ear headphones and a holographic jacket in a neon-lit arcade. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ピンクのツインテールに猫耳ヘッドホン、ホログラムジャケット姿でネオンのゲーセンに立つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['네온', '고양이헤드폰', '홀로그램', '오락실', '산이 AI Original'],
-        en: ['Neon', 'cat-ear', 'headphones', 'girl', 'Sani AI Original'],
-        ja: ['ネオン', '猫耳ヘッドホン', 'イラスト', 'Sani AI Original']
+        ko: ['네온', '고양이헤드폰', '홀로그램', '오락실', 'AI Original · 룩북ON'],
+        en: ['Neon', 'cat-ear', 'headphones', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ネオン', '猫耳ヘッドホン', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2967,14 +2967,14 @@ window.LOOKBOOK = {
       palette: ['#885D33', '#B0814D', '#57361E', '#CBAE87'],
       title: { ko: '단풍 공원 야외 스케치 화가', en: 'Outdoor Sketch Painter in Autumn Park', ja: '紅葉の公園で屋外スケッチ' },
       caption: {
-        ko: '단풍 든 공원에서 베레모와 물감 묻은 니트를 입고 이젤에 그림을 그리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In an autumn park, wearing a beret and paint-marked knit while painting at an easel. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紅葉の公園で、ベレー帽と絵の具の付いたニット姿でイーゼルに向かって絵を描く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '단풍 든 공원에서 베레모와 물감 묻은 니트를 입고 이젤에 그림을 그리는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In an autumn park, wearing a beret and paint-marked knit while painting at an easel. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紅葉の公園で、ベレー帽と絵の具の付いたニット姿でイーゼルに向かって絵を描く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['단풍', '스케치', '이젤', '가을', '산이 AI Original'],
-        en: ['Outdoor', 'sketch', 'painter', 'autumn', 'Sani AI Original'],
-        ja: ['紅葉', '公園', '屋外スケッチ', 'Sani AI Original']
+        ko: ['단풍', '스케치', '이젤', '가을', 'AI Original · 룩북ON'],
+        en: ['Outdoor', 'sketch', 'painter', 'autumn', 'AI Original · LOOKBOOK ON'],
+        ja: ['紅葉', '公園', '屋外スケッチ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2983,14 +2983,14 @@ window.LOOKBOOK = {
       palette: ['#EBECEC', '#CEC4CB', '#81B8E4', '#92929E'],
       title: { ko: '스노보드 소녀', en: 'Snowboard Girl', ja: 'スノーボードガール' },
       caption: {
-        ko: '설원 슬로프에서 파스텔 스노보드 재킷과 고글을 쓰고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a snowy slope in a pastel snowboard jacket and goggles, smiling brightly. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雪のゲレンデで、パステルのスノーボードウェアとゴーグル姿で明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '설원 슬로프에서 파스텔 스노보드 재킷과 고글을 쓰고 환하게 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a snowy slope in a pastel snowboard jacket and goggles, smiling brightly. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪のゲレンデで、パステルのスノーボードウェアとゴーグル姿で明るく笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['스노보드', '설원', '고글', '겨울', '산이 AI Original'],
-        en: ['Snowboard', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['スノーボードガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['스노보드', '설원', '고글', '겨울', 'AI Original · 룩북ON'],
+        en: ['Snowboard', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['スノーボードガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -2999,14 +2999,14 @@ window.LOOKBOOK = {
       palette: ['#4582A0', '#74B4C7', '#304B63', '#C4DBDB'],
       title: { ko: '수족관 만타가오리 소녀', en: 'Manta Ray Aquarium Girl', ja: '水族館とマンタの女の子' },
       caption: {
-        ko: '푸른 물빛 수족관에서 하늘색 카디건을 입고 만타가오리를 올려다보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a blue-lit aquarium, wearing a sky-blue cardigan and looking up at a manta ray. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '青い光の水族館で、水色のカーディガン姿でマンタを見上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '푸른 물빛 수족관에서 하늘색 카디건을 입고 만타가오리를 올려다보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a blue-lit aquarium, wearing a sky-blue cardigan and looking up at a manta ray. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青い光の水族館で、水色のカーディガン姿でマンタを見上げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['수족관', '만타가오리', '물빛', '여름', '산이 AI Original'],
-        en: ['Manta', 'ray', 'aquarium', 'girl', 'Sani AI Original'],
-        ja: ['水族館', 'マンタ', 'イラスト', 'Sani AI Original']
+        ko: ['수족관', '만타가오리', '물빛', '여름', 'AI Original · 룩북ON'],
+        en: ['Manta', 'ray', 'aquarium', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['水族館', 'マンタ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3015,14 +3015,14 @@ window.LOOKBOOK = {
       palette: ['#B1947B', '#D8BE9E', '#F3EAD6', '#886B5B'],
       title: { ko: '다락방 밤 독서 곰돌이 잠옷', en: 'Reading in the Attic in Bear Pajamas', ja: '屋根裏でクマのパジャマと読書' },
       caption: {
-        ko: '별이 보이는 다락방 침대에서 곰돌이 후드 잠옷을 입고 동화책을 읽는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In an attic bed under the stars, wearing bear-hood pajamas while reading a storybook. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '星の見える屋根裏のベッドで、クマのフードパジャマ姿で絵本を読む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '별이 보이는 다락방 침대에서 곰돌이 후드 잠옷을 입고 동화책을 읽는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In an attic bed under the stars, wearing bear-hood pajamas while reading a storybook. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '星の見える屋根裏のベッドで、クマのフードパジャマ姿で絵本を読む女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['다락방', '곰돌이잠옷', '독서', '겨울', '산이 AI Original'],
-        en: ['Reading', 'attic', 'bear', 'pajamas', 'Sani AI Original'],
-        ja: ['屋根裏', 'クマ', 'パジャマ', '読書', 'Sani AI Original']
+        ko: ['다락방', '곰돌이잠옷', '독서', '겨울', 'AI Original · 룩북ON'],
+        en: ['Reading', 'attic', 'bear', 'pajamas', 'AI Original · LOOKBOOK ON'],
+        ja: ['屋根裏', 'クマ', 'パジャマ', '読書', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3031,14 +3031,14 @@ window.LOOKBOOK = {
       palette: ['#DBCABB', '#EEE4DD', '#BFA58E', '#555251'],
       title: { ko: '연습실 댄스 소녀', en: 'Dance Studio Girl', ja: '練習室のダンスガール' },
       caption: {
-        ko: '거울이 가득한 연습실에서 라벤더 크롭 후드와 숏츠 차림으로 포즈를 취하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a mirrored practice room, posing in a lavender cropped hoodie and shorts. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '鏡だらけの練習室で、ラベンダーのクロップドフーディとショートパンツ姿でポーズを取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '거울이 가득한 연습실에서 라벤더 크롭 후드와 숏츠 차림으로 포즈를 취하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a mirrored practice room, posing in a lavender cropped hoodie and shorts. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '鏡だらけの練習室で、ラベンダーのクロップドフーディとショートパンツ姿でポーズを取る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['댄스', '연습실', '후드', '스포티', '산이 AI Original'],
-        en: ['Dance', 'studio', 'girl', 'Sani AI Original'],
-        ja: ['練習室', 'ダンスガール', 'イラスト', 'Sani AI Original']
+        ko: ['댄스', '연습실', '후드', '스포티', 'AI Original · 룩북ON'],
+        en: ['Dance', 'studio', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['練習室', 'ダンスガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3047,14 +3047,14 @@ window.LOOKBOOK = {
       palette: ['#1E2435', '#3D4359', '#7B594B', '#CC9B6B'],
       title: { ko: '밤하늘 캠핑 소녀', en: 'Camping Under the Milky Way', ja: '天の川のキャンプガール' },
       caption: {
-        ko: '은하수가 쏟아지는 밤, 모닥불 앞에서 비니와 체크 담요 차림으로 마시멜로를 굽는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Under the Milky Way, wearing a beanie and plaid blanket while roasting a marshmallow at a campfire. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '天の川が広がる夜、焚き火の前でニット帽とチェックの毛布姿でマシュマロを焼く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '은하수가 쏟아지는 밤, 모닥불 앞에서 비니와 체크 담요 차림으로 마시멜로를 굽는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Under the Milky Way, wearing a beanie and plaid blanket while roasting a marshmallow at a campfire. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '天の川が広がる夜、焚き火の前でニット帽とチェックの毛布姿でマシュマロを焼く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['캠핑', '모닥불', '은하수', '가을', '산이 AI Original'],
-        en: ['Camping', 'milky', 'way', 'Sani AI Original'],
-        ja: ['キャンプガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['캠핑', '모닥불', '은하수', '가을', 'AI Original · 룩북ON'],
+        en: ['Camping', 'milky', 'way', 'AI Original · LOOKBOOK ON'],
+        ja: ['キャンプガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3063,14 +3063,14 @@ window.LOOKBOOK = {
       palette: ['#F3F0E8', '#D5C7B6', '#AD9F8D', '#7A705A'],
       title: { ko: '꽃다발 꽃집 소녀', en: 'Florist Girl with a Bouquet', ja: '花束を持つ花屋の女の子' },
       caption: {
-        ko: '꽃과 화분이 가득한 가게에서 앞치마를 두르고 라벤더 꽃다발을 안은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a shop full of flowers and pots, wearing an apron and hugging a lavender bouquet. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '花と鉢でいっぱいの店で、エプロン姿でラベンダーの花束を抱く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '꽃과 화분이 가득한 가게에서 앞치마를 두르고 라벤더 꽃다발을 안은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a shop full of flowers and pots, wearing an apron and hugging a lavender bouquet. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '花と鉢でいっぱいの店で、エプロン姿でラベンダーの花束を抱く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['꽃집', '꽃다발', '라벤더', '봄', '산이 AI Original'],
-        en: ['Florist', 'girl', 'bouquet', 'Sani AI Original'],
-        ja: ['花束', '持つ花屋', 'イラスト', 'Sani AI Original']
+        ko: ['꽃집', '꽃다발', '라벤더', '봄', 'AI Original · 룩북ON'],
+        en: ['Florist', 'girl', 'bouquet', 'AI Original · LOOKBOOK ON'],
+        ja: ['花束', '持つ花屋', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3079,14 +3079,14 @@ window.LOOKBOOK = {
       palette: ['#292E2B', '#484C44', '#736C61', '#AD9F90'],
       title: { ko: '비 오는 밤 버스 창가', en: 'Rainy Night Bus Window', ja: '雨の夜、バスの窓辺' },
       caption: {
-        ko: '비 내리는 밤, 도시 불빛이 비치는 버스 창가에 이마를 대고 앉은 초록 후드 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a rainy night, a girl in a green hoodie rests her forehead by a bus window streaked with city lights. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雨の夜、街の灯りがにじむバスの窓に額を寄せる緑のパーカーの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '비 내리는 밤, 도시 불빛이 비치는 버스 창가에 이마를 대고 앉은 초록 후드 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a rainy night, a girl in a green hoodie rests her forehead by a bus window streaked with city lights. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雨の夜、街の灯りがにじむバスの窓に額を寄せる緑のパーカーの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['비', '버스', '밤', '가을', '산이 AI Original'],
-        en: ['Rainy', 'night', 'bus', 'window', 'Sani AI Original'],
-        ja: ['バス', '窓辺', 'イラスト', 'Sani AI Original']
+        ko: ['비', '버스', '밤', '가을', 'AI Original · 룩북ON'],
+        en: ['Rainy', 'night', 'bus', 'window', 'AI Original · LOOKBOOK ON'],
+        ja: ['バス', '窓辺', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3095,14 +3095,14 @@ window.LOOKBOOK = {
       palette: ['#DBC3AB', '#C0A28A', '#F3E4D5', '#9B755C'],
       title: { ko: '발레 연습실 소녀', en: 'Ballet Studio Girl', ja: 'バレエ練習室の女の子' },
       caption: {
-        ko: '햇살 드는 발레 연습실 바닥에 앉아 연분홍 튀튀 레오타드 차림으로 발레 슈즈를 묶는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Sitting on a sunlit ballet studio floor in a pink tulle leotard, tying ballet shoes. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '日差しのバレエ練習室の床に座り、ピンクのチュチュレオタード姿でバレエシューズを結ぶ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살 드는 발레 연습실 바닥에 앉아 연분홍 튀튀 레오타드 차림으로 발레 슈즈를 묶는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Sitting on a sunlit ballet studio floor in a pink tulle leotard, tying ballet shoes. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しのバレエ練習室の床に座り、ピンクのチュチュレオタード姿でバレエシューズを結ぶ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['발레', '연습실', '튀튀', '스프링', '산이 AI Original'],
-        en: ['Ballet', 'studio', 'girl', 'Sani AI Original'],
-        ja: ['バレエ練習室', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['발레', '연습실', '튀튀', '스프링', 'AI Original · 룩북ON'],
+        en: ['Ballet', 'studio', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['バレエ練習室', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3111,14 +3111,14 @@ window.LOOKBOOK = {
       palette: ['#6EB6CF', '#E7C5BE', '#BBE1EB', '#91807E'],
       title: { ko: '워터파크 핑크 튜브 소녀', en: 'Pink Tube at the Water Park', ja: 'ウォーターパークでピンクの浮き輪' },
       caption: {
-        ko: '미끄럼틀이 보이는 워터파크 물속에서 줄무늬 수영복, 핑크 튜브에 기대 V사인을 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a water park pool, leaning in a pink tube in a striped swimsuit and flashing a peace sign. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ウォータースライダーの見えるプールで、縞柄水着とピンクの浮き輪に乗ってピースサインをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '미끄럼틀이 보이는 워터파크 물속에서 줄무늬 수영복, 핑크 튜브에 기대 V사인을 하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a water park pool, leaning in a pink tube in a striped swimsuit and flashing a peace sign. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ウォータースライダーの見えるプールで、縞柄水着とピンクの浮き輪に乗ってピースサインをする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['워터파크', '튜브', '수영복', '여름', '산이 AI Original'],
-        en: ['Pink', 'tube', 'water', 'park', 'Sani AI Original'],
-        ja: ['ウォーターパーク', 'ピンク', '浮き輪', 'Sani AI Original']
+        ko: ['워터파크', '튜브', '수영복', '여름', 'AI Original · 룩북ON'],
+        en: ['Pink', 'tube', 'water', 'park', 'AI Original · LOOKBOOK ON'],
+        ja: ['ウォーターパーク', 'ピンク', '浮き輪', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3127,14 +3127,14 @@ window.LOOKBOOK = {
       palette: ['#F6E5D1', '#E6CAB3', '#CDAC94', '#A37A68'],
       title: { ko: '고양이 삼 형제와 방 소녀', en: 'Three Cats in a Cozy Room', ja: '猫三匹とお部屋の女の子' },
       caption: {
-        ko: '고양이 캣타워가 있는 포근한 방에서 흰 니트를 입고 세 마리 고양이와 둘러앉은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a cozy room with a cat tower, sitting in a white knit surrounded by three cats. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'キャットタワーのある居心地のよい部屋で、白いニット姿で三匹の猫に囲まれる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '고양이 캣타워가 있는 포근한 방에서 흰 니트를 입고 세 마리 고양이와 둘러앉은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a cozy room with a cat tower, sitting in a white knit surrounded by three cats. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'キャットタワーのある居心地のよい部屋で、白いニット姿で三匹の猫に囲まれる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['고양이', '방', '니트', '겨울', '산이 AI Original'],
-        en: ['Three', 'cats', 'cozy', 'room', 'Sani AI Original'],
-        ja: ['猫三匹', 'お部屋', 'イラスト', 'Sani AI Original']
+        ko: ['고양이', '방', '니트', '겨울', 'AI Original · 룩북ON'],
+        en: ['Three', 'cats', 'cozy', 'room', 'AI Original · LOOKBOOK ON'],
+        ja: ['猫三匹', 'お部屋', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3143,14 +3143,14 @@ window.LOOKBOOK = {
       palette: ['#5E422C', '#B8A97D', '#8C7350', '#CED4CD'],
       title: { ko: '기차 창가 필름 카메라 소녀', en: 'Film Camera by the Train Window', ja: '列車の窓辺でフィルムカメラ' },
       caption: {
-        ko: '초록 들판이 흐르는 기차 창가에서 베스트 조끼 차림으로 필름 카메라를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'By a train window rolling past green fields, wearing a vest and holding a film camera. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '緑の畑が流れる列車の窓辺で、ベスト姿でフィルムカメラを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '초록 들판이 흐르는 기차 창가에서 베스트 조끼 차림으로 필름 카메라를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'By a train window rolling past green fields, wearing a vest and holding a film camera. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '緑の畑が流れる列車の窓辺で、ベスト姿でフィルムカメラを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['기차', '필름카메라', '창가', '가을', '산이 AI Original'],
-        en: ['Film', 'camera', 'train', 'window', 'Sani AI Original'],
-        ja: ['列車', '窓辺', 'フィルムカメラ', 'Sani AI Original']
+        ko: ['기차', '필름카메라', '창가', '가을', 'AI Original · 룩북ON'],
+        en: ['Film', 'camera', 'train', 'window', 'AI Original · LOOKBOOK ON'],
+        ja: ['列車', '窓辺', 'フィルムカメラ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3159,14 +3159,14 @@ window.LOOKBOOK = {
       palette: ['#32273D', '#5C4258', '#996767', '#E7B690'],
       title: { ko: '할로윈 마녀 소녀', en: 'Halloween Witch Girl', ja: 'ハロウィンの魔女っ子' },
       caption: {
-        ko: '초승달이 뜬 보랏빛 밤, 마녀 모자와 호박 바구니, 검은 고양이와 함께인 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a purple night with a crescent moon, in a witch hat with a pumpkin pail and a black cat. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '三日月の紫の夜、魔女の帽子とパンプキンバッグ、黒猫と一緒の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '초승달이 뜬 보랏빛 밤, 마녀 모자와 호박 바구니, 검은 고양이와 함께인 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a purple night with a crescent moon, in a witch hat with a pumpkin pail and a black cat. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '三日月の紫の夜、魔女の帽子とパンプキンバッグ、黒猫と一緒の女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['할로윈', '마녀', '호박', '가을', '산이 AI Original'],
-        en: ['Halloween', 'witch', 'girl', 'Sani AI Original'],
-        ja: ['ハロウィン', '魔女っ子', 'イラスト', 'Sani AI Original']
+        ko: ['할로윈', '마녀', '호박', '가을', 'AI Original · 룩북ON'],
+        en: ['Halloween', 'witch', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ハロウィン', '魔女っ子', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3175,14 +3175,14 @@ window.LOOKBOOK = {
       palette: ['#2D3949', '#595B5F', '#E5CFAC', '#9C8B7B'],
       title: { ko: '밤 편의점 앞 소녀', en: 'Girl Outside the Convenience Store at Night', ja: '夜のコンビニ前の女の子' },
       caption: {
-        ko: '불 켜진 편의점 앞 계단에 앉아 노란 티와 반바지 차림으로 간식을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Sitting on the steps outside a lit convenience store at night in a yellow tee and shorts, holding a snack. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '灯りのついたコンビニの前の階段に座り、黄色いTシャツと短パン姿でおやつを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '불 켜진 편의점 앞 계단에 앉아 노란 티와 반바지 차림으로 간식을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Sitting on the steps outside a lit convenience store at night in a yellow tee and shorts, holding a snack. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '灯りのついたコンビニの前の階段に座り、黄色いTシャツと短パン姿でおやつを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['편의점', '밤', '간식', '여름', '산이 AI Original'],
-        en: ['Girl', 'outside', 'convenience', 'store', 'Sani AI Original'],
-        ja: ['コンビニ前', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['편의점', '밤', '간식', '여름', 'AI Original · 룩북ON'],
+        en: ['Girl', 'outside', 'convenience', 'store', 'AI Original · LOOKBOOK ON'],
+        ja: ['コンビニ前', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3191,14 +3191,14 @@ window.LOOKBOOK = {
       palette: ['#DCDEDE', '#8FA68B', '#6DA9DD', '#607067'],
       title: { ko: '테니스 소녀', en: 'Tennis Girl', ja: 'テニスガール' },
       caption: {
-        ko: '파란 하늘 테니스 코트에서 화이트 폴로와 플리츠 스커트 차림으로 라켓을 어깨에 걸친 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a blue-sky tennis court, white polo and pleated skirt, racket resting on her shoulder. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '青空のテニスコートで、白いポロシャツとプリーツスカート姿、ラケットを肩に掛ける女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '파란 하늘 테니스 코트에서 화이트 폴로와 플리츠 스커트 차림으로 라켓을 어깨에 걸친 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a blue-sky tennis court, white polo and pleated skirt, racket resting on her shoulder. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青空のテニスコートで、白いポロシャツとプリーツスカート姿、ラケットを肩に掛ける女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['테니스', '라켓', '스포티', '여름', '산이 AI Original'],
-        en: ['Tennis', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['テニスガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['테니스', '라켓', '스포티', '여름', 'AI Original · 룩북ON'],
+        en: ['Tennis', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['テニスガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3207,14 +3207,14 @@ window.LOOKBOOK = {
       palette: ['#C0BAA5', '#E7E4D5', '#978873', '#625242'],
       title: { ko: '한옥 찻집 한복 소녀', en: 'Hanbok Tea in a Hanok Teahouse', ja: '韓屋の茶屋で韓服の女の子' },
       caption: {
-        ko: '대나무가 보이는 한옥 창가에서 연두빛 한복 차림으로 찻잔을 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'By a hanok window with bamboo beyond, lifting a teacup in a pale green hanbok. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '竹の見える韓屋の窓辺で、淡い緑の韓服姿で湯呑みを手に取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '대나무가 보이는 한옥 창가에서 연두빛 한복 차림으로 찻잔을 드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'By a hanok window with bamboo beyond, lifting a teacup in a pale green hanbok. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '竹の見える韓屋の窓辺で、淡い緑の韓服姿で湯呑みを手に取る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한복', '찻집', '한옥', '봄', '산이 AI Original'],
-        en: ['Hanbok', 'tea', 'hanok', 'teahouse', 'Sani AI Original'],
-        ja: ['韓屋', '茶屋', '韓服', 'Sani AI Original']
+        ko: ['한복', '찻집', '한옥', '봄', 'AI Original · 룩북ON'],
+        en: ['Hanbok', 'tea', 'hanok', 'teahouse', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓屋', '茶屋', '韓服', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3223,14 +3223,14 @@ window.LOOKBOOK = {
       palette: ['#DE9B84', '#745A76', '#86A5AA', '#F4EDDB'],
       title: { ko: '롤러스케이트 디스코 소녀', en: 'Roller Skating Disco Girl', ja: 'ローラースケートとディスコ' },
       caption: {
-        ko: '네온 불빛 롤러장에서 알록달록한 80년대 스타일과 롤러스케이트로 춤추는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Dancing on roller skates in a neon roller rink, dressed in bright 80s style. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ネオンのローラースケート場で、カラフルな80年代スタイルとローラースケートで踊る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '네온 불빛 롤러장에서 알록달록한 80년대 스타일과 롤러스케이트로 춤추는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Dancing on roller skates in a neon roller rink, dressed in bright 80s style. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ネオンのローラースケート場で、カラフルな80年代スタイルとローラースケートで踊る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['롤러스케이트', '디스코', '네온', '레트로', '산이 AI Original'],
-        en: ['Roller', 'skating', 'disco', 'girl', 'Sani AI Original'],
-        ja: ['ローラースケート', 'ディスコ', 'イラスト', 'Sani AI Original']
+        ko: ['롤러스케이트', '디스코', '네온', '레트로', 'AI Original · 룩북ON'],
+        en: ['Roller', 'skating', 'disco', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ローラースケート', 'ディスコ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3239,14 +3239,14 @@ window.LOOKBOOK = {
       palette: ['#CCB17C', '#8D8B6F', '#EDDFBD', '#7A5837'],
       title: { ko: '온실 딸기 따기 소녀', en: 'Strawberry Picking in the Greenhouse', ja: '温室でいちご摘み' },
       caption: {
-        ko: '햇살 드는 비닐하우스에서 밀짚모자와 멜빵바지 차림으로 딸기 바구니를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a sunlit greenhouse, wearing a straw hat and overalls while holding a basket of strawberries. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '日差しの温室で、麦わら帽子とオーバーオール姿でいちごのバスケットを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살 드는 비닐하우스에서 밀짚모자와 멜빵바지 차림으로 딸기 바구니를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a sunlit greenhouse, wearing a straw hat and overalls while holding a basket of strawberries. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しの温室で、麦わら帽子とオーバーオール姿でいちごのバスケットを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['딸기', '온실', '밀짚모자', '봄', '산이 AI Original'],
-        en: ['Strawberry', 'picking', 'greenhouse', 'Sani AI Original'],
-        ja: ['温室', 'いちご摘み', 'イラスト', 'Sani AI Original']
+        ko: ['딸기', '온실', '밀짚모자', '봄', 'AI Original · 룩북ON'],
+        en: ['Strawberry', 'picking', 'greenhouse', 'AI Original · LOOKBOOK ON'],
+        ja: ['温室', 'いちご摘み', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3255,14 +3255,14 @@ window.LOOKBOOK = {
       palette: ['#D9C2D2', '#C1B9D5', '#EED5D2', '#BD9FAD'],
       title: { ko: '우주복 아기자기 소녀', en: 'Pastel Astronaut Girl', ja: 'パステル宇宙飛行士の女の子' },
       caption: {
-        ko: '분홍 우주복과 헬멧을 쓰고 행성과 별이 떠다니는 파스텔 우주를 날아다니는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a pink spacesuit and helmet, floating through a pastel space of planets and stars. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ピンクの宇宙服とヘルメット姿で、惑星と星が漂うパステルな宇宙を浮かぶ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '분홍 우주복과 헬멧을 쓰고 행성과 별이 떠다니는 파스텔 우주를 날아다니는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a pink spacesuit and helmet, floating through a pastel space of planets and stars. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ピンクの宇宙服とヘルメット姿で、惑星と星が漂うパステルな宇宙を浮かぶ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['우주복', '행성', '파스텔', '판타지', '산이 AI Original'],
-        en: ['Pastel', 'astronaut', 'girl', 'Sani AI Original'],
-        ja: ['パステル宇宙飛行士', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['우주복', '행성', '파스텔', '판타지', 'AI Original · 룩북ON'],
+        en: ['Pastel', 'astronaut', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['パステル宇宙飛行士', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3271,14 +3271,14 @@ window.LOOKBOOK = {
       palette: ['#519EC9', '#E1C59F', '#C4DCDF', '#BD8B71'],
       title: { ko: '서핑보드 비치 소녀', en: 'Surfboard Beach Girl', ja: 'サーフボードとビーチガール' },
       caption: {
-        ko: '파도가 치는 해변을 꽃무늬 서핑 셔츠 차림으로 서핑보드를 끼고 달리는 금발 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Running along the surf in a floral surf shirt, surfboard under her arm. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '波打ち際のビーチを、花柄のサーフシャツ姿でサーフボードを抱えて走る金髪の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '파도가 치는 해변을 꽃무늬 서핑 셔츠 차림으로 서핑보드를 끼고 달리는 금발 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Running along the surf in a floral surf shirt, surfboard under her arm. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '波打ち際のビーチを、花柄のサーフシャツ姿でサーフボードを抱えて走る金髪の女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['서핑', '비치', '서핑보드', '여름', '산이 AI Original'],
-        en: ['Surfboard', 'beach', 'girl', 'Sani AI Original'],
-        ja: ['サーフボード', 'ビーチガール', 'イラスト', 'Sani AI Original']
+        ko: ['서핑', '비치', '서핑보드', '여름', 'AI Original · 룩북ON'],
+        en: ['Surfboard', 'beach', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['サーフボード', 'ビーチガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3287,14 +3287,14 @@ window.LOOKBOOK = {
       palette: ['#B18D77', '#8B594C', '#DEC2A2', '#3C3A4A'],
       title: { ko: '겨울 야시장 호떡 소녀', en: 'Winter Night Market Snack Girl', ja: '冬の夜市でホットスナック' },
       caption: {
-        ko: '눈이 흩날리는 겨울 야시장, 퍼 코트와 귀마개 차림으로 꼬치 간식을 함께 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a snowy winter night market, a fur-trimmed coat and earmuffs, holding a warm skewer snack. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雪舞う冬の夜市で、ファーコートと耳当て姿で温かい串ものを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '눈이 흩날리는 겨울 야시장, 퍼 코트와 귀마개 차림으로 꼬치 간식을 함께 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a snowy winter night market, a fur-trimmed coat and earmuffs, holding a warm skewer snack. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪舞う冬の夜市で、ファーコートと耳当て姿で温かい串ものを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['야시장', '겨울', '포장마차', '간식', '산이 AI Original'],
-        en: ['Winter', 'night', 'market', 'snack', 'Sani AI Original'],
-        ja: ['夜市', 'ホットスナック', 'イラスト', 'Sani AI Original']
+        ko: ['야시장', '겨울', '포장마차', '간식', 'AI Original · 룩북ON'],
+        en: ['Winter', 'night', 'market', 'snack', 'AI Original · LOOKBOOK ON'],
+        ja: ['夜市', 'ホットスナック', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3303,14 +3303,14 @@ window.LOOKBOOK = {
       palette: ['#EAE0CB', '#C5AD90', '#8D7561', '#353234'],
       title: { ko: '피아노 치는 교복 소녀', en: 'School Uniform Girl at the Piano', ja: '制服でピアノを弾く女の子' },
       caption: {
-        ko: '햇살이 드는 음악실 창가, 흰 블라우스와 베이지 스커트 차림으로 피아노를 치는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a sunny music-room window, playing the piano in a white blouse and beige skirt. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '日差しの音楽室の窓辺で、白いブラウスとベージュのスカート姿でピアノを弾く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살이 드는 음악실 창가, 흰 블라우스와 베이지 스커트 차림으로 피아노를 치는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a sunny music-room window, playing the piano in a white blouse and beige skirt. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しの音楽室の窓辺で、白いブラウスとベージュのスカート姿でピアノを弾く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['피아노', '교복', '음악실', '봄', '산이 AI Original'],
-        en: ['School', 'uniform', 'girl', 'piano', 'Sani AI Original'],
-        ja: ['制服', 'ピアノ', '弾く女', 'Sani AI Original']
+        ko: ['피아노', '교복', '음악실', '봄', 'AI Original · 룩북ON'],
+        en: ['School', 'uniform', 'girl', 'piano', 'AI Original · LOOKBOOK ON'],
+        ja: ['制服', 'ピアノ', '弾く女', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3319,14 +3319,14 @@ window.LOOKBOOK = {
       palette: ['#243230', '#46574F', '#7F8070', '#BFB193'],
       title: { ko: '숲속 꽃요정 소녀', en: 'Flower Fairy in the Forest', ja: '森の花の妖精' },
       caption: {
-        ko: '햇살이 스며드는 깊은 숲, 꽃관과 초록 드레스, 반짝이는 날개를 단 요정 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Deep in a sun-dappled forest, a fairy with a flower crown, green dress and shimmering wings. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '木漏れ日の深い森で、花冠と緑のドレス、光る羽を持つ妖精の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살이 스며드는 깊은 숲, 꽃관과 초록 드레스, 반짝이는 날개를 단 요정 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Deep in a sun-dappled forest, a fairy with a flower crown, green dress and shimmering wings. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '木漏れ日の深い森で、花冠と緑のドレス、光る羽を持つ妖精の女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['요정', '숲', '꽃관', '봄', '산이 AI Original'],
-        en: ['Flower', 'fairy', 'forest', 'Sani AI Original'],
-        ja: ['妖精', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['요정', '숲', '꽃관', '봄', 'AI Original · 룩북ON'],
+        en: ['Flower', 'fairy', 'forest', 'AI Original · LOOKBOOK ON'],
+        ja: ['妖精', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3335,14 +3335,14 @@ window.LOOKBOOK = {
       palette: ['#ADB777', '#DDD9D9', '#62725A', '#8ABBDE'],
       title: { ko: '벚꽃 거리 대학생 소녀', en: 'Cherry Blossom Street Campus Girl', ja: '桜通りの学生ガール' },
       caption: {
-        ko: '벚꽃이 만발한 캠퍼스 길, 데님 재킷과 남색 스커트 차림으로 손을 흔드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a campus street in full cherry blossom, waving in a denim jacket and navy skirt. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '桜が満開のキャンパス通りで、デニムジャケットと紺スカート姿で手を振る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '벚꽃이 만발한 캠퍼스 길, 데님 재킷과 남색 스커트 차림으로 손을 흔드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a campus street in full cherry blossom, waving in a denim jacket and navy skirt. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '桜が満開のキャンパス通りで、デニムジャケットと紺スカート姿で手を振る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['벚꽃', '캠퍼스', '데님재킷', '봄', '산이 AI Original'],
-        en: ['Cherry', 'blossom', 'street', 'campus', 'Sani AI Original'],
-        ja: ['桜通り', '学生ガール', 'イラスト', 'Sani AI Original']
+        ko: ['벚꽃', '캠퍼스', '데님재킷', '봄', 'AI Original · 룩북ON'],
+        en: ['Cherry', 'blossom', 'street', 'campus', 'AI Original · LOOKBOOK ON'],
+        ja: ['桜通り', '学生ガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3351,14 +3351,14 @@ window.LOOKBOOK = {
       palette: ['#9E7E60', '#C7AA89', '#664E3B', '#EBDDC0'],
       title: { ko: '도자기 공방 소녀', en: 'Pottery Studio Girl', ja: '陶芸工房の女の子' },
       caption: {
-        ko: '흙과 도자기가 가득한 공방에서 밴다나를 두르고 물레 앞에 앉아 접시를 빚는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a studio full of clay and pottery, wearing a bandana and shaping a plate at the wheel. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '土と陶器に囲まれた工房で、バンダナを巻いてろくろの前でお皿を形作る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '흙과 도자기가 가득한 공방에서 밴다나를 두르고 물레 앞에 앉아 접시를 빚는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a studio full of clay and pottery, wearing a bandana and shaping a plate at the wheel. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '土と陶器に囲まれた工房で、バンダナを巻いてろくろの前でお皿を形作る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['도자기', '공방', '물레', '가을', '산이 AI Original'],
-        en: ['Pottery', 'studio', 'girl', 'Sani AI Original'],
-        ja: ['陶芸工房', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['도자기', '공방', '물레', '가을', 'AI Original · 룩북ON'],
+        en: ['Pottery', 'studio', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['陶芸工房', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3367,14 +3367,14 @@ window.LOOKBOOK = {
       palette: ['#DFC4A1', '#A89E89', '#B6D9E6', '#776F5C'],
       title: { ko: '지중해 마을 베스파 소녀', en: 'Mediterranean Village Vespa Girl', ja: '地中海の街でベスパの女の子' },
       caption: {
-        ko: '알록달록한 지중해 마을 골목에서 노란 원피스를 입고 민트색 베스파 옆에 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a colorful Mediterranean alley, in a yellow dress beside a mint-colored scooter. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '色とりどりの地中海の路地で、黄色いワンピース姿でミント色のベスパのそばに立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '알록달록한 지중해 마을 골목에서 노란 원피스를 입고 민트색 베스파 옆에 선 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a colorful Mediterranean alley, in a yellow dress beside a mint-colored scooter. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '色とりどりの地中海の路地で、黄色いワンピース姿でミント色のベスパのそばに立つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['지중해', '베스파', '노란원피스', '여름', '산이 AI Original'],
-        en: ['Mediterranean', 'village', 'vespa', 'girl', 'Sani AI Original'],
-        ja: ['地中海', 'ベスパ', 'イラスト', 'Sani AI Original']
+        ko: ['지중해', '베스파', '노란원피스', '여름', 'AI Original · 룩북ON'],
+        en: ['Mediterranean', 'village', 'vespa', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['地中海', 'ベスパ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3383,14 +3383,14 @@ window.LOOKBOOK = {
       palette: ['#E8E7E1', '#B4BAB9', '#777778', '#468CCA'],
       title: { ko: '빨래 널기 옥상 소녀', en: 'Hanging Laundry on the Rooftop', ja: '屋上で洗濯物を干す女の子' },
       caption: {
-        ko: '파란 하늘 아래 옥상 빨랫줄에 하얀 시트를 널며 미소 짓는 흰 티 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Under a blue sky, hanging a white sheet on a rooftop clothesline in a white tee, smiling. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '青空の下、屋上の物干しに白いシーツを干しながら微笑む白Tシャツの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '파란 하늘 아래 옥상 빨랫줄에 하얀 시트를 널며 미소 짓는 흰 티 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Under a blue sky, hanging a white sheet on a rooftop clothesline in a white tee, smiling. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青空の下、屋上の物干しに白いシーツを干しながら微笑む白Tシャツの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['옥상', '빨래', '여름', '하늘', '산이 AI Original'],
-        en: ['Hanging', 'laundry', 'rooftop', 'Sani AI Original'],
-        ja: ['屋上', '洗濯物', '干す女', 'Sani AI Original']
+        ko: ['옥상', '빨래', '여름', '하늘', 'AI Original · 룩북ON'],
+        en: ['Hanging', 'laundry', 'rooftop', 'AI Original · LOOKBOOK ON'],
+        ja: ['屋上', '洗濯物', '干す女', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3399,14 +3399,14 @@ window.LOOKBOOK = {
       palette: ['#E1D0C9', '#F6E9E2', '#CEB2AD', '#AF8C81'],
       title: { ko: '파스텔 베이커리 소녀', en: 'Pastel Bakery Girl', ja: 'パステルなベーカリーガール' },
       caption: {
-        ko: '분홍 앞치마와 리본 머리띠 차림으로 마카롱이 진열된 파스텔 베이커리에서 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a pink apron and ribbon headband, smiling inside a pastel bakery full of macarons. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ピンクのエプロンとリボンのヘアバンド姿で、マカロンの並ぶパステルなベーカリーで笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '분홍 앞치마와 리본 머리띠 차림으로 마카롱이 진열된 파스텔 베이커리에서 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a pink apron and ribbon headband, smiling inside a pastel bakery full of macarons. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ピンクのエプロンとリボンのヘアバンド姿で、マカロンの並ぶパステルなベーカリーで笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['베이커리', '마카롱', '앞치마', '파스텔', '산이 AI Original'],
-        en: ['Pastel', 'bakery', 'girl', 'Sani AI Original'],
-        ja: ['パステルなベーカリーガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['베이커리', '마카롱', '앞치마', '파스텔', 'AI Original · 룩북ON'],
+        en: ['Pastel', 'bakery', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['パステルなベーカリーガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3415,14 +3415,14 @@ window.LOOKBOOK = {
       palette: ['#E1BFAF', '#B39E9C', '#906E5D', '#5A3B34'],
       title: { ko: '노을 해변 겨울 코트 소녀', en: 'Winter Coat at the Sunset Beach', ja: '夕焼けの海辺で冬コート' },
       caption: {
-        ko: '노을 지는 겨울 바다, 니트 비니와 목도리, 브라운 코트 차림으로 따뜻한 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a winter sea under sunset light, wearing a knit beanie, scarf and brown coat, holding a warm drink. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '夕焼けの冬の海辺で、ニット帽とマフラー、ブラウンのコート姿で温かい飲み物を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노을 지는 겨울 바다, 니트 비니와 목도리, 브라운 코트 차림으로 따뜻한 음료를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a winter sea under sunset light, wearing a knit beanie, scarf and brown coat, holding a warm drink. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けの冬の海辺で、ニット帽とマフラー、ブラウンのコート姿で温かい飲み物を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['겨울코트', '비니', '노을', '해변', '산이 AI Original'],
-        en: ['Winter', 'coat', 'sunset', 'beach', 'Sani AI Original'],
-        ja: ['夕焼け', '海辺', '冬コート', 'Sani AI Original']
+        ko: ['겨울코트', '비니', '노을', '해변', 'AI Original · 룩북ON'],
+        en: ['Winter', 'coat', 'sunset', 'beach', 'AI Original · LOOKBOOK ON'],
+        ja: ['夕焼け', '海辺', '冬コート', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3431,14 +3431,14 @@ window.LOOKBOOK = {
       palette: ['#99834C', '#C8AC6F', '#5D5E41', '#F0DDB7'],
       title: { ko: '귤밭 소녀', en: 'Tangerine Orchard Girl', ja: 'みかん畑の女の子' },
       caption: {
-        ko: '귤이 주렁주렁 열린 과수원에서 밀짚모자와 크림 니트 차림으로 귤 바구니를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In an orchard heavy with tangerines, wearing a straw hat and cream knit, holding a basket of fruit. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'みかんがたわわに実る果樹園で、麦わら帽子とクリーム色のニット姿でみかんの籠を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '귤이 주렁주렁 열린 과수원에서 밀짚모자와 크림 니트 차림으로 귤 바구니를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In an orchard heavy with tangerines, wearing a straw hat and cream knit, holding a basket of fruit. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'みかんがたわわに実る果樹園で、麦わら帽子とクリーム色のニット姿でみかんの籠を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['귤', '과수원', '밀짚모자', '겨울', '산이 AI Original'],
-        en: ['Tangerine', 'orchard', 'girl', 'Sani AI Original'],
-        ja: ['みかん畑', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['귤', '과수원', '밀짚모자', '겨울', 'AI Original · 룩북ON'],
+        en: ['Tangerine', 'orchard', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['みかん畑', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3447,14 +3447,14 @@ window.LOOKBOOK = {
       palette: ['#C0A487', '#584030', '#8D6E55', '#EAD9C1'],
       title: { ko: '바리스타 소녀', en: 'Barista Girl', ja: 'バリスタの女の子' },
       caption: {
-        ko: '아늑한 카페에서 갈색 앞치마를 두르고 라테아트를 완성해 컵을 내미는 바리스타 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a cozy café, a barista in a brown apron finishing latte art and offering the cup. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '居心地のよいカフェで、茶色のエプロン姿でラテアートを仕上げカップを差し出すバリスタの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '아늑한 카페에서 갈색 앞치마를 두르고 라테아트를 완성해 컵을 내미는 바리스타 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a cozy café, a barista in a brown apron finishing latte art and offering the cup. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '居心地のよいカフェで、茶色のエプロン姿でラテアートを仕上げカップを差し出すバリスタの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['바리스타', '라테아트', '카페', '앞치마', '산이 AI Original'],
-        en: ['Barista', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['バリスタ', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['바리스타', '라테아트', '카페', '앞치마', 'AI Original · 룩북ON'],
+        en: ['Barista', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['バリスタ', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3463,14 +3463,14 @@ window.LOOKBOOK = {
       palette: ['#18263B', '#3D4857', '#847775', '#DCBE9E'],
       title: { ko: '불꽃놀이 들고 밤바다 소녀', en: 'Sparkler by the Night Sea', ja: '夜の海で線香花火' },
       caption: {
-        ko: '별이 쏟아지는 밤바다 등대 앞, 크림 니트 차림으로 반짝이는 불꽃을 손에 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Before a lighthouse on a starry night sea, holding a sparkling firework in a cream knit. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '星降る夜の海の灯台の前で、クリーム色のニット姿で光る花火を手にする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '별이 쏟아지는 밤바다 등대 앞, 크림 니트 차림으로 반짝이는 불꽃을 손에 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Before a lighthouse on a starry night sea, holding a sparkling firework in a cream knit. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '星降る夜の海の灯台の前で、クリーム色のニット姿で光る花火を手にする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['밤바다', '불꽃놀이', '등대', '여름', '산이 AI Original'],
-        en: ['Sparkler', 'night', 'sea', 'Sani AI Original'],
-        ja: ['線香花火', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['밤바다', '불꽃놀이', '등대', '여름', 'AI Original · 룩북ON'],
+        en: ['Sparkler', 'night', 'sea', 'AI Original · LOOKBOOK ON'],
+        ja: ['線香花火', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3479,14 +3479,14 @@ window.LOOKBOOK = {
       palette: ['#EAD8D8', '#D9B5AC', '#B09A7B', '#7C6353'],
       title: { ko: '벚꽃 피크닉 소녀', en: 'Cherry Blossom Picnic Girl', ja: '桜のピクニックガール' },
       caption: {
-        ko: '벚꽃 아래 체크 피크닉 매트에서 라벤더 카디건과 분홍 스커트 차림으로 간식을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a gingham picnic blanket under cherry blossoms, in a lavender cardigan and pink skirt holding a treat. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '桜の下のチェックのピクニックシートで、ラベンダーのカーディガンとピンクのスカート姿でおやつを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '벚꽃 아래 체크 피크닉 매트에서 라벤더 카디건과 분홍 스커트 차림으로 간식을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a gingham picnic blanket under cherry blossoms, in a lavender cardigan and pink skirt holding a treat. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '桜の下のチェックのピクニックシートで、ラベンダーのカーディガンとピンクのスカート姿でおやつを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['벚꽃', '피크닉', '카디건', '봄', '산이 AI Original'],
-        en: ['Cherry', 'blossom', 'picnic', 'girl', 'Sani AI Original'],
-        ja: ['ピクニックガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['벚꽃', '피크닉', '카디건', '봄', 'AI Original · 룩북ON'],
+        en: ['Cherry', 'blossom', 'picnic', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ピクニックガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3495,14 +3495,14 @@ window.LOOKBOOK = {
       palette: ['#44382E', '#915E3A', '#D8985E', '#385A66'],
       title: { ko: 'LP방 화가 소녀', en: 'Painter in the Vinyl Room', ja: 'レコード部屋の画家ガール' },
       caption: {
-        ko: 'LP와 스피커가 가득한 방에서 노란 셔츠를 입고 직접 그린 그림을 들어 보이는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a room of vinyl records and speakers, wearing a yellow shirt and holding up her own painting. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'レコードとスピーカーだらけの部屋で、黄色いシャツ姿で自作の絵を掲げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: 'LP와 스피커가 가득한 방에서 노란 셔츠를 입고 직접 그린 그림을 들어 보이는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a room of vinyl records and speakers, wearing a yellow shirt and holding up her own painting. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'レコードとスピーカーだらけの部屋で、黄色いシャツ姿で自作の絵を掲げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['LP', '화가', '그림', '가을', '산이 AI Original'],
-        en: ['Painter', 'vinyl', 'room', 'Sani AI Original'],
-        ja: ['レコード部屋', '画家ガール', 'イラスト', 'Sani AI Original']
+        ko: ['LP', '화가', '그림', '가을', 'AI Original · 룩북ON'],
+        en: ['Painter', 'vinyl', 'room', 'AI Original · LOOKBOOK ON'],
+        ja: ['レコード部屋', '画家ガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3511,14 +3511,14 @@ window.LOOKBOOK = {
       palette: ['#B48D4D', '#E0BB62', '#70593A', '#BCBEAE'],
       title: { ko: '은행나무길 코트 소녀', en: 'Ginkgo Road Coat Girl', ja: '銀杏並木のコートガール' },
       caption: {
-        ko: '노란 은행잎이 흩날리는 길에서 머스터드 코트와 베레모 차림으로 손을 흔드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a path of falling yellow ginkgo leaves, waving in a mustard coat and beret. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '黄色い銀杏の葉が舞う道で、マスタード色のコートとベレー帽姿で手を振る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노란 은행잎이 흩날리는 길에서 머스터드 코트와 베레모 차림으로 손을 흔드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a path of falling yellow ginkgo leaves, waving in a mustard coat and beret. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '黄色い銀杏の葉が舞う道で、マスタード色のコートとベレー帽姿で手を振る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['은행나무', '코트', '베레모', '가을', '산이 AI Original'],
-        en: ['Ginkgo', 'road', 'coat', 'girl', 'Sani AI Original'],
-        ja: ['銀杏並木', 'コートガール', 'イラスト', 'Sani AI Original']
+        ko: ['은행나무', '코트', '베레모', '가을', 'AI Original · 룩북ON'],
+        en: ['Ginkgo', 'road', 'coat', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['銀杏並木', 'コートガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3527,14 +3527,14 @@ window.LOOKBOOK = {
       palette: ['#D4D1C0', '#ECEEE7', '#B4AD98', '#957D63'],
       title: { ko: '풀사이드 미모사 소녀', en: 'Poolside Mimosa Girl', ja: 'プールサイドでミモザ' },
       caption: {
-        ko: '야자수 리조트 수영장 선베드에서 민트 수영복과 선글라스 차림으로 오렌지 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a palm resort pool lounger in a mint swimsuit and sunglasses, holding an orange drink. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ヤシのリゾートプールのラウンジチェアで、ミント色の水着とサングラス姿でオレンジドリンクを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '야자수 리조트 수영장 선베드에서 민트 수영복과 선글라스 차림으로 오렌지 음료를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a palm resort pool lounger in a mint swimsuit and sunglasses, holding an orange drink. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ヤシのリゾートプールのラウンジチェアで、ミント色の水着とサングラス姿でオレンジドリンクを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['풀사이드', '수영복', '선글라스', '여름', '산이 AI Original'],
-        en: ['Poolside', 'mimosa', 'girl', 'Sani AI Original'],
-        ja: ['プールサイド', 'ミモザ', 'イラスト', 'Sani AI Original']
+        ko: ['풀사이드', '수영복', '선글라스', '여름', 'AI Original · 룩북ON'],
+        en: ['Poolside', 'mimosa', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['プールサイド', 'ミモザ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3543,14 +3543,14 @@ window.LOOKBOOK = {
       palette: ['#3C313E', '#77606B', '#E3CFC9', '#B1939A'],
       title: { ko: '무대 아이돌 소녀', en: 'Stage Idol Girl', ja: 'ステージアイドルの女の子' },
       caption: {
-        ko: '조명이 쏟아지는 무대 위, 라벤더 스파클 무대복과 헤어핀 차림으로 반짝이는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a lit stage, wearing a lavender sparkly stage outfit and hairpins, beaming. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '照明の降り注ぐステージで、ラベンダーのキラキラ衣装とヘアピン姿で輝く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '조명이 쏟아지는 무대 위, 라벤더 스파클 무대복과 헤어핀 차림으로 반짝이는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a lit stage, wearing a lavender sparkly stage outfit and hairpins, beaming. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '照明の降り注ぐステージで、ラベンダーのキラキラ衣装とヘアピン姿で輝く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['아이돌', '무대', '스파클', '공연', '산이 AI Original'],
-        en: ['Stage', 'idol', 'girl', 'Sani AI Original'],
-        ja: ['ステージアイドル', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['아이돌', '무대', '스파클', '공연', 'AI Original · 룩북ON'],
+        en: ['Stage', 'idol', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ステージアイドル', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3559,14 +3559,14 @@ window.LOOKBOOK = {
       palette: ['#83856B', '#B1AF96', '#545341', '#DADED4'],
       title: { ko: '온실 카페 소녀', en: 'Greenhouse Café Girl', ja: '温室カフェの女の子' },
       caption: {
-        ko: '식물이 가득한 유리 온실 카페에서 브라운 스웨터 차림으로 따뜻한 음료를 감싸 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a plant-filled glasshouse café, wearing a brown sweater and cupping a warm drink. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '植物いっぱいのガラス温室カフェで、ブラウンのセーター姿で温かい飲み物を包むように持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '식물이 가득한 유리 온실 카페에서 브라운 스웨터 차림으로 따뜻한 음료를 감싸 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a plant-filled glasshouse café, wearing a brown sweater and cupping a warm drink. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '植物いっぱいのガラス温室カフェで、ブラウンのセーター姿で温かい飲み物を包むように持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['온실', '카페', '스웨터', '봄', '산이 AI Original'],
-        en: ['Greenhouse', 'cafe', 'girl', 'Sani AI Original'],
-        ja: ['温室カフェ', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['온실', '카페', '스웨터', '봄', 'AI Original · 룩북ON'],
+        en: ['Greenhouse', 'cafe', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['温室カフェ', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3575,14 +3575,14 @@ window.LOOKBOOK = {
       palette: ['#A79777', '#D8C19E', '#7A6E50', '#B8DAE6'],
       title: { ko: '시골길 자전거 소녀', en: 'Country Road Bicycle Girl', ja: '田舎道の自転車ガール' },
       caption: {
-        ko: '지중해풍 시골 마을 길에서 스트라이프 티와 반바지 차림으로 꽃 바구니 자전거 옆에 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a Mediterranean-style village road, in a striped tee and shorts beside a bicycle with a flower basket. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '地中海風の田舎町の道で、ストライプTと短パン姿で花籠付き自転車のそばに立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '지중해풍 시골 마을 길에서 스트라이프 티와 반바지 차림으로 꽃 바구니 자전거 옆에 선 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a Mediterranean-style village road, in a striped tee and shorts beside a bicycle with a flower basket. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '地中海風の田舎町の道で、ストライプTと短パン姿で花籠付き自転車のそばに立つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['자전거', '시골', '스트라이프', '봄', '산이 AI Original'],
-        en: ['Country', 'road', 'bicycle', 'girl', 'Sani AI Original'],
-        ja: ['田舎道', '自転車ガール', 'イラスト', 'Sani AI Original']
+        ko: ['자전거', '시골', '스트라이프', '봄', 'AI Original · 룩북ON'],
+        en: ['Country', 'road', 'bicycle', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['田舎道', '自転車ガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3591,14 +3591,14 @@ window.LOOKBOOK = {
       palette: ['#E7D1D2', '#947E8B', '#C6A4AE', '#625C5E'],
       title: { ko: '라벤더 밭 흰 원피스 소녀', en: 'White Dress in the Lavender Field', ja: 'ラベンダー畑の白ワンピ' },
       caption: {
-        ko: '보랏빛 라벤더가 끝없이 펼쳐진 들판에서 흰 원피스와 레이스 양산으로 돌아보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Looking back in a white dress with a lace parasol amid an endless purple lavender field. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紫のラベンダーが果てしなく広がる畑で、白いワンピースとレースの日傘で振り返る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '보랏빛 라벤더가 끝없이 펼쳐진 들판에서 흰 원피스와 레이스 양산으로 돌아보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Looking back in a white dress with a lace parasol amid an endless purple lavender field. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫のラベンダーが果てしなく広がる畑で、白いワンピースとレースの日傘で振り返る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['라벤더', '원피스', '양산', '여름', '산이 AI Original'],
-        en: ['White', 'dress', 'lavender', 'field', 'Sani AI Original'],
-        ja: ['ラベンダー畑', '白ワンピ', 'イラスト', 'Sani AI Original']
+        ko: ['라벤더', '원피스', '양산', '여름', 'AI Original · 룩북ON'],
+        en: ['White', 'dress', 'lavender', 'field', 'AI Original · LOOKBOOK ON'],
+        ja: ['ラベンダー畑', '白ワンピ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3607,14 +3607,14 @@ window.LOOKBOOK = {
       palette: ['#79675F', '#4D4142', '#A58B72', '#D8C3AB'],
       title: { ko: '골목 힙합 소녀', en: 'Alley Hip-hop Girl', ja: '路地のヒップホップガール' },
       caption: {
-        ko: '그래피티 벽이 있는 골목, 비니와 바시티 재킷, 카고 팬츠 차림으로 손을 주머니에 넣고 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a graffiti-walled alley, wearing a beanie, varsity jacket and cargo pants, hands in pockets. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'グラフィティの壁のある路地で、ニット帽とバーシティジャケット、カーゴパンツ姿でポケットに手を入れて立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '그래피티 벽이 있는 골목, 비니와 바시티 재킷, 카고 팬츠 차림으로 손을 주머니에 넣고 선 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a graffiti-walled alley, wearing a beanie, varsity jacket and cargo pants, hands in pockets. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'グラフィティの壁のある路地で、ニット帽とバーシティジャケット、カーゴパンツ姿でポケットに手を入れて立つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['힙합', '그래피티', '바시티', '스트릿', '산이 AI Original'],
-        en: ['Alley', 'hip-hop', 'girl', 'Sani AI Original'],
-        ja: ['路地', 'ヒップホップガール', 'イラスト', 'Sani AI Original']
+        ko: ['힙합', '그래피티', '바시티', '스트릿', 'AI Original · 룩북ON'],
+        en: ['Alley', 'hip-hop', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['路地', 'ヒップホップガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3623,14 +3623,14 @@ window.LOOKBOOK = {
       palette: ['#BEB9BE', '#DFD7D0', '#5B6786', '#918995'],
       title: { ko: '스케이트장 소녀', en: 'Ice Rink Girl', ja: 'スケートリンクの女の子' },
       caption: {
-        ko: '불빛이 반짝이는 야간 아이스링크에서 흰 니트와 털모자 차림으로 스케이트를 타는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a sparkling night ice rink, skating in a white sweater and fur-trimmed hat. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '灯りがきらめく夜のアイスリンクで、白いニットと毛皮付き帽子姿でスケートを楽しむ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '불빛이 반짝이는 야간 아이스링크에서 흰 니트와 털모자 차림으로 스케이트를 타는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a sparkling night ice rink, skating in a white sweater and fur-trimmed hat. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '灯りがきらめく夜のアイスリンクで、白いニットと毛皮付き帽子姿でスケートを楽しむ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['스케이트', '아이스링크', '겨울밤', '겨울', '산이 AI Original'],
-        en: ['Ice', 'rink', 'girl', 'Sani AI Original'],
-        ja: ['スケートリンク', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['스케이트', '아이스링크', '겨울밤', '겨울', 'AI Original · 룩북ON'],
+        en: ['Ice', 'rink', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['スケートリンク', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3639,14 +3639,14 @@ window.LOOKBOOK = {
       palette: ['#679184', '#39625C', '#4C9ED5', '#CEDBDB'],
       title: { ko: '호수 패들보드 소녀', en: 'Paddleboard on the Lake', ja: '湖でサップに乗る女の子' },
       caption: {
-        ko: '산과 파란 하늘을 배경으로 호수 위 패들보드에 앉아 노를 잡은 모자 쓴 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Sitting on a paddleboard on a mountain lake under blue sky, cap on and paddle in hand. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '山と青空を背に、湖のサップに座ってパドルを手にするキャップ姿の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '산과 파란 하늘을 배경으로 호수 위 패들보드에 앉아 노를 잡은 모자 쓴 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Sitting on a paddleboard on a mountain lake under blue sky, cap on and paddle in hand. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '山と青空を背に、湖のサップに座ってパドルを手にするキャップ姿の女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['패들보드', '호수', '여름', '물놀이', '산이 AI Original'],
-        en: ['Paddleboard', 'lake', 'AI art', 'Sani AI Original'],
-        ja: ['サップ', '乗る女', 'イラスト', 'Sani AI Original']
+        ko: ['패들보드', '호수', '여름', '물놀이', 'AI Original · 룩북ON'],
+        en: ['Paddleboard', 'lake', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['サップ', '乗る女', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3655,14 +3655,14 @@ window.LOOKBOOK = {
       palette: ['#9E8F78', '#8E6F50', '#C5B095', '#694B32'],
       title: { ko: '갤러리 인상파 그림 감상 소녀', en: 'Gallery Impressionist Painting Girl', ja: 'ギャラリーで印象派の絵を鑑賞する女の子' },
       caption: {
-        ko: '금빛 액자에 담긴 수련 그림 앞에서 베이지 원피스 차림으로 턱을 괸 채 감상하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Before a gold-framed water-lily painting, in a beige dress resting her chin, lost in thought. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '金の額縁に入った睡蓮の絵の前で、ベージュのワンピース姿で顎を支えながら鑑賞する女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '금빛 액자에 담긴 수련 그림 앞에서 베이지 원피스 차림으로 턱을 괸 채 감상하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Before a gold-framed water-lily painting, in a beige dress resting her chin, lost in thought. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '金の額縁に入った睡蓮の絵の前で、ベージュのワンピース姿で顎を支えながら鑑賞する女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['갤러리', '그림', '감상', '봄', '산이 AI Original'],
-        en: ['Gallery', 'impressionist', 'painting', 'girl', 'Sani AI Original'],
-        ja: ['ギャラリー', '印象派', '鑑賞する女', 'Sani AI Original']
+        ko: ['갤러리', '그림', '감상', '봄', 'AI Original · 룩북ON'],
+        en: ['Gallery', 'impressionist', 'painting', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ギャラリー', '印象派', '鑑賞する女', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3671,14 +3671,14 @@ window.LOOKBOOK = {
       palette: ['#6E707F', '#A18E89', '#D3B9AA', '#4B4E5C'],
       title: { ko: '빨래방 소녀', en: 'Laundromat Girl', ja: 'コインランドリーの女の子' },
       caption: {
-        ko: '형광등이 켜진 밤의 빨래방에서 라벤더 후드 차림으로 컵을 들고 기다리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a fluorescent-lit laundromat at night, waiting with a cup in a lavender hoodie. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '蛍光灯の灯る夜のコインランドリーで、ラベンダーのパーカー姿でカップを手に待つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '형광등이 켜진 밤의 빨래방에서 라벤더 후드 차림으로 컵을 들고 기다리는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a fluorescent-lit laundromat at night, waiting with a cup in a lavender hoodie. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '蛍光灯の灯る夜のコインランドリーで、ラベンダーのパーカー姿でカップを手に待つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['빨래방', '밤', '후드', '겨울', '산이 AI Original'],
-        en: ['Laundromat', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['コインランドリー', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['빨래방', '밤', '후드', '겨울', 'AI Original · 룩북ON'],
+        en: ['Laundromat', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['コインランドリー', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3687,14 +3687,14 @@ window.LOOKBOOK = {
       palette: ['#E2A595', '#BB8178', '#925C59', '#F6CDB7'],
       title: { ko: '노을 창가 솜사탕 소녀', en: 'Cotton Candy at the Sunset Window', ja: '夕焼けの窓辺と綿あめ' },
       caption: {
-        ko: '분홍 노을이 번지는 창가에서 분홍 카디건을 입고 솜사탕을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'By a window washed in pink sunset light, wearing a pink cardigan and holding cotton candy. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ピンクの夕焼けがにじむ窓辺で、ピンクのカーディガン姿で綿あめを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '분홍 노을이 번지는 창가에서 분홍 카디건을 입고 솜사탕을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'By a window washed in pink sunset light, wearing a pink cardigan and holding cotton candy. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ピンクの夕焼けがにじむ窓辺で、ピンクのカーディガン姿で綿あめを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['솜사탕', '노을', '창가', '가을', '산이 AI Original'],
-        en: ['Cotton', 'candy', 'sunset', 'window', 'Sani AI Original'],
-        ja: ['夕焼け', '窓辺', '綿あめ', 'Sani AI Original']
+        ko: ['솜사탕', '노을', '창가', '가을', 'AI Original · 룩북ON'],
+        en: ['Cotton', 'candy', 'sunset', 'window', 'AI Original · LOOKBOOK ON'],
+        ja: ['夕焼け', '窓辺', '綿あめ', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3703,14 +3703,14 @@ window.LOOKBOOK = {
       palette: ['#7F6451', '#BA9770', '#493A33', '#E9DABD'],
       title: { ko: '밴드룸 기타 소녀', en: 'Band Room Guitar Girl', ja: 'バンド部屋のギターガール' },
       caption: {
-        ko: '드럼과 앰프가 놓인 합주실에서 체크 셔츠를 입고 일렉기타를 멘 채 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a rehearsal room with drums and amps, laughing in a plaid shirt with an electric guitar slung on. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ドラムとアンプのある練習室で、チェックシャツ姿でエレキギターを掛けて笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '드럼과 앰프가 놓인 합주실에서 체크 셔츠를 입고 일렉기타를 멘 채 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a rehearsal room with drums and amps, laughing in a plaid shirt with an electric guitar slung on. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ドラムとアンプのある練習室で、チェックシャツ姿でエレキギターを掛けて笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['밴드', '일렉기타', '합주실', '음악', '산이 AI Original'],
-        en: ['Band', 'room', 'guitar', 'girl', 'Sani AI Original'],
-        ja: ['バンド部屋', 'ギターガール', 'イラスト', 'Sani AI Original']
+        ko: ['밴드', '일렉기타', '합주실', '음악', 'AI Original · 룩북ON'],
+        en: ['Band', 'room', 'guitar', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['バンド部屋', 'ギターガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3719,14 +3719,14 @@ window.LOOKBOOK = {
       palette: ['#97735B', '#BD997B', '#E1C4A7', '#664C3C'],
       title: { ko: '온천 료칸 소녀', en: 'Onsen Ryokan Girl', ja: '温泉旅館の女の子' },
       caption: {
-        ko: '단풍 든 료칸 마당, 꽃무늬 유카타 차림으로 노천탕에 발을 담그고 만두를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In an autumn ryokan yard, a floral yukata with feet in the hot spring, holding a steamed bun. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紅葉の旅館の中庭で、花柄浴衣姿で露天風呂に足を浸し、まんじゅうを手にする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '단풍 든 료칸 마당, 꽃무늬 유카타 차림으로 노천탕에 발을 담그고 만두를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In an autumn ryokan yard, a floral yukata with feet in the hot spring, holding a steamed bun. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紅葉の旅館の中庭で、花柄浴衣姿で露天風呂に足を浸し、まんじゅうを手にする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['온천', '료칸', '유카타', '가을', '산이 AI Original'],
-        en: ['Onsen', 'ryokan', 'girl', 'Sani AI Original'],
-        ja: ['温泉旅館', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['온천', '료칸', '유카타', '가을', 'AI Original · 룩북ON'],
+        en: ['Onsen', 'ryokan', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['温泉旅館', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3735,14 +3735,14 @@ window.LOOKBOOK = {
       palette: ['#DCCFAD', '#EEE6D8', '#B8B28A', '#908466'],
       title: { ko: '벚꽃 피크닉 화이트 니트 소녀', en: 'Spring Picnic in a White Knit', ja: '桜のピクニックで白ニット' },
       caption: {
-        ko: '벚꽃이 흩날리는 공원 피크닉 매트, 크림 카디건 차림으로 비눗방울을 날리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a picnic blanket in a cherry-blossom park, cream cardigan on, blowing soap bubbles. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '桜が舞う公園のピクニックシートで、クリーム色のカーディガン姿でシャボン玉を飛ばす女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '벚꽃이 흩날리는 공원 피크닉 매트, 크림 카디건 차림으로 비눗방울을 날리는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a picnic blanket in a cherry-blossom park, cream cardigan on, blowing soap bubbles. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '桜が舞う公園のピクニックシートで、クリーム色のカーディガン姿でシャボン玉を飛ばす女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['벚꽃', '피크닉', '비눗방울', '봄', '산이 AI Original'],
-        en: ['Spring', 'picnic', 'white', 'knit', 'Sani AI Original'],
-        ja: ['ピクニック', '白ニット', 'イラスト', 'Sani AI Original']
+        ko: ['벚꽃', '피크닉', '비눗방울', '봄', 'AI Original · 룩북ON'],
+        en: ['Spring', 'picnic', 'white', 'knit', 'AI Original · LOOKBOOK ON'],
+        ja: ['ピクニック', '白ニット', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3751,14 +3751,14 @@ window.LOOKBOOK = {
       palette: ['#2E384A', '#69645D', '#A59694', '#E2CCB6'],
       title: { ko: '한강 야경 피크닉 소녀', en: 'Night River Picnic Girl', ja: '夜景の川辺でピクニック' },
       caption: {
-        ko: '다리가 반짝이는 야경 아래 체크 매트에 앉아 노란 블라우스 차림으로 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a gingham mat under a glittering bridge at night, in a yellow blouse holding a drink. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '橋がきらめく夜景の下、チェックシートに座り黄色いブラウス姿で飲み物を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '다리가 반짝이는 야경 아래 체크 매트에 앉아 노란 블라우스 차림으로 음료를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a gingham mat under a glittering bridge at night, in a yellow blouse holding a drink. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '橋がきらめく夜景の下、チェックシートに座り黄色いブラウス姿で飲み物を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['야경', '피크닉', '블라우스', '여름', '산이 AI Original'],
-        en: ['Night', 'river', 'picnic', 'girl', 'Sani AI Original'],
-        ja: ['夜景', '川辺', 'ピクニック', 'Sani AI Original']
+        ko: ['야경', '피크닉', '블라우스', '여름', 'AI Original · 룩북ON'],
+        en: ['Night', 'river', 'picnic', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['夜景', '川辺', 'ピクニック', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3767,14 +3767,14 @@ window.LOOKBOOK = {
       palette: ['#DFD9C7', '#A5985F', '#C7B487', '#766E43'],
       title: { ko: '알프스 목장 양과 소녀', en: 'Alpine Meadow with Lambs', ja: 'アルプスの牧場で羊と' },
       caption: {
-        ko: '설산 아래 초록 목장에서 체크 원피스를 입고 새끼 양과 토끼를 안은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a green meadow below snowy peaks, wearing a gingham dress while hugging a lamb and a rabbit. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雪山の下の緑の牧場で、チェックワンピース姿で子羊とウサギを抱く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '설산 아래 초록 목장에서 체크 원피스를 입고 새끼 양과 토끼를 안은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a green meadow below snowy peaks, wearing a gingham dress while hugging a lamb and a rabbit. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪山の下の緑の牧場で、チェックワンピース姿で子羊とウサギを抱く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['목장', '양', '알프스', '봄', '산이 AI Original'],
-        en: ['Alpine', 'meadow', 'lambs', 'Sani AI Original'],
-        ja: ['アルプス', '牧場', 'イラスト', 'Sani AI Original']
+        ko: ['목장', '양', '알프스', '봄', 'AI Original · 룩북ON'],
+        en: ['Alpine', 'meadow', 'lambs', 'AI Original · LOOKBOOK ON'],
+        ja: ['アルプス', '牧場', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3783,14 +3783,14 @@ window.LOOKBOOK = {
       palette: ['#1D2027', '#4B4542', '#E7C2A3', '#977D65'],
       title: { ko: '루프탑 칵테일 파티 소녀', en: 'Rooftop Cocktail Party Girl', ja: 'ルーフトップでカクテルパーティー' },
       caption: {
-        ko: '도시 야경이 펼쳐진 루프탑에서 블랙 오프숄더 원피스 차림으로 민트 칵테일을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a rooftop above city lights, wearing a black off-shoulder dress and holding a mint cocktail. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '街の夜景が広がるルーフトップで、黒のオフショルダーワンピ姿でミント色のカクテルを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '도시 야경이 펼쳐진 루프탑에서 블랙 오프숄더 원피스 차림으로 민트 칵테일을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a rooftop above city lights, wearing a black off-shoulder dress and holding a mint cocktail. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '街の夜景が広がるルーフトップで、黒のオフショルダーワンピ姿でミント色のカクテルを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['루프탑', '칵테일', '블랙원피스', '야경', '산이 AI Original'],
-        en: ['Rooftop', 'cocktail', 'party', 'girl', 'Sani AI Original'],
-        ja: ['ルーフトップ', 'カクテルパーティー', 'イラスト', 'Sani AI Original']
+        ko: ['루프탑', '칵테일', '블랙원피스', '야경', 'AI Original · 룩북ON'],
+        en: ['Rooftop', 'cocktail', 'party', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ルーフトップ', 'カクテルパーティー', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3799,14 +3799,14 @@ window.LOOKBOOK = {
       palette: ['#573D73', '#7E76A3', '#DA9D7C', '#D4B4BC'],
       title: { ko: '볼링장 소녀', en: 'Bowling Alley Girl', ja: 'ボウリング場の女の子' },
       caption: {
-        ko: '네온 조명 볼링장에서 컬러풀한 볼링 셔츠와 청바지 차림으로 공을 높이 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a neon-lit bowling alley, lifting a ball high in a colorful bowling shirt and jeans. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ネオン照明のボウリング場で、カラフルなボウリングシャツとジーンズ姿でボールを高く掲げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '네온 조명 볼링장에서 컬러풀한 볼링 셔츠와 청바지 차림으로 공을 높이 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a neon-lit bowling alley, lifting a ball high in a colorful bowling shirt and jeans. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ネオン照明のボウリング場で、カラフルなボウリングシャツとジーンズ姿でボールを高く掲げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['볼링', '네온', '스포티', '게임', '산이 AI Original'],
-        en: ['Bowling', 'alley', 'girl', 'Sani AI Original'],
-        ja: ['ボウリング場', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['볼링', '네온', '스포티', '게임', 'AI Original · 룩북ON'],
+        en: ['Bowling', 'alley', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ボウリング場', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3815,14 +3815,14 @@ window.LOOKBOOK = {
       palette: ['#764C39', '#503124', '#9A6E56', '#C8A17C'],
       title: { ko: '벽난로 겨울 소녀', en: 'Winter Girl by the Fireplace', ja: '暖炉のそばの冬の女の子' },
       caption: {
-        ko: '불이 타오르는 통나무 벽난로 앞, 체크 잠옷 차림으로 쿠키를 들고 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In front of a crackling log fireplace, wearing plaid pajamas and holding a cookie with a smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '火の燃える丸太の暖炉の前で、チェックの部屋着姿でクッキーを手に笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '불이 타오르는 통나무 벽난로 앞, 체크 잠옷 차림으로 쿠키를 들고 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In front of a crackling log fireplace, wearing plaid pajamas and holding a cookie with a smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '火の燃える丸太の暖炉の前で、チェックの部屋着姿でクッキーを手に笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['벽난로', '잠옷', '쿠키', '겨울', '산이 AI Original'],
-        en: ['Winter', 'girl', 'fireplace', 'Sani AI Original'],
-        ja: ['暖炉', 'そば', 'イラスト', 'Sani AI Original']
+        ko: ['벽난로', '잠옷', '쿠키', '겨울', 'AI Original · 룩북ON'],
+        en: ['Winter', 'girl', 'fireplace', 'AI Original · LOOKBOOK ON'],
+        ja: ['暖炉', 'そば', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3831,14 +3831,14 @@ window.LOOKBOOK = {
       palette: ['#939076', '#626B5C', '#BABCA3', '#EDE2D5'],
       title: { ko: '배드민턴 소녀', en: 'Badminton Girl', ja: 'バドミントンガール' },
       caption: {
-        ko: '체육관 코트에서 민트색 반바지와 흰 티 차림으로 배드민턴 라켓을 들고 이마의 땀을 닦는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On an indoor court, in a mint shorts and white tee, wiping her brow with a badminton racket in hand. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '体育館のコートで、ミント色の短パンと白T姿、バドミントンのラケットを持って額の汗を拭う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '체육관 코트에서 민트색 반바지와 흰 티 차림으로 배드민턴 라켓을 들고 이마의 땀을 닦는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On an indoor court, in a mint shorts and white tee, wiping her brow with a badminton racket in hand. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '体育館のコートで、ミント色の短パンと白T姿、バドミントンのラケットを持って額の汗を拭う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['배드민턴', '체육관', '스포티', '여름', '산이 AI Original'],
-        en: ['Badminton', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['バドミントンガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['배드민턴', '체육관', '스포티', '여름', 'AI Original · 룩북ON'],
+        en: ['Badminton', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['バドミントンガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3847,14 +3847,14 @@ window.LOOKBOOK = {
       palette: ['#242F52', '#4E5271', '#907D7D', '#D1B7A9'],
       title: { ko: '별똥별 밤하늘 소녀', en: 'Shooting Stars Night Sky Girl', ja: '流れ星の夜空と女の子' },
       caption: {
-        ko: '별똥별이 쏟아지는 밤하늘, 망원경 옆 라일락 원피스 차림으로 손가락으로 별을 가리키는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Under shooting stars, in a lilac dress beside a telescope, pointing up at the night sky. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '流れ星が降る夜空、望遠鏡のそばでライラック色のワンピース姿、指で星を指す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '별똥별이 쏟아지는 밤하늘, 망원경 옆 라일락 원피스 차림으로 손가락으로 별을 가리키는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Under shooting stars, in a lilac dress beside a telescope, pointing up at the night sky. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '流れ星が降る夜空、望遠鏡のそばでライラック色のワンピース姿、指で星を指す女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['별똥별', '천체망원경', '밤하늘', '가을', '산이 AI Original'],
-        en: ['Shooting', 'stars', 'night', 'sky', 'Sani AI Original'],
-        ja: ['流れ星', '夜空', 'イラスト', 'Sani AI Original']
+        ko: ['별똥별', '천체망원경', '밤하늘', '가을', 'AI Original · 룩북ON'],
+        en: ['Shooting', 'stars', 'night', 'sky', 'AI Original · LOOKBOOK ON'],
+        ja: ['流れ星', '夜空', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3863,14 +3863,14 @@ window.LOOKBOOK = {
       palette: ['#A47B54', '#714E33', '#D2AE81', '#F4E6CC'],
       title: { ko: '골동품 찻집 소녀', en: 'Antique Teahouse Girl', ja: '骨董喫茶の女の子' },
       caption: {
-        ko: '골동품과 찻잔이 가득한 찻집에서 베레모와 베이지 니트 차림으로 홍차를 우려내는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a teahouse crammed with antiques and cups, in a beret and beige knit, pouring black tea. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '骨董品とティーカップの並ぶ喫茶店で、ベレー帽とベージュのニット姿で紅茶を注ぐ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '골동품과 찻잔이 가득한 찻집에서 베레모와 베이지 니트 차림으로 홍차를 우려내는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a teahouse crammed with antiques and cups, in a beret and beige knit, pouring black tea. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '骨董品とティーカップの並ぶ喫茶店で、ベレー帽とベージュのニット姿で紅茶を注ぐ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['찻집', '홍차', '골동품', '가을', '산이 AI Original'],
-        en: ['Antique', 'teahouse', 'girl', 'Sani AI Original'],
-        ja: ['骨董喫茶', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['찻집', '홍차', '골동품', '가을', 'AI Original · 룩북ON'],
+        en: ['Antique', 'teahouse', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['骨董喫茶', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3879,14 +3879,14 @@ window.LOOKBOOK = {
       palette: ['#86906E', '#B0B18E', '#D8D4BB', '#545F48'],
       title: { ko: '계곡 물놀이 소녀', en: 'Stream Day Girl', ja: '渓谷で水遊び' },
       caption: {
-        ko: '숲속 계곡 바위에 앉아 흰 티와 데님 쇼츠 차림으로 수박을 베어 물고 발을 담근 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Sitting on a streamside rock in a white tee and denim shorts, biting watermelon with feet in the water. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '森の渓谷の岩に座り、白Tとデニムショート姿でスイカをかじりながら足を水に浸す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '숲속 계곡 바위에 앉아 흰 티와 데님 쇼츠 차림으로 수박을 베어 물고 발을 담근 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Sitting on a streamside rock in a white tee and denim shorts, biting watermelon with feet in the water. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '森の渓谷の岩に座り、白Tとデニムショート姿でスイカをかじりながら足を水に浸す女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['계곡', '수박', '물놀이', '여름', '산이 AI Original'],
-        en: ['Stream', 'day', 'girl', 'Sani AI Original'],
-        ja: ['渓谷', '水遊び', 'イラスト', 'Sani AI Original']
+        ko: ['계곡', '수박', '물놀이', '여름', 'AI Original · 룩북ON'],
+        en: ['Stream', 'day', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['渓谷', '水遊び', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3895,14 +3895,14 @@ window.LOOKBOOK = {
       palette: ['#E4BEC5', '#C994AB', '#AE758E', '#5C4142'],
       title: { ko: '핑크 방 소녀', en: 'Pink Room Girl', ja: 'ピンクの部屋の女の子' },
       caption: {
-        ko: '거울과 포토카드가 붙은 핑크빛 방에서 카디건을 입고 커튼을 열며 윙크하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a pink room with mirrors and photocards, pulling the curtain open in a cardigan with a wink. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '鏡やフォトカードを貼ったピンクの部屋で、カーディガン姿でカーテンを開けウィンクする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '거울과 포토카드가 붙은 핑크빛 방에서 카디건을 입고 커튼을 열며 윙크하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a pink room with mirrors and photocards, pulling the curtain open in a cardigan with a wink. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '鏡やフォトカードを貼ったピンクの部屋で、カーディガン姿でカーテンを開けウィンクする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['핑크룸', '카디건', '거울', '봄', '산이 AI Original'],
-        en: ['Pink', 'room', 'girl', 'Sani AI Original'],
-        ja: ['ピンク', '部屋', 'イラスト', 'Sani AI Original']
+        ko: ['핑크룸', '카디건', '거울', '봄', 'AI Original · 룩북ON'],
+        en: ['Pink', 'room', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ピンク', '部屋', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3911,14 +3911,14 @@ window.LOOKBOOK = {
       palette: ['#E5E3DD', '#C0B1A9', '#93C0DF', '#7C7373'],
       title: { ko: '산토리니 블루 화이트 원피스 소녀', en: 'White Dress in Santorini', ja: 'サントリーニの白いワンピース' },
       caption: {
-        ko: '꽃이 핀 하얀 계단과 파란 지붕 사이, 오프숄더 화이트 원피스로 밀짚모자를 들고 돌아보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Between white steps and blue domes, looking back in an off-shoulder white dress, straw hat in hand. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '花咲く白い階段と青い屋根の間で、オフショルダーの白ワンピ姿に麦わら帽子を手に振り返る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '꽃이 핀 하얀 계단과 파란 지붕 사이, 오프숄더 화이트 원피스로 밀짚모자를 들고 돌아보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Between white steps and blue domes, looking back in an off-shoulder white dress, straw hat in hand. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '花咲く白い階段と青い屋根の間で、オフショルダーの白ワンピ姿に麦わら帽子を手に振り返る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['산토리니', '화이트원피스', '밀짚모자', '여름', '산이 AI Original'],
-        en: ['White', 'dress', 'santorini', 'Sani AI Original'],
-        ja: ['サントリーニ', '白いワンピース', 'イラスト', 'Sani AI Original']
+        ko: ['산토리니', '화이트원피스', '밀짚모자', '여름', 'AI Original · 룩북ON'],
+        en: ['White', 'dress', 'santorini', 'AI Original · LOOKBOOK ON'],
+        ja: ['サントリーニ', '白いワンピース', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3927,14 +3927,14 @@ window.LOOKBOOK = {
       palette: ['#EEDCC1', '#B8A697', '#AAD3ED', '#665652'],
       title: { ko: '놀이공원 츄러스 소녀', en: 'Churros at the Amusement Park', ja: '遊園地でチュロス' },
       caption: {
-        ko: '관람차가 돌아가는 놀이공원에서 곰돌이 머리띠와 노란 가디건 차림으로 츄러스를 먹는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At an amusement park with a Ferris wheel, wearing bear ears and a yellow cardigan while munching churros. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '観覧車が回る遊園地で、クマ耳カチューシャと黄色いカーディガン姿でチュロスを食べる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '관람차가 돌아가는 놀이공원에서 곰돌이 머리띠와 노란 가디건 차림으로 츄러스를 먹는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At an amusement park with a Ferris wheel, wearing bear ears and a yellow cardigan while munching churros. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '観覧車が回る遊園地で、クマ耳カチューシャと黄色いカーディガン姿でチュロスを食べる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['놀이공원', '츄러스', '관람차', '봄', '산이 AI Original'],
-        en: ['Churros', 'amusement', 'park', 'Sani AI Original'],
-        ja: ['遊園地', 'チュロス', 'イラスト', 'Sani AI Original']
+        ko: ['놀이공원', '츄러스', '관람차', '봄', 'AI Original · 룩북ON'],
+        en: ['Churros', 'amusement', 'park', 'AI Original · LOOKBOOK ON'],
+        ja: ['遊園地', 'チュロス', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3943,14 +3943,14 @@ window.LOOKBOOK = {
       palette: ['#646357', '#3F372E', '#8B8B7F', '#C7BCA9'],
       title: { ko: '비 오는 한옥 골목 소녀', en: 'Hanok Alley in the Rain', ja: '雨の韓屋路地の女の子' },
       caption: {
-        ko: '빗방울 맺힌 처마 아래 한옥 골목에 앉아 베이지 가디건 차림으로 손을 내미는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Sitting in a hanok alley under rain-dripping eaves, extending a hand in a beige cardigan. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雨粒の垂れる軒下の韓屋の路地に座り、ベージュのカーディガン姿で手を差し出す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '빗방울 맺힌 처마 아래 한옥 골목에 앉아 베이지 가디건 차림으로 손을 내미는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Sitting in a hanok alley under rain-dripping eaves, extending a hand in a beige cardigan. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雨粒の垂れる軒下の韓屋の路地に座り、ベージュのカーディガン姿で手を差し出す女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한옥', '비', '골목', '여름', '산이 AI Original'],
-        en: ['Hanok', 'alley', 'rain', 'Sani AI Original'],
-        ja: ['韓屋路地', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['한옥', '비', '골목', '여름', 'AI Original · 룩북ON'],
+        en: ['Hanok', 'alley', 'rain', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓屋路地', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3959,14 +3959,14 @@ window.LOOKBOOK = {
       palette: ['#D9C2A2', '#9C9D7D', '#C6DDE4', '#5A694E'],
       title: { ko: '한강 러닝 소녀', en: 'Han River Running Girl', ja: '漢江を走る女の子' },
       caption: {
-        ko: '강변 러닝 코스를 흰 모자와 코랄 탱크 차림으로 물병을 들고 달리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Running a riverside course in a white cap and coral tank, water bottle in hand. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '川沿いのコースを白いキャップとコーラルのタンクトップ姿で、水筒を持って走る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '강변 러닝 코스를 흰 모자와 코랄 탱크 차림으로 물병을 들고 달리는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Running a riverside course in a white cap and coral tank, water bottle in hand. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '川沿いのコースを白いキャップとコーラルのタンクトップ姿で、水筒を持って走る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['러닝', '한강', '스포티', '여름', '산이 AI Original'],
-        en: ['Han', 'river', 'running', 'girl', 'Sani AI Original'],
-        ja: ['漢江', '走る女', 'イラスト', 'Sani AI Original']
+        ko: ['러닝', '한강', '스포티', '여름', 'AI Original · 룩북ON'],
+        en: ['Han', 'river', 'running', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['漢江', '走る女', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3975,14 +3975,14 @@ window.LOOKBOOK = {
       palette: ['#613B34', '#6C6569', '#A0897C', '#D1B9A1'],
       title: { ko: '크리스마스 마켓 소녀', en: 'Christmas Market Girl', ja: 'クリスマスマーケットの女の子' },
       caption: {
-        ko: '트리와 목조 오두막이 늘어선 눈 오는 크리스마스 마켓, 빨간 비니와 머플러로 핫초코를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a snowy Christmas market of trees and wooden stalls, in a red beanie and scarf holding hot cocoa. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ツリーと木造の小屋が並ぶ雪のクリスマスマーケットで、赤いニット帽とマフラー姿にホットココアを持​つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '트리와 목조 오두막이 늘어선 눈 오는 크리스마스 마켓, 빨간 비니와 머플러로 핫초코를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a snowy Christmas market of trees and wooden stalls, in a red beanie and scarf holding hot cocoa. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ツリーと木造の小屋が並ぶ雪のクリスマスマーケットで、赤いニット帽とマフラー姿にホットココアを持​つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['크리스마스', '마켓', '핫초코', '겨울', '산이 AI Original'],
-        en: ['Christmas', 'market', 'girl', 'Sani AI Original'],
-        ja: ['クリスマスマーケット', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['크리스마스', '마켓', '핫초코', '겨울', 'AI Original · 룩북ON'],
+        en: ['Christmas', 'market', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['クリスマスマーケット', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -3991,14 +3991,14 @@ window.LOOKBOOK = {
       palette: ['#DDCABF', '#F3E8DE', '#B39F97', '#66544E'],
       title: { ko: '촬영장 화보 소녀', en: 'Studio Shoot Girl', ja: '撮影スタジオの女の子' },
       caption: {
-        ko: '조명과 카메라가 놓인 촬영장에서 리본 블라우스를 입고 포즈를 취하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a studio with lights and cameras, striking a pose in a bow blouse. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '照明とカメラのある撮影スタジオで、リボンブラウス姿でポーズを取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '조명과 카메라가 놓인 촬영장에서 리본 블라우스를 입고 포즈를 취하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a studio with lights and cameras, striking a pose in a bow blouse. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '照明とカメラのある撮影スタジオで、リボンブラウス姿でポーズを取る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['촬영장', '화보', '블라우스', '스튜디오', '산이 AI Original'],
-        en: ['Studio', 'shoot', 'girl', 'Sani AI Original'],
-        ja: ['撮影スタジオ', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['촬영장', '화보', '블라우스', '스튜디오', 'AI Original · 룩북ON'],
+        en: ['Studio', 'shoot', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['撮影スタジオ', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4007,14 +4007,14 @@ window.LOOKBOOK = {
       palette: ['#5E4A43', '#72717E', '#3E5273', '#B3876C'],
       title: { ko: '해변 밤 모닥불 소녀', en: 'Beach Campfire Girl', ja: '海辺の夜の焚き火' },
       caption: {
-        ko: '노을이 사그라드는 바닷가 모닥불 앞, 체크 담요를 두르고 손을 녹이는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Before a campfire on a dusk beach, wrapped in a plaid blanket warming her hands. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '夕焼けが沈む海辺の焚き火の前で、チェックの毛布をまとい手を温める女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노을이 사그라드는 바닷가 모닥불 앞, 체크 담요를 두르고 손을 녹이는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Before a campfire on a dusk beach, wrapped in a plaid blanket warming her hands. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けが沈む海辺の焚き火の前で、チェックの毛布をまとい手を温める女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['모닥불', '해변', '노을', '가을', '산이 AI Original'],
-        en: ['Beach', 'campfire', 'girl', 'Sani AI Original'],
-        ja: ['海辺', '焚き火', 'イラスト', 'Sani AI Original']
+        ko: ['모닥불', '해변', '노을', '가을', 'AI Original · 룩북ON'],
+        en: ['Beach', 'campfire', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['海辺', '焚き火', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4023,14 +4023,14 @@ window.LOOKBOOK = {
       palette: ['#C4AC96', '#EED8B9', '#CFE4E7', '#85786F'],
       title: { ko: '아이스크림 밴 소녀', en: 'Ice Cream Truck Girl', ja: 'アイスクリームカーの女の子' },
       caption: {
-        ko: '파스텔 아이스크림 트럭 앞, 노란 깅엄 원피스를 입고 소프트아이스크림을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Before a pastel ice cream truck, in a yellow gingham dress holding a soft-serve cone. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'パステルなアイスクリームカーの前で、黄色いギンガムワンピース姿でソフトクリームを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '파스텔 아이스크림 트럭 앞, 노란 깅엄 원피스를 입고 소프트아이스크림을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Before a pastel ice cream truck, in a yellow gingham dress holding a soft-serve cone. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'パステルなアイスクリームカーの前で、黄色いギンガムワンピース姿でソフトクリームを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['아이스크림', '트럭', '여름', '거리', '산이 AI Original'],
-        en: ['Ice', 'cream', 'truck', 'girl', 'Sani AI Original'],
-        ja: ['アイスクリームカー', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['아이스크림', '트럭', '여름', '거리', 'AI Original · 룩북ON'],
+        en: ['Ice', 'cream', 'truck', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['アイスクリームカー', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4039,14 +4039,14 @@ window.LOOKBOOK = {
       palette: ['#E9B78B', '#C3916B', '#9A6F42', '#684C29'],
       title: { ko: '가을 억새밭 소녀', en: 'Autumn Pampas Field Girl', ja: '秋のすすき畑の女の子' },
       caption: {
-        ko: '노을빛 억새밭에서 베이지 가디건과 플리츠 스커트 차림으로 바람에 머리카락을 날리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a sunset pampas field, wearing a beige cardigan and pleated skirt, hair blowing in the wind. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '夕焼けのすすき畑で、ベージュのカーディガンとプリーツスカート姿、髪を風になびかせる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노을빛 억새밭에서 베이지 가디건과 플리츠 스커트 차림으로 바람에 머리카락을 날리는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a sunset pampas field, wearing a beige cardigan and pleated skirt, hair blowing in the wind. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けのすすき畑で、ベージュのカーディガンとプリーツスカート姿、髪を風になびかせる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['억새', '가디건', '노을', '가을', '산이 AI Original'],
-        en: ['Autumn', 'pampas', 'field', 'girl', 'Sani AI Original'],
-        ja: ['すすき畑', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['억새', '가디건', '노을', '가을', 'AI Original · 룩북ON'],
+        en: ['Autumn', 'pampas', 'field', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['すすき畑', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4055,14 +4055,14 @@ window.LOOKBOOK = {
       palette: ['#D0B697', '#B28F70', '#EEDFC5', '#88614B'],
       title: { ko: '홈베이킹 소녀', en: 'Home Baking Girl', ja: 'おうちでお菓子作り' },
       caption: {
-        ko: '햇살 드는 주방에서 앞치마를 두르고 컵케이크에 크림을 짜는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a sunlit kitchen, wearing an apron and piping cream onto cupcakes. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '日差しのキッチンで、エプロン姿でカップケーキにクリームを絞る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살 드는 주방에서 앞치마를 두르고 컵케이크에 크림을 짜는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a sunlit kitchen, wearing an apron and piping cream onto cupcakes. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しのキッチンで、エプロン姿でカップケーキにクリームを絞る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['베이킹', '컵케이크', '주방', '겨울', '산이 AI Original'],
-        en: ['Home', 'baking', 'girl', 'Sani AI Original'],
-        ja: ['おうち', 'お菓子作り', 'イラスト', 'Sani AI Original']
+        ko: ['베이킹', '컵케이크', '주방', '겨울', 'AI Original · 룩북ON'],
+        en: ['Home', 'baking', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['おうち', 'お菓子作り', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4071,14 +4071,14 @@ window.LOOKBOOK = {
       palette: ['#E3DECB', '#7EBCCF', '#CD977C', '#697468'],
       title: { ko: '해변 스노클링 소녀', en: 'Snorkeling Beach Girl', ja: 'ビーチでスノーケリング' },
       caption: {
-        ko: '야자수 해변, 스노클 마스크를 머리에 쓰고 컬러 타월을 두른 해맑은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a palm beach, snorkel mask pushed up on her head, wrapped in a colorful towel. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ヤシのビーチで、シュノーケルマスクを頭に乗せカラフルなタオルを巻いた明るい女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '야자수 해변, 스노클 마스크를 머리에 쓰고 컬러 타월을 두른 해맑은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a palm beach, snorkel mask pushed up on her head, wrapped in a colorful towel. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ヤシのビーチで、シュノーケルマスクを頭に乗せカラフルなタオルを巻いた明るい女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['스노클링', '해변', '여름', '바다', '산이 AI Original'],
-        en: ['Snorkeling', 'beach', 'girl', 'Sani AI Original'],
-        ja: ['ビーチ', 'スノーケリング', 'イラスト', 'Sani AI Original']
+        ko: ['스노클링', '해변', '여름', '바다', 'AI Original · 룩북ON'],
+        en: ['Snorkeling', 'beach', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ビーチ', 'スノーケリング', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4087,14 +4087,14 @@ window.LOOKBOOK = {
       palette: ['#997761', '#775747', '#BB977F', '#E2C5B0'],
       title: { ko: '도서관 책꽂이 소녀', en: 'Library Bookshelf Girl', ja: '図書館の本棚の女の子' },
       caption: {
-        ko: '높은 서가가 층층이 이어진 도서관에서 분홍 스커트와 흰 카디건 차림으로 책을 꺼내는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a library of towering bookshelves, in a pink skirt and white cardigan, reaching for a book. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '高い書架が連なる図書館で、ピンクのスカートと白いカーディガン姿で本を手に取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '높은 서가가 층층이 이어진 도서관에서 분홍 스커트와 흰 카디건 차림으로 책을 꺼내는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a library of towering bookshelves, in a pink skirt and white cardigan, reaching for a book. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '高い書架が連なる図書館で、ピンクのスカートと白いカーディガン姿で本を手に取る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['도서관', '책', '카디건', '봄', '산이 AI Original'],
-        en: ['Library', 'bookshelf', 'girl', 'Sani AI Original'],
-        ja: ['図書館', '本棚', 'イラスト', 'Sani AI Original']
+        ko: ['도서관', '책', '카디건', '봄', 'AI Original · 룩북ON'],
+        en: ['Library', 'bookshelf', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['図書館', '本棚', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4103,14 +4103,14 @@ window.LOOKBOOK = {
       palette: ['#353443', '#6B5952', '#E6CEB2', '#AF9079'],
       title: { ko: '루프탑 카페 소녀', en: 'Rooftop Café Girl', ja: 'ルーフトップカフェの女の子' },
       caption: {
-        ko: '전구가 줄줄이 매달린 루프탑 카페에서 크림 니트 차림으로 아이스 음료를 감싼 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a rooftop café strung with bulbs, wearing a cream knit and holding an iced drink. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '電球が連なるルーフトップカフェで、クリーム色のニット姿でアイスドリンクを包み持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '전구가 줄줄이 매달린 루프탑 카페에서 크림 니트 차림으로 아이스 음료를 감싼 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a rooftop café strung with bulbs, wearing a cream knit and holding an iced drink. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '電球が連なるルーフトップカフェで、クリーム色のニット姿でアイスドリンクを包み持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['루프탑', '카페', '니트', '야경', '산이 AI Original'],
-        en: ['Rooftop', 'cafe', 'girl', 'Sani AI Original'],
-        ja: ['ルーフトップカフェ', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['루프탑', '카페', '니트', '야경', 'AI Original · 룩북ON'],
+        en: ['Rooftop', 'cafe', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ルーフトップカフェ', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4119,14 +4119,14 @@ window.LOOKBOOK = {
       palette: ['#D7B29E', '#F2DBC7', '#B88877', '#87594A'],
       title: { ko: '핑크 앞치마 초콜릿 소녀', en: 'Pink Apron Chocolate Girl', ja: 'ピンクのエプロンとチョコレート' },
       caption: {
-        ko: '주방에서 핑크 프릴 앞치마를 입고 하트 모양 초콜릿 상자를 내미는 수줍은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a pink frilly apron in the kitchen, shyly offering a heart-shaped box of chocolates. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'キッチンでピンクのフリルエプロン姿、ハート型のチョコレートの箱を差し出す照れ屋な女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '주방에서 핑크 프릴 앞치마를 입고 하트 모양 초콜릿 상자를 내미는 수줍은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a pink frilly apron in the kitchen, shyly offering a heart-shaped box of chocolates. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'キッチンでピンクのフリルエプロン姿、ハート型のチョコレートの箱を差し出す照れ屋な女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['초콜릿', '앞치마', '하트', '발렌타인', '산이 AI Original'],
-        en: ['Pink', 'apron', 'chocolate', 'girl', 'Sani AI Original'],
-        ja: ['ピンク', 'エプロン', 'チョコレート', 'Sani AI Original']
+        ko: ['초콜릿', '앞치마', '하트', '발렌타인', 'AI Original · 룩북ON'],
+        en: ['Pink', 'apron', 'chocolate', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ピンク', 'エプロン', 'チョコレート', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4135,14 +4135,14 @@ window.LOOKBOOK = {
       palette: ['#3C85BD', '#C1D1D5', '#8FA668', '#5B784A'],
       title: { ko: '들판 연날리기 소녀', en: 'Kite Flying in the Meadow', ja: '草原で凧揚げ' },
       caption: {
-        ko: '구름이 흐르는 초록 들판에서 흰 블라우스와 하늘색 스커트 차림으로 연을 날리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a green meadow of drifting clouds, flying a kite in a white blouse and sky-blue skirt. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雲の流れる緑の草原で、白いブラウスと空色のスカート姿で凧を揚げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '구름이 흐르는 초록 들판에서 흰 블라우스와 하늘색 스커트 차림으로 연을 날리는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a green meadow of drifting clouds, flying a kite in a white blouse and sky-blue skirt. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雲の流れる緑の草原で、白いブラウスと空色のスカート姿で凧を揚げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['연날리기', '들판', '봄', '하늘', '산이 AI Original'],
-        en: ['Kite', 'flying', 'meadow', 'Sani AI Original'],
-        ja: ['草原', '凧揚げ', 'イラスト', 'Sani AI Original']
+        ko: ['연날리기', '들판', '봄', '하늘', 'AI Original · 룩북ON'],
+        en: ['Kite', 'flying', 'meadow', 'AI Original · LOOKBOOK ON'],
+        ja: ['草原', '凧揚げ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4151,14 +4151,14 @@ window.LOOKBOOK = {
       palette: ['#B5A791', '#D8CCBE', '#F1EBE0', '#75665A'],
       title: { ko: '오피스 커피 소녀', en: 'Office Coffee Girl', ja: 'オフィスのコーヒーガール' },
       caption: {
-        ko: '채광 좋은 사무실에서 베이지 블레이저와 안경 차림으로 커피잔을 들고 안경을 고쳐 쓰는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a bright office, in a beige blazer and glasses, holding a coffee cup while adjusting her frames. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '採光の良いオフィスで、ベージュのブレザーと眼鏡姿でコーヒーカップを持ち、眼鏡を直す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '채광 좋은 사무실에서 베이지 블레이저와 안경 차림으로 커피잔을 들고 안경을 고쳐 쓰는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a bright office, in a beige blazer and glasses, holding a coffee cup while adjusting her frames. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '採光の良いオフィスで、ベージュのブレザーと眼鏡姿でコーヒーカップを持ち、眼鏡を直す女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['오피스', '블레이저', '커피', '커리어', '산이 AI Original'],
-        en: ['Office', 'coffee', 'girl', 'Sani AI Original'],
-        ja: ['オフィス', 'コーヒーガール', 'イラスト', 'Sani AI Original']
+        ko: ['오피스', '블레이저', '커피', '커리어', 'AI Original · 룩북ON'],
+        en: ['Office', 'coffee', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['オフィス', 'コーヒーガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4167,14 +4167,14 @@ window.LOOKBOOK = {
       palette: ['#BFBFB1', '#969C84', '#E4E5DA', '#606E5B'],
       title: { ko: '수국 정원 우산 소녀', en: 'Hydrangea Garden Umbrella Girl', ja: '紫陽花の庭で傘の女の子' },
       caption: {
-        ko: '수국이 만발한 돌담길, 하늘색 원피스 차림으로 투명 우산을 받고 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a stone-walled path of hydrangeas, walking under a clear umbrella in a sky-blue dress. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紫陽花が満開の石垣道を、空色のワンピース姿で透明な傘をさして歩く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '수국이 만발한 돌담길, 하늘색 원피스 차림으로 투명 우산을 받고 걷는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a stone-walled path of hydrangeas, walking under a clear umbrella in a sky-blue dress. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫陽花が満開の石垣道を、空色のワンピース姿で透明な傘をさして歩く女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['수국', '우산', '원피스', '여름', '산이 AI Original'],
-        en: ['Hydrangea', 'garden', 'umbrella', 'girl', 'Sani AI Original'],
-        ja: ['紫陽花', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['수국', '우산', '원피스', '여름', 'AI Original · 룩북ON'],
+        en: ['Hydrangea', 'garden', 'umbrella', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['紫陽花', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4183,14 +4183,14 @@ window.LOOKBOOK = {
       palette: ['#1A2A33', '#3E4B4B', '#DEC7B1', '#978883'],
       title: { ko: '반딧불 숲 흰 원피스 소녀', en: 'Firefly Forest White Dress Girl', ja: '蛍の森で白ワンピ' },
       caption: {
-        ko: '어둠이 내린 깊은 숲, 흰 원피스를 입고 손바닥에 모인 반딧불을 바라보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a deep forest at nightfall, wearing a white dress and gazing at fireflies gathered in her palms. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '闇の降りた深い森で、白いワンピース姿で手のひらに集まった蛍を見つめる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '어둠이 내린 깊은 숲, 흰 원피스를 입고 손바닥에 모인 반딧불을 바라보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a deep forest at nightfall, wearing a white dress and gazing at fireflies gathered in her palms. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '闇の降りた深い森で、白いワンピース姿で手のひらに集まった蛍を見つめる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['반딧불', '숲', '원피스', '여름', '산이 AI Original'],
-        en: ['Firefly', 'forest', 'white', 'dress', 'Sani AI Original'],
-        ja: ['白ワンピ', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['반딧불', '숲', '원피스', '여름', 'AI Original · 룩북ON'],
+        en: ['Firefly', 'forest', 'white', 'dress', 'AI Original · LOOKBOOK ON'],
+        ja: ['白ワンピ', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4199,14 +4199,14 @@ window.LOOKBOOK = {
       palette: ['#CDB392', '#EFDFD3', '#483F41', '#937F68'],
       title: { ko: '졸업식 꽃다발 소녀', en: 'Graduation Bouquet Girl', ja: '卒業式の花束ガール' },
       caption: {
-        ko: '벚꽃 피는 교정, 학사복 차림으로 노란 꽃다발을 안고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a cherry-blossom campus, wearing a graduation gown and hugging a yellow bouquet with a bright smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '桜のキャンパスで、卒業ガウン姿で黄色い花束を抱いて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '벚꽃 피는 교정, 학사복 차림으로 노란 꽃다발을 안고 환하게 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a cherry-blossom campus, wearing a graduation gown and hugging a yellow bouquet with a bright smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '桜のキャンパスで、卒業ガウン姿で黄色い花束を抱いて明るく笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['졸업식', '학사복', '꽃다발', '봄', '산이 AI Original'],
-        en: ['Graduation', 'bouquet', 'girl', 'Sani AI Original'],
-        ja: ['卒業式', '花束ガール', 'イラスト', 'Sani AI Original']
+        ko: ['졸업식', '학사복', '꽃다발', '봄', 'AI Original · 룩북ON'],
+        en: ['Graduation', 'bouquet', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['卒業式', '花束ガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4215,14 +4215,14 @@ window.LOOKBOOK = {
       palette: ['#DCB7AA', '#C9998D', '#EFD9CA', '#9A7773'],
       title: { ko: '파스텔 드레스 풍선 소녀', en: 'Pastel Dress Balloon Girl', ja: 'パステルドレスと風船' },
       caption: {
-        ko: '꽃과 비눗방울이 흩날리는 속에서 프릴 가득한 분홍 드레스를 입고 풍선을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Amid drifting flowers and bubbles, in a frilly pink dress holding balloons. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '花とシャボン玉が舞う中、フリルいっぱいのピンクのドレス姿で風船を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '꽃과 비눗방울이 흩날리는 속에서 프릴 가득한 분홍 드레스를 입고 풍선을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Amid drifting flowers and bubbles, in a frilly pink dress holding balloons. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '花とシャボン玉が舞う中、フリルいっぱいのピンクのドレス姿で風船を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['파스텔', '드레스', '풍선', '봄', '산이 AI Original'],
-        en: ['Pastel', 'dress', 'balloon', 'girl', 'Sani AI Original'],
-        ja: ['パステルドレス', '風船', 'イラスト', 'Sani AI Original']
+        ko: ['파스텔', '드레스', '풍선', '봄', 'AI Original · 룩북ON'],
+        en: ['Pastel', 'dress', 'balloon', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['パステルドレス', '風船', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4231,14 +4231,14 @@ window.LOOKBOOK = {
       palette: ['#54A7CC', '#95B7C6', '#DAE0DF', '#50798A'],
       title: { ko: '돌고래 배 위 소녀', en: 'Dolphins by the Boat Girl', ja: 'イルカとボートの女の子' },
       caption: {
-        ko: '하얀 배 난간에 기대어 바다 위로 뛰어오르는 돌고래를 바라보며 손을 흔드는 스트라이프 티 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Leaning on a boat rail, waving at dolphins leaping beside the boat, in a striped tee. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '白いボートの手すりにもたれ、海から跳ねるイルカに手を振るストライプTの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '하얀 배 난간에 기대어 바다 위로 뛰어오르는 돌고래를 바라보며 손을 흔드는 스트라이프 티 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Leaning on a boat rail, waving at dolphins leaping beside the boat, in a striped tee. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '白いボートの手すりにもたれ、海から跳ねるイルカに手を振るストライプTの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['돌고래', '보트', '바다', '여름', '산이 AI Original'],
-        en: ['Dolphins', 'boat', 'girl', 'Sani AI Original'],
-        ja: ['イルカ', 'ボート', 'イラスト', 'Sani AI Original']
+        ko: ['돌고래', '보트', '바다', '여름', 'AI Original · 룩북ON'],
+        en: ['Dolphins', 'boat', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['イルカ', 'ボート', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4247,14 +4247,14 @@ window.LOOKBOOK = {
       palette: ['#9F7553', '#C79E7B', '#6E4D37', '#EDD0B2'],
       title: { ko: '다락 침대 독서 소녀', en: 'Attic Bed Reading Girl', ja: '屋根裏のベッドで読書' },
       caption: {
-        ko: '아늑한 다락방, 푹신한 쿠션에 기대 책을 펼치고 귤을 곁들인 느긋한 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a cozy attic, leaning on soft cushions with a book open and oranges nearby. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '居心地のよい屋根裏で、ふかふかのクッションにもたれ本を広げ、みかんを添えるのんびりした女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '아늑한 다락방, 푹신한 쿠션에 기대 책을 펼치고 귤을 곁들인 느긋한 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a cozy attic, leaning on soft cushions with a book open and oranges nearby. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '居心地のよい屋根裏で、ふかふかのクッションにもたれ本を広げ、みかんを添えるのんびりした女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['다락방', '독서', '휴식', '겨울', '산이 AI Original'],
-        en: ['Attic', 'bed', 'reading', 'girl', 'Sani AI Original'],
-        ja: ['屋根裏', 'ベッド', '読書', 'Sani AI Original']
+        ko: ['다락방', '독서', '휴식', '겨울', 'AI Original · 룩북ON'],
+        en: ['Attic', 'bed', 'reading', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['屋根裏', 'ベッド', '読書', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4263,14 +4263,14 @@ window.LOOKBOOK = {
       palette: ['#BBB6A3', '#92907B', '#DEDDD3', '#575A4F'],
       title: { ko: '비 오는 트램 거리 소녀', en: 'Rainy Tram Street Girl', ja: '雨のトラム通り' },
       caption: {
-        ko: '노란 트램이 달리는 비 오는 유럽 거리, 베이지 트렌치코트 차림으로 서 있는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a rainy European street where a yellow tram passes, standing in a beige trench coat. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '黄色いトラムが走る雨のヨーロッパの街で、ベージュのトレンチコート姿で立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노란 트램이 달리는 비 오는 유럽 거리, 베이지 트렌치코트 차림으로 서 있는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a rainy European street where a yellow tram passes, standing in a beige trench coat. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '黄色いトラムが走る雨のヨーロッパの街で、ベージュのトレンチコート姿で立つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['트램', '비', '트렌치코트', '가을', '산이 AI Original'],
-        en: ['Rainy', 'tram', 'street', 'girl', 'Sani AI Original'],
-        ja: ['トラム通り', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['트램', '비', '트렌치코트', '가을', 'AI Original · 룩북ON'],
+        en: ['Rainy', 'tram', 'street', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['トラム通り', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4279,14 +4279,14 @@ window.LOOKBOOK = {
       palette: ['#B88F68', '#966647', '#DEBF95', '#614535'],
       title: { ko: '단풍 한옥 벽돌길 소녀', en: 'Autumn Hanok Wall Girl', ja: '秋の韓屋の石垣道' },
       caption: {
-        ko: '붉게 물든 단풍과 한옥 돌담길, 트렌치코트와 체크 스커트 차림으로 서 있는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Among red autumn leaves and hanok stone walls, standing in a trench coat and plaid skirt. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '赤く染まった紅葉と韓屋の石垣道で、トレンチコートとチェックのスカート姿で立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '붉게 물든 단풍과 한옥 돌담길, 트렌치코트와 체크 스커트 차림으로 서 있는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Among red autumn leaves and hanok stone walls, standing in a trench coat and plaid skirt. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '赤く染まった紅葉と韓屋の石垣道で、トレンチコートとチェックのスカート姿で立つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['단풍', '한옥', '벽돌길', '가을', '산이 AI Original'],
-        en: ['Autumn', 'hanok', 'wall', 'girl', 'Sani AI Original'],
-        ja: ['韓屋', '石垣道', 'イラスト', 'Sani AI Original']
+        ko: ['단풍', '한옥', '벽돌길', '가을', 'AI Original · 룩북ON'],
+        en: ['Autumn', 'hanok', 'wall', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓屋', '石垣道', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4295,14 +4295,14 @@ window.LOOKBOOK = {
       palette: ['#BDADCF', '#E8D4D7', '#9887A3', '#615B76'],
       title: { ko: 'DJ 소녀', en: 'DJ Girl', ja: 'DJガール' },
       caption: {
-        ko: '디스코볼이 빛나는 네온 방, 라벤더 헤어와 헤드폰을 쓰고 턴테이블을 조작하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a neon room with a glowing disco ball, lavender hair and headphones, working the turntables. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ディスコボールの光るネオンの部屋で、ラベンダーの髪とヘッドホン姿でターンテーブルを操る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '디스코볼이 빛나는 네온 방, 라벤더 헤어와 헤드폰을 쓰고 턴테이블을 조작하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a neon room with a glowing disco ball, lavender hair and headphones, working the turntables. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ディスコボールの光るネオンの部屋で、ラベンダーの髪とヘッドホン姿でターンテーブルを操る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['DJ', '네온', '턴테이블', '파티', '산이 AI Original'],
-        en: ['DJ', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['DJガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['DJ', '네온', '턴테이블', '파티', 'AI Original · 룩북ON'],
+        en: ['DJ', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['DJガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4311,14 +4311,14 @@ window.LOOKBOOK = {
       palette: ['#BEA97F', '#8E8862', '#565C3F', '#E1D0AA'],
       title: { ko: '강아지 산책 소녀', en: 'Dog Walking Girl', ja: '犬の散歩ガール' },
       caption: {
-        ko: '나무 그늘 산책로에서 핑크 후드를 입고 골든리트리버 목줄을 잡고 달리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a shaded path, running in a pink hoodie while holding a golden retriever on a leash. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '木陰の散歩道で、ピンクのパーカー姿でゴールデンレトリーバーのリードを持って走る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '나무 그늘 산책로에서 핑크 후드를 입고 골든리트리버 목줄을 잡고 달리는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a shaded path, running in a pink hoodie while holding a golden retriever on a leash. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '木陰の散歩道で、ピンクのパーカー姿でゴールデンレトリーバーのリードを持って走る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['강아지', '산책', '후드', '봄', '산이 AI Original'],
-        en: ['Dog', 'walking', 'girl', 'Sani AI Original'],
-        ja: ['散歩ガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['강아지', '산책', '후드', '봄', 'AI Original · 룩북ON'],
+        en: ['Dog', 'walking', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['散歩ガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4327,14 +4327,14 @@ window.LOOKBOOK = {
       palette: ['#5E6060', '#31353D', '#9D8067', '#DBB489'],
       title: { ko: '겨울 야시장 붕어빵 소녀', en: 'Winter Market Bungeoppang Girl', ja: '冬の夜市とたい焼き' },
       caption: {
-        ko: '눈이 내리는 저녁 골목, 머스터드 비니와 코트 차림으로 갓 구운 빵 봉지를 안은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a snowy evening alley, in a mustard beanie and coat, hugging a paper bag of fresh pastries. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雪の降る夕方の路地で、マスタード色のニット帽とコート姿で焼きたてのパンの袋を抱える女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '눈이 내리는 저녁 골목, 머스터드 비니와 코트 차림으로 갓 구운 빵 봉지를 안은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a snowy evening alley, in a mustard beanie and coat, hugging a paper bag of fresh pastries. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪の降る夕方の路地で、マスタード色のニット帽とコート姿で焼きたてのパンの袋を抱える女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['겨울', '야시장', '붕어빵', '길거리', '산이 AI Original'],
-        en: ['Winter', 'market', 'bungeoppang', 'girl', 'Sani AI Original'],
-        ja: ['夜市', 'たい焼き', 'イラスト', 'Sani AI Original']
+        ko: ['겨울', '야시장', '붕어빵', '길거리', 'AI Original · 룩북ON'],
+        en: ['Winter', 'market', 'bungeoppang', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['夜市', 'たい焼き', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4343,14 +4343,14 @@ window.LOOKBOOK = {
       palette: ['#373037', '#625250', '#8C7B78', '#D0BA9F'],
       title: { ko: '천문대 소녀', en: 'Observatory Girl', ja: '天文台の女の子' },
       caption: {
-        ko: '별이 쏟아지는 돔 천문대에서 흰 스웨터 차림으로 커다란 망원경을 들여다보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Inside a starry observatory dome, in a white sweater peering into a large telescope. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '星が降り注ぐドーム天文台で、白いセーター姿で大きな望遠鏡をのぞき込む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '별이 쏟아지는 돔 천문대에서 흰 스웨터 차림으로 커다란 망원경을 들여다보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Inside a starry observatory dome, in a white sweater peering into a large telescope. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '星が降り注ぐドーム天文台で、白いセーター姿で大きな望遠鏡をのぞき込む女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['천문대', '망원경', '별', '겨울', '산이 AI Original'],
-        en: ['Observatory', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['天文台', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['천문대', '망원경', '별', '겨울', 'AI Original · 룩북ON'],
+        en: ['Observatory', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['天文台', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4359,14 +4359,14 @@ window.LOOKBOOK = {
       palette: ['#9B7E59', '#C8A980', '#68533A', '#EAD9B8'],
       title: { ko: '베란다 가드닝 소녀', en: 'Balcony Gardening Girl', ja: 'ベランダガーデニング' },
       caption: {
-        ko: '화분이 가득한 베란다에서 노란 셔츠와 앞치마 차림으로 흙을 옮기며 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a plant-packed balcony, in a yellow shirt and apron, moving soil with a smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '鉢がいっぱいのベランダで、黄色いシャツとエプロン姿で土を移しながら笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '화분이 가득한 베란다에서 노란 셔츠와 앞치마 차림으로 흙을 옮기며 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a plant-packed balcony, in a yellow shirt and apron, moving soil with a smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '鉢がいっぱいのベランダで、黄色いシャツとエプロン姿で土を移しながら笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['베란다', '화분', '가드닝', '봄', '산이 AI Original'],
-        en: ['Balcony', 'gardening', 'girl', 'Sani AI Original'],
-        ja: ['ベランダガーデニング', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['베란다', '화분', '가드닝', '봄', 'AI Original · 룩북ON'],
+        en: ['Balcony', 'gardening', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ベランダガーデニング', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4375,14 +4375,14 @@ window.LOOKBOOK = {
       palette: ['#54A8CA', '#B9D8D7', '#A0A391', '#63726A'],
       title: { ko: '열대 바다 카약 소녀', en: 'Tropical Sea Kayak Girl', ja: '熱帯の海でカヤック' },
       caption: {
-        ko: '산호초가 보이는 맑은 열대 바다에서 밀짚모자와 구명조끼 차림으로 카약을 젓는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Paddling a kayak over clear tropical water and coral reefs in a straw hat and life vest. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'サンゴ礁の見える透明な熱帯の海で、麦わら帽子とライフジャケット姿でカヤックを漕ぐ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '산호초가 보이는 맑은 열대 바다에서 밀짚모자와 구명조끼 차림으로 카약을 젓는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Paddling a kayak over clear tropical water and coral reefs in a straw hat and life vest. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'サンゴ礁の見える透明な熱帯の海で、麦わら帽子とライフジャケット姿でカヤックを漕ぐ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['카약', '열대', '산호초', '여름', '산이 AI Original'],
-        en: ['Tropical', 'sea', 'kayak', 'girl', 'Sani AI Original'],
-        ja: ['熱帯', 'カヤック', 'イラスト', 'Sani AI Original']
+        ko: ['카약', '열대', '산호초', '여름', 'AI Original · 룩북ON'],
+        en: ['Tropical', 'sea', 'kayak', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['熱帯', 'カヤック', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4391,14 +4391,14 @@ window.LOOKBOOK = {
       palette: ['#A19667', '#5A9CC9', '#606552', '#C8D7D8'],
       title: { ko: '열기구 소녀', en: 'Hot Air Balloon Girl', ja: '熱気球の女の子' },
       caption: {
-        ko: '구름 위로 떠오른 무지개 열기구 바구니에서 팔을 활짝 벌리고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In the basket of a rainbow hot-air balloon above the clouds, arms wide in a bright laugh. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雲の上へ浮かぶ虹色の熱気球のゴンドラで、両手を広げて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '구름 위로 떠오른 무지개 열기구 바구니에서 팔을 활짝 벌리고 환하게 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In the basket of a rainbow hot-air balloon above the clouds, arms wide in a bright laugh. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雲の上へ浮かぶ虹色の熱気球のゴンドラで、両手を広げて明るく笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['열기구', '하늘', '여행', '여름', '산이 AI Original'],
-        en: ['Hot', 'air', 'balloon', 'girl', 'Sani AI Original'],
-        ja: ['熱気球', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['열기구', '하늘', '여행', '여름', 'AI Original · 룩북ON'],
+        en: ['Hot', 'air', 'balloon', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['熱気球', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4407,14 +4407,14 @@ window.LOOKBOOK = {
       palette: ['#F0D5BA', '#D0A98D', '#B4866C', '#664E46'],
       title: { ko: '다꾸 책상 소녀', en: 'Journaling Desk Girl', ja: 'デコ日記の机の女の子' },
       caption: {
-        ko: '스티커와 마스킹테이프가 가득한 책상에서 라벤더 니트 차림으로 일기를 꾸미는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a desk full of stickers and masking tape, decorating a journal in a lavender knit. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ステッカーとマスキングテープだらけの机で、ラベンダーのニット姿で日記をデコる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '스티커와 마스킹테이프가 가득한 책상에서 라벤더 니트 차림으로 일기를 꾸미는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a desk full of stickers and masking tape, decorating a journal in a lavender knit. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ステッカーとマスキングテープだらけの机で、ラベンダーのニット姿で日記をデコる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['다꾸', '일기', '스티커', '책상', '산이 AI Original'],
-        en: ['Journaling', 'desk', 'girl', 'Sani AI Original'],
-        ja: ['デコ日記', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['다꾸', '일기', '스티커', '책상', 'AI Original · 룩북ON'],
+        en: ['Journaling', 'desk', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['デコ日記', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4423,14 +4423,14 @@ window.LOOKBOOK = {
       palette: ['#2C342F', '#595344', '#D8B298', '#9A7B61'],
       title: { ko: '야외 영화관 소녀', en: 'Outdoor Cinema Girl', ja: '野外シネマの女の子' },
       caption: {
-        ko: '전구가 매달린 밤 잔디밭, 피크닉 매트에 앉아 팝콘을 들고 스크린을 보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a bulb-lit night lawn, sitting on a picnic mat with popcorn, watching a screen. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '電球の灯る夜の芝生で、ピクニックシートに座りポップコーンを手にスクリーンを見る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '전구가 매달린 밤 잔디밭, 피크닉 매트에 앉아 팝콘을 들고 스크린을 보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a bulb-lit night lawn, sitting on a picnic mat with popcorn, watching a screen. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '電球の灯る夜の芝生で、ピクニックシートに座りポップコーンを手にスクリーンを見る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['야외영화관', '팝콘', '밤', '여름', '산이 AI Original'],
-        en: ['Outdoor', 'cinema', 'girl', 'Sani AI Original'],
-        ja: ['野外シネマ', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['야외영화관', '팝콘', '밤', '여름', 'AI Original · 룩북ON'],
+        en: ['Outdoor', 'cinema', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['野外シネマ', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4439,14 +4439,14 @@ window.LOOKBOOK = {
       palette: ['#8BBBD3', '#686A65', '#EBF1F2', '#AE977A'],
       title: { ko: '등대 소녀', en: 'Lighthouse Girl', ja: '灯台の女の子' },
       caption: {
-        ko: '푸른 바다가 내려다보이는 하얀 등대 앞 목책, 스트라이프 티와 멜빵바지 차림으로 미소 짓는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a white lighthouse above blue sea, smiling in a striped tee and overalls. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '青い海を見下ろす白い灯台の前の木柵で、ストライプTとオーバーオール姿で微笑む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '푸른 바다가 내려다보이는 하얀 등대 앞 목책, 스트라이프 티와 멜빵바지 차림으로 미소 짓는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a white lighthouse above blue sea, smiling in a striped tee and overalls. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青い海を見下ろす白い灯台の前の木柵で、ストライプTとオーバーオール姿で微笑む女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['등대', '바다', '멜빵바지', '여름', '산이 AI Original'],
-        en: ['Lighthouse', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['灯台', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['등대', '바다', '멜빵바지', '여름', 'AI Original · 룩북ON'],
+        en: ['Lighthouse', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['灯台', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4455,14 +4455,14 @@ window.LOOKBOOK = {
       palette: ['#EADCC6', '#D0B699', '#AD8663', '#785339'],
       title: { ko: '한옥 아침상 한복 소녀', en: 'Hanbok Breakfast in a Hanok', ja: '韓屋の朝食と韓服' },
       caption: {
-        ko: '햇살 드는 한옥 방에서 연분홍 한복 차림으로 정갈한 아침상을 차려 젓가락을 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a sunlit hanok room, in a soft pink hanbok lifting chopsticks over a neat breakfast table. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '日差しの韓屋の部屋で、淡いピンクの韓服姿で整った朝食の膳に箸を伸ばす女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살 드는 한옥 방에서 연분홍 한복 차림으로 정갈한 아침상을 차려 젓가락을 드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a sunlit hanok room, in a soft pink hanbok lifting chopsticks over a neat breakfast table. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しの韓屋の部屋で、淡いピンクの韓服姿で整った朝食の膳に箸を伸ばす女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한복', '한옥', '아침상', '전통', '산이 AI Original'],
-        en: ['Hanbok', 'breakfast', 'hanok', 'Sani AI Original'],
-        ja: ['韓屋', '朝食', '韓服', 'Sani AI Original']
+        ko: ['한복', '한옥', '아침상', '전통', 'AI Original · 룩북ON'],
+        en: ['Hanbok', 'breakfast', 'hanok', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓屋', '朝食', '韓服', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4471,14 +4471,14 @@ window.LOOKBOOK = {
       palette: ['#98AC70', '#CED7DB', '#474946', '#5D9FDC'],
       title: { ko: '양궁 소녀', en: 'Archery Girl', ja: 'アーチェリーガール' },
       caption: {
-        ko: '초록 잔디 양궁장에서 활시위를 당겨 과녁을 겨누는 집중한 표정의 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a green archery range, drawing the bowstring with a focused expression toward the target. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '緑の芝のアーチェリー場で、弓を引き絞り的を狙う集中した表情の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '초록 잔디 양궁장에서 활시위를 당겨 과녁을 겨누는 집중한 표정의 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a green archery range, drawing the bowstring with a focused expression toward the target. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '緑の芝のアーチェリー場で、弓を引き絞り的を狙う集中した表情の女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['양궁', '스포티', '집중', '여름', '산이 AI Original'],
-        en: ['Archery', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['アーチェリーガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['양궁', '스포티', '집중', '여름', 'AI Original · 룩북ON'],
+        en: ['Archery', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['アーチェリーガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4487,14 +4487,14 @@ window.LOOKBOOK = {
       palette: ['#7D675D', '#4D4244', '#8786A2', '#D6B2A0'],
       title: { ko: '기차역 노을 소녀', en: 'Sunset Train Platform Girl', ja: '夕暮れの駅のホーム' },
       caption: {
-        ko: '노을빛 기차역 플랫폼, 베이지 재킷 차림으로 캐리어를 끌고 서 있는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a sunset train platform, standing with a suitcase in a beige jacket. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '夕焼けの駅のホームで、ベージュのジャケット姿でスーツケースを引き立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노을빛 기차역 플랫폼, 베이지 재킷 차림으로 캐리어를 끌고 서 있는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a sunset train platform, standing with a suitcase in a beige jacket. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夕焼けの駅のホームで、ベージュのジャケット姿でスーツケースを引き立つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['기차역', '노을', '여행', '가을', '산이 AI Original'],
-        en: ['Sunset', 'train', 'platform', 'girl', 'Sani AI Original'],
-        ja: ['夕暮れ', 'ホーム', 'イラスト', 'Sani AI Original']
+        ko: ['기차역', '노을', '여행', '가을', 'AI Original · 룩북ON'],
+        en: ['Sunset', 'train', 'platform', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['夕暮れ', 'ホーム', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4503,14 +4503,14 @@ window.LOOKBOOK = {
       palette: ['#CAC3AB', '#E7E5D3', '#A2A189', '#747965'],
       title: { ko: '유리 온실 나비 소녀', en: 'Glasshouse Butterfly Girl', ja: 'ガラス温室と蝶' },
       caption: {
-        ko: '넝쿨과 꽃이 가득한 유리 온실에서 민트 원피스 차림으로 손끝에 앉은 나비를 바라보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a glasshouse full of vines and flowers, in a mint dress gazing at a butterfly on her fingertip. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'つると花に満ちたガラス温室で、ミント色のワンピース姿で指先に止まった蝶を見つめる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '넝쿨과 꽃이 가득한 유리 온실에서 민트 원피스 차림으로 손끝에 앉은 나비를 바라보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a glasshouse full of vines and flowers, in a mint dress gazing at a butterfly on her fingertip. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'つると花に満ちたガラス温室で、ミント色のワンピース姿で指先に止まった蝶を見つめる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['온실', '나비', '원피스', '봄', '산이 AI Original'],
-        en: ['Glasshouse', 'butterfly', 'girl', 'Sani AI Original'],
-        ja: ['ガラス温室', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['온실', '나비', '원피스', '봄', 'AI Original · 룩북ON'],
+        en: ['Glasshouse', 'butterfly', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ガラス温室', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4519,14 +4519,14 @@ window.LOOKBOOK = {
       palette: ['#F4ECE3', '#FEFDFC', '#C8AB8D', '#6B5A45'],
       title: { ko: '미니멀 스트릿 라인 일러스트', en: 'Minimal Street Style Line Art', ja: 'ミニマルなストリート線画' },
       caption: {
-        ko: '새하얀 배경, 트렌치코트와 캡모자, 커피잔, 신호등만 얇은 선으로 담은 미니멀 스트릿 화보. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On white, thin lines of a trench coat, cap, coffee cup and traffic light — a minimal street-style piece. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '真っ白な背景に、トレンチコートとキャップ、コーヒーカップ、信号だけを細い線で描いたミニマルストリート画。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '새하얀 배경, 트렌치코트와 캡모자, 커피잔, 신호등만 얇은 선으로 담은 미니멀 스트릿 화보. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On white, thin lines of a trench coat, cap, coffee cup and traffic light — a minimal street-style piece. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '真っ白な背景に、トレンチコートとキャップ、コーヒーカップ、信号だけを細い線で描いたミニマルストリート画。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['미니멀', '라인일러스트', '트렌치코트', '스트릿', '산이 AI Original'],
-        en: ['Minimal', 'street', 'style', 'line', 'Sani AI Original'],
-        ja: ['ミニマルなストリート線画', 'ファッション', 'ルック', 'Sani AI Original']
+        ko: ['미니멀', '라인일러스트', '트렌치코트', '스트릿', 'AI Original · 룩북ON'],
+        en: ['Minimal', 'street', 'style', 'line', 'AI Original · LOOKBOOK ON'],
+        ja: ['ミニマルなストリート線画', 'ファッション', 'ルック', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4535,14 +4535,14 @@ window.LOOKBOOK = {
       palette: ['#81858C', '#B5B7BB', '#DDDAD5', '#5C5D5E'],
       title: { ko: '눈사람 소녀', en: 'Snowman Girl', ja: '雪だるまと女の子' },
       caption: {
-        ko: '눈 내리는 마을 광장에서 청록 파카와 비니 차림으로 눈사람과 함께 V사인을 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a snowy village square, in a teal parka and beanie, flashing a peace sign beside a snowman. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雪の降る村の広場で、青緑のパーカーとニット帽姿で雪だるまと一緒にピースサインをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '눈 내리는 마을 광장에서 청록 파카와 비니 차림으로 눈사람과 함께 V사인을 하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a snowy village square, in a teal parka and beanie, flashing a peace sign beside a snowman. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪の降る村の広場で、青緑のパーカーとニット帽姿で雪だるまと一緒にピースサインをする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['눈사람', '눈', '비니', '겨울', '산이 AI Original'],
-        en: ['Snowman', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['雪だるま', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['눈사람', '눈', '비니', '겨울', 'AI Original · 룩북ON'],
+        en: ['Snowman', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['雪だるま', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4551,14 +4551,14 @@ window.LOOKBOOK = {
       palette: ['#D0DAD6', '#938167', '#605347', '#C7AF8C'],
       title: { ko: '수상시장 보트 소녀', en: 'Floating Market Boat Girl', ja: '水上マーケットのボート' },
       caption: {
-        ko: '과일을 가득 실은 나무배에 앉아 밀짚모자와 꽃무늬 원피스 차림으로 망고 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Sitting in a wooden boat piled with fruit, in a straw hat and floral dress, holding a mango drink. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '果物を満載した木の舟に座り、麦わら帽子と花柄ワンピース姿でマンゴードリンクを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '과일을 가득 실은 나무배에 앉아 밀짚모자와 꽃무늬 원피스 차림으로 망고 음료를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Sitting in a wooden boat piled with fruit, in a straw hat and floral dress, holding a mango drink. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '果物を満載した木の舟に座り、麦わら帽子と花柄ワンピース姿でマンゴードリンクを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['수상시장', '보트', '망고', '여름', '산이 AI Original'],
-        en: ['Floating', 'market', 'boat', 'girl', 'Sani AI Original'],
-        ja: ['水上マーケット', 'ボート', 'イラスト', 'Sani AI Original']
+        ko: ['수상시장', '보트', '망고', '여름', 'AI Original · 룩북ON'],
+        en: ['Floating', 'market', 'boat', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['水上マーケット', 'ボート', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4567,14 +4567,14 @@ window.LOOKBOOK = {
       palette: ['#ECDABB', '#CDB18B', '#AE8C69', '#7F5E45'],
       title: { ko: '토끼와 빵집 소녀', en: 'Rabbit and Bakery Girl', ja: 'うさぎとパン屋さん' },
       caption: {
-        ko: '토끼장 옆 빵집 카운터에서 크림 카디건 차림으로 토끼를 쓰다듬는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a bakery counter beside a rabbit hutch, stroking a rabbit in a cream cardigan. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'うさぎ小屋の隣のパン屋のカウンターで、クリーム色のカーディガン姿でうさぎをなでる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '토끼장 옆 빵집 카운터에서 크림 카디건 차림으로 토끼를 쓰다듬는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a bakery counter beside a rabbit hutch, stroking a rabbit in a cream cardigan. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'うさぎ小屋の隣のパン屋のカウンターで、クリーム色のカーディガン姿でうさぎをなでる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['토끼', '빵집', '카디건', '봄', '산이 AI Original'],
-        en: ['Rabbit', 'bakery', 'girl', 'Sani AI Original'],
-        ja: ['うさぎ', 'パン屋さん', 'イラスト', 'Sani AI Original']
+        ko: ['토끼', '빵집', '카디건', '봄', 'AI Original · 룩북ON'],
+        en: ['Rabbit', 'bakery', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['うさぎ', 'パン屋さん', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4583,14 +4583,14 @@ window.LOOKBOOK = {
       palette: ['#3F353E', '#8B615A', '#D3AA90', '#517581'],
       title: { ko: '네온 야시장 소녀', en: 'Neon Night Market Girl', ja: 'ネオン夜市の女の子' },
       caption: {
-        ko: '네온 간판이 번쩍이는 밤 시장 골목, 컬러풀한 재킷 차림으로 버블티를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a night-market alley of blinking neon signs, wearing a colorful jacket and holding bubble tea. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ネオン看板がきらめく夜の市場の路地で、カラフルなジャケット姿でタピオカミルクティーを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '네온 간판이 번쩍이는 밤 시장 골목, 컬러풀한 재킷 차림으로 버블티를 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a night-market alley of blinking neon signs, wearing a colorful jacket and holding bubble tea. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ネオン看板がきらめく夜の市場の路地で、カラフルなジャケット姿でタピオカミルクティーを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['야시장', '네온', '버블티', '밤', '산이 AI Original'],
-        en: ['Neon', 'night', 'market', 'girl', 'Sani AI Original'],
-        ja: ['ネオン夜市', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['야시장', '네온', '버블티', '밤', 'AI Original · 룩북ON'],
+        en: ['Neon', 'night', 'market', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ネオン夜市', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4599,14 +4599,14 @@ window.LOOKBOOK = {
       palette: ['#9D958B', '#686C6F', '#D2C0A9', '#3E3F43'],
       title: { ko: '실내 클라이밍 소녀', en: 'Indoor Climbing Girl', ja: 'インドアクライミング' },
       caption: {
-        ko: '형형색색의 홀드가 박힌 실내 암벽을 오르며 뒤돌아 웃는 청록 민소매 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Climbing an indoor wall of colorful holds, a teal tank girl looking back with a smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '色とりどりのホールドが付いた室内クライミングウォールを登り、振り返って笑う青緑のタンクトップの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '형형색색의 홀드가 박힌 실내 암벽을 오르며 뒤돌아 웃는 청록 민소매 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Climbing an indoor wall of colorful holds, a teal tank girl looking back with a smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '色とりどりのホールドが付いた室内クライミングウォールを登り、振り返って笑う青緑のタンクトップの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['클라이밍', '암벽', '스포티', '실내', '산이 AI Original'],
-        en: ['Indoor', 'climbing', 'girl', 'Sani AI Original'],
-        ja: ['インドアクライミング', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['클라이밍', '암벽', '스포티', '실내', 'AI Original · 룩북ON'],
+        en: ['Indoor', 'climbing', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['インドアクライミング', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4615,14 +4615,14 @@ window.LOOKBOOK = {
       palette: ['#301C19', '#63332B', '#9F5A4F', '#DBA690'],
       title: { ko: '암실 사진가 소녀', en: 'Darkroom Photographer Girl', ja: '暗室の写真家ガール' },
       caption: {
-        ko: '붉은 안전등이 켜진 암실에서 앞치마를 두르고 현상된 흑백 사진을 집어 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a red-lit darkroom, wearing an apron and lifting a developed black-and-white print. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '赤いセーフライトの暗室で、エプロン姿で現像したモノクロ写真を取り上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '붉은 안전등이 켜진 암실에서 앞치마를 두르고 현상된 흑백 사진을 집어 드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a red-lit darkroom, wearing an apron and lifting a developed black-and-white print. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '赤いセーフライトの暗室で、エプロン姿で現像したモノクロ写真を取り上げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['암실', '사진', '필름', '스튜디오', '산이 AI Original'],
-        en: ['Darkroom', 'photographer', 'girl', 'Sani AI Original'],
-        ja: ['暗室', '写真家ガール', 'イラスト', 'Sani AI Original']
+        ko: ['암실', '사진', '필름', '스튜디오', 'AI Original · 룩북ON'],
+        en: ['Darkroom', 'photographer', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['暗室', '写真家ガール', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4631,14 +4631,14 @@ window.LOOKBOOK = {
       palette: ['#E1E9E4', '#D3D3AC', '#ADB582', '#7B895A'],
       title: { ko: '꽃밭 하얀 원피스 소녀', en: 'White Dress in the Flower Field', ja: '花畑で白ワンピ' },
       caption: {
-        ko: '들꽃이 가득한 초록 언덕에서 하얀 원피스 차림으로 팔을 벌리고 바람을 맞는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a green hill of wildflowers, in a white dress with arms open to the breeze. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '野花に満ちた緑の丘で、白いワンピース姿で両手を広げ風を受ける女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '들꽃이 가득한 초록 언덕에서 하얀 원피스 차림으로 팔을 벌리고 바람을 맞는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a green hill of wildflowers, in a white dress with arms open to the breeze. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '野花に満ちた緑の丘で、白いワンピース姿で両手を広げ風を受ける女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['꽃밭', '원피스', '봄', '들판', '산이 AI Original'],
-        en: ['White', 'dress', 'flower', 'field', 'Sani AI Original'],
-        ja: ['花畑', '白ワンピ', 'イラスト', 'Sani AI Original']
+        ko: ['꽃밭', '원피스', '봄', '들판', 'AI Original · 룩북ON'],
+        en: ['White', 'dress', 'flower', 'field', 'AI Original · LOOKBOOK ON'],
+        ja: ['花畑', '白ワンピ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4647,14 +4647,14 @@ window.LOOKBOOK = {
       palette: ['#BE8E66', '#D7AD8E', '#F4D2BF', '#885E44'],
       title: { ko: '요가 소녀', en: 'Yoga Girl', ja: 'ヨガガール' },
       caption: {
-        ko: '아침 햇살 드는 요가 매트 위, 핑크 라운지웨어 차림으로 다리에 앉아 물병을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a sunlit morning yoga mat, sitting cross-legged in pink loungewear holding a water bottle. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '朝日差すヨガマットの上、ピンクの部屋着姿で足を組み水筒を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '아침 햇살 드는 요가 매트 위, 핑크 라운지웨어 차림으로 다리에 앉아 물병을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a sunlit morning yoga mat, sitting cross-legged in pink loungewear holding a water bottle. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '朝日差すヨガマットの上、ピンクの部屋着姿で足を組み水筒を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['요가', '라운지웨어', '아침', '힐링', '산이 AI Original'],
-        en: ['Yoga', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['ヨガガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['요가', '라운지웨어', '아침', '힐링', 'AI Original · 룩북ON'],
+        en: ['Yoga', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['ヨガガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4663,14 +4663,14 @@ window.LOOKBOOK = {
       palette: ['#8D7863', '#BFA584', '#605042', '#E7DAC2'],
       title: { ko: '언덕 골목 소녀', en: 'Hillside Alley Girl', ja: '丘の路地の女の子' },
       caption: {
-        ko: '마을이 내려다보이는 언덕 골목 난간에 기대어 베이지 코트 차림으로 바람을 쐬는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Leaning on a hillside alley railing overlooking the town, in a beige coat catching the breeze. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '町を見下ろす丘の路地の手すりにもたれ、ベージュのコート姿で風を受ける女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '마을이 내려다보이는 언덕 골목 난간에 기대어 베이지 코트 차림으로 바람을 쐬는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Leaning on a hillside alley railing overlooking the town, in a beige coat catching the breeze. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '町を見下ろす丘の路地の手すりにもたれ、ベージュのコート姿で風を受ける女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['언덕', '골목', '코트', '가을', '산이 AI Original'],
-        en: ['Hillside', 'alley', 'girl', 'Sani AI Original'],
-        ja: ['路地', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['언덕', '골목', '코트', '가을', 'AI Original · 룩북ON'],
+        en: ['Hillside', 'alley', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['路地', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4679,14 +4679,14 @@ window.LOOKBOOK = {
       palette: ['#B39470', '#836346', '#3D2B21', '#E0CEAF'],
       title: { ko: '바이올린 소녀', en: 'Violin Girl', ja: 'バイオリンガール' },
       caption: {
-        ko: '커튼 드리운 창가 방에서 악보대 앞에 서서 바이올린을 켜는 흰 블라우스 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'By a curtained window, standing before a music stand and playing the violin in a white blouse. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'カーテンの窓辺の部屋で、譜面台の前に立ちバイオリンを弾く白いブラウスの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '커튼 드리운 창가 방에서 악보대 앞에 서서 바이올린을 켜는 흰 블라우스 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'By a curtained window, standing before a music stand and playing the violin in a white blouse. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'カーテンの窓辺の部屋で、譜面台の前に立ちバイオリンを弾く白いブラウスの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['바이올린', '음악', '악보', '가을', '산이 AI Original'],
-        en: ['Violin', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['バイオリンガール', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['바이올린', '음악', '악보', '가을', 'AI Original · 룩북ON'],
+        en: ['Violin', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['バイオリンガール', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4695,14 +4695,14 @@ window.LOOKBOOK = {
       palette: ['#4E4A67', '#222742', '#8F6E7E', '#C7B4B7'],
       title: { ko: '강변 불꽃놀이 소녀', en: 'Riverside Fireworks Girl', ja: '川辺の花火と女の子' },
       caption: {
-        ko: '밤하늘에 불꽃이 터지는 강가, 흰 드레스를 입고 두 손을 모아 불꽃을 올려다보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a riverside under exploding fireworks, in a white dress with hands clasped, gazing up. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '夜空に花火が咲く川辺で、白いドレス姿で両手を組み花火を見上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '밤하늘에 불꽃이 터지는 강가, 흰 드레스를 입고 두 손을 모아 불꽃을 올려다보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a riverside under exploding fireworks, in a white dress with hands clasped, gazing up. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '夜空に花火が咲く川辺で、白いドレス姿で両手を組み花火を見上げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['불꽃놀이', '강변', '여름밤', '드레스', '산이 AI Original'],
-        en: ['Riverside', 'fireworks', 'girl', 'Sani AI Original'],
-        ja: ['川辺', '花火', 'イラスト', 'Sani AI Original']
+        ko: ['불꽃놀이', '강변', '여름밤', '드레스', 'AI Original · 룩북ON'],
+        en: ['Riverside', 'fireworks', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['川辺', '花火', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4711,14 +4711,14 @@ window.LOOKBOOK = {
       palette: ['#805439', '#4D3B28', '#AB7D58', '#D5AC7A'],
       title: { ko: '크리스마스 트리 소녀', en: 'Christmas Tree Girl', ja: 'クリスマスツリーの女の子' },
       caption: {
-        ko: '선물 상자와 반짝이는 트리 옆, 빨간 니트와 스타킹 차림으로 별을 달고 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Beside gifts and a sparkling tree, in a red knit and tights, hanging a star with a smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'プレゼントと光るツリーのそばで、赤いニットとタイツ姿で星を飾りながら笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '선물 상자와 반짝이는 트리 옆, 빨간 니트와 스타킹 차림으로 별을 달고 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Beside gifts and a sparkling tree, in a red knit and tights, hanging a star with a smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'プレゼントと光るツリーのそばで、赤いニットとタイツ姿で星を飾りながら笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['크리스마스', '트리', '선물', '겨울', '산이 AI Original'],
-        en: ['Christmas', 'tree', 'girl', 'Sani AI Original'],
-        ja: ['クリスマスツリー', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['크리스마스', '트리', '선물', '겨울', 'AI Original · 룩북ON'],
+        en: ['Christmas', 'tree', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['クリスマスツリー', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4727,14 +4727,14 @@ window.LOOKBOOK = {
       palette: ['#E3D2CA', '#C1A99B', '#A58874', '#7F6757'],
       title: { ko: '루프탑 발욕조 소녀', en: 'Rooftop Foot Bath Girl', ja: 'ルーフトップで足湯' },
       caption: {
-        ko: '도시 노을이 내려다보이는 루프탑 우드 발욕조에 앉아 머리 위 타월을 얹고 눈을 감은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a rooftop wooden foot bath above the city sunset, towel on her head, eyes closed, at peace. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '街の夕焼けを見下ろすルーフトップの木の足湯に座り、頭にタオルを乗せ目を閉じる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '도시 노을이 내려다보이는 루프탑 우드 발욕조에 앉아 머리 위 타월을 얹고 눈을 감은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a rooftop wooden foot bath above the city sunset, towel on her head, eyes closed, at peace. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '街の夕焼けを見下ろすルーフトップの木の足湯に座り、頭にタオルを乗せ目を閉じる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['루프탑', '발욕조', '노을', '휴식', '산이 AI Original'],
-        en: ['Rooftop', 'foot', 'bath', 'girl', 'Sani AI Original'],
-        ja: ['ルーフトップ', '足湯', 'イラスト', 'Sani AI Original']
+        ko: ['루프탑', '발욕조', '노을', '휴식', 'AI Original · 룩북ON'],
+        en: ['Rooftop', 'foot', 'bath', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ルーフトップ', '足湯', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4743,14 +4743,14 @@ window.LOOKBOOK = {
       palette: ['#AFB3B2', '#69ACD1', '#5F777E', '#DFE7E8'],
       title: { ko: '오리보트 소녀', en: 'Duck Boat Girl', ja: 'アヒルボート' },
       caption: {
-        ko: '놀이공원 호수에서 버킷햇과 구명조끼 차림으로 흰 오리 보트를 몰며 V사인을 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a park lake in a bucket hat and life vest, steering a white duck boat and flashing a peace sign. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '遊園地の湖で、バケットハットとライフジャケット姿で白いアヒルボートを操りピースサインをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '놀이공원 호수에서 버킷햇과 구명조끼 차림으로 흰 오리 보트를 몰며 V사인을 하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a park lake in a bucket hat and life vest, steering a white duck boat and flashing a peace sign. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '遊園地の湖で、バケットハットとライフジャケット姿で白いアヒルボートを操りピースサインをする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['오리보트', '호수', '놀이공원', '여름', '산이 AI Original'],
-        en: ['Duck', 'boat', 'girl', 'Sani AI Original'],
-        ja: ['アヒルボート', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['오리보트', '호수', '놀이공원', '여름', 'AI Original · 룩북ON'],
+        en: ['Duck', 'boat', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['アヒルボート', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4759,14 +4759,14 @@ window.LOOKBOOK = {
       palette: ['#A19772', '#C8C1A3', '#ECEBDA', '#6D664A'],
       title: { ko: '선인장 온실 소녀', en: 'Cactus Greenhouse Girl', ja: 'サボテン温室の女の子' },
       caption: {
-        ko: '각양각색 선인장이 가득한 유리 온실에서 초록 앞치마를 입고 분갈이를 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a glasshouse of all kinds of cacti, wearing a green apron and repotting a plant. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '色々なサボテンが並ぶガラス温室で、緑のエプロン姿で植え替えをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '각양각색 선인장이 가득한 유리 온실에서 초록 앞치마를 입고 분갈이를 하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a glasshouse of all kinds of cacti, wearing a green apron and repotting a plant. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '色々なサボテンが並ぶガラス温室で、緑のエプロン姿で植え替えをする女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['선인장', '온실', '가드닝', '봄', '산이 AI Original'],
-        en: ['Cactus', 'greenhouse', 'girl', 'Sani AI Original'],
-        ja: ['サボテン温室', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['선인장', '온실', '가드닝', '봄', 'AI Original · 룩북ON'],
+        en: ['Cactus', 'greenhouse', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['サボテン温室', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4775,14 +4775,14 @@ window.LOOKBOOK = {
       palette: ['#7D6777', '#504152', '#CB826A', '#EFCA89'],
       title: { ko: '보컬 녹음 소녀', en: 'Vocal Recording Studio Girl', ja: 'ボーカルレコーディングの女の子' },
       caption: {
-        ko: '파란 머리와 헤드폰을 쓰고 마이크 앞에서 악보를 보며 노래하는 노란 후드 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'With blue hair and headphones, singing into a studio mic from sheet music in a yellow hoodie. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '青い髪とヘッドホン姿で、マイクの前で譜面を見ながら歌う黄色いパーカーの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '파란 머리와 헤드폰을 쓰고 마이크 앞에서 악보를 보며 노래하는 노란 후드 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'With blue hair and headphones, singing into a studio mic from sheet music in a yellow hoodie. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '青い髪とヘッドホン姿で、マイクの前で譜面を見ながら歌う黄色いパーカーの女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['녹음', '보컬', '스튜디오', '음악', '산이 AI Original'],
-        en: ['Vocal', 'recording', 'studio', 'girl', 'Sani AI Original'],
-        ja: ['ボーカルレコーディング', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['녹음', '보컬', '스튜디오', '음악', 'AI Original · 룩북ON'],
+        en: ['Vocal', 'recording', 'studio', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['ボーカルレコーディング', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4791,14 +4791,14 @@ window.LOOKBOOK = {
       palette: ['#C7AD8C', '#A88360', '#E5D4B7', '#79563C'],
       title: { ko: '한옥 소품샵 소녀', en: 'Hanok Craft Shop Girl', ja: '韓屋の雑貨屋さん' },
       caption: {
-        ko: '엽서와 소품이 진열된 한옥 가게에서 연두 카디건을 입고 엽서를 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a hanok shop of postcards and trinkets, in a light green cardigan holding up a postcard. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ポストカードと雑貨が並ぶ韓屋の店で、淡い緑のカーディガン姿でポストカードを手に取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '엽서와 소품이 진열된 한옥 가게에서 연두 카디건을 입고 엽서를 드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a hanok shop of postcards and trinkets, in a light green cardigan holding up a postcard. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ポストカードと雑貨が並ぶ韓屋の店で、淡い緑のカーディガン姿でポストカードを手に取る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한옥', '소품샵', '엽서', '봄', '산이 AI Original'],
-        en: ['Hanok', 'craft', 'shop', 'girl', 'Sani AI Original'],
-        ja: ['韓屋', '雑貨屋さん', 'ファッション', 'Sani AI Original']
+        ko: ['한옥', '소품샵', '엽서', '봄', 'AI Original · 룩북ON'],
+        en: ['Hanok', 'craft', 'shop', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓屋', '雑貨屋さん', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4807,14 +4807,14 @@ window.LOOKBOOK = {
       palette: ['#CDA97D', '#E1DECD', '#7E7752', '#72B2D7'],
       title: { ko: '튤립밭 소녀', en: 'Tulip Field Girl', ja: 'チューリップ畑の女の子' },
       caption: {
-        ko: '풍차가 보이는 알록달록한 튤립밭에서 노란 깅엄 원피스를 입고 꽃을 만지는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a colorful tulip field with a windmill beyond, wearing a yellow gingham dress and touching a bloom. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '風車の見える色とりどりのチューリップ畑で、黄色いギンガムワンピース姿で花に触れる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '풍차가 보이는 알록달록한 튤립밭에서 노란 깅엄 원피스를 입고 꽃을 만지는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a colorful tulip field with a windmill beyond, wearing a yellow gingham dress and touching a bloom. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '風車の見える色とりどりのチューリップ畑で、黄色いギンガムワンピース姿で花に触れる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['튤립', '풍차', '원피스', '봄', '산이 AI Original'],
-        en: ['Tulip', 'field', 'girl', 'Sani AI Original'],
-        ja: ['チューリップ畑', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['튤립', '풍차', '원피스', '봄', 'AI Original · 룩북ON'],
+        en: ['Tulip', 'field', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['チューリップ畑', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4823,14 +4823,14 @@ window.LOOKBOOK = {
       palette: ['#333043', '#635F7E', '#9B90A3', '#DBCCC6'],
       title: { ko: '리듬게임 센터 소녀', en: 'Rhythm Game Arcade Girl', ja: 'リズムゲームセンター' },
       caption: {
-        ko: '네온 발광 바닥을 밟으며 리듬게임을 하는 스포티한 복장의 활기찬 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Stepping on glowing neon floor panels, playing a rhythm game in a sporty outfit. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ネオンの光る床を踏みながらリズムゲームを楽しむ、スポーティーな格好の元気な女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '네온 발광 바닥을 밟으며 리듬게임을 하는 스포티한 복장의 활기찬 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Stepping on glowing neon floor panels, playing a rhythm game in a sporty outfit. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ネオンの光る床を踏みながらリズムゲームを楽しむ、スポーティーな格好の元気な女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['리듬게임', '오락실', '네온', '게임', '산이 AI Original'],
-        en: ['Rhythm', 'game', 'arcade', 'girl', 'Sani AI Original'],
-        ja: ['リズムゲームセンター', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['리듬게임', '오락실', '네온', '게임', 'AI Original · 룩북ON'],
+        en: ['Rhythm', 'game', 'arcade', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['リズムゲームセンター', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4839,14 +4839,14 @@ window.LOOKBOOK = {
       palette: ['#7A6D62', '#9E8C79', '#59534B', '#D6B084'],
       title: { ko: '비 오는 골목 노란 우비 소녀', en: 'Yellow Raincoat Alley Girl', ja: '雨の路地で黄色いレインコート' },
       caption: {
-        ko: '비 내리는 골목길, 노란 우비와 우산 차림으로 옆을 지나가는 고양이를 돌아보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a rainy alley in a yellow raincoat and umbrella, looking back at a cat passing by. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雨の路地で、黄色いレインコートと傘姿でそばを通る猫を振り返る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '비 내리는 골목길, 노란 우비와 우산 차림으로 옆을 지나가는 고양이를 돌아보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a rainy alley in a yellow raincoat and umbrella, looking back at a cat passing by. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雨の路地で、黄色いレインコートと傘姿でそばを通る猫を振り返る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['우비', '비', '골목', '고양이', '산이 AI Original'],
-        en: ['Yellow', 'raincoat', 'alley', 'girl', 'Sani AI Original'],
-        ja: ['路地', '黄色いレインコート', 'イラスト', 'Sani AI Original']
+        ko: ['우비', '비', '골목', '고양이', 'AI Original · 룩북ON'],
+        en: ['Yellow', 'raincoat', 'alley', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['路地', '黄色いレインコート', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4855,14 +4855,14 @@ window.LOOKBOOK = {
       palette: ['#2D2E38', '#6C5851', '#AC8265', '#DEBE9E'],
       title: { ko: '겨울 포장마차 소녀', en: 'Winter Street Stall Girl', ja: '冬の屋台と女の子' },
       caption: {
-        ko: '김 모락모락 나는 어묵 포장마차에서 야구 점퍼 차림으로 어묵을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a steaming fish-cake street stall, in a varsity jacket, holding a skewer. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '湯気の立つおでんの屋台で、野球ジャケット姿で練り物の串を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '김 모락모락 나는 어묵 포장마차에서 야구 점퍼 차림으로 어묵을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a steaming fish-cake street stall, in a varsity jacket, holding a skewer. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '湯気の立つおでんの屋台で、野球ジャケット姿で練り物の串を持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['포장마차', '어묵', '겨울', '길거리', '산이 AI Original'],
-        en: ['Winter', 'street', 'stall', 'girl', 'Sani AI Original'],
-        ja: ['屋台', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['포장마차', '어묵', '겨울', '길거리', 'AI Original · 룩북ON'],
+        en: ['Winter', 'street', 'stall', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['屋台', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4871,14 +4871,14 @@ window.LOOKBOOK = {
       palette: ['#E1C6A1', '#62ACDC', '#CFE2E7', '#9E765D'],
       title: { ko: '해변 모래성 소녀', en: 'Sandcastle Beach Girl', ja: '砂のお城を作る女の子' },
       caption: {
-        ko: '하얀 모래 해변에서 밀짚모자와 흰 원피스 차림으로 모래성을 만드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a white-sand beach in a straw hat and white dress, building a sandcastle. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '白い砂浜で、麦わら帽子と白いワンピース姿で砂のお城を作る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '하얀 모래 해변에서 밀짚모자와 흰 원피스 차림으로 모래성을 만드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a white-sand beach in a straw hat and white dress, building a sandcastle. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '白い砂浜で、麦わら帽子と白いワンピース姿で砂のお城を作る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['모래성', '해변', '밀짚모자', '여름', '산이 AI Original'],
-        en: ['Sandcastle', 'beach', 'girl', 'Sani AI Original'],
-        ja: ['お城', '作る女', 'イラスト', 'Sani AI Original']
+        ko: ['모래성', '해변', '밀짚모자', '여름', 'AI Original · 룩북ON'],
+        en: ['Sandcastle', 'beach', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['お城', '作る女', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4887,14 +4887,14 @@ window.LOOKBOOK = {
       palette: ['#F2E2D3', '#D9C0AF', '#BC9D8D', '#8C6555'],
       title: { ko: '분장실 소녀', en: 'Dressing Room Girl', ja: '楽屋の女の子' },
       caption: {
-        ko: '전구가 둘러진 분장 거울 앞, 분홍 가운 차림으로 화장품을 정리하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Before a bulb-lit vanity mirror, in a pink robe, tidying up makeup. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '電球の並ぶ鏡台の前で、ピンクのガウン姿でコスメを整える女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '전구가 둘러진 분장 거울 앞, 분홍 가운 차림으로 화장품을 정리하는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Before a bulb-lit vanity mirror, in a pink robe, tidying up makeup. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '電球の並ぶ鏡台の前で、ピンクのガウン姿でコスメを整える女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['분장실', '거울', '화장품', '스튜디오', '산이 AI Original'],
-        en: ['Dressing', 'room', 'girl', 'Sani AI Original'],
-        ja: ['楽屋', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['분장실', '거울', '화장품', '스튜디오', 'AI Original · 룩북ON'],
+        en: ['Dressing', 'room', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['楽屋', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4903,14 +4903,14 @@ window.LOOKBOOK = {
       palette: ['#3F3437', '#715548', '#A7826C', '#DCBC9F'],
       title: { ko: '가을 축제 소녀', en: 'Autumn Festival Girl', ja: '秋祭りの女の子' },
       caption: {
-        ko: '가을 등불이 반짝이는 밤 축제, 베이지 니트 차림으로 빛나는 응원봉을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a night festival of autumn lanterns, in a beige knit holding glowing light sticks. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '秋の提灯がきらめく夜祭りで、ベージュのニット姿で光るペンライトを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '가을 등불이 반짝이는 밤 축제, 베이지 니트 차림으로 빛나는 응원봉을 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a night festival of autumn lanterns, in a beige knit holding glowing light sticks. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '秋の提灯がきらめく夜祭りで、ベージュのニット姿で光るペンライトを持つ女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['가을축제', '응원봉', '밤', '가을', '산이 AI Original'],
-        en: ['Autumn', 'festival', 'girl', 'Sani AI Original'],
-        ja: ['秋祭り', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['가을축제', '응원봉', '밤', '가을', 'AI Original · 룩북ON'],
+        en: ['Autumn', 'festival', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['秋祭り', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4919,14 +4919,14 @@ window.LOOKBOOK = {
       palette: ['#5F4A3A', '#9E7F63', '#C5B8AA', '#4D647E'],
       title: { ko: '눈 내리는 야시장 소녀', en: 'Snowy Night Market Girl', ja: '雪の夜市の女の子' },
       caption: {
-        ko: '눈이 쌓인 한옥 야시장, 비니와 목도리 차림으로 호빵을 양손에 감싸 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a snow-covered hanok night market, in a beanie and scarf, cupping a hot bun in both hands. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雪の積もった韓屋の夜市で、ニット帽とマフラー姿で温かい饅頭を両手に包む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '눈이 쌓인 한옥 야시장, 비니와 목도리 차림으로 호빵을 양손에 감싸 든 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a snow-covered hanok night market, in a beanie and scarf, cupping a hot bun in both hands. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雪の積もった韓屋の夜市で、ニット帽とマフラー姿で温かい饅頭を両手に包む女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['야시장', '호빵', '눈', '겨울', '산이 AI Original'],
-        en: ['Snowy', 'night', 'market', 'girl', 'Sani AI Original'],
-        ja: ['夜市', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['야시장', '호빵', '눈', '겨울', 'AI Original · 룩북ON'],
+        en: ['Snowy', 'night', 'market', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['夜市', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4935,14 +4935,14 @@ window.LOOKBOOK = {
       palette: ['#918261', '#C0AA7D', '#5F5844', '#DDD0B3'],
       title: { ko: '공원 벤치 강아지 소녀', en: 'Park Bench Dog Girl', ja: '公園のベンチと犬' },
       caption: {
-        ko: '노란 단풍이 드는 공원 벤치에 앉아 머스터드 스웨터 차림으로 강아지를 옆에 두고 책을 펼친 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a park bench in yellow autumn leaves, a mustard sweater and a puppy beside her, book open. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '黄色い紅葉の公園のベンチに座り、マスタード色のセーター姿で隣に犬を座らせ本を広げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '노란 단풍이 드는 공원 벤치에 앉아 머스터드 스웨터 차림으로 강아지를 옆에 두고 책을 펼친 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a park bench in yellow autumn leaves, a mustard sweater and a puppy beside her, book open. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '黄色い紅葉の公園のベンチに座り、マスタード色のセーター姿で隣に犬を座らせ本を広げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['공원', '벤치', '강아지', '가을', '산이 AI Original'],
-        en: ['Park', 'bench', 'dog', 'girl', 'Sani AI Original'],
-        ja: ['公園', 'ベンチ', 'イラスト', 'Sani AI Original']
+        ko: ['공원', '벤치', '강아지', '가을', 'AI Original · 룩북ON'],
+        en: ['Park', 'bench', 'dog', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['公園', 'ベンチ', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4951,14 +4951,14 @@ window.LOOKBOOK = {
       palette: ['#EAE7D9', '#CEC5B5', '#D29380', '#8D7866'],
       title: { ko: '딸기 디저트 소녀', en: 'Strawberry Dessert Girl', ja: 'いちごデザートの女の子' },
       caption: {
-        ko: '햇살 드는 카페 테이블에서 그릇 가득한 딸기 디저트를 숟가락으로 뜨며 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a sunlit café table, spooning from a bowl of strawberries with a delighted smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '日差しのカフェのテーブルで、いちごたっぷりのボウルをスプーンですくって笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '햇살 드는 카페 테이블에서 그릇 가득한 딸기 디저트를 숟가락으로 뜨며 웃는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a sunlit café table, spooning from a bowl of strawberries with a delighted smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '日差しのカフェのテーブルで、いちごたっぷりのボウルをスプーンですくって笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['딸기', '디저트', '카페', '봄', '산이 AI Original'],
-        en: ['Strawberry', 'dessert', 'girl', 'Sani AI Original'],
-        ja: ['いちごデザート', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['딸기', '디저트', '카페', '봄', 'AI Original · 룩북ON'],
+        en: ['Strawberry', 'dessert', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['いちごデザート', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4967,14 +4967,14 @@ window.LOOKBOOK = {
       palette: ['#494D6A', '#212842', '#8B7C88', '#DDC7AE'],
       title: { ko: '소원등 소녀', en: 'Sky Lantern Girl', ja: '願いのランタンの女の子' },
       caption: {
-        ko: '보름달이 뜬 밤 호숫가, 흰 드레스를 입고 하늘로 오르는 소원등을 바라보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a full-moon lakeshore, in a white dress watching sky lanterns rise into the night. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '満月の夜の湖畔で、白いドレス姿で空へ昇る願いのランタンを見上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '보름달이 뜬 밤 호숫가, 흰 드레스를 입고 하늘로 오르는 소원등을 바라보는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a full-moon lakeshore, in a white dress watching sky lanterns rise into the night. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '満月の夜の湖畔で、白いドレス姿で空へ昇る願いのランタンを見上げる女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['소원등', '보름달', '호수', '가을', '산이 AI Original'],
-        en: ['Sky', 'lantern', 'girl', 'Sani AI Original'],
-        ja: ['願い', 'ランタン', 'イラスト', 'Sani AI Original']
+        ko: ['소원등', '보름달', '호수', '가을', 'AI Original · 룩북ON'],
+        en: ['Sky', 'lantern', 'girl', 'AI Original · LOOKBOOK ON'],
+        ja: ['願い', 'ランタン', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4983,14 +4983,14 @@ window.LOOKBOOK = {
       palette: ['#D3DBDD', '#A3A496', '#74B7E7', '#646B5E'],
       title: { ko: '킥보드 소녀', en: 'Kickboard Girl', ja: 'キックボードの女の子' },
       caption: {
-        ko: '벚꽃 핀 강변 길에서 민트 후드와 헬멧 차림으로 킥보드를 타고 팔을 뻗은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'On a cherry-blossom riverside path, riding a kickboard in a mint hoodie and helmet, one arm out. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '桜の川沿いの道で、ミント色のパーカーとヘルメット姿でキックボードに乗り腕を伸ばす女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '벚꽃 핀 강변 길에서 민트 후드와 헬멧 차림으로 킥보드를 타고 팔을 뻗은 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'On a cherry-blossom riverside path, riding a kickboard in a mint hoodie and helmet, one arm out. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '桜の川沿いの道で、ミント色のパーカーとヘルメット姿でキックボードに乗り腕を伸ばす女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['킥보드', '헬멧', '벚꽃', '봄', '산이 AI Original'],
-        en: ['Kickboard', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['キックボード', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['킥보드', '헬멧', '벚꽃', '봄', 'AI Original · 룩북ON'],
+        en: ['Kickboard', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['キックボード', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -4999,14 +4999,14 @@ window.LOOKBOOK = {
       palette: ['#D8C2AD', '#F0E6D5', '#B79A83', '#896B57'],
       title: { ko: '수의사 소녀', en: 'Veterinarian Girl', ja: '獣医さんの女の子' },
       caption: {
-        ko: '동물병원 진료대에서 흰 가운을 입고 강아지와 고양이를 한아름 안은 환한 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'At a clinic table in a white coat, holding a puppy and kitten in her arms with a bright smile. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '動物病院の診察台で、白い白衣姿で子犬と子猫を抱きかかえて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '동물병원 진료대에서 흰 가운을 입고 강아지와 고양이를 한아름 안은 환한 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'At a clinic table in a white coat, holding a puppy and kitten in her arms with a bright smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '動物病院の診察台で、白い白衣姿で子犬と子猫を抱きかかえて明るく笑う女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['수의사', '강아지', '고양이', '동물', '산이 AI Original'],
-        en: ['Veterinarian', 'girl', 'AI art', 'Sani AI Original'],
-        ja: ['獣医さん', 'イラスト', 'ファッション', 'Sani AI Original']
+        ko: ['수의사', '강아지', '고양이', '동물', 'AI Original · 룩북ON'],
+        en: ['Veterinarian', 'girl', 'AI art', 'AI Original · LOOKBOOK ON'],
+        ja: ['獣医さん', 'イラスト', 'ファッション', 'AI Original · ルックブックON']
       }
     },
     {
@@ -5015,14 +5015,14 @@ window.LOOKBOOK = {
       palette: ['#E8DDD1', '#C5B3A2', '#90846C', '#94C4E5'],
       title: { ko: '꽃집 핑크 드레스 소녀', en: 'Flower Shop Pink Dress Girl', ja: '花屋のピンクドレス' },
       caption: {
-        ko: '꽃과 풍선으로 장식된 가게 앞, 핑크 드레스를 입고 꽃을 든 채 손을 흔드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Before a shop decorated with flowers and balloons, waving in a pink dress with a bouquet. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '花と風船で飾られた店の前で、ピンクのドレス姿で花を手に手を振る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '꽃과 풍선으로 장식된 가게 앞, 핑크 드레스를 입고 꽃을 든 채 손을 흔드는 소녀. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Before a shop decorated with flowers and balloons, waving in a pink dress with a bouquet. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '花と風船で飾られた店の前で、ピンクのドレス姿で花を手に手を振る女の子。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['꽃집', '핑크드레스', '풍선', '봄', '산이 AI Original'],
-        en: ['Flower', 'shop', 'pink', 'dress', 'Sani AI Original'],
-        ja: ['花屋', 'ピンクドレス', 'イラスト', 'Sani AI Original']
+        ko: ['꽃집', '핑크드레스', '풍선', '봄', 'AI Original · 룩북ON'],
+        en: ['Flower', 'shop', 'pink', 'dress', 'AI Original · LOOKBOOK ON'],
+        ja: ['花屋', 'ピンクドレス', 'イラスト', 'AI Original · ルックブックON']
       }
     },
     {
@@ -5943,14 +5943,14 @@ window.LOOKBOOK = {
       palette: ['#F2F0E9', '#CCBFAB', '#9C866E', '#3A3837'],
       title: { ko: '가을 파리, 차콜 롱코트의 남자', en: 'Charcoal Overcoat on an Autumn Paris Street', ja: '秋のパリ、チャコールコートの彼' },
       caption: {
-        ko: '단풍 든 파리 거리를 검정 터틀넥에 차콜 더블 롱코트, 가죽 서류가방을 들고 걷는 남성. 하우스만 양식 건물과 검정 가로등이 가을 공기를 더한다. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Strolling a leaf-strewn Paris street in a black turtleneck and charcoal double-breasted overcoat, leather briefcase in hand, past Haussmann facades and a black street lamp. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '落ち葉のパリの通りを、黒のタートルネックにチャコールのダブルコート、革の書類カバンを手に歩く男性。オスマン様式の建物と黒い街灯が秋の空気を添える。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '단풍 든 파리 거리를 검정 터틀넥에 차콜 더블 롱코트, 가죽 서류가방을 들고 걷는 남성. 하우스만 양식 건물과 검정 가로등이 가을 공기를 더한다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Strolling a leaf-strewn Paris street in a black turtleneck and charcoal double-breasted overcoat, leather briefcase in hand, past Haussmann facades and a black street lamp. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '落ち葉のパリの通りを、黒のタートルネックにチャコールのダブルコート、革の書類カバンを手に歩く男性。オスマン様式の建物と黒い街灯が秋の空気を添える。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['롱코트', '터틀넥', '파리', '가을', '산이 AI Original'],
-        en: ['overcoat', 'turtleneck', 'paris', 'autumn', 'Sani AI Original'],
-        ja: ['コート', 'タートルネック', 'パリ', '秋', 'Sani AI Original']
+        ko: ['롱코트', '터틀넥', '파리', '가을', 'AI Original · 룩북ON'],
+        en: ['overcoat', 'turtleneck', 'paris', 'autumn', 'AI Original · LOOKBOOK ON'],
+        ja: ['コート', 'タートルネック', 'パリ', '秋', 'AI Original · ルックブックON']
       }
     },
     {
@@ -5959,14 +5959,14 @@ window.LOOKBOOK = {
       palette: ['#E7BD90', '#624C3C', '#231F1B', '#97755B'],
       title: { ko: '노을 해안도로, 가죽 재킷과 모터사이클', en: 'Leather Jacket & Motorcycle on a Sunset Coastal Road', ja: '夕焼けの海岸道路、レザージャケットとバイク' },
       caption: {
-        ko: '주황빛 노을이 번지는 해안도로, 블랙 가죽 재킷과 선글라스 차림으로 빈티지 모터사이클에 기대선 남성. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Leaning on a vintage motorcycle beside a coastal road at sunset, in a black leather jacket, dark sunglasses and boots. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '橙色の夕焼けに染まる海岸道路で、黒いレザージャケットとサングラス姿でビンテージバイクにもたれる男性。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '주황빛 노을이 번지는 해안도로, 블랙 가죽 재킷과 선글라스 차림으로 빈티지 모터사이클에 기대선 남성. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Leaning on a vintage motorcycle beside a coastal road at sunset, in a black leather jacket, dark sunglasses and boots. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '橙色の夕焼けに染まる海岸道路で、黒いレザージャケットとサングラス姿でビンテージバイクにもたれる男性。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['가죽재킷', '모터사이클', '노을', '바이크', '산이 AI Original'],
-        en: ['leather jacket', 'motorcycle', 'sunset', 'biker', 'Sani AI Original'],
-        ja: ['レザージャケット', 'バイク', '夕焼け', 'ロード', 'Sani AI Original']
+        ko: ['가죽재킷', '모터사이클', '노을', '바이크', 'AI Original · 룩북ON'],
+        en: ['leather jacket', 'motorcycle', 'sunset', 'biker', 'AI Original · LOOKBOOK ON'],
+        ja: ['レザージャケット', 'バイク', '夕焼け', 'ロード', 'AI Original · ルックブックON']
       }
     },
     {
@@ -5975,14 +5975,14 @@ window.LOOKBOOK = {
       palette: ['#CCB694', '#967E60', '#F1EADA', '#3F4045'],
       title: { ko: '파리 카페 테라스, 네이비 블레이저', en: 'Navy Blazer at a Paris Cafe Terrace', ja: 'パリのカフェテラス、ネイビーブレザー' },
       caption: {
-        ko: '줄무늬 차양이 달린 파리 카페 테라스, 네이비 블레이저와 흰 셔츠 차림으로 에스프레소를 홀짝이는 남성. 대리석 탁자 위엔 선글라스와 신문. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Sipping an espresso on a striped-awning Paris cafe terrace in a navy blazer and white shirt, sunglasses and a newspaper resting on the marble table. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '縞模様の日除けが付いたパリのカフェテラスで、ネイビーのブレザーと白シャツ姿でエスプレッソをすする男性。大理石のテーブルにはサングラスと新聞。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '줄무늬 차양이 달린 파리 카페 테라스, 네이비 블레이저와 흰 셔츠 차림으로 에스프레소를 홀짝이는 남성. 대리석 탁자 위엔 선글라스와 신문. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Sipping an espresso on a striped-awning Paris cafe terrace in a navy blazer and white shirt, sunglasses and a newspaper resting on the marble table. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '縞模様の日除けが付いたパリのカフェテラスで、ネイビーのブレザーと白シャツ姿でエスプレッソをすする男性。大理石のテーブルにはサングラスと新聞。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['카페', '블레이저', '파리', '테라스', '산이 AI Original'],
-        en: ['cafe', 'blazer', 'paris', 'terrace', 'Sani AI Original'],
-        ja: ['カフェ', 'ブレザー', 'パリ', 'テラス', 'Sani AI Original']
+        ko: ['카페', '블레이저', '파리', '테라스', 'AI Original · 룩북ON'],
+        en: ['cafe', 'blazer', 'paris', 'terrace', 'AI Original · LOOKBOOK ON'],
+        ja: ['カフェ', 'ブレザー', 'パリ', 'テラス', 'AI Original · ルックブックON']
       }
     },
     {
@@ -5991,14 +5991,14 @@ window.LOOKBOOK = {
       palette: ['#23262F', '#424555', '#6F6B81', '#B3A3B9'],
       title: { ko: '네온 골목, 사이버 테크웨어', en: 'Techwear in the Rainy Neon Alley', ja: 'ネオンの路地、サイバーテックウェア' },
       caption: {
-        ko: '분홍빛 네온 간판이 번지는 비 오는 골목, 청록·주황 라인이 빛나는 블랙 테크웨어 롱코트를 입은 검은 머리 남성. 젖은 노면에 네온이 반사된다. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'In a rainy alley lit by pink neon signs, a black-haired young man in a black techwear long coat traced with cyan and amber light lines; neon reflections pool on the wet pavement. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ピンクのネオン看板がにじむ雨の路地で、シアンとオレンジのラインが光る黒いテックウェアのロングコートを着た黒髪の男性。濡れた路面にネオンが映り込む。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '분홍빛 네온 간판이 번지는 비 오는 골목, 청록·주황 라인이 빛나는 블랙 테크웨어 롱코트를 입은 검은 머리 남성. 젖은 노면에 네온이 반사된다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'In a rainy alley lit by pink neon signs, a black-haired young man in a black techwear long coat traced with cyan and amber light lines; neon reflections pool on the wet pavement. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ピンクのネオン看板がにじむ雨の路地で、シアンとオレンジのラインが光る黒いテックウェアのロングコートを着た黒髪の男性。濡れた路面にネオンが映り込む。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['테크웨어', '네온', '사이버펑크', '야경', '산이 AI Original'],
-        en: ['techwear', 'neon', 'cyberpunk', 'night city', 'Sani AI Original'],
-        ja: ['テックウェア', 'ネオン', 'サイバーパンク', '夜景', 'Sani AI Original']
+        ko: ['테크웨어', '네온', '사이버펑크', '야경', 'AI Original · 룩북ON'],
+        en: ['techwear', 'neon', 'cyberpunk', 'night city', 'AI Original · LOOKBOOK ON'],
+        ja: ['テックウェア', 'ネオン', 'サイバーパンク', '夜景', 'AI Original · ルックブックON']
       }
     },
     {
@@ -6007,14 +6007,14 @@ window.LOOKBOOK = {
       palette: ['#494A56', '#686571', '#2D2C2F', '#AB847C'],
       title: { ko: '노을 지는 옥상, 블랙 후디', en: 'Black Hoodie on a Rooftop at Dusk', ja: '夕暮れの屋上、黒パーカー' },
       caption: {
-        ko: '보랏빛 노을이 깔린 도시를 내려다보는 옥상, 블랙 후디와 카고 조거팬츠, 스니커즈 차림으로 난간에 기대선 남성. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Leaning on the railing of a rooftop above a city skyline at violet dusk, in a black hoodie, olive cargo joggers and grey sneakers. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '紫がかった夕焼けの街を見下ろす屋上で、黒パーカーとカーゴジョガーパンツ、スニーカー姿で手すりにもたれる男性。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '보랏빛 노을이 깔린 도시를 내려다보는 옥상, 블랙 후디와 카고 조거팬츠, 스니커즈 차림으로 난간에 기대선 남성. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Leaning on the railing of a rooftop above a city skyline at violet dusk, in a black hoodie, olive cargo joggers and grey sneakers. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '紫がかった夕焼けの街を見下ろす屋上で、黒パーカーとカーゴジョガーパンツ、スニーカー姿で手すりにもたれる男性。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['후디', '옥상', '노을', '스트릿', '산이 AI Original'],
-        en: ['hoodie', 'rooftop', 'dusk', 'street', 'Sani AI Original'],
-        ja: ['パーカー', '屋上', '夕焼け', 'ストリート', 'Sani AI Original']
+        ko: ['후디', '옥상', '노을', '스트릿', 'AI Original · 룩북ON'],
+        en: ['hoodie', 'rooftop', 'dusk', 'street', 'AI Original · LOOKBOOK ON'],
+        ja: ['パーカー', '屋上', '夕焼け', 'ストリート', 'AI Original · ルックブックON']
       }
     },
     {
@@ -6023,14 +6023,14 @@ window.LOOKBOOK = {
       palette: ['#1A202C', '#333C48', '#4F5A6A', '#828C98'],
       title: { ko: '별빛 아래 은빛 기사', en: 'Silver Knight under the Starry Sky', ja: '星空の下の銀の騎士' },
       caption: {
-        ko: '은하수가 흐르는 밤하늘과 초승달 아래, 낡은 망토를 펄럭이며 큰 검을 짚고 바위 언덕에 선 은빛 판금 갑옷의 기사. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'A knight in silver plate armor plants a great sword on a rocky outcrop beneath a crescent moon and the Milky Way, a tattered dark cape billowing behind. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '天の川と三日月の下、ボロボロのマントをなびかせ、大剣を突き立てて岩場に立つ銀の板金鎧の騎士。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '은하수가 흐르는 밤하늘과 초승달 아래, 낡은 망토를 펄럭이며 큰 검을 짚고 바위 언덕에 선 은빛 판금 갑옷의 기사. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'A knight in silver plate armor plants a great sword on a rocky outcrop beneath a crescent moon and the Milky Way, a tattered dark cape billowing behind. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '天の川と三日月の下、ボロボロのマントをなびかせ、大剣を突き立てて岩場に立つ銀の板金鎧の騎士。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['기사', '갑옷', '별하늘', '판타지', '산이 AI Original'],
-        en: ['knight', 'armor', 'starry sky', 'fantasy', 'Sani AI Original'],
-        ja: ['騎士', '鎧', '星空', 'ファンタジー', 'Sani AI Original']
+        ko: ['기사', '갑옷', '별하늘', '판타지', 'AI Original · 룩북ON'],
+        en: ['knight', 'armor', 'starry sky', 'fantasy', 'AI Original · LOOKBOOK ON'],
+        ja: ['騎士', '鎧', '星空', 'ファンタジー', 'AI Original · ルックブックON']
       }
     },
     {
@@ -6039,14 +6039,14 @@ window.LOOKBOOK = {
       palette: ['#997657', '#F0EDE4', '#5D3C27', '#CAB396'],
       title: { ko: '서재의 크림 니트, 책 읽는 오후', en: 'Cream Cable Knit, Reading in the Study', ja: '書斎のクリームニット、読書の午後' },
       caption: {
-        ko: '책이 빼곡한 서재의 가죽 안락의자에 앉아 크림색 케이블 니트와 둥근 안경 차림으로 책장을 넘기는 남성. 옆 탁자엔 김이 나는 커피. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Seated in a leather armchair in a book-lined study, a man in a cream cable-knit sweater and round glasses turns a page, a steaming cup at his side. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '本の並ぶ書斎の革張りアームチェアに座り、クリーム色のケーブルニットと丸眼鏡姿でページをめくる男性。脇のテーブルには湯気の立つコーヒー。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '책이 빼곡한 서재의 가죽 안락의자에 앉아 크림색 케이블 니트와 둥근 안경 차림으로 책장을 넘기는 남성. 옆 탁자엔 김이 나는 커피. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Seated in a leather armchair in a book-lined study, a man in a cream cable-knit sweater and round glasses turns a page, a steaming cup at his side. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '本の並ぶ書斎の革張りアームチェアに座り、クリーム色のケーブルニットと丸眼鏡姿でページをめくる男性。脇のテーブルには湯気の立つコーヒー。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['니트', '독서', '서재', '안경', '산이 AI Original'],
-        en: ['knit sweater', 'reading', 'study', 'glasses', 'Sani AI Original'],
-        ja: ['ニット', '読書', '書斎', '眼鏡', 'Sani AI Original']
+        ko: ['니트', '독서', '서재', '안경', 'AI Original · 룩북ON'],
+        en: ['knit sweater', 'reading', 'study', 'glasses', 'AI Original · LOOKBOOK ON'],
+        ja: ['ニット', '読書', '書斎', '眼鏡', 'AI Original · ルックブックON']
       }
     },
     {
@@ -6055,14 +6055,14 @@ window.LOOKBOOK = {
       palette: ['#F6F2E7', '#303137', '#CEBEB0', '#79716C'],
       title: { ko: '벚꽃 아래 검은 한복', en: 'Black Hanbok under Cherry Blossoms', ja: '桜の下の黒い韓服' },
       caption: {
-        ko: '활짝 핀 벚꽃 가지 아래, 흰 깃과 노리개를 단 검은 한복을 입고 고개를 돌린 남성. 수채화 붓결로 그려진 봄 장면. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Beneath a branch of full cherry blossoms, a man in a black hanbok with a white collar and tassel ornament turns his head; a watercolor scene of spring. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '満開の桜の枝の下、白い襟と房飾りを付けた黒い韓服姿で顔を向ける男性。水彩の筆致で描かれた春の情景。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '활짝 핀 벚꽃 가지 아래, 흰 깃과 노리개를 단 검은 한복을 입고 고개를 돌린 남성. 수채화 붓결로 그려진 봄 장면. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Beneath a branch of full cherry blossoms, a man in a black hanbok with a white collar and tassel ornament turns his head; a watercolor scene of spring. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '満開の桜の枝の下、白い襟と房飾りを付けた黒い韓服姿で顔を向ける男性。水彩の筆致で描かれた春の情景。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['한복', '벚꽃', '봄', '수채화', '산이 AI Original'],
-        en: ['hanbok', 'cherry blossom', 'spring', 'watercolor', 'Sani AI Original'],
-        ja: ['韓服', '桜', '春', '水彩', 'Sani AI Original']
+        ko: ['한복', '벚꽃', '봄', '수채화', 'AI Original · 룩북ON'],
+        en: ['hanbok', 'cherry blossom', 'spring', 'watercolor', 'AI Original · LOOKBOOK ON'],
+        ja: ['韓服', '桜', '春', '水彩', 'AI Original · ルックブックON']
       }
     },
     {
@@ -6071,14 +6071,14 @@ window.LOOKBOOK = {
       palette: ['#594233', '#2D2623', '#9C6B41', '#D8A96B'],
       title: { ko: '스포트라이트 아래 어쿠스틱 라이브', en: 'Acoustic Live under the Spotlight', ja: 'スポットライトの下のアコースティックライブ' },
       caption: {
-        ko: '무대 위 따뜻한 스포트라이트를 받으며 어쿠스틱 기타를 튕기고 마이크에 대고 노래하는 데님 재킷 차림의 뮤지션. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Under warm stage spotlights, a musician in a denim jacket strums an acoustic guitar and sings into the microphone, drums and amps behind him. An original illustration received by Sani mail (Sani AI Original).',
-        ja: 'ステージの暖かなスポットライトを浴び、デニムジャケット姿でアコースティックギターを弾きマイクに向かって歌うミュージシャン。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '무대 위 따뜻한 스포트라이트를 받으며 어쿠스틱 기타를 튕기고 마이크에 대고 노래하는 데님 재킷 차림의 뮤지션. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Under warm stage spotlights, a musician in a denim jacket strums an acoustic guitar and sings into the microphone, drums and amps behind him. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: 'ステージの暖かなスポットライトを浴び、デニムジャケット姿でアコースティックギターを弾きマイクに向かって歌うミュージシャン。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['어쿠스틱기타', '공연', '스포트라이트', '뮤지션', '산이 AI Original'],
-        en: ['acoustic guitar', 'live stage', 'spotlight', 'musician', 'Sani AI Original'],
-        ja: ['アコースティックギター', 'ライブ', 'スポットライト', 'ミュージシャン', 'Sani AI Original']
+        ko: ['어쿠스틱기타', '공연', '스포트라이트', '뮤지션', 'AI Original · 룩북ON'],
+        en: ['acoustic guitar', 'live stage', 'spotlight', 'musician', 'AI Original · LOOKBOOK ON'],
+        ja: ['アコースティックギター', 'ライブ', 'スポットライト', 'ミュージシャン', 'AI Original · ルックブックON']
       }
     },
     {
@@ -6087,14 +6087,14 @@ window.LOOKBOOK = {
       palette: ['#91847D', '#C0B4A8', '#F2F1EC', '#595150'],
       title: { ko: '비 오는 거리, 베이지 트렌치코트', en: 'Beige Trench Coat on a Rainy Street', ja: '雨の街、ベージュのトレンチコート' },
       caption: {
-        ko: '빗줄기 내리는 저녁 거리, 투명 우산을 들고 베이지 트렌치코트에 검정 터틀넥·슬랙스를 입고 걷는 남성. 젖은 노면에 상점 불빛이 번진다. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
-        en: 'Walking a rainy evening street with a clear umbrella, a man in a belted beige trench coat over a black turtleneck, warm shop lights shimmering on the wet road. An original illustration received by Sani mail (Sani AI Original).',
-        ja: '雨の降る夕暮れの街を、透明の傘を持ち、ベージュのトレンチコートに黒のタートルネックとスラックス姿で歩く男性。濡れた路面に店の明かりがにじむ。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+        ko: '빗줄기 내리는 저녁 거리, 투명 우산을 들고 베이지 트렌치코트에 검정 터틀넥·슬랙스를 입고 걷는 남성. 젖은 노면에 상점 불빛이 번진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).',
+        en: 'Walking a rainy evening street with a clear umbrella, a man in a belted beige trench coat over a black turtleneck, warm shop lights shimmering on the wet road. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).',
+        ja: '雨の降る夕暮れの街を、透明の傘を持ち、ベージュのトレンチコートに黒のタートルネックとスラックス姿で歩く男性。濡れた路面に店の明かりがにじむ。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。'
       },
       tags: {
-        ko: ['트렌치코트', '우산', '비', '도시', '산이 AI Original'],
-        en: ['trench coat', 'umbrella', 'rain', 'city', 'Sani AI Original'],
-        ja: ['トレンチコート', '傘', '雨', '街', 'Sani AI Original']
+        ko: ['트렌치코트', '우산', '비', '도시', 'AI Original · 룩북ON'],
+        en: ['trench coat', 'umbrella', 'rain', 'city', 'AI Original · LOOKBOOK ON'],
+        ja: ['トレンチコート', '傘', '雨', '街', 'AI Original · ルックブックON']
       }
     }
   ].map(function (l, i) {
