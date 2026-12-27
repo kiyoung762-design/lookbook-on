@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (113장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (370장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -1823,6 +1823,4118 @@ window.LOOKBOOK = {
         ko: ['카멜롱코트', '야경', '서울', '모던', 'Gemini AI Original'],
         en: ['camel long coat', 'night', 'seoul', 'modern', 'Gemini AI Original'],
         ja: ['キャメルロングコート', '夜景', 'ソウル', 'モダン', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l114', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['black', 'brown', 'grey', 'pink'],
+      palette: ['#312516', '#73583D', '#AB937B', '#D8CCC2'],
+      title: { ko: '카페 창가 라테 한 잔', en: 'Latte by the Café Window', ja: 'カフェの窓辺でラテを一杯' },
+      caption: {
+        ko: '부드러운 베이지 니트를 입고 햇살 드는 카페 창가에서 따뜻한 라테를 든 미소. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'In a soft beige knit, smiling over a warm latte at a sunlit café window. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '柔らかなベージュのニットで、日差しの差すカフェの窓辺で温かいラテを手に微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['카페', '라테', '베이지 니트', '가을', '산이 AI Original'],
+        en: ['Latte', 'cafe', 'window', 'Sani AI Original'],
+        ja: ['カフェ', '窓辺', 'ラテ', '一杯', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l115', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['brown', 'grey', 'black', 'ivory'],
+      palette: ['#77675D', '#AB9A8F', '#332923', '#E0DEDD'],
+      title: { ko: '가을 골목 코트와 니트 머플러', en: 'Coat and Knit Scarf in an Autumn Alley', ja: '秋の路地にコートとニットマフラー' },
+      caption: {
+        ko: '캐멀 코트에 아이보리 니트 머플러를 두르고 활기찬 상점가 골목을 걷는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A camel coat and ivory knit scarf while walking a lively shopping alley. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'キャメルのコートにアイボリーのニットマフラーを巻いて、活気ある商店街の路地を歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['코트', '머플러', '골목', '가을', '산이 AI Original'],
+        en: ['Coat', 'knit', 'scarf', 'autumn', 'Sani AI Original'],
+        ja: ['路地', 'コート', 'ニットマフラー', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l116', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['brown', 'ivory', 'grey', 'black'],
+      palette: ['#756452', '#F0E4D6', '#AC927D', '#1B180F'],
+      title: { ko: '한강 노을 산책', en: 'Sunset Walk Along the Han River', ja: '漢江の夕暮れを散歩' },
+      caption: {
+        ko: '노을 지는 강변 길을 오트밀 재킷에 화이트 티로 가볍게 걷는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Strolling the riverside at sunset in an oatmeal jacket and white tee. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '夕焼けの川辺をオートミール色のジャケットと白Tで軽やかに歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한강', '노을', '재킷', '산책', '산이 AI Original'],
+        en: ['Sunset', 'walk', 'along', 'han', 'Sani AI Original'],
+        ja: ['漢江', '夕暮れ', '散歩', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l117', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ['black', 'brown', 'beige'],
+      palette: ['#101215', '#2B292B', '#5E504A', '#BC9886'],
+      title: { ko: '야경 루프탑 블랙 레더', en: 'Black Leather on a Night Rooftop', ja: '夜景ルーフトップの黒レザー' },
+      caption: {
+        ko: '서울 야경이 펼쳐진 루프탑에서 블랙 레더 재킷과 터틀넥으로 선 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Standing on a rooftop above the city night lights in a black leather jacket and turtleneck. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '街の夜景が広がるルーフトップで、黒レザージャケットとタートルネックで立つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['루프탑', '야경', '레더', '겨울', '산이 AI Original'],
+        en: ['Black', 'leather', 'night', 'rooftop', 'Sani AI Original'],
+        ja: ['夜景ルーフトップ', '黒レザー', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l118', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['beige', 'grey', 'ivory', 'brown'],
+      palette: ['#BBB0A4', '#9B8771', '#E3DED9', '#634028'],
+      title: { ko: '아침 침실 화이트 셔츠', en: 'White Shirt Morning in Bed', ja: '朝の寝室の白シャツ' },
+      caption: {
+        ko: '흰 커튼 사이로 아침 햇살이 드는 침실, 화이트 셔츠 차림으로 머그잔을 든 나른한 순간. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A lazy morning in a sunlit bedroom, holding a mug in an oversized white shirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '白いカーテンから朝日が差す寝室、白シャツ姿でマグカップを手にする穏やかな瞬間。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['침실', '화이트 셔츠', '아침', '머그컵', '산이 AI Original'],
+        en: ['White', 'shirt', 'morning', 'bed', 'Sani AI Original'],
+        ja: ['寝室', '白シャツ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l119', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['beige', 'ivory', 'grey', 'navy'],
+      palette: ['#AEA59A', '#DBD6D0', '#837869', '#3A3A2F'],
+      title: { ko: '횡단보도 트렌치코트', en: 'Trench Coat on the Crosswalk', ja: '横断歩道のトレンチコート' },
+      caption: {
+        ko: '도심 교차로 횡단보도를 베이지 트렌치코트와 데님, 화이트 스니커즈로 당당하게 건너는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Crossing a busy city crosswalk in a beige trench coat, denim and white sneakers. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '都心の交差点の横断歩道を、ベージュのトレンチコートとデニム、白スニーカーで颯爽と渡る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['트렌치코트', '횡단보도', '데님', '도심', '산이 AI Original'],
+        en: ['Trench', 'coat', 'crosswalk', 'Sani AI Original'],
+        ja: ['横断歩道', 'トレンチコート', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l120', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['black', 'brown', 'grey', 'beige'],
+      palette: ['#2D1C0E', '#64472D', '#957B62', '#C6BAB1'],
+      title: { ko: '서점에서 책 넘기는 니트', en: 'Flipping a Book in the Bookstore', ja: '書店でページをめくるニット' },
+      caption: {
+        ko: '책이 빼곡한 서점에서 아이보리 카디건을 입고 책장을 넘기는 차분한 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'In an ivory cardigan, quietly turning pages in a bookstore packed with books. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '本がぎっしり並ぶ書店で、アイボリーのカーディガン姿でページをめくる落ち着いた表情。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['서점', '책', '카디건', '가을', '산이 AI Original'],
+        en: ['Flipping', 'book', 'bookstore', 'Sani AI Original'],
+        ja: ['書店', 'ページ', 'めくるニット', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l121', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['beige', 'ivory', 'grey', 'navy'],
+      palette: ['#ACACAD', '#D1D6DC', '#85765E', '#424424'],
+      title: { ko: '해변 리조트 화이트 셔츠', en: 'White Shirt at the Seaside Resort', ja: '海辺のリゾートで白シャツ' },
+      caption: {
+        ko: '푸른 바다가 내려다보이는 열대 테라스에서 화이트 린넨 셔츠와 밀짚모자를 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'In a white linen shirt with a straw hat on a tropical terrace overlooking the sea. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '青い海を見下ろすトロピカルなテラスで、白いリネンシャツと麦わら帽子を手にする。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['리조트', '화이트 셔츠', '바다', '여름', '산이 AI Original'],
+        en: ['White', 'shirt', 'seaside', 'resort', 'Sani AI Original'],
+        ja: ['海辺', 'リゾート', '白シャツ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l122', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ['grey', 'brown', 'ivory', 'black'],
+      palette: ['#AE9B87', '#72624F', '#DFDDD8', '#33291C'],
+      title: { ko: '필라테스 애슬레저 룩', en: 'Pilates Athleisure Look', ja: 'ピラティス・アスレジャールック' },
+      caption: {
+        ko: '채광 좋은 스튜디오에서 세이지 컬러 스포츠 브라와 레깅스에 크림 셔츠를 걸친 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A sage sports bra and leggings layered with a cream shirt in a bright studio. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '採光の良いスタジオで、セージ色のスポーツブラとレギンスにクリーム色のシャツを羽織る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['애슬레저', '필라테스', '스포티', '스튜디오', '산이 AI Original'],
+        en: ['Pilates', 'athleisure', 'look', 'Sani AI Original'],
+        ja: ['ピラティス', 'アスレジャールック', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l123', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ['ivory', 'beige', 'black', 'brown'],
+      palette: ['#DBD6CF', '#B8A997', '#171716', '#8A6C59'],
+      title: { ko: '갤러리 블랙 블레이저', en: 'Black Blazer at the Gallery', ja: 'ギャラリーの黒ブレザー' },
+      caption: {
+        ko: '갤러리 흰 벽 앞, 블랙 블레이저와 화이트 티셔츠로 단정하게 선 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Standing neatly before a gallery white wall in a black blazer and white tee. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '美術館の白い壁の前で、黒のブレザーと白Tシャツで端正に立つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['갤러리', '블레이저', '블랙', '미니멀', '산이 AI Original'],
+        en: ['Black', 'blazer', 'gallery', 'Sani AI Original'],
+        ja: ['ギャラリー', '黒ブレザー', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l124', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['pink', 'ivory', 'grey', 'navy'],
+      palette: ['#C9C7BC', '#DEE4E8', '#927762', '#3C3C2D'],
+      title: { ko: '해변 화이트 비치 커버업', en: 'White Beach Cover-up', ja: '白いビーチカバーアップ' },
+      caption: {
+        ko: '에메랄드빛 해변을 거니는 화이트 비치 셔츠와 화이트 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Walking an emerald beach in a white beach shirt over a white bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'エメラルドの海辺を、白いビーチシャツと白ビキニ姿で歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해변', '비키니', '화이트', '여름', '산이 AI Original'],
+        en: ['White', 'beach', 'cover-up', 'Sani AI Original'],
+        ja: ['白いビーチカバーアップ', 'ファッション', 'ルック', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l125', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'brown', 'beige', 'black'],
+      palette: ['#DADEDD', '#8B7059', '#AEB1A5', '#3C3426'],
+      title: { ko: '풀사이드 블랙 비키니', en: 'Black Bikini Poolside', ja: 'プールサイドの黒ビキニ' },
+      caption: {
+        ko: '리조트 수영장 가장자리에 기대어 선 블랙 트라이앵글 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Leaning on the edge of a resort pool in a black triangle bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'リゾートのプールサイドにもたれ、黒のトライアングルビキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['풀사이드', '비키니', '블랙', '여름', '산이 AI Original'],
+        en: ['Black', 'bikini', 'poolside', 'Sani AI Original'],
+        ja: ['プールサイド', '黒ビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l126', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['beige', 'pink', 'brown'],
+      palette: ['#B6A090', '#E5CDB9', '#966B54', '#503B24'],
+      title: { ko: '해변 파스텔 비키니', en: 'Pastel Bikini on the Beach', ja: 'ビーチのパステルビキニ' },
+      caption: {
+        ko: '노을빛 해변에서 라벤더와 민트 파스텔 비키니로 머리카락을 넘기는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Brushing hair aside in a lavender and mint pastel bikini on a sunset beach. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '夕焼けのビーチで、ラベンダーとミントのパステルビキニで髪をかき上げる。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해변', '비키니', '파스텔', '노을', '산이 AI Original'],
+        en: ['Pastel', 'bikini', 'beach', 'Sani AI Original'],
+        ja: ['ビーチ', 'パステルビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l127', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'brown', 'beige', 'grey'],
+      palette: ['#DDE0E1', '#88634C', '#BDBCBD', '#82909A'],
+      title: { ko: '요트 데크 스트라이프 비키니', en: 'Striped Bikini on a Yacht Deck', ja: 'ヨットデッキのストライプビキニ' },
+      caption: {
+        ko: '푸른 바다 위 요트 갑판에서 밀짚모자와 스트라이프 비키니, 오픈 셔츠로 환하게 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Laughing on a yacht deck in a straw hat, striped bikini and open shirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '青い海のヨットのデッキで、麦わら帽子とストライプビキニ、開いたシャツで明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['요트', '비키니', '밀짚모자', '여름', '산이 AI Original'],
+        en: ['Striped', 'bikini', 'yacht', 'deck', 'Sani AI Original'],
+        ja: ['ヨットデッキ', 'ストライプビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l128', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['brown', 'grey', 'black', 'pink'],
+      palette: ['#866B47', '#AC9D8C', '#393519', '#DCCFC5'],
+      title: { ko: '풀사이드 레드 비키니', en: 'Red Bikini Poolside', ja: 'プールサイドの赤ビキニ' },
+      caption: {
+        ko: '야자수 그늘 선베드에 기대어 레드 비키니 차림으로 음료를 든 여유로운 순간. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Relaxing on a lounger under palms in a red bikini with a cold drink. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'ヤシの木陰のラウンジチェアで、赤ビキニ姿で冷たい飲み物を手にのんびり。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['풀사이드', '비키니', '레드', '리조트', '산이 AI Original'],
+        en: ['Red', 'bikini', 'poolside', 'Sani AI Original'],
+        ja: ['プールサイド', '赤ビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l129', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['pink', 'navy', 'grey', 'blue'],
+      palette: ['#DAD0C7', '#353B29', '#937960', '#74ABB0'],
+      title: { ko: '리조트 풀 민트 비키니', en: 'Mint Bikini at the Resort Pool', ja: 'リゾートプールのミントビキニ' },
+      caption: {
+        ko: '리조트 수영장 옆, 민트 컬러 비키니 위에 화이트 셔츠를 걸치고 미소 짓는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'By the resort pool, a mint bikini under an open white shirt with a bright smile. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'リゾートプールのそば、ミント色のビキニに白シャツを羽織って微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['리조트', '비키니', '민트', '여름', '산이 AI Original'],
+        en: ['Mint', 'bikini', 'resort', 'pool', 'Sani AI Original'],
+        ja: ['リゾートプール', 'ミントビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l130', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ['grey', 'beige', 'brown', 'black'],
+      palette: ['#A28F7B', '#CDBCA9', '#755F4A', '#2D261A'],
+      title: { ko: '파리 골목 오프숄더 원피스', en: 'Off-shoulder Dress in a Paris Lane', ja: 'パリの路地でオフショルダーワンピ' },
+      caption: {
+        ko: '파리 감성의 오래된 돌길에서 화이트 오프숄더 원피스와 라탄 백을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'In a white off-shoulder dress with a rattan bag on a cobbled Paris lane. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'パリ情緒の石畳の路地で、白いオフショルダーワンピとラタンバッグを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['파리', '원피스', '오프숄더', '여름', '산이 AI Original'],
+        en: ['Off-shoulder', 'dress', 'paris', 'lane', 'Sani AI Original'],
+        ja: ['パリ', '路地', 'オフショルダーワンピ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l131', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['black', 'brown', 'beige'],
+      palette: ['#21110A', '#513626', '#8F6953', '#C8AA98'],
+      title: { ko: '호텔 라운지 샴페인 새틴 드레스', en: 'Champagne Satin Dress in the Lounge', ja: 'ホテルラウンジのシャンパンサテンドレス' },
+      caption: {
+        ko: '클래식한 호텔 라운지에서 샴페인빛 새틴 슬립 드레스로 와인잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'In a champagne satin slip dress holding a wine glass in a classic hotel lounge. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'クラシックなホテルラウンジで、シャンパン色のサテンスリップドレス姿にワイングラス。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['새틴드레스', '호텔', '라운지', '샴페인', '산이 AI Original'],
+        en: ['Champagne', 'satin', 'dress', 'lounge', 'Sani AI Original'],
+        ja: ['ホテルラウンジ', 'シャンパンサテンドレス', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l132', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['grey', 'pink', 'black', 'green'],
+      palette: ['#A09A88', '#C9CAC3', '#263017', '#696B4D'],
+      title: { ko: '수국 화원 화이트 슬립 드레스', en: 'White Slip Dress Among Hydrangeas', ja: '紫陽花の庭の白スリップドレス' },
+      caption: {
+        ko: '유리온실 가득 핀 푸른 수국 사이에서 화이트 슬립 드레스를 입고 수국을 만지는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Touching hydrangeas in a glasshouse full of blue blooms, wearing a white slip dress. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '青い紫陽花が咲き誇るガラス温室で、白いスリップドレス姿で花に触れる。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['수국', '원피스', '온실', '여름', '산이 AI Original'],
+        en: ['White', 'slip', 'dress', 'among', 'Sani AI Original'],
+        ja: ['紫陽花', '白スリップドレス', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l133', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['grey', 'ivory', 'black', 'beige'],
+      palette: ['#A59585', '#DAD4CE', '#402E22', '#CBB3A0'],
+      title: { ko: '내추럴 클로즈업 포트레이트', en: 'Natural Close-up Portrait', ja: 'ナチュラルなクローズアップポートレート' },
+      caption: {
+        ko: '민소매 화이트 티셔츠 차림, 잔머리까지 자연스러운 가까운 클로즈업 인물 사진. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A close natural portrait in a sleeveless white tee, loose strands and all. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '袖なしの白Tシャツ姿、後れ毛まで自然な近いクローズアップ人物写真。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['클로즈업', '포트레이트', '화이트 티', '내추럴', '산이 AI Original'],
+        en: ['Natural', 'close-up', 'portrait', 'Sani AI Original'],
+        ja: ['ナチュラルなクローズアップポートレート', 'ファッション', 'ルック', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l134', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['brown', 'pink', 'grey', 'black'],
+      palette: ['#7B6549', '#D6CFC2', '#A69178', '#3F3422'],
+      title: { ko: '해안 절벽 올리브 스포츠 비키니', en: 'Olive Sporty Bikini on the Cliffs', ja: '海岸の崖でオリーブ色スポーティービキニ' },
+      caption: {
+        ko: '에메랄드빛 계곡 해안의 돌계단에 서서 올리브 스포츠 비키니와 라탄 가방을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Standing on stone steps above a turquoise cove in an olive sporty bikini with a straw bag. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'エメラルドの入り江を見下ろす石段に立ち、オリーブ色のスポーツビキニとラタンバッグを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해안', '비키니', '올리브', '여름', '산이 AI Original'],
+        en: ['Olive', 'sporty', 'bikini', 'cliffs', 'Sani AI Original'],
+        ja: ['海岸', 'オリーブ色スポーティービキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l135', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['pink', 'brown', 'ivory', 'grey'],
+      palette: ['#D1C6B8', '#735543', '#E6E3DE', '#9B928C'],
+      title: { ko: '해변 진 보이쇼츠', en: 'Denim Shorts on the Beach', ja: 'ビーチのデニムショートパンツ' },
+      caption: {
+        ko: '야자수 해변 피크닉 매트에 앉아 체크 비키니 탑과 진 보이쇼츠로 환하게 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Sitting on a beach blanket in a gingham bikini top and denim shorts, laughing. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'ヤシのビーチのピクニックマットに座り、チェックのビキニトップとデニムショートで明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해변', '데님 쇼츠', '비키니', '여름', '산이 AI Original'],
+        en: ['Denim', 'shorts', 'beach', 'Sani AI Original'],
+        ja: ['ビーチ', 'デニムショートパンツ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l136', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['beige', 'brown', 'grey', 'black'],
+      palette: ['#E4B89E', '#865C48', '#AD846F', '#413424'],
+      title: { ko: '선셋 테라스 그린 비키니', en: 'Green Bikini on the Sunset Terrace', ja: '夕暮れテラスのグリーンビキニ' },
+      caption: {
+        ko: '바다로 지는 노을을 등진 테라스에서 에메랄드 비키니 위에 크림 니트를 걸친 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'On a terrace facing the ocean sunset, an emerald bikini layered with a cream knit. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '海に沈む夕日を背にしたテラスで、エメラルドのビキニにクリーム色のニットを羽織る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['테라스', '비키니', '선셋', '여름', '산이 AI Original'],
+        en: ['Green', 'bikini', 'sunset', 'terrace', 'Sani AI Original'],
+        ja: ['夕暮れテラス', 'グリーンビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l137', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['green', 'grey', 'navy', 'beige'],
+      palette: ['#6C7360', '#989A85', '#433928', '#CAC4B7'],
+      title: { ko: '인피니티 풀 화이트 원피스 수영복', en: 'White One-piece at the Infinity Pool', ja: 'インフィニティプールの白ワンピース水着' },
+      caption: {
+        ko: '숲을 바라보는 인피니티 풀에 기대어 화이트 원피스 수영복 차림으로 고개를 돌린 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Resting by an infinity pool above the forest in a white one-piece swimsuit. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '森を見渡すインフィニティプールにもたれ、白いワンピース水着姿で振り返る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['인피니티풀', '수영복', '화이트', '리조트', '산이 AI Original'],
+        en: ['White', 'one-piece', 'infinity', 'pool', 'Sani AI Original'],
+        ja: ['インフィニティプール', '白ワンピース水着', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l138', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['brown', 'black', 'grey', 'beige'],
+      palette: ['#595937', '#282D15', '#8F8467', '#CABEB6'],
+      title: { ko: '정글 리조트 화이트 셔츠 비키니', en: 'White Shirt Bikini at a Jungle Resort', ja: 'ジャングルリゾートの白シャツ×ビキニ' },
+      caption: {
+        ko: '열대 정글 리조트에서 화이트 셔츠를 열어 입고 패턴 비키니 차림으로 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Laughing in a tropical jungle resort, an open white shirt over a patterned bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '熱帯ジャングルのリゾートで、白シャツをはおって柄物ビキニ姿で笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['리조트', '비키니', '화이트 셔츠', '정글', '산이 AI Original'],
+        en: ['White', 'shirt', 'bikini', 'jungle', 'Sani AI Original'],
+        ja: ['ジャングルリゾート', '白シャツ×ビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l139', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['black', 'grey', 'brown', 'beige'],
+      palette: ['#2D1A15', '#9F8269', '#6C513C', '#CCB195'],
+      title: { ko: '카페 테라스 버건디 니트 원피스', en: 'Burgundy Knit Dress at the Café Terrace', ja: 'カフェテラスのボルドーニットワンピ' },
+      caption: {
+        ko: '유럽 골목 카페 테라스에서 버건디 니트 원피스와 롱부츠로 커피를 마시는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Sipping coffee at a European café terrace in a burgundy knit dress and tall boots. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'ヨーロッパの路地のカフェテラスで、ボルドーのニットワンピとロングブーツでコーヒーを飲む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['카페', '니트원피스', '버건디', '가을', '산이 AI Original'],
+        en: ['Burgundy', 'knit', 'dress', 'cafe', 'Sani AI Original'],
+        ja: ['カフェテラス', 'ボルドーニットワンピ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l140', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['gold', 'green', 'ivory', 'black'],
+      palette: ['#B3AB61', '#7A7E46', '#E4E0DF', '#343F1E'],
+      title: { ko: '유채꽃밭 아이보리 니트 원피스', en: 'Ivory Knit Dress in the Canola Field', ja: '菜の花畑でアイボリーニットワンピ' },
+      caption: {
+        ko: '노란 유채꽃이 만발한 들판에서 아이보리 케이블 니트 원피스로 미소 짓는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Smiling in an ivory cable-knit dress amid a field of yellow canola blossoms. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '黄色い菜の花が咲く畑で、アイボリーのケーブルニットワンピで微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['유채꽃', '니트원피스', '봄', '들판', '산이 AI Original'],
+        en: ['Ivory', 'knit', 'dress', 'canola', 'Sani AI Original'],
+        ja: ['花畑', 'アイボリーニットワンピ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l141', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ['beige', 'brown', 'navy', 'ivory'],
+      palette: ['#BCAE9C', '#877156', '#3D3829', '#E7E2DB'],
+      title: { ko: '빈티지 카브리올레 데님 쇼츠', en: 'Vintage Convertible and Denim Shorts', ja: 'ヴィンテージカーとデニムショーツ' },
+      caption: {
+        ko: '야자수 가로수길, 아이보리 빈티지 오픈카에 기대어 화이트 티와 데님 쇼츠를 입은 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Leaning on an ivory vintage convertible in a white tee and denim shorts. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'ヤシの並木道、アイボリーのヴィンテージオープンカーにもたれ、白Tとデニムショーツ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['빈티지카', '데님 쇼츠', '스트릿', '여름', '산이 AI Original'],
+        en: ['Vintage', 'convertible', 'denim', 'shorts', 'Sani AI Original'],
+        ja: ['ヴィンテージカー', 'デニムショーツ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l142', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ['black', 'navy', 'beige'],
+      palette: ['#2B2B2B', '#0C0C0C', '#3E3E3D', '#B2B1AF'],
+      title: { ko: '흑백 터틀넥 스튜디오 포트레이트', en: 'Monochrome Turtleneck Studio Portrait', ja: 'モノクロのタートルネック・スタジオポートレート' },
+      caption: {
+        ko: '어두운 스튜디오 조명 아래 블랙 터틀넥 차림의 강렬한 흑백 인물 사진. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A striking black-and-white portrait in a black turtleneck under moody studio light. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '暗いスタジオ照明の下、黒タートルネック姿の力強いモノクロ人物写真。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['흑백', '터틀넥', '포트레이트', '스튜디오', '산이 AI Original'],
+        en: ['Monochrome', 'turtleneck', 'studio', 'portrait', 'Sani AI Original'],
+        ja: ['モノクロ', 'タートルネック', 'スタジオポートレート', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l143', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['black', 'brown', 'gold'],
+      palette: ['#100B07', '#3A2412', '#66462E', '#C79064'],
+      title: { ko: '홀리데이 블랙 미니 원피스', en: 'Holiday Black Mini Dress', ja: 'ホリデーの黒ミニワンピース' },
+      caption: {
+        ko: '크리스마스 트리 불빛이 반짝이는 호텔 라운지, 블랙 벨벳 미니 원피스로 샴페인을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Holding champagne in a black velvet mini dress in a hotel lounge lit by Christmas trees. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'クリスマスツリーの灯りがまたたくホテルラウンジで、黒ベルベットのミニワンピでシャンパンを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['미니원피스', '블랙', '홀리데이', '겨울', '산이 AI Original'],
+        en: ['Holiday', 'black', 'mini', 'dress', 'Sani AI Original'],
+        ja: ['ホリデー', '黒ミニワンピース', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l144', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['pink', 'beige', 'brown'],
+      palette: ['#C3CCC4', '#ACB2A4', '#977155', '#4F3B25'],
+      title: { ko: '해변 코랄 비키니', en: 'Coral Bikini in the Shallows', ja: '浅瀬のコーラルビキニ' },
+      caption: {
+        ko: '에메랄드빛 얕은 바다에 서서 젖은 머리를 쓸어 올리며 코랄 비키니 차림으로 바라보는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Standing in emerald shallows, hair slick with sea spray, in a coral bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'エメラルドの浅瀬に立ち、濡れた髪をかき上げてコーラルビキニ姿で見つめる。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해변', '비키니', '코랄', '여름', '산이 AI Original'],
+        en: ['Coral', 'bikini', 'shallows', 'Sani AI Original'],
+        ja: ['浅瀬', 'コーラルビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l145', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['green', 'grey', 'navy', 'ivory'],
+      palette: ['#7A7558', '#A6A89D', '#35402B', '#DDDAD5'],
+      title: { ko: '열대 인피니티풀 올리브 비키니', en: 'Olive Bikini at the Tropical Pool', ja: '熱帯インフィニティプールのオリーブビキニ' },
+      caption: {
+        ko: '열대 정글을 배경으로 한 인피니티 풀 가장자리에 기대 앉은 올리브 그린 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Sitting on the edge of a tropical infinity pool in an olive-green bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '熱帯のジャングルを背にしたインフィニティプールの縁に座り、オリーブグリーンのビキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['인피니티풀', '비키니', '올리브', '리조트', '산이 AI Original'],
+        en: ['Olive', 'bikini', 'tropical', 'pool', 'Sani AI Original'],
+        ja: ['熱帯インフィニティプール', 'オリーブビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l146', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#DBE0E3', '#A8B1B0', '#9E7D69', '#7A342A'],
+      title: { ko: '요트 도트 비키니', en: 'Polka-dot Bikini on the Boat', ja: 'ボートの水玉ビキニ' },
+      caption: {
+        ko: '푸른 바다 위 보트 갑판, 레드 도트 하이웨이스트 비키니로 미소 짓는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'On a boat deck over blue water, smiling in a red polka-dot high-waist bikini. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '青い海のボートのデッキで、赤い水玉のハイウエストビキニで微笑む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['요트', '비키니', '도트', '여름', '산이 AI Original'],
+        en: ['Polka-dot', 'bikini', 'boat', 'Sani AI Original'],
+        ja: ['ボート', '水玉ビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l147', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['black', 'navy', 'brown', 'grey'],
+      palette: ['#12181C', '#383532', '#765D4D', '#BB947F'],
+      title: { ko: '야경 풀사이드 실버 비키니', en: 'Silver Bikini by the Night Pool', ja: '夜景プールサイドのシルバービキニ' },
+      caption: {
+        ko: '도시 야경이 내려다보이는 야간 수영장, 메탈릭 은색 비키니에 시스루 롱 셔츠를 걸친 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'At a night pool above the city lights, a metallic silver bikini with a sheer long shirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '街の夜景を見下ろす夜のプールで、メタリックシルバーのビキニにシアーなロングシャツを羽織る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['야경', '루프탑', '비키니', '시크', '산이 AI Original'],
+        en: ['Silver', 'bikini', 'night', 'pool', 'Sani AI Original'],
+        ja: ['夜景プールサイド', 'シルバービキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l148', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['black', 'brown', 'grey', 'pink'],
+      palette: ['#383421', '#786A50', '#B09B86', '#DDD1C5'],
+      title: { ko: '한옥 마당 흰 니트 라운지', en: 'White Knit Lounge on a Hanok Porch', ja: '韓屋の中庭で白ニットのラウンジ' },
+      caption: {
+        ko: '전통 한옥 마루에 앉아 흰 니트 카디건과 라운지웨어 차림으로 차 한 잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Sitting on a hanok porch in a white knit cardigan and loungewear with a cup of tea. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '伝統的な韓屋の縁側に座り、白いニットカーディガンとラウンジウェア姿でお茶を手にする。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한옥', '니트', '라운지', '가을', '산이 AI Original'],
+        en: ['White', 'knit', 'lounge', 'hanok', 'Sani AI Original'],
+        ja: ['韓屋', '中庭', '白ニット', 'ラウンジ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l149', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['black', 'brown', 'grey', 'beige'],
+      palette: ['#252118', '#4D473F', '#78766E', '#B8B2AC'],
+      title: { ko: '성수 편집숍 블랙 레더 재킷', en: 'Black Leather Jacket at the Concept Store', ja: '聖水のセレクトショップで黒レザージャケット' },
+      caption: {
+        ko: '성수동 편집숍 유리문 앞, 블랙 레더 재킷과 와이드 데님으로 선 스트릿 룩. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A street look in a black leather jacket and wide denim outside a Seongsu concept store. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '聖水のセレクトショップのガラス戸の前、黒レザージャケットとワイドデニムのストリートルック。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['성수', '레더재킷', '데님', '스트릿', '산이 AI Original'],
+        en: ['Black', 'leather', 'jacket', 'concept', 'Sani AI Original'],
+        ja: ['聖水', 'セレクトショップ', '黒レザージャケット', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l150', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'beige', 'grey', 'navy'],
+      palette: ['#DAE2ED', '#BABBC1', '#82838A', '#2D2D31'],
+      title: { ko: '눈 내리는 숲 화이트 퍼 코트', en: 'White Fur Coat in the Snowy Forest', ja: '雪の森で白ファーコート' },
+      caption: {
+        ko: '눈 내린 소나무 숲을 배경으로 크림 비니와 화이트 퍼 코트로 포근하게 감싼 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A cream beanie and fluffy white fur coat against a snowy pine forest. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '雪の降る松の森を背に、クリーム色のビーニーと白いファーコートで包み込む。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['겨울', '퍼코트', '눈', '비니', '산이 AI Original'],
+        en: ['White', 'fur', 'coat', 'snowy', 'Sani AI Original'],
+        ja: ['白ファーコート', 'ファッション', 'ルック', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l151', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['gold', 'brown', 'pink', 'navy'],
+      palette: ['#CB885F', '#816B4D', '#CAC0C4', '#393C2B'],
+      title: { ko: '클레이 코트 테니스 룩', en: 'Tennis Look on the Clay Court', ja: 'クレーコートのテニスルック' },
+      caption: {
+        ko: '클레이 테니스 코트에서 화이트 폴로 셔츠와 플리츠 스커트로 라켓을 든 환한 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Holding a racket on a clay court in a white polo and pleated skirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'クレーコートで白いポロシャツとプリーツスカート姿、ラケットを手に明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['테니스', '폴로', '스포티', '여름', '산이 AI Original'],
+        en: ['Tennis', 'look', 'clay', 'court', 'Sani AI Original'],
+        ja: ['クレーコート', 'テニスルック', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l152', w: 864, h: 1152, cat: 'hanbok', season: 'spring',
+      colors: ['black', 'brown', 'grey', 'pink'],
+      palette: ['#342613', '#695A40', '#988A76', '#CBC7BE'],
+      title: { ko: '한옥 마당 크림 한복', en: 'Cream Hanbok in a Hanok Courtyard', ja: '韓屋の中庭でクリーム色の韓服' },
+      caption: {
+        ko: '고즈넉한 한옥 마루에 앉아 연두빛 크림 한복 차림으로 찻잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Sitting on a quiet hanok porch in a pale green-cream hanbok, holding a teacup. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '静かな韓屋の縁側に座り、淡い緑がかったクリーム色の韓服姿で湯呑みを手にする。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한복', '한옥', '전통', '봄', '산이 AI Original'],
+        en: ['Cream', 'hanbok', 'hanok', 'courtyard', 'Sani AI Original'],
+        ja: ['韓屋', '中庭', 'クリーム色', '韓服', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l153', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['black', 'gold', 'brown'],
+      palette: ['#170E09', '#471E18', '#C38E71', '#844E3C'],
+      title: { ko: '와인바 버건디 슬립 원피스', en: 'Burgundy Slip Dress at the Wine Bar', ja: 'ワインバーのボルドースリップドレス' },
+      caption: {
+        ko: '병이 빼곡한 와인바에서 버건디 새틴 슬립 원피스로 레드와인 잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Holding a glass of red wine in a burgundy satin slip dress at a wine bar. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'ボトルが並ぶワインバーで、ボルドーのサテンスリップドレス姿に赤ワインのグラス。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['와인바', '슬립드레스', '버건디', '가을', '산이 AI Original'],
+        en: ['Burgundy', 'slip', 'dress', 'wine', 'Sani AI Original'],
+        ja: ['ワインバー', 'ボルドースリップドレス', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l154', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['pink', 'brown', 'grey', 'black'],
+      palette: ['#D3C8C1', '#9A6F54', '#718C9F', '#342D2A'],
+      title: { ko: '산토리니 화이트 블루 비키니', en: 'White and Blue Bikini in Santorini', ja: 'サントリーニの白×青ビキニ' },
+      caption: {
+        ko: '하얀 계단과 푸른 바다가 펼쳐진 산토리니에서 스카프를 두른 블루 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'In a blue bikini with a white scarf on the white steps of Santorini above the sea. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '白い階段と青い海が広がるサントリーニで、スカーフを巻いた青いビキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['산토리니', '비키니', '바다', '여름', '산이 AI Original'],
+        en: ['White', 'blue', 'bikini', 'santorini', 'Sani AI Original'],
+        ja: ['サントリーニ', '白×青ビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l155', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['beige', 'ivory', 'brown'],
+      palette: ['#B9AB9C', '#DBD7D1', '#977559', '#4E3621'],
+      title: { ko: '풀사이드 비치 패브릭 셰이드', en: 'Beach Fabric Shade Poolside', ja: 'プールサイドのビーチファブリックシェード' },
+      caption: {
+        ko: '커튼이 드리운 카바나 데이베드에서 선글라스를 만지며 여유를 즐기는 아이보리 비키니 차림. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Relaxing on a curtained cabana daybed in an ivory bikini, adjusting sunglasses. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'カーテンの掛かったカバナのデイベッドで、サングラスに手をやりながらくつろぐアイボリービキニ姿。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['카바나', '비키니', '선글라스', '리조트', '산이 AI Original'],
+        en: ['Beach', 'fabric', 'shade', 'poolside', 'Sani AI Original'],
+        ja: ['プールサイド', 'ビーチファブリックシェード', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l156', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'pink', 'red', 'grey'],
+      palette: ['#DCDFE1', '#CEC5B9', '#9D593E', '#8FABA9'],
+      title: { ko: '해변 코랄 레드 비키니', en: 'Coral-red Bikini in the Surf', ja: '波打ち際のコーラルレッドビキニ' },
+      caption: {
+        ko: '하얀 파도가 밀려오는 해변을 코랄 레드 비키니와 타월로 걷는 활기찬 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Walking through the surf in a coral-red bikini with a towel, full of energy. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '白い波が寄せるビーチを、コーラルレッドのビキニとタオルで元気に歩く。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해변', '비키니', '코랄', '여름', '산이 AI Original'],
+        en: ['Coral-red', 'bikini', 'surf', 'Sani AI Original'],
+        ja: ['波打ち際', 'コーラルレッドビキニ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l157', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'beige', 'brown'],
+      palette: ['#F3E7D7', '#CAB49A', '#977358', '#5E422A'],
+      title: { ko: '해변 그네 블랙 비키니', en: 'Black Bikini on the Beach Swing', ja: 'ビーチのブランコで黒ビキニ' },
+      caption: {
+        ko: '노을 지는 바다를 등진 그네에 앉아 블랙 비키니 차림으로 발을 물에 담근 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Sitting on a swing before the sunset sea in a black bikini, feet in the water. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '夕焼けの海を背にしたブランコに座り、黒ビキニ姿で足を水に浸す。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해변', '비키니', '그네', '노을', '산이 AI Original'],
+        en: ['Black', 'bikini', 'beach', 'swing', 'Sani AI Original'],
+        ja: ['ビーチ', 'ブランコ', '黒ビキニ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l158', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['grey', 'green', 'black', 'ivory'],
+      palette: ['#A1A89D', '#606D62', '#2C3624', '#E9E0D7'],
+      title: { ko: '풀사이드 데님 오버롤', en: 'Denim Overalls Poolside', ja: 'プールサイドのデニムオーバーオール' },
+      caption: {
+        ko: '수영장 가장자리에 앉아 노란 탑과 데님 오버롤 숏츠로 발을 담근 채 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Sitting on the pool edge in a yellow top and denim overall shorts, laughing. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'プールの縁に座り、黄色いトップスとデニムのオーバーオールショート姿で笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['풀사이드', '데님', '오버롤', '여름', '산이 AI Original'],
+        en: ['Denim', 'overalls', 'poolside', 'Sani AI Original'],
+        ja: ['プールサイド', 'デニムオーバーオール', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l159', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['brown', 'grey', 'black', 'ivory'],
+      palette: ['#756858', '#A69B8C', '#372F23', '#EBE9E8'],
+      title: { ko: '파리 카페 트렌치코트', en: 'Trench Coat at a Paris Café', ja: 'パリのカフェでトレンチコート' },
+      caption: {
+        ko: '파리 골목 카페 앞, 안경을 쓴 베이지 트렌치코트 차림으로 커피잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'In glasses and a beige trench coat, holding a coffee cup outside a Paris café. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: 'パリの路地のカフェの前、眼鏡をかけたベージュのトレンチコート姿でコーヒーカップを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['파리', '트렌치코트', '카페', '가을', '산이 AI Original'],
+        en: ['Trench', 'coat', 'paris', 'cafe', 'Sani AI Original'],
+        ja: ['パリ', 'カフェ', 'トレンチコート', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l160', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['brown', 'beige', 'red', 'black'],
+      palette: ['#5D402B', '#C9AA9C', '#A47750', '#261E19'],
+      title: { ko: '회전목마 핑크 가디건', en: 'Pink Cardigan at the Night Carousel', ja: '夜のメリーゴーランドでピンクカーディガン' },
+      caption: {
+        ko: '불꽃놀이가 터지는 놀이공원 회전목마 앞, 핑크 가디건과 트위드 스커트로 환하게 웃는 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Laughing before a carousel as fireworks bloom, in a pink cardigan and tweed skirt. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '花火が上がる遊園地のメリーゴーランドの前、ピンクのカーディガンとツイードスカートで明るく笑う。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['놀이공원', '가디건', '불꽃놀이', '겨울', '산이 AI Original'],
+        en: ['Pink', 'cardigan', 'night', 'carousel', 'Sani AI Original'],
+        ja: ['メリーゴーランド', 'ピンクカーディガン', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l161', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ['brown', 'grey', 'ivory', 'black'],
+      palette: ['#826B54', '#AF9E8B', '#DED7CD', '#4C3522'],
+      title: { ko: '아틀리에 화가 셔츠', en: 'Painter’s Shirt in the Atelier', ja: 'アトリエの画家シャツ' },
+      caption: {
+        ko: '햇살 드는 작업실에서 물감 묻은 화이트 셔츠 차림으로 팔레트와 붓을 든 화가의 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'An artist in a paint-flecked white shirt holding a palette and brush in a sunlit studio. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '日差しの差す作業場で、絵の具の付いた白シャツ姿でパレットと筆を手にする画家。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['아틀리에', '화가', '셔츠', '작업실', '산이 AI Original'],
+        en: ['Painter', 'shirt', 'atelier', 'Sani AI Original'],
+        ja: ['アトリエ', '画家シャツ', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l162', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['black', 'brown', 'gold'],
+      palette: ['#0C0D0A', '#322014', '#6B442A', '#C6926F'],
+      title: { ko: '호텔 라운지 다크 그린 드레스', en: 'Deep Green Dress in the Hotel Lounge', ja: 'ホテルラウンジのダークグリーンドレス' },
+      caption: {
+        ko: '따뜻한 조명의 호텔 라운지에서 다크 그린 오프숄더 새틴 드레스로 우아하게 앉은 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'Seated gracefully in a deep green off-shoulder satin dress in a warmly lit hotel lounge. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '暖かな照明のホテルラウンジで、ダークグリーンのオフショルダーサテンドレス姿で優雅に座る。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['드레스', '호텔', '라운지', '우아', '산이 AI Original'],
+        en: ['Deep', 'green', 'dress', 'hotel', 'Sani AI Original'],
+        ja: ['ホテルラウンジ', 'ダークグリーンドレス', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l163', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['grey', 'brown', 'beige', 'ivory'],
+      palette: ['#9A8D58', '#545126', '#BDAF9B', '#E3D9D1'],
+      title: { ko: '포도밭 피크닉 화이트 원피스', en: 'White Dress Picnic in the Vineyard', ja: 'ぶどう畑のピクニックで白ワンピ' },
+      caption: {
+        ko: '초록 포도밭 잔디에 피크닉 매트를 펴고 밀짚모자와 화이트 니트 원피스로 와인잔을 든 모습. 산이 메일로 받은 AI 오리지널 실사 화보 (산이 AI Original).',
+        en: 'A straw hat and white knit dress, wine glass in hand on a picnic blanket in a vineyard. An AI-original photoreal editorial received by Sani mail (Sani AI Original).',
+        ja: '緑のぶどう畑の芝にピクニックマットを敷き、麦わら帽子と白ニットワンピでワイングラスを持つ。サニメールで受け取ったAIオリジナル実写ルック（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['포도밭', '피크닉', '원피스', '여름', '산이 AI Original'],
+        en: ['White', 'dress', 'picnic', 'vineyard', 'Sani AI Original'],
+        ja: ['ぶどう畑', 'ピクニック', '白ワンピ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l164', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F2E4D0', '#DAC0A5', '#BEA186', '#9A7860'],
+      title: { ko: '창가 카페 딸기 케이크 소녀', en: 'Strawberry Cake by the Café Window', ja: '窓辺のカフェでいちごケーキの女の子' },
+      caption: {
+        ko: '햇살 드는 창가 카페, 크림 카디건을 입고 딸기 케이크와 커피를 즐기는 갈색 단발 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'A brown-bob girl in a cream cardigan enjoying strawberry cake and coffee at a sunlit window café. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '日差しの窓辺カフェで、クリーム色のカーディガン姿にいちごケーキとコーヒーを楽しむ茶髪ボブの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['카페', '딸기케이크', '단발', '봄', '산이 AI Original'],
+        en: ['Strawberry', 'cake', 'cafe', 'window', 'Sani AI Original'],
+        ja: ['窓辺', 'カフェ', 'いちごケーキ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l165', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'pink', 'beige', 'brown'],
+      palette: ['#F4E7DD', '#DFC9BE', '#B4A79C', '#7C6862'],
+      title: { ko: '벚꽃길 세일러복 소녀', en: 'Sailor Uniform on the Cherry Blossom Path', ja: '桜並木のセーラー服の女の子' },
+      caption: {
+        ko: '분홍 벚꽃이 흩날리는 길을 세일러복과 크림 카디건 차림으로 밀크티를 들고 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Walking a path of falling pink cherry blossoms in a sailor uniform and cream cardigan, milk tea in hand. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ピンクの桜が舞う道を、セーラー服とクリーム色のカーディガン姿でミルクティーを手に歩く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['벚꽃', '세일러복', '밀크티', '봄', '산이 AI Original'],
+        en: ['Sailor', 'uniform', 'cherry', 'blossom', 'Sani AI Original'],
+        ja: ['桜並木', 'セーラー服', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l166', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'brown', 'pink', 'navy'],
+      palette: ['#B59081', '#81665F', '#DEC0B5', '#3E3534'],
+      title: { ko: '고양이 안고 포근 미소 소녀', en: 'Girl Hugging a Ginger Cat', ja: '茶トラ猫を抱いてにっこり' },
+      caption: {
+        ko: '라벤더 후드에 헤드폰을 걸치고 골목에서 주황 고양이를 안고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a lavender hoodie and headphones, hugging an orange cat in an alley with a bright smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ラベンダーのパーカーにヘッドホンを掛け、路地で茶トラ猫を抱いて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['고양이', '후드', '헤드폰', '골목', '산이 AI Original'],
+        en: ['Girl', 'hugging', 'ginger', 'cat', 'Sani AI Original'],
+        ja: ['茶トラ猫', '抱いて', 'っこり', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l167', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'green', 'pink', 'gold'],
+      palette: ['#88928E', '#596551', '#C1CACF', '#DFB461'],
+      title: { ko: '노란 우비와 수국 빗길 소녀', en: 'Yellow Raincoat on a Hydrangea Rainy Path', ja: '黄色いレインコートと紫陽花の雨道' },
+      caption: {
+        ko: '수국이 핀 비 오는 골목, 노란 우비와 빨간 장화, 투명 우산으로 웃으며 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a rainy hydrangea alley in a yellow raincoat, red boots and clear umbrella, walking with a smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紫陽花の咲く雨の路地を、黄色いレインコートと赤い長靴、透明傘で笑いながら歩く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['우비', '수국', '비', '장화', '산이 AI Original'],
+        en: ['Yellow', 'raincoat', 'hydrangea', 'rainy', 'Sani AI Original'],
+        ja: ['黄色いレインコート', '紫陽花', '雨道', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l168', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'grey', 'pink', 'brown'],
+      palette: ['#BCA892', '#967E6B', '#E2D1B9', '#574039'],
+      title: { ko: '파리 거리 베레모 가을 코트', en: 'Red Beret on a Paris Autumn Street', ja: 'パリの街、赤ベレー帽と秋コート' },
+      caption: {
+        ko: '빨간 베레모와 체크 스커트, 크림 카디건 차림으로 바게트를 담은 가방을 든 채 파리 거리를 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a red beret, plaid skirt and cream cardigan, carrying a baguette bag down a Paris street. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '赤いベレー帽とチェックのスカート、クリーム色のカーディガンでバゲット入りのバッグを持ちパリの街を歩く。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['파리', '베레모', '체크스커트', '가을', '산이 AI Original'],
+        en: ['Red', 'beret', 'paris', 'autumn', 'Sani AI Original'],
+        ja: ['パリ', '赤ベレー帽', '秋コート', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l169', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['grey', 'beige', 'green', 'pink'],
+      palette: ['#897593', '#B396AB', '#615373', '#E2C5C7'],
+      title: { ko: '별빛 창가 보라 잠옷 소녀', en: 'Lavender Pajamas by the Starlit Window', ja: '星空の窓辺でラベンダーの部屋着' },
+      caption: {
+        ko: '초승달이 뜬 밤 창가, 보라색 잠옷을 입고 토끼 인형을 안은 포근한 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'By a moonlit window in purple pajamas, hugging a bunny plush in a cozy night scene. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '三日月の夜の窓辺で、紫の部屋着を着てうさぎのぬいぐるみを抱く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['별빛', '잠옷', '토끼인형', '겨울', '산이 AI Original'],
+        en: ['Lavender', 'pajamas', 'starlit', 'window', 'Sani AI Original'],
+        ja: ['星空', '窓辺', 'ラベンダー', '部屋着', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l170', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'blue', 'beige', 'brown'],
+      palette: ['#D2DFE0', '#4895C8', '#DEB99C', '#665A56'],
+      title: { ko: '밀짚모자 수박 수영복 소녀', en: 'Watermelon by the Blue Sea', ja: '麦わら帽子にスイカと海' },
+      caption: {
+        ko: '파란 하늘과 에메랄드 바다를 배경으로 밀짚모자와 화이트 세일러 원피스 차림에 수박을 베어 무는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Biting into watermelon in a straw hat and white sailor dress against blue sky and emerald sea. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '青空とエメラルドの海を背に、麦わら帽子と白いセーラードレス姿でスイカをかじる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['밀짚모자', '수박', '바다', '여름', '산이 AI Original'],
+        en: ['Watermelon', 'blue', 'sea', 'Sani AI Original'],
+        ja: ['麦わら帽子', 'スイカ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l171', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['brown', 'grey', 'green', 'pink'],
+      palette: ['#6A5740', '#B19A74', '#81775C', '#E1D4B5'],
+      title: { ko: '온실 정원 가드닝 소녀', en: 'Gardening in the Greenhouse', ja: '温室ガーデニングの女の子' },
+      caption: {
+        ko: '식물이 가득한 온실에서 주황 안경과 초록 멜빵바지 차림으로 물뿌리개를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a plant-filled greenhouse, wearing round glasses and green overalls while holding a watering can. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '植物でいっぱいの温室で、オレンジの丸眼鏡と緑のオーバーオール姿でじょうろを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['온실', '가드닝', '멜빵바지', '봄', '산이 AI Original'],
+        en: ['Gardening', 'greenhouse', 'AI art', 'Sani AI Original'],
+        ja: ['温室ガーデニング', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l172', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'grey', 'beige'],
+      palette: ['#5B3228', '#8E4F3C', '#A2867A', '#D9BFAC'],
+      title: { ko: '겨울 오두막 핫초코 소녀', en: 'Hot Cocoa in a Winter Cabin', ja: '冬の小屋でホットココア' },
+      caption: {
+        ko: '반짝이는 트리와 눈 내리는 창가 오두막, 산타모자와 빨간 니트로 핫초코를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a snowy cabin with a twinkling tree, a Santa hat and red knit sweater, holding hot cocoa. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'きらめくツリーと雪の窓辺の小屋で、サンタ帽と赤いニット姿にホットココアを手にする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['핫초코', '산타모자', '오두막', '겨울', '산이 AI Original'],
+        en: ['Hot', 'cocoa', 'winter', 'cabin', 'Sani AI Original'],
+        ja: ['小屋', 'ホットココア', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l173', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'beige', 'blue', 'green'],
+      palette: ['#DFDCC9', '#BD9B83', '#7EC1D7', '#586C72'],
+      title: { ko: '스케이트보드 스트리트 소녀', en: 'Skateboard Street Girl', ja: 'スケートボードのストリートガール' },
+      caption: {
+        ko: '분홍 포니테일과 컬러 블록 윈드브레이커, 무릎 보호대 차림으로 스케이트보드를 든 스트리트 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'A pink ponytail and color-block windbreaker, knee pads on, holding a skateboard on a graffiti wall street. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ピンクのポニーテールにカラーブロックのウィンドブレーカー、ニーパッド姿でスケートボードを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['스케이트보드', '윈드브레이커', '스트릿', '여름', '산이 AI Original'],
+        en: ['Skateboard', 'street', 'girl', 'Sani AI Original'],
+        ja: ['スケートボード', 'ストリートガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l174', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'pink', 'beige', 'brown'],
+      palette: ['#8E6F8D', '#D4BBB6', '#D5857E', '#563F45'],
+      title: { ko: '노을 팜트리 스트리트 소녀', en: 'Sunset Palm Street Girl', ja: '夕焼けとヤシの木のストリートガール' },
+      caption: {
+        ko: '보라빛 노을과 야자수 길, 헤드폰을 목에 걸고 파스텔 윈드브레이커를 입은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a palm-lined street at purple sunset, headphones around her neck and a pastel windbreaker on. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紫の夕焼けとヤシ並木の道、ヘッドホンを首に掛けパステルのウィンドブレーカーを着た女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['노을', '야자수', '헤드폰', '팝', '산이 AI Original'],
+        en: ['Sunset', 'palm', 'street', 'girl', 'Sani AI Original'],
+        ja: ['夕焼け', 'ヤシ', 'ストリートガール', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l175', w: 864, h: 1152, cat: 'hanbok', season: 'spring',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#F1D8C9', '#D3B2A0', '#A98C77', '#654F42'],
+      title: { ko: '봄날 한복 소녀', en: 'Hanbok on a Spring Day', ja: '春の日、韓服の女の子' },
+      caption: {
+        ko: '매화가 핀 한옥 마당, 연분홍 한복 차림으로 꽃가지를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a hanok courtyard with plum blossoms, holding a flowering branch in a soft pink hanbok. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '梅の花咲く韓屋の中庭で、淡いピンクの韓服姿で花の枝を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한복', '한옥', '매화', '봄', '산이 AI Original'],
+        en: ['Hanbok', 'spring', 'day', 'Sani AI Original'],
+        ja: ['韓服', 'ファッション', 'ルック', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l176', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'grey', 'ivory', 'brown'],
+      palette: ['#D0B28F', '#B18863', '#EBDDC1', '#835C3F'],
+      title: { ko: '빵집 제빵사 소녀', en: 'Baker with a Tray of Croissants', ja: 'クロワッサンの焼き立てパン屋さん' },
+      caption: {
+        ko: '따뜻한 빵집 주방에서 앞치마를 두르고 갓 구운 크루아상이 담긴 쟁반을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a warm bakery kitchen, wearing an apron and holding a tray of freshly baked croissants. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '温かなパン屋のキッチンで、エプロン姿で焼きたてクロワッサンの載ったトレーを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['빵집', '크루아상', '제빵사', '앞치마', '산이 AI Original'],
+        en: ['Baker', 'tray', 'croissants', 'Sani AI Original'],
+        ja: ['クロワッサン', '焼き立てパン屋さん', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l177', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'black', 'red', 'beige'],
+      palette: ['#6D4C35', '#422D21', '#A07752', '#D4AF84'],
+      title: { ko: '서재 책 더미 소녀', en: 'Book Pile in the Study', ja: '書斎の本の山と女の子' },
+      caption: {
+        ko: '책이 가득한 서재에서 촛불 램프를 켜고 두툼한 책 더미에 기대어 쉬는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a book-filled study lit by a lamp, resting against a tall pile of books. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '本に囲まれた書斎で、ランプを灯し分厚い本の山にもたれて休む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['서재', '책', '독서', '겨울', '산이 AI Original'],
+        en: ['Book', 'pile', 'study', 'Sani AI Original'],
+        ja: ['書斎', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l178', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['grey', 'green', 'pink', 'navy'],
+      palette: ['#A48A9F', '#635C85', '#DDC1BF', '#31325B'],
+      title: { ko: '별빛 요정 소녀', en: 'Starlight Fairy Girl', ja: '星あかりの妖精さん' },
+      caption: {
+        ko: '보랏빛 은하수 아래, 별무늬 망토와 반짝이는 요술봉을 든 은발 요정 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Under a violet galaxy, a silver-haired fairy in a starry cape holding a glowing wand. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紫の天の川の下、星柄のマントと光る魔法の杖を持つ銀髪の妖精の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['요정', '별', '은하수', '마법봉', '산이 AI Original'],
+        en: ['Starlight', 'fairy', 'girl', 'Sani AI Original'],
+        ja: ['星あかり', '妖精さん', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l179', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'grey', 'beige', 'green'],
+      palette: ['#DCD9D6', '#A3AA7A', '#D1C78D', '#7E7E57'],
+      title: { ko: '벚꽃 피크닉 코기 강아지', en: 'Corgi Picnic Under Cherry Blossoms', ja: '桜の下でコーギーとピクニック' },
+      caption: {
+        ko: '벚꽃이 흩날리는 잔디밭에서 코기 강아지를 꼬옥 안고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a lawn under falling cherry blossoms, hugging a corgi puppy tight with a big smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '桜が舞う芝生で、コーギーの子犬をぎゅっと抱きしめて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['코기', '벚꽃', '피크닉', '봄', '산이 AI Original'],
+        en: ['Corgi', 'picnic', 'cherry', 'blossoms', 'Sani AI Original'],
+        ja: ['コーギー', 'ピクニック', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l180', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'beige', 'brown'],
+      palette: ['#887669', '#BA9E82', '#584842', '#E1C8A5'],
+      title: { ko: '골목 버스킹 기타 소녀', en: 'Street Busking Guitar Girl', ja: '路地の弾き語りギターガール' },
+      caption: {
+        ko: '노을빛 골목에서 니트 비니와 데님 재킷 차림으로 어쿠스틱 기타를 연주하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a sunset alley, wearing a knit beanie and denim jacket while playing an acoustic guitar. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '夕焼けの路地で、ニット帽とデニムジャケット姿でアコースティックギターを弾く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['기타', '버스킹', '골목', '가을', '산이 AI Original'],
+        en: ['Street', 'busking', 'guitar', 'girl', 'Sani AI Original'],
+        ja: ['路地', '弾き語りギターガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l181', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['green', 'navy', 'grey', 'beige'],
+      palette: ['#665C68', '#353544', '#A97963', '#E5B68F'],
+      title: { ko: '여름 축제 유카타 사과사탕', en: 'Candy Apple at the Summer Festival', ja: '夏祭りの浴衣とりんご飴' },
+      caption: {
+        ko: '불꽃놀이가 터지는 여름 축제, 남색 꽃무늬 유카타 차림으로 사과사탕을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a summer festival with fireworks, in a navy floral yukata holding a candy apple. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '花火の上がる夏祭りで、紺の花柄浴衣姿でりんご飴を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['유카타', '사과사탕', '여름축제', '불꽃놀이', '산이 AI Original'],
+        en: ['Candy', 'apple', 'summer', 'festival', 'Sani AI Original'],
+        ja: ['夏祭り', '浴衣', 'りんご飴', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l182', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['ivory', 'beige', 'navy'],
+      palette: ['#F7F3EC', '#D9D7D1', '#D28379', '#2F2F33'],
+      title: { ko: '도시 산책 미니멀 라인 일러스트', en: 'Minimal Line-art City Walk', ja: 'ミニマルな線画の街歩き' },
+      caption: {
+        ko: '새하얀 배경에 얇은 선으로 그린 레드 재킷, 커피, 횡단보도 — 도시를 걷는 미니멀 라인 일러스트. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'A red jacket, coffee cup and crosswalk drawn in thin lines on white — a minimal city-walk line illustration. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '真っ白な背景に細い線で描いたレッドジャケット、コーヒー、横断歩道 — 街を歩くミニマル線画イラスト。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['미니멀', '라인일러스트', '도시', '산책', '산이 AI Original'],
+        en: ['Minimal', 'line-art', 'city', 'walk', 'Sani AI Original'],
+        ja: ['ミニマルな線画', '街歩き', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l183', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['gold', 'beige', 'brown', 'black'],
+      palette: ['#C38E46', '#E1C79E', '#89662C', '#493D1B'],
+      title: { ko: '해바라기밭 여름 소녀', en: 'Summer Girl in the Sunflower Field', ja: 'ひまわり畑の夏の女の子' },
+      caption: {
+        ko: '활짝 핀 해바라기밭에서 화이트 슬립 원피스를 입고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a field of blooming sunflowers, wearing a white slip dress and laughing brightly. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '満開のひまわり畑で、白いスリップワンピースを着て明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['해바라기', '원피스', '여름', '들판', '산이 AI Original'],
+        en: ['Summer', 'girl', 'sunflower', 'field', 'Sani AI Original'],
+        ja: ['ひまわり畑', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l184', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['pink', 'ivory', 'grey', 'green'],
+      palette: ['#B8AAC8', '#E2D0D6', '#9385B3', '#565180'],
+      title: { ko: '네온 고양이헤드폰 소녀', en: 'Neon Cat-ear Headphones Girl', ja: 'ネオンと猫耳ヘッドホンの女の子' },
+      caption: {
+        ko: '분홍 트윈테일과 고양이 귀 헤드폰, 홀로그램 재킷 차림으로 네온 오락실에 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Pink twintails, cat-ear headphones and a holographic jacket in a neon-lit arcade. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ピンクのツインテールに猫耳ヘッドホン、ホログラムジャケット姿でネオンのゲーセンに立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['네온', '고양이헤드폰', '홀로그램', '오락실', '산이 AI Original'],
+        en: ['Neon', 'cat-ear', 'headphones', 'girl', 'Sani AI Original'],
+        ja: ['ネオン', '猫耳ヘッドホン', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l185', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'gold', 'beige'],
+      palette: ['#885D33', '#B0814D', '#57361E', '#CBAE87'],
+      title: { ko: '단풍 공원 야외 스케치 화가', en: 'Outdoor Sketch Painter in Autumn Park', ja: '紅葉の公園で屋外スケッチ' },
+      caption: {
+        ko: '단풍 든 공원에서 베레모와 물감 묻은 니트를 입고 이젤에 그림을 그리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In an autumn park, wearing a beret and paint-marked knit while painting at an easel. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紅葉の公園で、ベレー帽と絵の具の付いたニット姿でイーゼルに向かって絵を描く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['단풍', '스케치', '이젤', '가을', '산이 AI Original'],
+        en: ['Outdoor', 'sketch', 'painter', 'autumn', 'Sani AI Original'],
+        ja: ['紅葉', '公園', '屋外スケッチ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l186', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'pink', 'blue', 'grey'],
+      palette: ['#EBECEC', '#CEC4CB', '#81B8E4', '#92929E'],
+      title: { ko: '스노보드 소녀', en: 'Snowboard Girl', ja: 'スノーボードガール' },
+      caption: {
+        ko: '설원 슬로프에서 파스텔 스노보드 재킷과 고글을 쓰고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a snowy slope in a pastel snowboard jacket and goggles, smiling brightly. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雪のゲレンデで、パステルのスノーボードウェアとゴーグル姿で明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['스노보드', '설원', '고글', '겨울', '산이 AI Original'],
+        en: ['Snowboard', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['スノーボードガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l187', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'navy', 'ivory'],
+      palette: ['#4582A0', '#74B4C7', '#304B63', '#C4DBDB'],
+      title: { ko: '수족관 만타가오리 소녀', en: 'Manta Ray Aquarium Girl', ja: '水族館とマンタの女の子' },
+      caption: {
+        ko: '푸른 물빛 수족관에서 하늘색 카디건을 입고 만타가오리를 올려다보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a blue-lit aquarium, wearing a sky-blue cardigan and looking up at a manta ray. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '青い光の水族館で、水色のカーディガン姿でマンタを見上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['수족관', '만타가오리', '물빛', '여름', '산이 AI Original'],
+        en: ['Manta', 'ray', 'aquarium', 'girl', 'Sani AI Original'],
+        ja: ['水族館', 'マンタ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l188', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['grey', 'beige', 'ivory', 'brown'],
+      palette: ['#B1947B', '#D8BE9E', '#F3EAD6', '#886B5B'],
+      title: { ko: '다락방 밤 독서 곰돌이 잠옷', en: 'Reading in the Attic in Bear Pajamas', ja: '屋根裏でクマのパジャマと読書' },
+      caption: {
+        ko: '별이 보이는 다락방 침대에서 곰돌이 후드 잠옷을 입고 동화책을 읽는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In an attic bed under the stars, wearing bear-hood pajamas while reading a storybook. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '星の見える屋根裏のベッドで、クマのフードパジャマ姿で絵本を読む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['다락방', '곰돌이잠옷', '독서', '겨울', '산이 AI Original'],
+        en: ['Reading', 'attic', 'bear', 'pajamas', 'Sani AI Original'],
+        ja: ['屋根裏', 'クマ', 'パジャマ', '読書', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l189', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'beige', 'green'],
+      palette: ['#DBCABB', '#EEE4DD', '#BFA58E', '#555251'],
+      title: { ko: '연습실 댄스 소녀', en: 'Dance Studio Girl', ja: '練習室のダンスガール' },
+      caption: {
+        ko: '거울이 가득한 연습실에서 라벤더 크롭 후드와 숏츠 차림으로 포즈를 취하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a mirrored practice room, posing in a lavender cropped hoodie and shorts. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '鏡だらけの練習室で、ラベンダーのクロップドフーディとショートパンツ姿でポーズを取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['댄스', '연습실', '후드', '스포티', '산이 AI Original'],
+        en: ['Dance', 'studio', 'girl', 'Sani AI Original'],
+        ja: ['練習室', 'ダンスガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l190', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'gold'],
+      palette: ['#1E2435', '#3D4359', '#7B594B', '#CC9B6B'],
+      title: { ko: '밤하늘 캠핑 소녀', en: 'Camping Under the Milky Way', ja: '天の川のキャンプガール' },
+      caption: {
+        ko: '은하수가 쏟아지는 밤, 모닥불 앞에서 비니와 체크 담요 차림으로 마시멜로를 굽는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Under the Milky Way, wearing a beanie and plaid blanket while roasting a marshmallow at a campfire. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '天の川が広がる夜、焚き火の前でニット帽とチェックの毛布姿でマシュマロを焼く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['캠핑', '모닥불', '은하수', '가을', '산이 AI Original'],
+        en: ['Camping', 'milky', 'way', 'Sani AI Original'],
+        ja: ['キャンプガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l191', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'pink', 'grey', 'green'],
+      palette: ['#F3F0E8', '#D5C7B6', '#AD9F8D', '#7A705A'],
+      title: { ko: '꽃다발 꽃집 소녀', en: 'Florist Girl with a Bouquet', ja: '花束を持つ花屋の女の子' },
+      caption: {
+        ko: '꽃과 화분이 가득한 가게에서 앞치마를 두르고 라벤더 꽃다발을 안은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a shop full of flowers and pots, wearing an apron and hugging a lavender bouquet. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '花と鉢でいっぱいの店で、エプロン姿でラベンダーの花束を抱く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['꽃집', '꽃다발', '라벤더', '봄', '산이 AI Original'],
+        en: ['Florist', 'girl', 'bouquet', 'Sani AI Original'],
+        ja: ['花束', '持つ花屋', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l192', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['black', 'green', 'grey'],
+      palette: ['#292E2B', '#484C44', '#736C61', '#AD9F90'],
+      title: { ko: '비 오는 밤 버스 창가', en: 'Rainy Night Bus Window', ja: '雨の夜、バスの窓辺' },
+      caption: {
+        ko: '비 내리는 밤, 도시 불빛이 비치는 버스 창가에 이마를 대고 앉은 초록 후드 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a rainy night, a girl in a green hoodie rests her forehead by a bus window streaked with city lights. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雨の夜、街の灯りがにじむバスの窓に額を寄せる緑のパーカーの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['비', '버스', '밤', '가을', '산이 AI Original'],
+        en: ['Rainy', 'night', 'bus', 'window', 'Sani AI Original'],
+        ja: ['バス', '窓辺', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l193', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'grey'],
+      palette: ['#DBC3AB', '#C0A28A', '#F3E4D5', '#9B755C'],
+      title: { ko: '발레 연습실 소녀', en: 'Ballet Studio Girl', ja: 'バレエ練習室の女の子' },
+      caption: {
+        ko: '햇살 드는 발레 연습실 바닥에 앉아 연분홍 튀튀 레오타드 차림으로 발레 슈즈를 묶는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Sitting on a sunlit ballet studio floor in a pink tulle leotard, tying ballet shoes. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '日差しのバレエ練習室の床に座り、ピンクのチュチュレオタード姿でバレエシューズを結ぶ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['발레', '연습실', '튀튀', '스프링', '산이 AI Original'],
+        en: ['Ballet', 'studio', 'girl', 'Sani AI Original'],
+        ja: ['バレエ練習室', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l194', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'pink', 'ivory', 'grey'],
+      palette: ['#6EB6CF', '#E7C5BE', '#BBE1EB', '#91807E'],
+      title: { ko: '워터파크 핑크 튜브 소녀', en: 'Pink Tube at the Water Park', ja: 'ウォーターパークでピンクの浮き輪' },
+      caption: {
+        ko: '미끄럼틀이 보이는 워터파크 물속에서 줄무늬 수영복, 핑크 튜브에 기대 V사인을 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a water park pool, leaning in a pink tube in a striped swimsuit and flashing a peace sign. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ウォータースライダーの見えるプールで、縞柄水着とピンクの浮き輪に乗ってピースサインをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['워터파크', '튜브', '수영복', '여름', '산이 AI Original'],
+        en: ['Pink', 'tube', 'water', 'park', 'Sani AI Original'],
+        ja: ['ウォーターパーク', 'ピンク', '浮き輪', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l195', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'pink', 'beige', 'grey'],
+      palette: ['#F6E5D1', '#E6CAB3', '#CDAC94', '#A37A68'],
+      title: { ko: '고양이 삼 형제와 방 소녀', en: 'Three Cats in a Cozy Room', ja: '猫三匹とお部屋の女の子' },
+      caption: {
+        ko: '고양이 캣타워가 있는 포근한 방에서 흰 니트를 입고 세 마리 고양이와 둘러앉은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a cozy room with a cat tower, sitting in a white knit surrounded by three cats. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'キャットタワーのある居心地のよい部屋で、白いニット姿で三匹の猫に囲まれる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['고양이', '방', '니트', '겨울', '산이 AI Original'],
+        en: ['Three', 'cats', 'cozy', 'room', 'Sani AI Original'],
+        ja: ['猫三匹', 'お部屋', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l196', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'ivory'],
+      palette: ['#5E422C', '#B8A97D', '#8C7350', '#CED4CD'],
+      title: { ko: '기차 창가 필름 카메라 소녀', en: 'Film Camera by the Train Window', ja: '列車の窓辺でフィルムカメラ' },
+      caption: {
+        ko: '초록 들판이 흐르는 기차 창가에서 베스트 조끼 차림으로 필름 카메라를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'By a train window rolling past green fields, wearing a vest and holding a film camera. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '緑の畑が流れる列車の窓辺で、ベスト姿でフィルムカメラを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['기차', '필름카메라', '창가', '가을', '산이 AI Original'],
+        en: ['Film', 'camera', 'train', 'window', 'Sani AI Original'],
+        ja: ['列車', '窓辺', 'フィルムカメラ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l197', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'grey', 'beige'],
+      palette: ['#32273D', '#5C4258', '#996767', '#E7B690'],
+      title: { ko: '할로윈 마녀 소녀', en: 'Halloween Witch Girl', ja: 'ハロウィンの魔女っ子' },
+      caption: {
+        ko: '초승달이 뜬 보랏빛 밤, 마녀 모자와 호박 바구니, 검은 고양이와 함께인 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a purple night with a crescent moon, in a witch hat with a pumpkin pail and a black cat. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '三日月の紫の夜、魔女の帽子とパンプキンバッグ、黒猫と一緒の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['할로윈', '마녀', '호박', '가을', '산이 AI Original'],
+        en: ['Halloween', 'witch', 'girl', 'Sani AI Original'],
+        ja: ['ハロウィン', '魔女っ子', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l198', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['navy', 'green', 'pink', 'grey'],
+      palette: ['#2D3949', '#595B5F', '#E5CFAC', '#9C8B7B'],
+      title: { ko: '밤 편의점 앞 소녀', en: 'Girl Outside the Convenience Store at Night', ja: '夜のコンビニ前の女の子' },
+      caption: {
+        ko: '불 켜진 편의점 앞 계단에 앉아 노란 티와 반바지 차림으로 간식을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Sitting on the steps outside a lit convenience store at night in a yellow tee and shorts, holding a snack. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '灯りのついたコンビニの前の階段に座り、黄色いTシャツと短パン姿でおやつを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['편의점', '밤', '간식', '여름', '산이 AI Original'],
+        en: ['Girl', 'outside', 'convenience', 'store', 'Sani AI Original'],
+        ja: ['コンビニ前', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l199', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'grey', 'blue', 'green'],
+      palette: ['#DCDEDE', '#8FA68B', '#6DA9DD', '#607067'],
+      title: { ko: '테니스 소녀', en: 'Tennis Girl', ja: 'テニスガール' },
+      caption: {
+        ko: '파란 하늘 테니스 코트에서 화이트 폴로와 플리츠 스커트 차림으로 라켓을 어깨에 걸친 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a blue-sky tennis court, white polo and pleated skirt, racket resting on her shoulder. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '青空のテニスコートで、白いポロシャツとプリーツスカート姿、ラケットを肩に掛ける女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['테니스', '라켓', '스포티', '여름', '산이 AI Original'],
+        en: ['Tennis', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['テニスガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l200', w: 864, h: 1152, cat: 'hanbok', season: 'spring',
+      colors: ['beige', 'ivory', 'grey', 'brown'],
+      palette: ['#C0BAA5', '#E7E4D5', '#978873', '#625242'],
+      title: { ko: '한옥 찻집 한복 소녀', en: 'Hanbok Tea in a Hanok Teahouse', ja: '韓屋の茶屋で韓服の女の子' },
+      caption: {
+        ko: '대나무가 보이는 한옥 창가에서 연두빛 한복 차림으로 찻잔을 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'By a hanok window with bamboo beyond, lifting a teacup in a pale green hanbok. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '竹の見える韓屋の窓辺で、淡い緑の韓服姿で湯呑みを手に取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한복', '찻집', '한옥', '봄', '산이 AI Original'],
+        en: ['Hanbok', 'tea', 'hanok', 'teahouse', 'Sani AI Original'],
+        ja: ['韓屋', '茶屋', '韓服', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l201', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'green', 'blue', 'ivory'],
+      palette: ['#DE9B84', '#745A76', '#86A5AA', '#F4EDDB'],
+      title: { ko: '롤러스케이트 디스코 소녀', en: 'Roller Skating Disco Girl', ja: 'ローラースケートとディスコ' },
+      caption: {
+        ko: '네온 불빛 롤러장에서 알록달록한 80년대 스타일과 롤러스케이트로 춤추는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Dancing on roller skates in a neon roller rink, dressed in bright 80s style. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ネオンのローラースケート場で、カラフルな80年代スタイルとローラースケートで踊る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['롤러스케이트', '디스코', '네온', '레트로', '산이 AI Original'],
+        en: ['Roller', 'skating', 'disco', 'girl', 'Sani AI Original'],
+        ja: ['ローラースケート', 'ディスコ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l202', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'grey', 'ivory', 'brown'],
+      palette: ['#CCB17C', '#8D8B6F', '#EDDFBD', '#7A5837'],
+      title: { ko: '온실 딸기 따기 소녀', en: 'Strawberry Picking in the Greenhouse', ja: '温室でいちご摘み' },
+      caption: {
+        ko: '햇살 드는 비닐하우스에서 밀짚모자와 멜빵바지 차림으로 딸기 바구니를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a sunlit greenhouse, wearing a straw hat and overalls while holding a basket of strawberries. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '日差しの温室で、麦わら帽子とオーバーオール姿でいちごのバスケットを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['딸기', '온실', '밀짚모자', '봄', '산이 AI Original'],
+        en: ['Strawberry', 'picking', 'greenhouse', 'Sani AI Original'],
+        ja: ['温室', 'いちご摘み', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l203', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['pink', 'ivory', 'beige'],
+      palette: ['#D9C2D2', '#C1B9D5', '#EED5D2', '#BD9FAD'],
+      title: { ko: '우주복 아기자기 소녀', en: 'Pastel Astronaut Girl', ja: 'パステル宇宙飛行士の女の子' },
+      caption: {
+        ko: '분홍 우주복과 헬멧을 쓰고 행성과 별이 떠다니는 파스텔 우주를 날아다니는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a pink spacesuit and helmet, floating through a pastel space of planets and stars. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ピンクの宇宙服とヘルメット姿で、惑星と星が漂うパステルな宇宙を浮かぶ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['우주복', '행성', '파스텔', '판타지', '산이 AI Original'],
+        en: ['Pastel', 'astronaut', 'girl', 'Sani AI Original'],
+        ja: ['パステル宇宙飛行士', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l204', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'beige', 'ivory', 'grey'],
+      palette: ['#519EC9', '#E1C59F', '#C4DCDF', '#BD8B71'],
+      title: { ko: '서핑보드 비치 소녀', en: 'Surfboard Beach Girl', ja: 'サーフボードとビーチガール' },
+      caption: {
+        ko: '파도가 치는 해변을 꽃무늬 서핑 셔츠 차림으로 서핑보드를 끼고 달리는 금발 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Running along the surf in a floral surf shirt, surfboard under her arm. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '波打ち際のビーチを、花柄のサーフシャツ姿でサーフボードを抱えて走る金髪の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['서핑', '비치', '서핑보드', '여름', '산이 AI Original'],
+        en: ['Surfboard', 'beach', 'girl', 'Sani AI Original'],
+        ja: ['サーフボード', 'ビーチガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l205', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['grey', 'brown', 'beige', 'navy'],
+      palette: ['#B18D77', '#8B594C', '#DEC2A2', '#3C3A4A'],
+      title: { ko: '겨울 야시장 호떡 소녀', en: 'Winter Night Market Snack Girl', ja: '冬の夜市でホットスナック' },
+      caption: {
+        ko: '눈이 흩날리는 겨울 야시장, 퍼 코트와 귀마개 차림으로 꼬치 간식을 함께 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a snowy winter night market, a fur-trimmed coat and earmuffs, holding a warm skewer snack. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雪舞う冬の夜市で、ファーコートと耳当て姿で温かい串ものを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['야시장', '겨울', '포장마차', '간식', '산이 AI Original'],
+        en: ['Winter', 'night', 'market', 'snack', 'Sani AI Original'],
+        ja: ['夜市', 'ホットスナック', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l206', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'grey', 'navy'],
+      palette: ['#EAE0CB', '#C5AD90', '#8D7561', '#353234'],
+      title: { ko: '피아노 치는 교복 소녀', en: 'School Uniform Girl at the Piano', ja: '制服でピアノを弾く女の子' },
+      caption: {
+        ko: '햇살이 드는 음악실 창가, 흰 블라우스와 베이지 스커트 차림으로 피아노를 치는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a sunny music-room window, playing the piano in a white blouse and beige skirt. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '日差しの音楽室の窓辺で、白いブラウスとベージュのスカート姿でピアノを弾く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['피아노', '교복', '음악실', '봄', '산이 AI Original'],
+        en: ['School', 'uniform', 'girl', 'piano', 'Sani AI Original'],
+        ja: ['制服', 'ピアノ', '弾く女', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l207', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['navy', 'green', 'grey', 'beige'],
+      palette: ['#243230', '#46574F', '#7F8070', '#BFB193'],
+      title: { ko: '숲속 꽃요정 소녀', en: 'Flower Fairy in the Forest', ja: '森の花の妖精' },
+      caption: {
+        ko: '햇살이 스며드는 깊은 숲, 꽃관과 초록 드레스, 반짝이는 날개를 단 요정 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Deep in a sun-dappled forest, a fairy with a flower crown, green dress and shimmering wings. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '木漏れ日の深い森で、花冠と緑のドレス、光る羽を持つ妖精の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['요정', '숲', '꽃관', '봄', '산이 AI Original'],
+        en: ['Flower', 'fairy', 'forest', 'Sani AI Original'],
+        ja: ['妖精', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l208', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'green', 'blue'],
+      palette: ['#ADB777', '#DDD9D9', '#62725A', '#8ABBDE'],
+      title: { ko: '벚꽃 거리 대학생 소녀', en: 'Cherry Blossom Street Campus Girl', ja: '桜通りの学生ガール' },
+      caption: {
+        ko: '벚꽃이 만발한 캠퍼스 길, 데님 재킷과 남색 스커트 차림으로 손을 흔드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a campus street in full cherry blossom, waving in a denim jacket and navy skirt. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '桜が満開のキャンパス通りで、デニムジャケットと紺スカート姿で手を振る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['벚꽃', '캠퍼스', '데님재킷', '봄', '산이 AI Original'],
+        en: ['Cherry', 'blossom', 'street', 'campus', 'Sani AI Original'],
+        ja: ['桜通り', '学生ガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l209', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'beige', 'brown', 'ivory'],
+      palette: ['#9E7E60', '#C7AA89', '#664E3B', '#EBDDC0'],
+      title: { ko: '도자기 공방 소녀', en: 'Pottery Studio Girl', ja: '陶芸工房の女の子' },
+      caption: {
+        ko: '흙과 도자기가 가득한 공방에서 밴다나를 두르고 물레 앞에 앉아 접시를 빚는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a studio full of clay and pottery, wearing a bandana and shaping a plate at the wheel. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '土と陶器に囲まれた工房で、バンダナを巻いてろくろの前でお皿を形作る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['도자기', '공방', '물레', '가을', '산이 AI Original'],
+        en: ['Pottery', 'studio', 'girl', 'Sani AI Original'],
+        ja: ['陶芸工房', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l210', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'grey', 'ivory', 'green'],
+      palette: ['#DFC4A1', '#A89E89', '#B6D9E6', '#776F5C'],
+      title: { ko: '지중해 마을 베스파 소녀', en: 'Mediterranean Village Vespa Girl', ja: '地中海の街でベスパの女の子' },
+      caption: {
+        ko: '알록달록한 지중해 마을 골목에서 노란 원피스를 입고 민트색 베스파 옆에 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a colorful Mediterranean alley, in a yellow dress beside a mint-colored scooter. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '色とりどりの地中海の路地で、黄色いワンピース姿でミント色のベスパのそばに立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['지중해', '베스파', '노란원피스', '여름', '산이 AI Original'],
+        en: ['Mediterranean', 'village', 'vespa', 'girl', 'Sani AI Original'],
+        ja: ['地中海', 'ベスパ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l211', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'beige', 'grey', 'blue'],
+      palette: ['#E8E7E1', '#B4BAB9', '#777778', '#468CCA'],
+      title: { ko: '빨래 널기 옥상 소녀', en: 'Hanging Laundry on the Rooftop', ja: '屋上で洗濯物を干す女の子' },
+      caption: {
+        ko: '파란 하늘 아래 옥상 빨랫줄에 하얀 시트를 널며 미소 짓는 흰 티 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Under a blue sky, hanging a white sheet on a rooftop clothesline in a white tee, smiling. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '青空の下、屋上の物干しに白いシーツを干しながら微笑む白Tシャツの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['옥상', '빨래', '여름', '하늘', '산이 AI Original'],
+        en: ['Hanging', 'laundry', 'rooftop', 'Sani AI Original'],
+        ja: ['屋上', '洗濯物', '干す女', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l212', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'beige', 'grey'],
+      palette: ['#E1D0C9', '#F6E9E2', '#CEB2AD', '#AF8C81'],
+      title: { ko: '파스텔 베이커리 소녀', en: 'Pastel Bakery Girl', ja: 'パステルなベーカリーガール' },
+      caption: {
+        ko: '분홍 앞치마와 리본 머리띠 차림으로 마카롱이 진열된 파스텔 베이커리에서 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a pink apron and ribbon headband, smiling inside a pastel bakery full of macarons. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ピンクのエプロンとリボンのヘアバンド姿で、マカロンの並ぶパステルなベーカリーで笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['베이커리', '마카롱', '앞치마', '파스텔', '산이 AI Original'],
+        en: ['Pastel', 'bakery', 'girl', 'Sani AI Original'],
+        ja: ['パステルなベーカリーガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l213', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['pink', 'beige', 'brown'],
+      palette: ['#E1BFAF', '#B39E9C', '#906E5D', '#5A3B34'],
+      title: { ko: '노을 해변 겨울 코트 소녀', en: 'Winter Coat at the Sunset Beach', ja: '夕焼けの海辺で冬コート' },
+      caption: {
+        ko: '노을 지는 겨울 바다, 니트 비니와 목도리, 브라운 코트 차림으로 따뜻한 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a winter sea under sunset light, wearing a knit beanie, scarf and brown coat, holding a warm drink. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '夕焼けの冬の海辺で、ニット帽とマフラー、ブラウンのコート姿で温かい飲み物を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['겨울코트', '비니', '노을', '해변', '산이 AI Original'],
+        en: ['Winter', 'coat', 'sunset', 'beach', 'Sani AI Original'],
+        ja: ['夕焼け', '海辺', '冬コート', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l214', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'beige', 'ivory'],
+      palette: ['#99834C', '#C8AC6F', '#5D5E41', '#F0DDB7'],
+      title: { ko: '귤밭 소녀', en: 'Tangerine Orchard Girl', ja: 'みかん畑の女の子' },
+      caption: {
+        ko: '귤이 주렁주렁 열린 과수원에서 밀짚모자와 크림 니트 차림으로 귤 바구니를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In an orchard heavy with tangerines, wearing a straw hat and cream knit, holding a basket of fruit. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'みかんがたわわに実る果樹園で、麦わら帽子とクリーム色のニット姿でみかんの籠を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['귤', '과수원', '밀짚모자', '겨울', '산이 AI Original'],
+        en: ['Tangerine', 'orchard', 'girl', 'Sani AI Original'],
+        ja: ['みかん畑', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l215', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'brown', 'ivory'],
+      palette: ['#C0A487', '#584030', '#8D6E55', '#EAD9C1'],
+      title: { ko: '바리스타 소녀', en: 'Barista Girl', ja: 'バリスタの女の子' },
+      caption: {
+        ko: '아늑한 카페에서 갈색 앞치마를 두르고 라테아트를 완성해 컵을 내미는 바리스타 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a cozy café, a barista in a brown apron finishing latte art and offering the cup. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '居心地のよいカフェで、茶色のエプロン姿でラテアートを仕上げカップを差し出すバリスタの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['바리스타', '라테아트', '카페', '앞치마', '산이 AI Original'],
+        en: ['Barista', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['バリスタ', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l216', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['navy', 'grey', 'beige'],
+      palette: ['#18263B', '#3D4857', '#847775', '#DCBE9E'],
+      title: { ko: '불꽃놀이 들고 밤바다 소녀', en: 'Sparkler by the Night Sea', ja: '夜の海で線香花火' },
+      caption: {
+        ko: '별이 쏟아지는 밤바다 등대 앞, 크림 니트 차림으로 반짝이는 불꽃을 손에 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Before a lighthouse on a starry night sea, holding a sparkling firework in a cream knit. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '星降る夜の海の灯台の前で、クリーム色のニット姿で光る花火を手にする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['밤바다', '불꽃놀이', '등대', '여름', '산이 AI Original'],
+        en: ['Sparkler', 'night', 'sea', 'Sani AI Original'],
+        ja: ['線香花火', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l217', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#EAD8D8', '#D9B5AC', '#B09A7B', '#7C6353'],
+      title: { ko: '벚꽃 피크닉 소녀', en: 'Cherry Blossom Picnic Girl', ja: '桜のピクニックガール' },
+      caption: {
+        ko: '벚꽃 아래 체크 피크닉 매트에서 라벤더 카디건과 분홍 스커트 차림으로 간식을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a gingham picnic blanket under cherry blossoms, in a lavender cardigan and pink skirt holding a treat. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '桜の下のチェックのピクニックシートで、ラベンダーのカーディガンとピンクのスカート姿でおやつを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['벚꽃', '피크닉', '카디건', '봄', '산이 AI Original'],
+        en: ['Cherry', 'blossom', 'picnic', 'girl', 'Sani AI Original'],
+        ja: ['ピクニックガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l218', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'gold', 'green'],
+      palette: ['#44382E', '#915E3A', '#D8985E', '#385A66'],
+      title: { ko: 'LP방 화가 소녀', en: 'Painter in the Vinyl Room', ja: 'レコード部屋の画家ガール' },
+      caption: {
+        ko: 'LP와 스피커가 가득한 방에서 노란 셔츠를 입고 직접 그린 그림을 들어 보이는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a room of vinyl records and speakers, wearing a yellow shirt and holding up her own painting. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'レコードとスピーカーだらけの部屋で、黄色いシャツ姿で自作の絵を掲げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['LP', '화가', '그림', '가을', '산이 AI Original'],
+        en: ['Painter', 'vinyl', 'room', 'Sani AI Original'],
+        ja: ['レコード部屋', '画家ガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l219', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['gold', 'brown', 'beige'],
+      palette: ['#B48D4D', '#E0BB62', '#70593A', '#BCBEAE'],
+      title: { ko: '은행나무길 코트 소녀', en: 'Ginkgo Road Coat Girl', ja: '銀杏並木のコートガール' },
+      caption: {
+        ko: '노란 은행잎이 흩날리는 길에서 머스터드 코트와 베레모 차림으로 손을 흔드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a path of falling yellow ginkgo leaves, waving in a mustard coat and beret. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '黄色い銀杏の葉が舞う道で、マスタード色のコートとベレー帽姿で手を振る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['은행나무', '코트', '베레모', '가을', '산이 AI Original'],
+        en: ['Ginkgo', 'road', 'coat', 'girl', 'Sani AI Original'],
+        ja: ['銀杏並木', 'コートガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l220', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['pink', 'ivory', 'beige', 'grey'],
+      palette: ['#D4D1C0', '#ECEEE7', '#B4AD98', '#957D63'],
+      title: { ko: '풀사이드 미모사 소녀', en: 'Poolside Mimosa Girl', ja: 'プールサイドでミモザ' },
+      caption: {
+        ko: '야자수 리조트 수영장 선베드에서 민트 수영복과 선글라스 차림으로 오렌지 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a palm resort pool lounger in a mint swimsuit and sunglasses, holding an orange drink. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ヤシのリゾートプールのラウンジチェアで、ミント色の水着とサングラス姿でオレンジドリンクを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['풀사이드', '수영복', '선글라스', '여름', '산이 AI Original'],
+        en: ['Poolside', 'mimosa', 'girl', 'Sani AI Original'],
+        ja: ['プールサイド', 'ミモザ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l221', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['navy', 'brown', 'pink', 'grey'],
+      palette: ['#3C313E', '#77606B', '#E3CFC9', '#B1939A'],
+      title: { ko: '무대 아이돌 소녀', en: 'Stage Idol Girl', ja: 'ステージアイドルの女の子' },
+      caption: {
+        ko: '조명이 쏟아지는 무대 위, 라벤더 스파클 무대복과 헤어핀 차림으로 반짝이는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a lit stage, wearing a lavender sparkly stage outfit and hairpins, beaming. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '照明の降り注ぐステージで、ラベンダーのキラキラ衣装とヘアピン姿で輝く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['아이돌', '무대', '스파클', '공연', '산이 AI Original'],
+        en: ['Stage', 'idol', 'girl', 'Sani AI Original'],
+        ja: ['ステージアイドル', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l222', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['grey', 'beige', 'brown', 'ivory'],
+      palette: ['#83856B', '#B1AF96', '#545341', '#DADED4'],
+      title: { ko: '온실 카페 소녀', en: 'Greenhouse Café Girl', ja: '温室カフェの女の子' },
+      caption: {
+        ko: '식물이 가득한 유리 온실 카페에서 브라운 스웨터 차림으로 따뜻한 음료를 감싸 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a plant-filled glasshouse café, wearing a brown sweater and cupping a warm drink. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '植物いっぱいのガラス温室カフェで、ブラウンのセーター姿で温かい飲み物を包むように持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['온실', '카페', '스웨터', '봄', '산이 AI Original'],
+        en: ['Greenhouse', 'cafe', 'girl', 'Sani AI Original'],
+        ja: ['温室カフェ', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l223', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['grey', 'beige', 'brown', 'ivory'],
+      palette: ['#A79777', '#D8C19E', '#7A6E50', '#B8DAE6'],
+      title: { ko: '시골길 자전거 소녀', en: 'Country Road Bicycle Girl', ja: '田舎道の自転車ガール' },
+      caption: {
+        ko: '지중해풍 시골 마을 길에서 스트라이프 티와 반바지 차림으로 꽃 바구니 자전거 옆에 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a Mediterranean-style village road, in a striped tee and shorts beside a bicycle with a flower basket. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '地中海風の田舎町の道で、ストライプTと短パン姿で花籠付き自転車のそばに立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['자전거', '시골', '스트라이프', '봄', '산이 AI Original'],
+        en: ['Country', 'road', 'bicycle', 'girl', 'Sani AI Original'],
+        ja: ['田舎道', '自転車ガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l224', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'grey', 'beige', 'green'],
+      palette: ['#E7D1D2', '#947E8B', '#C6A4AE', '#625C5E'],
+      title: { ko: '라벤더 밭 흰 원피스 소녀', en: 'White Dress in the Lavender Field', ja: 'ラベンダー畑の白ワンピ' },
+      caption: {
+        ko: '보랏빛 라벤더가 끝없이 펼쳐진 들판에서 흰 원피스와 레이스 양산으로 돌아보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Looking back in a white dress with a lace parasol amid an endless purple lavender field. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紫のラベンダーが果てしなく広がる畑で、白いワンピースとレースの日傘で振り返る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['라벤더', '원피스', '양산', '여름', '산이 AI Original'],
+        en: ['White', 'dress', 'lavender', 'field', 'Sani AI Original'],
+        ja: ['ラベンダー畑', '白ワンピ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l225', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'grey', 'beige'],
+      palette: ['#79675F', '#4D4142', '#A58B72', '#D8C3AB'],
+      title: { ko: '골목 힙합 소녀', en: 'Alley Hip-hop Girl', ja: '路地のヒップホップガール' },
+      caption: {
+        ko: '그래피티 벽이 있는 골목, 비니와 바시티 재킷, 카고 팬츠 차림으로 손을 주머니에 넣고 선 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a graffiti-walled alley, wearing a beanie, varsity jacket and cargo pants, hands in pockets. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'グラフィティの壁のある路地で、ニット帽とバーシティジャケット、カーゴパンツ姿でポケットに手を入れて立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['힙합', '그래피티', '바시티', '스트릿', '산이 AI Original'],
+        en: ['Alley', 'hip-hop', 'girl', 'Sani AI Original'],
+        ja: ['路地', 'ヒップホップガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l226', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['beige', 'ivory', 'green', 'grey'],
+      palette: ['#BEB9BE', '#DFD7D0', '#5B6786', '#918995'],
+      title: { ko: '스케이트장 소녀', en: 'Ice Rink Girl', ja: 'スケートリンクの女の子' },
+      caption: {
+        ko: '불빛이 반짝이는 야간 아이스링크에서 흰 니트와 털모자 차림으로 스케이트를 타는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a sparkling night ice rink, skating in a white sweater and fur-trimmed hat. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '灯りがきらめく夜のアイスリンクで、白いニットと毛皮付き帽子姿でスケートを楽しむ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['스케이트', '아이스링크', '겨울밤', '겨울', '산이 AI Original'],
+        en: ['Ice', 'rink', 'girl', 'Sani AI Original'],
+        ja: ['スケートリンク', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l227', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'green', 'blue', 'ivory'],
+      palette: ['#679184', '#39625C', '#4C9ED5', '#CEDBDB'],
+      title: { ko: '호수 패들보드 소녀', en: 'Paddleboard on the Lake', ja: '湖でサップに乗る女の子' },
+      caption: {
+        ko: '산과 파란 하늘을 배경으로 호수 위 패들보드에 앉아 노를 잡은 모자 쓴 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Sitting on a paddleboard on a mountain lake under blue sky, cap on and paddle in hand. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '山と青空を背に、湖のサップに座ってパドルを手にするキャップ姿の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['패들보드', '호수', '여름', '물놀이', '산이 AI Original'],
+        en: ['Paddleboard', 'lake', 'AI art', 'Sani AI Original'],
+        ja: ['サップ', '乗る女', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l228', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['grey', 'brown', 'beige'],
+      palette: ['#9E8F78', '#8E6F50', '#C5B095', '#694B32'],
+      title: { ko: '갤러리 인상파 그림 감상 소녀', en: 'Gallery Impressionist Painting Girl', ja: 'ギャラリーで印象派の絵を鑑賞する女の子' },
+      caption: {
+        ko: '금빛 액자에 담긴 수련 그림 앞에서 베이지 원피스 차림으로 턱을 괸 채 감상하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Before a gold-framed water-lily painting, in a beige dress resting her chin, lost in thought. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '金の額縁に入った睡蓮の絵の前で、ベージュのワンピース姿で顎を支えながら鑑賞する女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['갤러리', '그림', '감상', '봄', '산이 AI Original'],
+        en: ['Gallery', 'impressionist', 'painting', 'girl', 'Sani AI Original'],
+        ja: ['ギャラリー', '印象派', '鑑賞する女', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l229', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['grey', 'beige', 'green'],
+      palette: ['#6E707F', '#A18E89', '#D3B9AA', '#4B4E5C'],
+      title: { ko: '빨래방 소녀', en: 'Laundromat Girl', ja: 'コインランドリーの女の子' },
+      caption: {
+        ko: '형광등이 켜진 밤의 빨래방에서 라벤더 후드 차림으로 컵을 들고 기다리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a fluorescent-lit laundromat at night, waiting with a cup in a lavender hoodie. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '蛍光灯の灯る夜のコインランドリーで、ラベンダーのパーカー姿でカップを手に待つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['빨래방', '밤', '후드', '겨울', '산이 AI Original'],
+        en: ['Laundromat', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['コインランドリー', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l230', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'grey', 'brown', 'pink'],
+      palette: ['#E2A595', '#BB8178', '#925C59', '#F6CDB7'],
+      title: { ko: '노을 창가 솜사탕 소녀', en: 'Cotton Candy at the Sunset Window', ja: '夕焼けの窓辺と綿あめ' },
+      caption: {
+        ko: '분홍 노을이 번지는 창가에서 분홍 카디건을 입고 솜사탕을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'By a window washed in pink sunset light, wearing a pink cardigan and holding cotton candy. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ピンクの夕焼けがにじむ窓辺で、ピンクのカーディガン姿で綿あめを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['솜사탕', '노을', '창가', '가을', '산이 AI Original'],
+        en: ['Cotton', 'candy', 'sunset', 'window', 'Sani AI Original'],
+        ja: ['夕焼け', '窓辺', '綿あめ', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l231', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['brown', 'grey', 'navy', 'ivory'],
+      palette: ['#7F6451', '#BA9770', '#493A33', '#E9DABD'],
+      title: { ko: '밴드룸 기타 소녀', en: 'Band Room Guitar Girl', ja: 'バンド部屋のギターガール' },
+      caption: {
+        ko: '드럼과 앰프가 놓인 합주실에서 체크 셔츠를 입고 일렉기타를 멘 채 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a rehearsal room with drums and amps, laughing in a plaid shirt with an electric guitar slung on. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ドラムとアンプのある練習室で、チェックシャツ姿でエレキギターを掛けて笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['밴드', '일렉기타', '합주실', '음악', '산이 AI Original'],
+        en: ['Band', 'room', 'guitar', 'girl', 'Sani AI Original'],
+        ja: ['バンド部屋', 'ギターガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l232', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'pink'],
+      palette: ['#97735B', '#BD997B', '#E1C4A7', '#664C3C'],
+      title: { ko: '온천 료칸 소녀', en: 'Onsen Ryokan Girl', ja: '温泉旅館の女の子' },
+      caption: {
+        ko: '단풍 든 료칸 마당, 꽃무늬 유카타 차림으로 노천탕에 발을 담그고 만두를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In an autumn ryokan yard, a floral yukata with feet in the hot spring, holding a steamed bun. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紅葉の旅館の中庭で、花柄浴衣姿で露天風呂に足を浸し、まんじゅうを手にする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['온천', '료칸', '유카타', '가을', '산이 AI Original'],
+        en: ['Onsen', 'ryokan', 'girl', 'Sani AI Original'],
+        ja: ['温泉旅館', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l233', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'beige', 'grey'],
+      palette: ['#DCCFAD', '#EEE6D8', '#B8B28A', '#908466'],
+      title: { ko: '벚꽃 피크닉 화이트 니트 소녀', en: 'Spring Picnic in a White Knit', ja: '桜のピクニックで白ニット' },
+      caption: {
+        ko: '벚꽃이 흩날리는 공원 피크닉 매트, 크림 카디건 차림으로 비눗방울을 날리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a picnic blanket in a cherry-blossom park, cream cardigan on, blowing soap bubbles. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '桜が舞う公園のピクニックシートで、クリーム色のカーディガン姿でシャボン玉を飛ばす女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['벚꽃', '피크닉', '비눗방울', '봄', '산이 AI Original'],
+        en: ['Spring', 'picnic', 'white', 'knit', 'Sani AI Original'],
+        ja: ['ピクニック', '白ニット', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l234', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['navy', 'green', 'grey', 'pink'],
+      palette: ['#2E384A', '#69645D', '#A59694', '#E2CCB6'],
+      title: { ko: '한강 야경 피크닉 소녀', en: 'Night River Picnic Girl', ja: '夜景の川辺でピクニック' },
+      caption: {
+        ko: '다리가 반짝이는 야경 아래 체크 매트에 앉아 노란 블라우스 차림으로 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a gingham mat under a glittering bridge at night, in a yellow blouse holding a drink. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '橋がきらめく夜景の下、チェックシートに座り黄色いブラウス姿で飲み物を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['야경', '피크닉', '블라우스', '여름', '산이 AI Original'],
+        en: ['Night', 'river', 'picnic', 'girl', 'Sani AI Original'],
+        ja: ['夜景', '川辺', 'ピクニック', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l235', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'grey', 'beige', 'brown'],
+      palette: ['#DFD9C7', '#A5985F', '#C7B487', '#766E43'],
+      title: { ko: '알프스 목장 양과 소녀', en: 'Alpine Meadow with Lambs', ja: 'アルプスの牧場で羊と' },
+      caption: {
+        ko: '설산 아래 초록 목장에서 체크 원피스를 입고 새끼 양과 토끼를 안은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a green meadow below snowy peaks, wearing a gingham dress while hugging a lamb and a rabbit. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雪山の下の緑の牧場で、チェックワンピース姿で子羊とウサギを抱く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['목장', '양', '알프스', '봄', '산이 AI Original'],
+        en: ['Alpine', 'meadow', 'lambs', 'Sani AI Original'],
+        ja: ['アルプス', '牧場', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l236', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['black', 'brown', 'pink', 'grey'],
+      palette: ['#1D2027', '#4B4542', '#E7C2A3', '#977D65'],
+      title: { ko: '루프탑 칵테일 파티 소녀', en: 'Rooftop Cocktail Party Girl', ja: 'ルーフトップでカクテルパーティー' },
+      caption: {
+        ko: '도시 야경이 펼쳐진 루프탑에서 블랙 오프숄더 원피스 차림으로 민트 칵테일을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a rooftop above city lights, wearing a black off-shoulder dress and holding a mint cocktail. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '街の夜景が広がるルーフトップで、黒のオフショルダーワンピ姿でミント色のカクテルを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['루프탑', '칵테일', '블랙원피스', '야경', '산이 AI Original'],
+        en: ['Rooftop', 'cocktail', 'party', 'girl', 'Sani AI Original'],
+        ja: ['ルーフトップ', 'カクテルパーティー', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l237', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['green', 'grey', 'beige', 'pink'],
+      palette: ['#573D73', '#7E76A3', '#DA9D7C', '#D4B4BC'],
+      title: { ko: '볼링장 소녀', en: 'Bowling Alley Girl', ja: 'ボウリング場の女の子' },
+      caption: {
+        ko: '네온 조명 볼링장에서 컬러풀한 볼링 셔츠와 청바지 차림으로 공을 높이 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a neon-lit bowling alley, lifting a ball high in a colorful bowling shirt and jeans. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ネオン照明のボウリング場で、カラフルなボウリングシャツとジーンズ姿でボールを高く掲げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['볼링', '네온', '스포티', '게임', '산이 AI Original'],
+        en: ['Bowling', 'alley', 'girl', 'Sani AI Original'],
+        ja: ['ボウリング場', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l238', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'beige', 'black', 'ivory'],
+      palette: ['#764C39', '#503124', '#9A6E56', '#C8A17C'],
+      title: { ko: '벽난로 겨울 소녀', en: 'Winter Girl by the Fireplace', ja: '暖炉のそばの冬の女の子' },
+      caption: {
+        ko: '불이 타오르는 통나무 벽난로 앞, 체크 잠옷 차림으로 쿠키를 들고 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In front of a crackling log fireplace, wearing plaid pajamas and holding a cookie with a smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '火の燃える丸太の暖炉の前で、チェックの部屋着姿でクッキーを手に笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['벽난로', '잠옷', '쿠키', '겨울', '산이 AI Original'],
+        en: ['Winter', 'girl', 'fireplace', 'Sani AI Original'],
+        ja: ['暖炉', 'そば', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l239', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'green', 'beige', 'ivory'],
+      palette: ['#939076', '#626B5C', '#BABCA3', '#EDE2D5'],
+      title: { ko: '배드민턴 소녀', en: 'Badminton Girl', ja: 'バドミントンガール' },
+      caption: {
+        ko: '체육관 코트에서 민트색 반바지와 흰 티 차림으로 배드민턴 라켓을 들고 이마의 땀을 닦는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On an indoor court, in a mint shorts and white tee, wiping her brow with a badminton racket in hand. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '体育館のコートで、ミント色の短パンと白T姿、バドミントンのラケットを持って額の汗を拭う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['배드민턴', '체육관', '스포티', '여름', '산이 AI Original'],
+        en: ['Badminton', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['バドミントンガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l240', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'green', 'grey', 'beige'],
+      palette: ['#242F52', '#4E5271', '#907D7D', '#D1B7A9'],
+      title: { ko: '별똥별 밤하늘 소녀', en: 'Shooting Stars Night Sky Girl', ja: '流れ星の夜空と女の子' },
+      caption: {
+        ko: '별똥별이 쏟아지는 밤하늘, 망원경 옆 라일락 원피스 차림으로 손가락으로 별을 가리키는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Under shooting stars, in a lilac dress beside a telescope, pointing up at the night sky. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '流れ星が降る夜空、望遠鏡のそばでライラック色のワンピース姿、指で星を指す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['별똥별', '천체망원경', '밤하늘', '가을', '산이 AI Original'],
+        en: ['Shooting', 'stars', 'night', 'sky', 'Sani AI Original'],
+        ja: ['流れ星', '夜空', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l241', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['red', 'brown', 'beige', 'ivory'],
+      palette: ['#A47B54', '#714E33', '#D2AE81', '#F4E6CC'],
+      title: { ko: '골동품 찻집 소녀', en: 'Antique Teahouse Girl', ja: '骨董喫茶の女の子' },
+      caption: {
+        ko: '골동품과 찻잔이 가득한 찻집에서 베레모와 베이지 니트 차림으로 홍차를 우려내는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a teahouse crammed with antiques and cups, in a beret and beige knit, pouring black tea. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '骨董品とティーカップの並ぶ喫茶店で、ベレー帽とベージュのニット姿で紅茶を注ぐ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['찻집', '홍차', '골동품', '가을', '산이 AI Original'],
+        en: ['Antique', 'teahouse', 'girl', 'Sani AI Original'],
+        ja: ['骨董喫茶', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l242', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'beige', 'pink', 'green'],
+      palette: ['#86906E', '#B0B18E', '#D8D4BB', '#545F48'],
+      title: { ko: '계곡 물놀이 소녀', en: 'Stream Day Girl', ja: '渓谷で水遊び' },
+      caption: {
+        ko: '숲속 계곡 바위에 앉아 흰 티와 데님 쇼츠 차림으로 수박을 베어 물고 발을 담근 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Sitting on a streamside rock in a white tee and denim shorts, biting watermelon with feet in the water. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '森の渓谷の岩に座り、白Tとデニムショート姿でスイカをかじりながら足を水に浸す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['계곡', '수박', '물놀이', '여름', '산이 AI Original'],
+        en: ['Stream', 'day', 'girl', 'Sani AI Original'],
+        ja: ['渓谷', '水遊び', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l243', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'beige', 'grey', 'brown'],
+      palette: ['#E4BEC5', '#C994AB', '#AE758E', '#5C4142'],
+      title: { ko: '핑크 방 소녀', en: 'Pink Room Girl', ja: 'ピンクの部屋の女の子' },
+      caption: {
+        ko: '거울과 포토카드가 붙은 핑크빛 방에서 카디건을 입고 커튼을 열며 윙크하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a pink room with mirrors and photocards, pulling the curtain open in a cardigan with a wink. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '鏡やフォトカードを貼ったピンクの部屋で、カーディガン姿でカーテンを開けウィンクする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['핑크룸', '카디건', '거울', '봄', '산이 AI Original'],
+        en: ['Pink', 'room', 'girl', 'Sani AI Original'],
+        ja: ['ピンク', '部屋', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l244', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'beige', 'blue', 'grey'],
+      palette: ['#E5E3DD', '#C0B1A9', '#93C0DF', '#7C7373'],
+      title: { ko: '산토리니 블루 화이트 원피스 소녀', en: 'White Dress in Santorini', ja: 'サントリーニの白いワンピース' },
+      caption: {
+        ko: '꽃이 핀 하얀 계단과 파란 지붕 사이, 오프숄더 화이트 원피스로 밀짚모자를 들고 돌아보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Between white steps and blue domes, looking back in an off-shoulder white dress, straw hat in hand. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '花咲く白い階段と青い屋根の間で、オフショルダーの白ワンピ姿に麦わら帽子を手に振り返る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['산토리니', '화이트원피스', '밀짚모자', '여름', '산이 AI Original'],
+        en: ['White', 'dress', 'santorini', 'Sani AI Original'],
+        ja: ['サントリーニ', '白いワンピース', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l245', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'brown'],
+      palette: ['#EEDCC1', '#B8A697', '#AAD3ED', '#665652'],
+      title: { ko: '놀이공원 츄러스 소녀', en: 'Churros at the Amusement Park', ja: '遊園地でチュロス' },
+      caption: {
+        ko: '관람차가 돌아가는 놀이공원에서 곰돌이 머리띠와 노란 가디건 차림으로 츄러스를 먹는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At an amusement park with a Ferris wheel, wearing bear ears and a yellow cardigan while munching churros. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '観覧車が回る遊園地で、クマ耳カチューシャと黄色いカーディガン姿でチュロスを食べる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['놀이공원', '츄러스', '관람차', '봄', '산이 AI Original'],
+        en: ['Churros', 'amusement', 'park', 'Sani AI Original'],
+        ja: ['遊園地', 'チュロス', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l246', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['green', 'navy', 'grey', 'beige'],
+      palette: ['#646357', '#3F372E', '#8B8B7F', '#C7BCA9'],
+      title: { ko: '비 오는 한옥 골목 소녀', en: 'Hanok Alley in the Rain', ja: '雨の韓屋路地の女の子' },
+      caption: {
+        ko: '빗방울 맺힌 처마 아래 한옥 골목에 앉아 베이지 가디건 차림으로 손을 내미는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Sitting in a hanok alley under rain-dripping eaves, extending a hand in a beige cardigan. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雨粒の垂れる軒下の韓屋の路地に座り、ベージュのカーディガン姿で手を差し出す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한옥', '비', '골목', '여름', '산이 AI Original'],
+        en: ['Hanok', 'alley', 'rain', 'Sani AI Original'],
+        ja: ['韓屋路地', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l247', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'grey', 'ivory', 'green'],
+      palette: ['#D9C2A2', '#9C9D7D', '#C6DDE4', '#5A694E'],
+      title: { ko: '한강 러닝 소녀', en: 'Han River Running Girl', ja: '漢江を走る女の子' },
+      caption: {
+        ko: '강변 러닝 코스를 흰 모자와 코랄 탱크 차림으로 물병을 들고 달리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Running a riverside course in a white cap and coral tank, water bottle in hand. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '川沿いのコースを白いキャップとコーラルのタンクトップ姿で、水筒を持って走る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['러닝', '한강', '스포티', '여름', '산이 AI Original'],
+        en: ['Han', 'river', 'running', 'girl', 'Sani AI Original'],
+        ja: ['漢江', '走る女', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l248', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'green', 'grey', 'beige'],
+      palette: ['#613B34', '#6C6569', '#A0897C', '#D1B9A1'],
+      title: { ko: '크리스마스 마켓 소녀', en: 'Christmas Market Girl', ja: 'クリスマスマーケットの女の子' },
+      caption: {
+        ko: '트리와 목조 오두막이 늘어선 눈 오는 크리스마스 마켓, 빨간 비니와 머플러로 핫초코를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a snowy Christmas market of trees and wooden stalls, in a red beanie and scarf holding hot cocoa. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ツリーと木造の小屋が並ぶ雪のクリスマスマーケットで、赤いニット帽とマフラー姿にホットココアを持​つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['크리스마스', '마켓', '핫초코', '겨울', '산이 AI Original'],
+        en: ['Christmas', 'market', 'girl', 'Sani AI Original'],
+        ja: ['クリスマスマーケット', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l249', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['pink', 'ivory', 'beige', 'brown'],
+      palette: ['#DDCABF', '#F3E8DE', '#B39F97', '#66544E'],
+      title: { ko: '촬영장 화보 소녀', en: 'Studio Shoot Girl', ja: '撮影スタジオの女の子' },
+      caption: {
+        ko: '조명과 카메라가 놓인 촬영장에서 리본 블라우스를 입고 포즈를 취하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a studio with lights and cameras, striking a pose in a bow blouse. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '照明とカメラのある撮影スタジオで、リボンブラウス姿でポーズを取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['촬영장', '화보', '블라우스', '스튜디오', '산이 AI Original'],
+        en: ['Studio', 'shoot', 'girl', 'Sani AI Original'],
+        ja: ['撮影スタジオ', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l250', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'grey', 'green'],
+      palette: ['#5E4A43', '#72717E', '#3E5273', '#B3876C'],
+      title: { ko: '해변 밤 모닥불 소녀', en: 'Beach Campfire Girl', ja: '海辺の夜の焚き火' },
+      caption: {
+        ko: '노을이 사그라드는 바닷가 모닥불 앞, 체크 담요를 두르고 손을 녹이는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Before a campfire on a dusk beach, wrapped in a plaid blanket warming her hands. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '夕焼けが沈む海辺の焚き火の前で、チェックの毛布をまとい手を温める女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['모닥불', '해변', '노을', '가을', '산이 AI Original'],
+        en: ['Beach', 'campfire', 'girl', 'Sani AI Original'],
+        ja: ['海辺', '焚き火', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l251', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'pink', 'ivory', 'grey'],
+      palette: ['#C4AC96', '#EED8B9', '#CFE4E7', '#85786F'],
+      title: { ko: '아이스크림 밴 소녀', en: 'Ice Cream Truck Girl', ja: 'アイスクリームカーの女の子' },
+      caption: {
+        ko: '파스텔 아이스크림 트럭 앞, 노란 깅엄 원피스를 입고 소프트아이스크림을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Before a pastel ice cream truck, in a yellow gingham dress holding a soft-serve cone. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'パステルなアイスクリームカーの前で、黄色いギンガムワンピース姿でソフトクリームを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['아이스크림', '트럭', '여름', '거리', '산이 AI Original'],
+        en: ['Ice', 'cream', 'truck', 'girl', 'Sani AI Original'],
+        ja: ['アイスクリームカー', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l252', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'gold', 'red', 'brown'],
+      palette: ['#E9B78B', '#C3916B', '#9A6F42', '#684C29'],
+      title: { ko: '가을 억새밭 소녀', en: 'Autumn Pampas Field Girl', ja: '秋のすすき畑の女の子' },
+      caption: {
+        ko: '노을빛 억새밭에서 베이지 가디건과 플리츠 스커트 차림으로 바람에 머리카락을 날리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a sunset pampas field, wearing a beige cardigan and pleated skirt, hair blowing in the wind. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '夕焼けのすすき畑で、ベージュのカーディガンとプリーツスカート姿、髪を風になびかせる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['억새', '가디건', '노을', '가을', '산이 AI Original'],
+        en: ['Autumn', 'pampas', 'field', 'girl', 'Sani AI Original'],
+        ja: ['すすき畑', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l253', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['beige', 'grey', 'ivory', 'brown'],
+      palette: ['#D0B697', '#B28F70', '#EEDFC5', '#88614B'],
+      title: { ko: '홈베이킹 소녀', en: 'Home Baking Girl', ja: 'おうちでお菓子作り' },
+      caption: {
+        ko: '햇살 드는 주방에서 앞치마를 두르고 컵케이크에 크림을 짜는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a sunlit kitchen, wearing an apron and piping cream onto cupcakes. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '日差しのキッチンで、エプロン姿でカップケーキにクリームを絞る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['베이킹', '컵케이크', '주방', '겨울', '산이 AI Original'],
+        en: ['Home', 'baking', 'girl', 'Sani AI Original'],
+        ja: ['おうち', 'お菓子作り', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l254', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'blue', 'beige', 'green'],
+      palette: ['#E3DECB', '#7EBCCF', '#CD977C', '#697468'],
+      title: { ko: '해변 스노클링 소녀', en: 'Snorkeling Beach Girl', ja: 'ビーチでスノーケリング' },
+      caption: {
+        ko: '야자수 해변, 스노클 마스크를 머리에 쓰고 컬러 타월을 두른 해맑은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a palm beach, snorkel mask pushed up on her head, wrapped in a colorful towel. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ヤシのビーチで、シュノーケルマスクを頭に乗せカラフルなタオルを巻いた明るい女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['스노클링', '해변', '여름', '바다', '산이 AI Original'],
+        en: ['Snorkeling', 'beach', 'girl', 'Sani AI Original'],
+        ja: ['ビーチ', 'スノーケリング', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l255', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['grey', 'brown', 'beige', 'pink'],
+      palette: ['#997761', '#775747', '#BB977F', '#E2C5B0'],
+      title: { ko: '도서관 책꽂이 소녀', en: 'Library Bookshelf Girl', ja: '図書館の本棚の女の子' },
+      caption: {
+        ko: '높은 서가가 층층이 이어진 도서관에서 분홍 스커트와 흰 카디건 차림으로 책을 꺼내는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a library of towering bookshelves, in a pink skirt and white cardigan, reaching for a book. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '高い書架が連なる図書館で、ピンクのスカートと白いカーディガン姿で本を手に取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['도서관', '책', '카디건', '봄', '산이 AI Original'],
+        en: ['Library', 'bookshelf', 'girl', 'Sani AI Original'],
+        ja: ['図書館', '本棚', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l256', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'pink', 'grey'],
+      palette: ['#353443', '#6B5952', '#E6CEB2', '#AF9079'],
+      title: { ko: '루프탑 카페 소녀', en: 'Rooftop Café Girl', ja: 'ルーフトップカフェの女の子' },
+      caption: {
+        ko: '전구가 줄줄이 매달린 루프탑 카페에서 크림 니트 차림으로 아이스 음료를 감싼 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a rooftop café strung with bulbs, wearing a cream knit and holding an iced drink. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '電球が連なるルーフトップカフェで、クリーム色のニット姿でアイスドリンクを包み持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['루프탑', '카페', '니트', '야경', '산이 AI Original'],
+        en: ['Rooftop', 'cafe', 'girl', 'Sani AI Original'],
+        ja: ['ルーフトップカフェ', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l257', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['beige', 'ivory', 'grey', 'brown'],
+      palette: ['#D7B29E', '#F2DBC7', '#B88877', '#87594A'],
+      title: { ko: '핑크 앞치마 초콜릿 소녀', en: 'Pink Apron Chocolate Girl', ja: 'ピンクのエプロンとチョコレート' },
+      caption: {
+        ko: '주방에서 핑크 프릴 앞치마를 입고 하트 모양 초콜릿 상자를 내미는 수줍은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a pink frilly apron in the kitchen, shyly offering a heart-shaped box of chocolates. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'キッチンでピンクのフリルエプロン姿、ハート型のチョコレートの箱を差し出す照れ屋な女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['초콜릿', '앞치마', '하트', '발렌타인', '산이 AI Original'],
+        en: ['Pink', 'apron', 'chocolate', 'girl', 'Sani AI Original'],
+        ja: ['ピンク', 'エプロン', 'チョコレート', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l258', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['blue', 'ivory', 'grey', 'green'],
+      palette: ['#3C85BD', '#C1D1D5', '#8FA668', '#5B784A'],
+      title: { ko: '들판 연날리기 소녀', en: 'Kite Flying in the Meadow', ja: '草原で凧揚げ' },
+      caption: {
+        ko: '구름이 흐르는 초록 들판에서 흰 블라우스와 하늘색 스커트 차림으로 연을 날리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a green meadow of drifting clouds, flying a kite in a white blouse and sky-blue skirt. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雲の流れる緑の草原で、白いブラウスと空色のスカート姿で凧を揚げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['연날리기', '들판', '봄', '하늘', '산이 AI Original'],
+        en: ['Kite', 'flying', 'meadow', 'Sani AI Original'],
+        ja: ['草原', '凧揚げ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l259', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['beige', 'pink', 'ivory', 'brown'],
+      palette: ['#B5A791', '#D8CCBE', '#F1EBE0', '#75665A'],
+      title: { ko: '오피스 커피 소녀', en: 'Office Coffee Girl', ja: 'オフィスのコーヒーガール' },
+      caption: {
+        ko: '채광 좋은 사무실에서 베이지 블레이저와 안경 차림으로 커피잔을 들고 안경을 고쳐 쓰는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a bright office, in a beige blazer and glasses, holding a coffee cup while adjusting her frames. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '採光の良いオフィスで、ベージュのブレザーと眼鏡姿でコーヒーカップを持ち、眼鏡を直す女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['오피스', '블레이저', '커피', '커리어', '산이 AI Original'],
+        en: ['Office', 'coffee', 'girl', 'Sani AI Original'],
+        ja: ['オフィス', 'コーヒーガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l260', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'grey', 'ivory', 'green'],
+      palette: ['#BFBFB1', '#969C84', '#E4E5DA', '#606E5B'],
+      title: { ko: '수국 정원 우산 소녀', en: 'Hydrangea Garden Umbrella Girl', ja: '紫陽花の庭で傘の女の子' },
+      caption: {
+        ko: '수국이 만발한 돌담길, 하늘색 원피스 차림으로 투명 우산을 받고 걷는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a stone-walled path of hydrangeas, walking under a clear umbrella in a sky-blue dress. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紫陽花が満開の石垣道を、空色のワンピース姿で透明な傘をさして歩く女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['수국', '우산', '원피스', '여름', '산이 AI Original'],
+        en: ['Hydrangea', 'garden', 'umbrella', 'girl', 'Sani AI Original'],
+        ja: ['紫陽花', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l261', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['navy', 'pink', 'grey'],
+      palette: ['#1A2A33', '#3E4B4B', '#DEC7B1', '#978883'],
+      title: { ko: '반딧불 숲 흰 원피스 소녀', en: 'Firefly Forest White Dress Girl', ja: '蛍の森で白ワンピ' },
+      caption: {
+        ko: '어둠이 내린 깊은 숲, 흰 원피스를 입고 손바닥에 모인 반딧불을 바라보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a deep forest at nightfall, wearing a white dress and gazing at fireflies gathered in her palms. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '闇の降りた深い森で、白いワンピース姿で手のひらに集まった蛍を見つめる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['반딧불', '숲', '원피스', '여름', '산이 AI Original'],
+        en: ['Firefly', 'forest', 'white', 'dress', 'Sani AI Original'],
+        ja: ['白ワンピ', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l262', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'navy', 'grey'],
+      palette: ['#CDB392', '#EFDFD3', '#483F41', '#937F68'],
+      title: { ko: '졸업식 꽃다발 소녀', en: 'Graduation Bouquet Girl', ja: '卒業式の花束ガール' },
+      caption: {
+        ko: '벚꽃 피는 교정, 학사복 차림으로 노란 꽃다발을 안고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a cherry-blossom campus, wearing a graduation gown and hugging a yellow bouquet with a bright smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '桜のキャンパスで、卒業ガウン姿で黄色い花束を抱いて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['졸업식', '학사복', '꽃다발', '봄', '산이 AI Original'],
+        en: ['Graduation', 'bouquet', 'girl', 'Sani AI Original'],
+        ja: ['卒業式', '花束ガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l263', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'beige', 'ivory', 'grey'],
+      palette: ['#DCB7AA', '#C9998D', '#EFD9CA', '#9A7773'],
+      title: { ko: '파스텔 드레스 풍선 소녀', en: 'Pastel Dress Balloon Girl', ja: 'パステルドレスと風船' },
+      caption: {
+        ko: '꽃과 비눗방울이 흩날리는 속에서 프릴 가득한 분홍 드레스를 입고 풍선을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Amid drifting flowers and bubbles, in a frilly pink dress holding balloons. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '花とシャボン玉が舞う中、フリルいっぱいのピンクのドレス姿で風船を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['파스텔', '드레스', '풍선', '봄', '산이 AI Original'],
+        en: ['Pastel', 'dress', 'balloon', 'girl', 'Sani AI Original'],
+        ja: ['パステルドレス', '風船', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l264', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'ivory', 'green'],
+      palette: ['#54A7CC', '#95B7C6', '#DAE0DF', '#50798A'],
+      title: { ko: '돌고래 배 위 소녀', en: 'Dolphins by the Boat Girl', ja: 'イルカとボートの女の子' },
+      caption: {
+        ko: '하얀 배 난간에 기대어 바다 위로 뛰어오르는 돌고래를 바라보며 손을 흔드는 스트라이프 티 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Leaning on a boat rail, waving at dolphins leaping beside the boat, in a striped tee. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '白いボートの手すりにもたれ、海から跳ねるイルカに手を振るストライプTの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['돌고래', '보트', '바다', '여름', '산이 AI Original'],
+        en: ['Dolphins', 'boat', 'girl', 'Sani AI Original'],
+        ja: ['イルカ', 'ボート', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l265', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['red', 'beige', 'brown', 'pink'],
+      palette: ['#9F7553', '#C79E7B', '#6E4D37', '#EDD0B2'],
+      title: { ko: '다락 침대 독서 소녀', en: 'Attic Bed Reading Girl', ja: '屋根裏のベッドで読書' },
+      caption: {
+        ko: '아늑한 다락방, 푹신한 쿠션에 기대 책을 펼치고 귤을 곁들인 느긋한 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a cozy attic, leaning on soft cushions with a book open and oranges nearby. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '居心地のよい屋根裏で、ふかふかのクッションにもたれ本を広げ、みかんを添えるのんびりした女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['다락방', '독서', '휴식', '겨울', '산이 AI Original'],
+        en: ['Attic', 'bed', 'reading', 'girl', 'Sani AI Original'],
+        ja: ['屋根裏', 'ベッド', '読書', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l266', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'grey', 'ivory', 'green'],
+      palette: ['#BBB6A3', '#92907B', '#DEDDD3', '#575A4F'],
+      title: { ko: '비 오는 트램 거리 소녀', en: 'Rainy Tram Street Girl', ja: '雨のトラム通り' },
+      caption: {
+        ko: '노란 트램이 달리는 비 오는 유럽 거리, 베이지 트렌치코트 차림으로 서 있는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a rainy European street where a yellow tram passes, standing in a beige trench coat. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '黄色いトラムが走る雨のヨーロッパの街で、ベージュのトレンチコート姿で立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['트램', '비', '트렌치코트', '가을', '산이 AI Original'],
+        en: ['Rainy', 'tram', 'street', 'girl', 'Sani AI Original'],
+        ja: ['トラム通り', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l267', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['gold', 'brown', 'beige'],
+      palette: ['#B88F68', '#966647', '#DEBF95', '#614535'],
+      title: { ko: '단풍 한옥 벽돌길 소녀', en: 'Autumn Hanok Wall Girl', ja: '秋の韓屋の石垣道' },
+      caption: {
+        ko: '붉게 물든 단풍과 한옥 돌담길, 트렌치코트와 체크 스커트 차림으로 서 있는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Among red autumn leaves and hanok stone walls, standing in a trench coat and plaid skirt. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '赤く染まった紅葉と韓屋の石垣道で、トレンチコートとチェックのスカート姿で立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['단풍', '한옥', '벽돌길', '가을', '산이 AI Original'],
+        en: ['Autumn', 'hanok', 'wall', 'girl', 'Sani AI Original'],
+        ja: ['韓屋', '石垣道', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l268', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['pink', 'ivory', 'grey', 'green'],
+      palette: ['#BDADCF', '#E8D4D7', '#9887A3', '#615B76'],
+      title: { ko: 'DJ 소녀', en: 'DJ Girl', ja: 'DJガール' },
+      caption: {
+        ko: '디스코볼이 빛나는 네온 방, 라벤더 헤어와 헤드폰을 쓰고 턴테이블을 조작하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a neon room with a glowing disco ball, lavender hair and headphones, working the turntables. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ディスコボールの光るネオンの部屋で、ラベンダーの髪とヘッドホン姿でターンテーブルを操る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['DJ', '네온', '턴테이블', '파티', '산이 AI Original'],
+        en: ['DJ', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['DJガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l269', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'grey', 'green', 'pink'],
+      palette: ['#BEA97F', '#8E8862', '#565C3F', '#E1D0AA'],
+      title: { ko: '강아지 산책 소녀', en: 'Dog Walking Girl', ja: '犬の散歩ガール' },
+      caption: {
+        ko: '나무 그늘 산책로에서 핑크 후드를 입고 골든리트리버 목줄을 잡고 달리는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a shaded path, running in a pink hoodie while holding a golden retriever on a leash. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '木陰の散歩道で、ピンクのパーカー姿でゴールデンレトリーバーのリードを持って走る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['강아지', '산책', '후드', '봄', '산이 AI Original'],
+        en: ['Dog', 'walking', 'girl', 'Sani AI Original'],
+        ja: ['散歩ガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l270', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['green', 'navy', 'grey', 'beige'],
+      palette: ['#5E6060', '#31353D', '#9D8067', '#DBB489'],
+      title: { ko: '겨울 야시장 붕어빵 소녀', en: 'Winter Market Bungeoppang Girl', ja: '冬の夜市とたい焼き' },
+      caption: {
+        ko: '눈이 내리는 저녁 골목, 머스터드 비니와 코트 차림으로 갓 구운 빵 봉지를 안은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a snowy evening alley, in a mustard beanie and coat, hugging a paper bag of fresh pastries. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雪の降る夕方の路地で、マスタード色のニット帽とコート姿で焼きたてのパンの袋を抱える女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['겨울', '야시장', '붕어빵', '길거리', '산이 AI Original'],
+        en: ['Winter', 'market', 'bungeoppang', 'girl', 'Sani AI Original'],
+        ja: ['夜市', 'たい焼き', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l271', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['navy', 'brown', 'grey', 'beige'],
+      palette: ['#373037', '#625250', '#8C7B78', '#D0BA9F'],
+      title: { ko: '천문대 소녀', en: 'Observatory Girl', ja: '天文台の女の子' },
+      caption: {
+        ko: '별이 쏟아지는 돔 천문대에서 흰 스웨터 차림으로 커다란 망원경을 들여다보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Inside a starry observatory dome, in a white sweater peering into a large telescope. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '星が降り注ぐドーム天文台で、白いセーター姿で大きな望遠鏡をのぞき込む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['천문대', '망원경', '별', '겨울', '산이 AI Original'],
+        en: ['Observatory', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['天文台', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l272', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['grey', 'beige', 'brown', 'pink'],
+      palette: ['#9B7E59', '#C8A980', '#68533A', '#EAD9B8'],
+      title: { ko: '베란다 가드닝 소녀', en: 'Balcony Gardening Girl', ja: 'ベランダガーデニング' },
+      caption: {
+        ko: '화분이 가득한 베란다에서 노란 셔츠와 앞치마 차림으로 흙을 옮기며 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a plant-packed balcony, in a yellow shirt and apron, moving soil with a smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '鉢がいっぱいのベランダで、黄色いシャツとエプロン姿で土を移しながら笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['베란다', '화분', '가드닝', '봄', '산이 AI Original'],
+        en: ['Balcony', 'gardening', 'girl', 'Sani AI Original'],
+        ja: ['ベランダガーデニング', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l273', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'ivory', 'grey', 'green'],
+      palette: ['#54A8CA', '#B9D8D7', '#A0A391', '#63726A'],
+      title: { ko: '열대 바다 카약 소녀', en: 'Tropical Sea Kayak Girl', ja: '熱帯の海でカヤック' },
+      caption: {
+        ko: '산호초가 보이는 맑은 열대 바다에서 밀짚모자와 구명조끼 차림으로 카약을 젓는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Paddling a kayak over clear tropical water and coral reefs in a straw hat and life vest. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'サンゴ礁の見える透明な熱帯の海で、麦わら帽子とライフジャケット姿でカヤックを漕ぐ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['카약', '열대', '산호초', '여름', '산이 AI Original'],
+        en: ['Tropical', 'sea', 'kayak', 'girl', 'Sani AI Original'],
+        ja: ['熱帯', 'カヤック', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l274', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'blue', 'green', 'ivory'],
+      palette: ['#A19667', '#5A9CC9', '#606552', '#C8D7D8'],
+      title: { ko: '열기구 소녀', en: 'Hot Air Balloon Girl', ja: '熱気球の女の子' },
+      caption: {
+        ko: '구름 위로 떠오른 무지개 열기구 바구니에서 팔을 활짝 벌리고 환하게 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In the basket of a rainbow hot-air balloon above the clouds, arms wide in a bright laugh. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雲の上へ浮かぶ虹色の熱気球のゴンドラで、両手を広げて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['열기구', '하늘', '여행', '여름', '산이 AI Original'],
+        en: ['Hot', 'air', 'balloon', 'girl', 'Sani AI Original'],
+        ja: ['熱気球', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l275', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['pink', 'beige', 'grey', 'brown'],
+      palette: ['#F0D5BA', '#D0A98D', '#B4866C', '#664E46'],
+      title: { ko: '다꾸 책상 소녀', en: 'Journaling Desk Girl', ja: 'デコ日記の机の女の子' },
+      caption: {
+        ko: '스티커와 마스킹테이프가 가득한 책상에서 라벤더 니트 차림으로 일기를 꾸미는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a desk full of stickers and masking tape, decorating a journal in a lavender knit. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ステッカーとマスキングテープだらけの机で、ラベンダーのニット姿で日記をデコる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['다꾸', '일기', '스티커', '책상', '산이 AI Original'],
+        en: ['Journaling', 'desk', 'girl', 'Sani AI Original'],
+        ja: ['デコ日記', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l276', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['navy', 'brown', 'beige', 'grey'],
+      palette: ['#2C342F', '#595344', '#D8B298', '#9A7B61'],
+      title: { ko: '야외 영화관 소녀', en: 'Outdoor Cinema Girl', ja: '野外シネマの女の子' },
+      caption: {
+        ko: '전구가 매달린 밤 잔디밭, 피크닉 매트에 앉아 팝콘을 들고 스크린을 보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a bulb-lit night lawn, sitting on a picnic mat with popcorn, watching a screen. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '電球の灯る夜の芝生で、ピクニックシートに座りポップコーンを手にスクリーンを見る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['야외영화관', '팝콘', '밤', '여름', '산이 AI Original'],
+        en: ['Outdoor', 'cinema', 'girl', 'Sani AI Original'],
+        ja: ['野外シネマ', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l277', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'green', 'ivory', 'grey'],
+      palette: ['#8BBBD3', '#686A65', '#EBF1F2', '#AE977A'],
+      title: { ko: '등대 소녀', en: 'Lighthouse Girl', ja: '灯台の女の子' },
+      caption: {
+        ko: '푸른 바다가 내려다보이는 하얀 등대 앞 목책, 스트라이프 티와 멜빵바지 차림으로 미소 짓는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a white lighthouse above blue sea, smiling in a striped tee and overalls. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '青い海を見下ろす白い灯台の前の木柵で、ストライプTとオーバーオール姿で微笑む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['등대', '바다', '멜빵바지', '여름', '산이 AI Original'],
+        en: ['Lighthouse', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['灯台', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l278', w: 864, h: 1152, cat: 'hanbok', season: 'spring',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#EADCC6', '#D0B699', '#AD8663', '#785339'],
+      title: { ko: '한옥 아침상 한복 소녀', en: 'Hanbok Breakfast in a Hanok', ja: '韓屋の朝食と韓服' },
+      caption: {
+        ko: '햇살 드는 한옥 방에서 연분홍 한복 차림으로 정갈한 아침상을 차려 젓가락을 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a sunlit hanok room, in a soft pink hanbok lifting chopsticks over a neat breakfast table. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '日差しの韓屋の部屋で、淡いピンクの韓服姿で整った朝食の膳に箸を伸ばす女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한복', '한옥', '아침상', '전통', '산이 AI Original'],
+        en: ['Hanbok', 'breakfast', 'hanok', 'Sani AI Original'],
+        ja: ['韓屋', '朝食', '韓服', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l279', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['grey', 'ivory', 'navy', 'blue'],
+      palette: ['#98AC70', '#CED7DB', '#474946', '#5D9FDC'],
+      title: { ko: '양궁 소녀', en: 'Archery Girl', ja: 'アーチェリーガール' },
+      caption: {
+        ko: '초록 잔디 양궁장에서 활시위를 당겨 과녁을 겨누는 집중한 표정의 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a green archery range, drawing the bowstring with a focused expression toward the target. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '緑の芝のアーチェリー場で、弓を引き絞り的を狙う集中した表情の女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['양궁', '스포티', '집중', '여름', '산이 AI Original'],
+        en: ['Archery', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['アーチェリーガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l280', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'grey', 'beige'],
+      palette: ['#7D675D', '#4D4244', '#8786A2', '#D6B2A0'],
+      title: { ko: '기차역 노을 소녀', en: 'Sunset Train Platform Girl', ja: '夕暮れの駅のホーム' },
+      caption: {
+        ko: '노을빛 기차역 플랫폼, 베이지 재킷 차림으로 캐리어를 끌고 서 있는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a sunset train platform, standing with a suitcase in a beige jacket. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '夕焼けの駅のホームで、ベージュのジャケット姿でスーツケースを引き立つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['기차역', '노을', '여행', '가을', '산이 AI Original'],
+        en: ['Sunset', 'train', 'platform', 'girl', 'Sani AI Original'],
+        ja: ['夕暮れ', 'ホーム', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l281', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'grey', 'green'],
+      palette: ['#CAC3AB', '#E7E5D3', '#A2A189', '#747965'],
+      title: { ko: '유리 온실 나비 소녀', en: 'Glasshouse Butterfly Girl', ja: 'ガラス温室と蝶' },
+      caption: {
+        ko: '넝쿨과 꽃이 가득한 유리 온실에서 민트 원피스 차림으로 손끝에 앉은 나비를 바라보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a glasshouse full of vines and flowers, in a mint dress gazing at a butterfly on her fingertip. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'つると花に満ちたガラス温室で、ミント色のワンピース姿で指先に止まった蝶を見つめる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['온실', '나비', '원피스', '봄', '산이 AI Original'],
+        en: ['Glasshouse', 'butterfly', 'girl', 'Sani AI Original'],
+        ja: ['ガラス温室', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l282', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['ivory', 'beige', 'brown'],
+      palette: ['#F4ECE3', '#FEFDFC', '#C8AB8D', '#6B5A45'],
+      title: { ko: '미니멀 스트릿 라인 일러스트', en: 'Minimal Street Style Line Art', ja: 'ミニマルなストリート線画' },
+      caption: {
+        ko: '새하얀 배경, 트렌치코트와 캡모자, 커피잔, 신호등만 얇은 선으로 담은 미니멀 스트릿 화보. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On white, thin lines of a trench coat, cap, coffee cup and traffic light — a minimal street-style piece. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '真っ白な背景に、トレンチコートとキャップ、コーヒーカップ、信号だけを細い線で描いたミニマルストリート画。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['미니멀', '라인일러스트', '트렌치코트', '스트릿', '산이 AI Original'],
+        en: ['Minimal', 'street', 'style', 'line', 'Sani AI Original'],
+        ja: ['ミニマルなストリート線画', 'ファッション', 'ルック', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l283', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['grey', 'beige', 'ivory', 'green'],
+      palette: ['#81858C', '#B5B7BB', '#DDDAD5', '#5C5D5E'],
+      title: { ko: '눈사람 소녀', en: 'Snowman Girl', ja: '雪だるまと女の子' },
+      caption: {
+        ko: '눈 내리는 마을 광장에서 청록 파카와 비니 차림으로 눈사람과 함께 V사인을 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a snowy village square, in a teal parka and beanie, flashing a peace sign beside a snowman. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雪の降る村の広場で、青緑のパーカーとニット帽姿で雪だるまと一緒にピースサインをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['눈사람', '눈', '비니', '겨울', '산이 AI Original'],
+        en: ['Snowman', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['雪だるま', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l284', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'grey', 'brown', 'beige'],
+      palette: ['#D0DAD6', '#938167', '#605347', '#C7AF8C'],
+      title: { ko: '수상시장 보트 소녀', en: 'Floating Market Boat Girl', ja: '水上マーケットのボート' },
+      caption: {
+        ko: '과일을 가득 실은 나무배에 앉아 밀짚모자와 꽃무늬 원피스 차림으로 망고 음료를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Sitting in a wooden boat piled with fruit, in a straw hat and floral dress, holding a mango drink. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '果物を満載した木の舟に座り、麦わら帽子と花柄ワンピース姿でマンゴードリンクを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['수상시장', '보트', '망고', '여름', '산이 AI Original'],
+        en: ['Floating', 'market', 'boat', 'girl', 'Sani AI Original'],
+        ja: ['水上マーケット', 'ボート', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l285', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#ECDABB', '#CDB18B', '#AE8C69', '#7F5E45'],
+      title: { ko: '토끼와 빵집 소녀', en: 'Rabbit and Bakery Girl', ja: 'うさぎとパン屋さん' },
+      caption: {
+        ko: '토끼장 옆 빵집 카운터에서 크림 카디건 차림으로 토끼를 쓰다듬는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a bakery counter beside a rabbit hutch, stroking a rabbit in a cream cardigan. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'うさぎ小屋の隣のパン屋のカウンターで、クリーム色のカーディガン姿でうさぎをなでる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['토끼', '빵집', '카디건', '봄', '산이 AI Original'],
+        en: ['Rabbit', 'bakery', 'girl', 'Sani AI Original'],
+        ja: ['うさぎ', 'パン屋さん', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l286', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'beige', 'green'],
+      palette: ['#3F353E', '#8B615A', '#D3AA90', '#517581'],
+      title: { ko: '네온 야시장 소녀', en: 'Neon Night Market Girl', ja: 'ネオン夜市の女の子' },
+      caption: {
+        ko: '네온 간판이 번쩍이는 밤 시장 골목, 컬러풀한 재킷 차림으로 버블티를 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a night-market alley of blinking neon signs, wearing a colorful jacket and holding bubble tea. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ネオン看板がきらめく夜の市場の路地で、カラフルなジャケット姿でタピオカミルクティーを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['야시장', '네온', '버블티', '밤', '산이 AI Original'],
+        en: ['Neon', 'night', 'market', 'girl', 'Sani AI Original'],
+        ja: ['ネオン夜市', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l287', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['grey', 'green', 'beige', 'navy'],
+      palette: ['#9D958B', '#686C6F', '#D2C0A9', '#3E3F43'],
+      title: { ko: '실내 클라이밍 소녀', en: 'Indoor Climbing Girl', ja: 'インドアクライミング' },
+      caption: {
+        ko: '형형색색의 홀드가 박힌 실내 암벽을 오르며 뒤돌아 웃는 청록 민소매 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Climbing an indoor wall of colorful holds, a teal tank girl looking back with a smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '色とりどりのホールドが付いた室内クライミングウォールを登り、振り返って笑う青緑のタンクトップの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['클라이밍', '암벽', '스포티', '실내', '산이 AI Original'],
+        en: ['Indoor', 'climbing', 'girl', 'Sani AI Original'],
+        ja: ['インドアクライミング', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l288', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'brown', 'red', 'beige'],
+      palette: ['#301C19', '#63332B', '#9F5A4F', '#DBA690'],
+      title: { ko: '암실 사진가 소녀', en: 'Darkroom Photographer Girl', ja: '暗室の写真家ガール' },
+      caption: {
+        ko: '붉은 안전등이 켜진 암실에서 앞치마를 두르고 현상된 흑백 사진을 집어 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a red-lit darkroom, wearing an apron and lifting a developed black-and-white print. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '赤いセーフライトの暗室で、エプロン姿で現像したモノクロ写真を取り上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['암실', '사진', '필름', '스튜디오', '산이 AI Original'],
+        en: ['Darkroom', 'photographer', 'girl', 'Sani AI Original'],
+        ja: ['暗室', '写真家ガール', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l289', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'green'],
+      palette: ['#E1E9E4', '#D3D3AC', '#ADB582', '#7B895A'],
+      title: { ko: '꽃밭 하얀 원피스 소녀', en: 'White Dress in the Flower Field', ja: '花畑で白ワンピ' },
+      caption: {
+        ko: '들꽃이 가득한 초록 언덕에서 하얀 원피스 차림으로 팔을 벌리고 바람을 맞는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a green hill of wildflowers, in a white dress with arms open to the breeze. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '野花に満ちた緑の丘で、白いワンピース姿で両手を広げ風を受ける女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['꽃밭', '원피스', '봄', '들판', '산이 AI Original'],
+        en: ['White', 'dress', 'flower', 'field', 'Sani AI Original'],
+        ja: ['花畑', '白ワンピ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l290', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['gold', 'beige', 'pink', 'brown'],
+      palette: ['#BE8E66', '#D7AD8E', '#F4D2BF', '#885E44'],
+      title: { ko: '요가 소녀', en: 'Yoga Girl', ja: 'ヨガガール' },
+      caption: {
+        ko: '아침 햇살 드는 요가 매트 위, 핑크 라운지웨어 차림으로 다리에 앉아 물병을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a sunlit morning yoga mat, sitting cross-legged in pink loungewear holding a water bottle. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '朝日差すヨガマットの上、ピンクの部屋着姿で足を組み水筒を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['요가', '라운지웨어', '아침', '힐링', '산이 AI Original'],
+        en: ['Yoga', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['ヨガガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l291', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'beige', 'brown', 'ivory'],
+      palette: ['#8D7863', '#BFA584', '#605042', '#E7DAC2'],
+      title: { ko: '언덕 골목 소녀', en: 'Hillside Alley Girl', ja: '丘の路地の女の子' },
+      caption: {
+        ko: '마을이 내려다보이는 언덕 골목 난간에 기대어 베이지 코트 차림으로 바람을 쐬는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Leaning on a hillside alley railing overlooking the town, in a beige coat catching the breeze. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '町を見下ろす丘の路地の手すりにもたれ、ベージュのコート姿で風を受ける女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['언덕', '골목', '코트', '가을', '산이 AI Original'],
+        en: ['Hillside', 'alley', 'girl', 'Sani AI Original'],
+        ja: ['路地', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l292', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'brown', 'black', 'pink'],
+      palette: ['#B39470', '#836346', '#3D2B21', '#E0CEAF'],
+      title: { ko: '바이올린 소녀', en: 'Violin Girl', ja: 'バイオリンガール' },
+      caption: {
+        ko: '커튼 드리운 창가 방에서 악보대 앞에 서서 바이올린을 켜는 흰 블라우스 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'By a curtained window, standing before a music stand and playing the violin in a white blouse. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'カーテンの窓辺の部屋で、譜面台の前に立ちバイオリンを弾く白いブラウスの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['바이올린', '음악', '악보', '가을', '산이 AI Original'],
+        en: ['Violin', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['バイオリンガール', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l293', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['green', 'navy', 'grey', 'beige'],
+      palette: ['#4E4A67', '#222742', '#8F6E7E', '#C7B4B7'],
+      title: { ko: '강변 불꽃놀이 소녀', en: 'Riverside Fireworks Girl', ja: '川辺の花火と女の子' },
+      caption: {
+        ko: '밤하늘에 불꽃이 터지는 강가, 흰 드레스를 입고 두 손을 모아 불꽃을 올려다보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a riverside under exploding fireworks, in a white dress with hands clasped, gazing up. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '夜空に花火が咲く川辺で、白いドレス姿で両手を組み花火を見上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['불꽃놀이', '강변', '여름밤', '드레스', '산이 AI Original'],
+        en: ['Riverside', 'fireworks', 'girl', 'Sani AI Original'],
+        ja: ['川辺', '花火', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l294', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'red', 'beige'],
+      palette: ['#805439', '#4D3B28', '#AB7D58', '#D5AC7A'],
+      title: { ko: '크리스마스 트리 소녀', en: 'Christmas Tree Girl', ja: 'クリスマスツリーの女の子' },
+      caption: {
+        ko: '선물 상자와 반짝이는 트리 옆, 빨간 니트와 스타킹 차림으로 별을 달고 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Beside gifts and a sparkling tree, in a red knit and tights, hanging a star with a smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'プレゼントと光るツリーのそばで、赤いニットとタイツ姿で星を飾りながら笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['크리스마스', '트리', '선물', '겨울', '산이 AI Original'],
+        en: ['Christmas', 'tree', 'girl', 'Sani AI Original'],
+        ja: ['クリスマスツリー', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l295', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#E3D2CA', '#C1A99B', '#A58874', '#7F6757'],
+      title: { ko: '루프탑 발욕조 소녀', en: 'Rooftop Foot Bath Girl', ja: 'ルーフトップで足湯' },
+      caption: {
+        ko: '도시 노을이 내려다보이는 루프탑 우드 발욕조에 앉아 머리 위 타월을 얹고 눈을 감은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a rooftop wooden foot bath above the city sunset, towel on her head, eyes closed, at peace. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '街の夕焼けを見下ろすルーフトップの木の足湯に座り、頭にタオルを乗せ目を閉じる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['루프탑', '발욕조', '노을', '휴식', '산이 AI Original'],
+        en: ['Rooftop', 'foot', 'bath', 'girl', 'Sani AI Original'],
+        ja: ['ルーフトップ', '足湯', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l296', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'blue', 'green', 'ivory'],
+      palette: ['#AFB3B2', '#69ACD1', '#5F777E', '#DFE7E8'],
+      title: { ko: '오리보트 소녀', en: 'Duck Boat Girl', ja: 'アヒルボート' },
+      caption: {
+        ko: '놀이공원 호수에서 버킷햇과 구명조끼 차림으로 흰 오리 보트를 몰며 V사인을 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a park lake in a bucket hat and life vest, steering a white duck boat and flashing a peace sign. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '遊園地の湖で、バケットハットとライフジャケット姿で白いアヒルボートを操りピースサインをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['오리보트', '호수', '놀이공원', '여름', '산이 AI Original'],
+        en: ['Duck', 'boat', 'girl', 'Sani AI Original'],
+        ja: ['アヒルボート', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l297', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['grey', 'beige', 'ivory', 'brown'],
+      palette: ['#A19772', '#C8C1A3', '#ECEBDA', '#6D664A'],
+      title: { ko: '선인장 온실 소녀', en: 'Cactus Greenhouse Girl', ja: 'サボテン温室の女の子' },
+      caption: {
+        ko: '각양각색 선인장이 가득한 유리 온실에서 초록 앞치마를 입고 분갈이를 하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a glasshouse of all kinds of cacti, wearing a green apron and repotting a plant. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '色々なサボテンが並ぶガラス温室で、緑のエプロン姿で植え替えをする女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['선인장', '온실', '가드닝', '봄', '산이 AI Original'],
+        en: ['Cactus', 'greenhouse', 'girl', 'Sani AI Original'],
+        ja: ['サボテン温室', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l298', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['grey', 'brown', 'gold', 'beige'],
+      palette: ['#7D6777', '#504152', '#CB826A', '#EFCA89'],
+      title: { ko: '보컬 녹음 소녀', en: 'Vocal Recording Studio Girl', ja: 'ボーカルレコーディングの女の子' },
+      caption: {
+        ko: '파란 머리와 헤드폰을 쓰고 마이크 앞에서 악보를 보며 노래하는 노란 후드 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'With blue hair and headphones, singing into a studio mic from sheet music in a yellow hoodie. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '青い髪とヘッドホン姿で、マイクの前で譜面を見ながら歌う黄色いパーカーの女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['녹음', '보컬', '스튜디오', '음악', '산이 AI Original'],
+        en: ['Vocal', 'recording', 'studio', 'girl', 'Sani AI Original'],
+        ja: ['ボーカルレコーディング', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l299', w: 864, h: 1152, cat: 'hanbok', season: 'spring',
+      colors: ['beige', 'grey', 'pink', 'brown'],
+      palette: ['#C7AD8C', '#A88360', '#E5D4B7', '#79563C'],
+      title: { ko: '한옥 소품샵 소녀', en: 'Hanok Craft Shop Girl', ja: '韓屋の雑貨屋さん' },
+      caption: {
+        ko: '엽서와 소품이 진열된 한옥 가게에서 연두 카디건을 입고 엽서를 드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a hanok shop of postcards and trinkets, in a light green cardigan holding up a postcard. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ポストカードと雑貨が並ぶ韓屋の店で、淡い緑のカーディガン姿でポストカードを手に取る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한옥', '소품샵', '엽서', '봄', '산이 AI Original'],
+        en: ['Hanok', 'craft', 'shop', 'girl', 'Sani AI Original'],
+        ja: ['韓屋', '雑貨屋さん', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l300', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'brown', 'blue'],
+      palette: ['#CDA97D', '#E1DECD', '#7E7752', '#72B2D7'],
+      title: { ko: '튤립밭 소녀', en: 'Tulip Field Girl', ja: 'チューリップ畑の女の子' },
+      caption: {
+        ko: '풍차가 보이는 알록달록한 튤립밭에서 노란 깅엄 원피스를 입고 꽃을 만지는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a colorful tulip field with a windmill beyond, wearing a yellow gingham dress and touching a bloom. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '風車の見える色とりどりのチューリップ畑で、黄色いギンガムワンピース姿で花に触れる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['튤립', '풍차', '원피스', '봄', '산이 AI Original'],
+        en: ['Tulip', 'field', 'girl', 'Sani AI Original'],
+        ja: ['チューリップ畑', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l301', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['navy', 'green', 'grey', 'pink'],
+      palette: ['#333043', '#635F7E', '#9B90A3', '#DBCCC6'],
+      title: { ko: '리듬게임 센터 소녀', en: 'Rhythm Game Arcade Girl', ja: 'リズムゲームセンター' },
+      caption: {
+        ko: '네온 발광 바닥을 밟으며 리듬게임을 하는 스포티한 복장의 활기찬 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Stepping on glowing neon floor panels, playing a rhythm game in a sporty outfit. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ネオンの光る床を踏みながらリズムゲームを楽しむ、スポーティーな格好の元気な女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['리듬게임', '오락실', '네온', '게임', '산이 AI Original'],
+        en: ['Rhythm', 'game', 'arcade', 'girl', 'Sani AI Original'],
+        ja: ['リズムゲームセンター', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l302', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['green', 'grey', 'brown', 'beige'],
+      palette: ['#7A6D62', '#9E8C79', '#59534B', '#D6B084'],
+      title: { ko: '비 오는 골목 노란 우비 소녀', en: 'Yellow Raincoat Alley Girl', ja: '雨の路地で黄色いレインコート' },
+      caption: {
+        ko: '비 내리는 골목길, 노란 우비와 우산 차림으로 옆을 지나가는 고양이를 돌아보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a rainy alley in a yellow raincoat and umbrella, looking back at a cat passing by. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雨の路地で、黄色いレインコートと傘姿でそばを通る猫を振り返る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['우비', '비', '골목', '고양이', '산이 AI Original'],
+        en: ['Yellow', 'raincoat', 'alley', 'girl', 'Sani AI Original'],
+        ja: ['路地', '黄色いレインコート', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l303', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['navy', 'brown', 'grey', 'beige'],
+      palette: ['#2D2E38', '#6C5851', '#AC8265', '#DEBE9E'],
+      title: { ko: '겨울 포장마차 소녀', en: 'Winter Street Stall Girl', ja: '冬の屋台と女の子' },
+      caption: {
+        ko: '김 모락모락 나는 어묵 포장마차에서 야구 점퍼 차림으로 어묵을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a steaming fish-cake street stall, in a varsity jacket, holding a skewer. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '湯気の立つおでんの屋台で、野球ジャケット姿で練り物の串を持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['포장마차', '어묵', '겨울', '길거리', '산이 AI Original'],
+        en: ['Winter', 'street', 'stall', 'girl', 'Sani AI Original'],
+        ja: ['屋台', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l304', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['beige', 'blue', 'ivory', 'grey'],
+      palette: ['#E1C6A1', '#62ACDC', '#CFE2E7', '#9E765D'],
+      title: { ko: '해변 모래성 소녀', en: 'Sandcastle Beach Girl', ja: '砂のお城を作る女の子' },
+      caption: {
+        ko: '하얀 모래 해변에서 밀짚모자와 흰 원피스 차림으로 모래성을 만드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a white-sand beach in a straw hat and white dress, building a sandcastle. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '白い砂浜で、麦わら帽子と白いワンピース姿で砂のお城を作る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['모래성', '해변', '밀짚모자', '여름', '산이 AI Original'],
+        en: ['Sandcastle', 'beach', 'girl', 'Sani AI Original'],
+        ja: ['お城', '作る女', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l305', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['ivory', 'pink', 'beige', 'brown'],
+      palette: ['#F2E2D3', '#D9C0AF', '#BC9D8D', '#8C6555'],
+      title: { ko: '분장실 소녀', en: 'Dressing Room Girl', ja: '楽屋の女の子' },
+      caption: {
+        ko: '전구가 둘러진 분장 거울 앞, 분홍 가운 차림으로 화장품을 정리하는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Before a bulb-lit vanity mirror, in a pink robe, tidying up makeup. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '電球の並ぶ鏡台の前で、ピンクのガウン姿でコスメを整える女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['분장실', '거울', '화장품', '스튜디오', '산이 AI Original'],
+        en: ['Dressing', 'room', 'girl', 'Sani AI Original'],
+        ja: ['楽屋', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l306', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'grey', 'beige'],
+      palette: ['#3F3437', '#715548', '#A7826C', '#DCBC9F'],
+      title: { ko: '가을 축제 소녀', en: 'Autumn Festival Girl', ja: '秋祭りの女の子' },
+      caption: {
+        ko: '가을 등불이 반짝이는 밤 축제, 베이지 니트 차림으로 빛나는 응원봉을 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a night festival of autumn lanterns, in a beige knit holding glowing light sticks. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '秋の提灯がきらめく夜祭りで、ベージュのニット姿で光るペンライトを持つ女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['가을축제', '응원봉', '밤', '가을', '산이 AI Original'],
+        en: ['Autumn', 'festival', 'girl', 'Sani AI Original'],
+        ja: ['秋祭り', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l307', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'grey', 'beige', 'green'],
+      palette: ['#5F4A3A', '#9E7F63', '#C5B8AA', '#4D647E'],
+      title: { ko: '눈 내리는 야시장 소녀', en: 'Snowy Night Market Girl', ja: '雪の夜市の女の子' },
+      caption: {
+        ko: '눈이 쌓인 한옥 야시장, 비니와 목도리 차림으로 호빵을 양손에 감싸 든 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a snow-covered hanok night market, in a beanie and scarf, cupping a hot bun in both hands. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雪の積もった韓屋の夜市で、ニット帽とマフラー姿で温かい饅頭を両手に包む女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['야시장', '호빵', '눈', '겨울', '산이 AI Original'],
+        en: ['Snowy', 'night', 'market', 'girl', 'Sani AI Original'],
+        ja: ['夜市', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l308', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'beige', 'brown', 'pink'],
+      palette: ['#918261', '#C0AA7D', '#5F5844', '#DDD0B3'],
+      title: { ko: '공원 벤치 강아지 소녀', en: 'Park Bench Dog Girl', ja: '公園のベンチと犬' },
+      caption: {
+        ko: '노란 단풍이 드는 공원 벤치에 앉아 머스터드 스웨터 차림으로 강아지를 옆에 두고 책을 펼친 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a park bench in yellow autumn leaves, a mustard sweater and a puppy beside her, book open. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '黄色い紅葉の公園のベンチに座り、マスタード色のセーター姿で隣に犬を座らせ本を広げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['공원', '벤치', '강아지', '가을', '산이 AI Original'],
+        en: ['Park', 'bench', 'dog', 'girl', 'Sani AI Original'],
+        ja: ['公園', 'ベンチ', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l309', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#EAE7D9', '#CEC5B5', '#D29380', '#8D7866'],
+      title: { ko: '딸기 디저트 소녀', en: 'Strawberry Dessert Girl', ja: 'いちごデザートの女の子' },
+      caption: {
+        ko: '햇살 드는 카페 테이블에서 그릇 가득한 딸기 디저트를 숟가락으로 뜨며 웃는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a sunlit café table, spooning from a bowl of strawberries with a delighted smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '日差しのカフェのテーブルで、いちごたっぷりのボウルをスプーンですくって笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['딸기', '디저트', '카페', '봄', '산이 AI Original'],
+        en: ['Strawberry', 'dessert', 'girl', 'Sani AI Original'],
+        ja: ['いちごデザート', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l310', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['green', 'navy', 'grey', 'pink'],
+      palette: ['#494D6A', '#212842', '#8B7C88', '#DDC7AE'],
+      title: { ko: '소원등 소녀', en: 'Sky Lantern Girl', ja: '願いのランタンの女の子' },
+      caption: {
+        ko: '보름달이 뜬 밤 호숫가, 흰 드레스를 입고 하늘로 오르는 소원등을 바라보는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a full-moon lakeshore, in a white dress watching sky lanterns rise into the night. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '満月の夜の湖畔で、白いドレス姿で空へ昇る願いのランタンを見上げる女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['소원등', '보름달', '호수', '가을', '산이 AI Original'],
+        en: ['Sky', 'lantern', 'girl', 'Sani AI Original'],
+        ja: ['願い', 'ランタン', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l311', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'grey', 'blue', 'green'],
+      palette: ['#D3DBDD', '#A3A496', '#74B7E7', '#646B5E'],
+      title: { ko: '킥보드 소녀', en: 'Kickboard Girl', ja: 'キックボードの女の子' },
+      caption: {
+        ko: '벚꽃 핀 강변 길에서 민트 후드와 헬멧 차림으로 킥보드를 타고 팔을 뻗은 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'On a cherry-blossom riverside path, riding a kickboard in a mint hoodie and helmet, one arm out. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '桜の川沿いの道で、ミント色のパーカーとヘルメット姿でキックボードに乗り腕を伸ばす女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['킥보드', '헬멧', '벚꽃', '봄', '산이 AI Original'],
+        en: ['Kickboard', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['キックボード', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l312', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'brown'],
+      palette: ['#D8C2AD', '#F0E6D5', '#B79A83', '#896B57'],
+      title: { ko: '수의사 소녀', en: 'Veterinarian Girl', ja: '獣医さんの女の子' },
+      caption: {
+        ko: '동물병원 진료대에서 흰 가운을 입고 강아지와 고양이를 한아름 안은 환한 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'At a clinic table in a white coat, holding a puppy and kitten in her arms with a bright smile. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '動物病院の診察台で、白い白衣姿で子犬と子猫を抱きかかえて明るく笑う女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['수의사', '강아지', '고양이', '동물', '산이 AI Original'],
+        en: ['Veterinarian', 'girl', 'AI art', 'Sani AI Original'],
+        ja: ['獣医さん', 'イラスト', 'ファッション', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l313', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'grey', 'blue'],
+      palette: ['#E8DDD1', '#C5B3A2', '#90846C', '#94C4E5'],
+      title: { ko: '꽃집 핑크 드레스 소녀', en: 'Flower Shop Pink Dress Girl', ja: '花屋のピンクドレス' },
+      caption: {
+        ko: '꽃과 풍선으로 장식된 가게 앞, 핑크 드레스를 입고 꽃을 든 채 손을 흔드는 소녀. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Before a shop decorated with flowers and balloons, waving in a pink dress with a bouquet. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '花と風船で飾られた店の前で、ピンクのドレス姿で花を手に手を振る女の子。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['꽃집', '핑크드레스', '풍선', '봄', '산이 AI Original'],
+        en: ['Flower', 'shop', 'pink', 'dress', 'Sani AI Original'],
+        ja: ['花屋', 'ピンクドレス', 'イラスト', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l314', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'beige', 'gold', 'brown'],
+      palette: ['#F5E3C8', '#E4C29A', '#C29870', '#845E45'],
+      title: { ko: '비니와 핫초코, 삼색 고양이의 겨울 방', en: 'Beanie, Hot Cocoa & Calico Cat in a Winter Room', ja: 'ニット帽とホットココア、三毛猫の冬の部屋' },
+      caption: {
+        ko: '크림색 비니와 노란 케이블 니트를 입고 머그잔을 두 손으로 감싼 소녀 곁에서 삼색 고양이가 잠들어 있다. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'A girl in a cream beanie and yellow cable knit cups a mug of hot cocoa while a calico cat dozes beside her. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'クリーム色のニット帽と黄色いケーブルニット姿でマグを両手に包む女の子のそばで、三毛猫が眠っている。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['비니', '핫초코', '고양이', '겨울방', 'Gemini AI Original'],
+        en: ['Beanie', 'hot', 'cocoa', 'calico', 'Gemini AI Original'],
+        ja: ['ニット帽', 'ホットココア', '三毛猫', '部屋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l315', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'brown'],
+      palette: ['#EFF2EE', '#CFD7CC', '#BDBB85', '#7F7658'],
+      title: { ko: '개구리 우산과 노란 우비 오리의 빗길 산책', en: 'Frog Umbrella & Yellow Raincoat Duck on a Rainy Walk', ja: 'カエル傘と黄色いレインコートのアヒルの雨散歩' },
+      caption: {
+        ko: '연잎이 뜬 물웅덩이에서 개구리 무늬 우산을 들고 노란 우비를 입은 소녀와 우비 오리가 웃으며 걷는다. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'By a puddle of lily pads, a girl with a frog-print umbrella and yellow raincoat walks beside a duckling in rain gear. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '蓮の葉が浮かぶ水たまりで、カエル柄の傘と黄色いレインコートの女の子が、レインコートを着たアヒルと歩く。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['개구리', '우산', '우비', '비', 'Gemini AI Original'],
+        en: ['Frog', 'umbrella', 'yellow', 'raincoat', 'Gemini AI Original'],
+        ja: ['カエル傘', '黄色いレインコート', 'アヒル', '雨散歩', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l316', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'beige', 'brown'],
+      palette: ['#E7C9A9', '#F6E8D1', '#C39C79', '#795842'],
+      title: { ko: '딸기 머리핀과 곰돌이 쿠키 베이킹', en: 'Strawberry Hairpin & Bear Cookie Baking', ja: 'いちごのヘアピンとクマのクッキー作り' },
+      caption: {
+        ko: '분홍 앞치마를 두르고 반죽을 밀어 곰돌이 쿠키를 만드는 소녀, 옆에 강아지가 기대어 앉아 있다. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'In a pink apron, rolling dough into bear-shaped cookies while a puppy leans beside the table. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'ピンクのエプロン姿で生地を伸ばし、クマ型クッキーを作る女の子。そばに子犬が座っている。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['쿠키', '베이킹', '앞치마', '딸기핀', 'Gemini AI Original'],
+        en: ['Strawberry', 'hairpin', 'bear', 'cookie', 'Gemini AI Original'],
+        ja: ['いちご', 'ヘアピン', 'クマ', 'クッキー作り', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l317', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'brown', 'grey'],
+      palette: ['#FAF0DA', '#D2BF87', '#977B52', '#82929B'],
+      title: { ko: '밀짚모자 소녀와 강아지의 꽃밭 피크닉 스케치', en: 'Straw-hat Girl & Puppy Picnic Sketch', ja: '麦わら帽子の女の子と犬の花畑ピクニックスケッチ' },
+      caption: {
+        ko: '들꽃이 핀 풀밭 피크닉 매트에서 밀짚모자와 멜빵바지를 입고 그림을 그리는 소녀와 낮잠 자는 강아지. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'On a wildflower picnic mat, a straw-hat girl in denim overalls sketches while her puppy naps. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '野花の咲く芝生のピクニックシートで、麦わら帽子とオーバーオール姿の女の子がスケッチし、子犬がうたた寝。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['밀짚모자', '피크닉', '스케치', '강아지', 'Gemini AI Original'],
+        en: ['Straw-hat', 'girl', 'puppy', 'picnic', 'Gemini AI Original'],
+        ja: ['麦わら帽子', '花畑ピクニックスケッチ', 'イラスト', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l318', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'ivory', 'grey', 'brown'],
+      palette: ['#D9B798', '#F5E8D5', '#B3896D', '#674D40'],
+      title: { ko: '단풍 벤치와 딸기 스무디, 낮잠 고양이', en: 'Maple Bench, Strawberry Smoothie & Napping Cat', ja: '紅葉のベンチとストロベリースムージー、寝ている猫' },
+      caption: {
+        ko: '가을 단풍이 흩날리는 나무 벤치에 앉아 보라 니트 차림으로 딸기 스무디를 마시는 소녀 옆 고양이. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'On an autumn bench under drifting maple leaves, a girl in a lavender knit sips a strawberry smoothie beside a cat. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '秋の紅葉が舞う木のベンチで、紫のニット姿でストロベリースムージーを飲む女の子の隣に猫。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['단풍', '스무디', '고양이', '벤치', 'Gemini AI Original'],
+        en: ['Maple', 'bench', 'strawberry', 'smoothie', 'Gemini AI Original'],
+        ja: ['紅葉', 'ベンチ', 'ストロベリースムージー', '寝ている猫', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l319', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['beige', 'ivory', 'grey', 'brown'],
+      palette: ['#C4AE94', '#E1DBD0', '#9C7E64', '#514641'],
+      title: { ko: '노란 베레모와 군고구마, 눈 오는 길 산책', en: 'Yellow Beret & Roasted Sweet Potato on a Snowy Walk', ja: '黄色いベレー帽と焼き芋の雪道散歩' },
+      caption: {
+        ko: '눈 쌓인 골목을 노란 베레모와 남색 코트 차림으로 군고구마를 들고 강아지와 걷는 소녀. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'Walking a snowy alley in a yellow beret and navy coat, holding a roasted sweet potato with a small dog. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '雪の積もった路地を、黄色いベレー帽と紺のコート姿で焼き芋を手に子犬と歩く女の子。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['베레모', '군고구마', '눈', '강아지', 'Gemini AI Original'],
+        en: ['Yellow', 'beret', 'roasted', 'sweet', 'Gemini AI Original'],
+        ja: ['黄色いベレー帽', '焼き芋', '雪道散歩', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l320', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'grey', 'beige', 'brown'],
+      palette: ['#E9EDDB', '#B3956E', '#D6C19F', '#7D694C'],
+      title: { ko: '코끼리 물뿌리개와 베란다 화분, 치즈 고양이', en: 'Elephant Watering Can & Balcony Plants with a Cheese Cat', ja: '象のじょうろとベランダの鉢、チーズ猫' },
+      caption: {
+        ko: '꽃과 화분이 가득한 베란다에서 멜빵바지를 입고 코끼리 물뿌리개로 물을 주는 소녀와 주황 고양이. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'On a plant-filled balcony in overalls, watering with an elephant-shaped can while an orange cat watches. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '花と鉢がいっぱいのベランダで、オーバーオール姿で象のじょうろで水やりをする女の子とオレンジ猫。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['베란다', '물뿌리개', '화분', '고양이', 'Gemini AI Original'],
+        en: ['Elephant', 'watering', 'can', 'balcony', 'Gemini AI Original'],
+        ja: ['じょうろ', 'ベランダ', 'チーズ猫', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l321', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'pink', 'beige', 'brown'],
+      palette: ['#D2E4E4', '#E9D7A3', '#B2AE81', '#7D6D50'],
+      title: { ko: '해바라기 자전거 바구니 강아지와 들길 산책', en: 'Sunflower Basket Puppy & Meadow Bike Ride', ja: 'ひまわりと自転車かごの子犬、野道サイクリング' },
+      caption: {
+        ko: '하늘색 체크 원피스를 입고 해바라기와 강아지가 담긴 자전거 바구니를 단 자전거를 타고 들길을 달린다. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'In a sky-blue gingham dress, pedaling along a meadow path with sunflowers and a puppy in the bicycle basket. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '空色のチェックワンピース姿で、ひまわりと子犬を乗せた自転車のかごを付けて野道を走る。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['자전거', '해바라기', '강아지', '들길', 'Gemini AI Original'],
+        en: ['Sunflower', 'basket', 'puppy', 'meadow', 'Gemini AI Original'],
+        ja: ['ひまわり', '自転車かご', '子犬', '野道サイクリング', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l322', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['pink', 'ivory', 'beige', 'brown'],
+      palette: ['#DAC2BF', '#F3E0CE', '#C5A18F', '#8C6858'],
+      title: { ko: '곰돌이 파자마와 딸기 케이크, 밤 침대', en: 'Bear Pajamas & Strawberry Cake in Bed at Night', ja: 'クマのパジャマといちごケーキ、夜のベッド' },
+      caption: {
+        ko: '곰돌이 후드 파자마를 입고 침대 위에서 딸기 케이크를 숟가락으로 뜨며 웃는 소녀, 곁에 곰 인형과 고양이. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'In bear-hood pajamas on her bed, a girl lifts a spoonful of strawberry cake — teddy bears and a cat nearby. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'クマのフードパジャマ姿でベッドの上、いちごケーキをスプーンですくって笑う女の子。そばにテディベアと猫。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['곰돌이파자마', '딸기케이크', '침대', '밤', 'Gemini AI Original'],
+        en: ['Bear', 'pajamas', 'strawberry', 'cake', 'Gemini AI Original'],
+        ja: ['クマ', 'パジャマ', 'いちごケーキ', 'ベッド', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l323', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'beige', 'ivory', 'brown'],
+      palette: ['#AD8E6F', '#D2BA9D', '#F2E9D7', '#6C5744'],
+      title: { ko: '초록 베레모와 필름 카메라, 비 오는 가을 카페', en: 'Green Beret & Film Camera in a Rainy Autumn Café', ja: '緑のベレー帽とフィルムカメラ、雨の秋カフェ' },
+      caption: {
+        ko: '비 내리는 거리가 보이는 카페 창가에서 초록 베레모와 크림 니트 차림으로 필름 카메라를 든 소녀. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'By a café window overlooking a rainy street, a girl in a green beret and cream knit holds a film camera. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '雨の街が見えるカフェの窓辺で、緑のベレー帽とクリーム色のニット姿でフィルムカメラを手にする女の子。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['베레모', '필름카메라', '카페', '가을비', 'Gemini AI Original'],
+        en: ['Green', 'beret', 'film', 'camera', 'Gemini AI Original'],
+        ja: ['ベレー帽', 'フィルムカメラ', '秋カフェ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l324', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#F2F0EC', '#D8CAB7', '#AC8C6F', '#513D2F'],
+      title: { ko: '카멜 트렌치코트 수채화 패션 스케치', en: 'Camel Trench Coat Watercolor Fashion Sketch', ja: 'キャメルのトレンチコート水彩ファッションスケッチ' },
+      caption: {
+        ko: '흰 여백 위에 쓱쓱 그린 카멜 트렌치코트와 블랙 팬츠, 숄더백 스타일의 수채화 패션 스케치. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A camel trench coat and black trousers with a shoulder bag — a loose watercolor fashion sketch on white. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '白い余白にさっと描いたキャメルのトレンチコートと黒パンツ、ショルダーバッグの水彩ファッションスケッチ。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['트렌치코트', '수채화', '패션스케치', '가을', 'Gemini AI Original'],
+        en: ['Camel', 'trench', 'coat', 'watercolor', 'Gemini AI Original'],
+        ja: ['キャメル', 'トレンチコート水彩ファッションスケッチ', 'ファッション', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l325', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['ivory', 'navy', 'green', 'beige'],
+      palette: ['#F2F2ED', '#3B3A38', '#74726E', '#AFADA8'],
+      title: { ko: '차콜 더블 수트 수채화 패션 스케치', en: 'Charcoal Double Suit Watercolor Fashion Sketch', ja: 'チャコールのダブルスーツ水彩スケッチ' },
+      caption: {
+        ko: '물감이 번진 느낌의 차콜 더블 수트와 핸드백을 담은 도시적인 수채화 패션 스케치. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A charcoal double-breasted suit and handbag in a moody, ink-washed watercolor fashion sketch. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '絵の具がにじむ感じのチャコールのダブルスーツとハンドバッグを描いた都会的な水彩スケッチ。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['수트', '차콜', '수채화', '패션스케치', 'Gemini AI Original'],
+        en: ['Charcoal', 'double', 'suit', 'watercolor', 'Gemini AI Original'],
+        ja: ['チャコール', 'ダブルスーツ水彩スケッチ', 'ファッション', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l326', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'brown', 'red', 'beige'],
+      palette: ['#F2EEE3', '#712121', '#B3574F', '#DAB194'],
+      title: { ko: '레드 새틴 슬립 드레스 패션 일러스트', en: 'Red Satin Slip Dress Fashion Illustration', ja: '赤のサテンスリップドレスのファッションイラスト' },
+      caption: {
+        ko: '어깨를 드러낸 딥 레드 새틴 슬립 드레스를 입고 선글라스를 올려 쓰는 우아한 패션 일러스트. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'An elegant illustration of a deep-red satin slip dress, one hand lifting a pair of sunglasses. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '肩を出した深紅のサテンスリップドレス姿で、サングラスを持ち上げる優雅なファッションイラスト。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['슬립드레스', '레드', '새틴', '여름', 'Gemini AI Original'],
+        en: ['Red', 'satin', 'slip', 'dress', 'Gemini AI Original'],
+        ja: ['サテンスリップドレス', 'ファッションイラスト', 'ファッション', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l327', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['ivory', 'navy', 'green', 'beige'],
+      palette: ['#F1F1EC', '#2F3033', '#666566', '#B1ADA8'],
+      title: { ko: '블랙 라이더 재킷 & 플리츠 스커트 스케치', en: 'Black Rider Jacket & Pleated Skirt Sketch', ja: '黒のライダースジャケットとプリーツスカートのスケッチ' },
+      caption: {
+        ko: '블랙 레더 라이더 재킷에 다크 플리츠 스커트, 앵클부츠를 매치한 쿨한 흑백 스케치. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A black leather rider jacket, dark pleated skirt and ankle boots in a cool monochrome sketch. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '黒のレザーライダースにダークなプリーツスカート、アンクルブーツを合わせたクールなモノクロスケッチ。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['레더재킷', '플리츠', '블랙', '가을', 'Gemini AI Original'],
+        en: ['Black', 'rider', 'jacket', 'pleated', 'Gemini AI Original'],
+        ja: ['ライダースジャケット', 'プリーツスカート', 'スケッチ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l328', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F7F5EF', '#E4D9CA', '#C4B3A1', '#947966'],
+      title: { ko: '아이보리 트위드 재킷 & 파리 거리 수채화 스케치', en: 'Ivory Tweed Jacket & Paris Street Watercolor Sketch', ja: 'アイボリーツイードジャケットとパリの街の水彩スケッチ' },
+      caption: {
+        ko: '파리 거리 배경 위에 아이보리 트위드 재킷과 화이트 숏 팬츠를 입은 소녀의 수채화 스케치. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'On a Paris street backdrop, a girl in an ivory tweed jacket and white shorts in a soft watercolor sketch. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'パリの街を背景に、アイボリーのツイードジャケットと白のショートパンツ姿の女の子の水彩スケッチ。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['트위드재킷', '파리', '수채화', '봄', 'Gemini AI Original'],
+        en: ['Ivory', 'tweed', 'jacket', 'paris', 'Gemini AI Original'],
+        ja: ['アイボリーツイードジャケット', 'パリ', '水彩スケッチ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l329', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F6F4F0', '#E1D3D8', '#C1ABB7', '#957B88'],
+      title: { ko: '라벤더 롱코트 & 아이보리 원피스 스케치', en: 'Lavender Long Coat & Ivory Dress Sketch', ja: 'ラベンダーのロングコートとアイボリーのワンピのスケッチ' },
+      caption: {
+        ko: '보랏빛 라벤더 롱코트를 여밈 없이 걸치고 아이보리 원피스와 화이트 백을 든 우아한 스케치. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'An open lavender long coat over an ivory dress, a white handbag in hand — an elegant sketch. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '紫のラベンダーロングコートをはおってアイボリーのワンピースと白いバッグを持つ優雅なスケッチ。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['롱코트', '라벤더', '원피스', '봄', 'Gemini AI Original'],
+        en: ['Lavender', 'long', 'coat', 'ivory', 'Gemini AI Original'],
+        ja: ['ラベンダー', 'ロングコート', 'アイボリー', 'ワンピ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l330', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'navy', 'green', 'beige'],
+      palette: ['#F6F2E6', '#304740', '#64787C', '#B7B0A6'],
+      title: { ko: '에메랄드 실크 셔츠 & 와이드 데님 스케치', en: 'Emerald Silk Shirt & Wide Denim Sketch', ja: 'エメラルドのシルクシャツとワイドデニムのスケッチ' },
+      caption: {
+        ko: '광택이 흐르는 에메랄드 실크 셔츠를 하이웨이스트 와이드 데님에 넣어 입은 세련된 스케치. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A glossy emerald silk shirt tucked into high-waist wide denim in a sleek watercolor sketch. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '光沢のあるエメラルドのシルクシャツをハイウエストのワイドデニムにインした洗練されたスケッチ。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['실크셔츠', '에메랄드', '와이드데님', '봄', 'Gemini AI Original'],
+        en: ['Emerald', 'silk', 'shirt', 'wide', 'Gemini AI Original'],
+        ja: ['エメラルド', 'シルクシャツ', 'ワイドデニム', 'スケッチ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l331', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['ivory', 'brown', 'pink', 'grey'],
+      palette: ['#F4F3ED', '#594333', '#DFCFB7', '#A08267'],
+      title: { ko: '버건디 베레모 & 타탄 체크 스커트 스케치', en: 'Burgundy Beret & Tartan Skirt Sketch', ja: 'ボルドーのベレー帽とタータンスカートのスケッチ' },
+      caption: {
+        ko: '버건디 베레모에 스트라이프 니트, 타탄 체크 스커트로 커피잔을 든 가을 스타일 스케치. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A burgundy beret, striped knit and tartan skirt, coffee cup in hand — an autumn style sketch. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'ボルドーのベレー帽にストライプのニット、タータンスカート姿でコーヒーカップを持つ秋のスタイルスケッチ。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['베레모', '타탄스커트', '니트', '가을', 'Gemini AI Original'],
+        en: ['Burgundy', 'beret', 'tartan', 'skirt', 'Gemini AI Original'],
+        ja: ['ボルドー', 'ベレー帽', 'タータンスカート', 'スケッチ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l332', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F7F5F1', '#EDDDD3', '#D6B6AC', '#8D7063'],
+      title: { ko: '핑크 가디건 & 아이보리 롱스커트 수채화 룩', en: 'Pink Cardigan & Ivory Long Skirt Watercolor Look', ja: 'ピンクのカーディガンとアイボリーのロングスカートの水彩ルック' },
+      caption: {
+        ko: '연분홍 가디건에 아이보리 플리츠 롱스커트, 분홍 핸드백으로 마무리한 사랑스러운 수채화 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A soft pink cardigan, ivory pleated long skirt and pink handbag — a lovely watercolor look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '淡いピンクのカーディガンにアイボリーのプリーツロングスカート、ピンクのバッグでまとめた可愛い水彩ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['가디건', '롱스커트', '핑크', '봄', 'Gemini AI Original'],
+        en: ['Pink', 'cardigan', 'ivory', 'long', 'Gemini AI Original'],
+        ja: ['ピンク', 'カーディガン', 'アイボリー', 'ロングスカート', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l333', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#F8F3E7', '#E1D1BE', '#A3A3A1', '#8D6656'],
+      title: { ko: '딸기 베레모 & 데님 멜빵바지 일러스트', en: 'Strawberry Beret & Denim Overalls Illustration', ja: 'いちごのベレー帽とデニムオーバーオールのイラスト' },
+      caption: {
+        ko: '빨간 딸기 베레모와 멜빵바지 차림으로 딸기 바구니를 든 소녀의 귀여운 일러스트. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'A cute illustration of a girl in a red strawberry beret and denim overalls with a basket of strawberries. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '赤いいちごのベレー帽とオーバーオール姿で、いちごのバスケットを持つ女の子の可愛いイラスト。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['딸기', '베레모', '멜빵바지', '봄', 'Gemini AI Original'],
+        en: ['Strawberry', 'beret', 'denim', 'overalls', 'Gemini AI Original'],
+        ja: ['いちご', 'ベレー帽', 'デニムオーバーオール', 'イラスト', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l334', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F5F5F0', '#D7D8D1', '#B7B4AB', '#998164'],
+      title: { ko: '하늘색 깅엄 체크 원피스 & 밀짚모자 룩', en: 'Sky-blue Gingham Dress & Straw Hat Look', ja: '空色のギンガムチェックワンピと麦わら帽子のルック' },
+      caption: {
+        ko: '하늘색 깅엄 체크 오프숄더 원피스를 입고 밀짚모자와 바구니 백을 든 상큼한 여름 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A sky-blue gingham off-shoulder dress with a straw hat and basket bag — a fresh summer look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '空色のギンガムチェックのオフショルダーワンピに、麦わら帽子とバスケットバッグを合わせた爽やかな夏ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['깅엄원피스', '밀짚모자', '하늘색', '여름', 'Gemini AI Original'],
+        en: ['Sky-blue', 'gingham', 'dress', 'straw', 'Gemini AI Original'],
+        ja: ['空色', 'ギンガムチェックワンピ', '麦わら帽子', 'ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l335', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'navy', 'brown', 'beige'],
+      palette: ['#F6F3E8', '#404149', '#916951', '#CDB8A2'],
+      title: { ko: '곰돌이 비니 & 네이비 더플코트 겨울 룩', en: 'Bear Beanie & Navy Duffel Coat Winter Look', ja: 'クマのニット帽と紺のダッフルコートの冬ルック' },
+      caption: {
+        ko: '곰돌이 귀가 달린 비니와 네이비 더플코트, 격자무늬 스커트로 핫초코를 든 겨울 룩. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'A bear-ear beanie, navy duffel coat and plaid skirt, hot cocoa in hand — a winter look. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'クマ耳付きのニット帽と紺のダッフルコート、チェックのスカート姿でホットココアを持つ冬ルック。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['곰돌이비니', '더플코트', '겨울', '핫초코', 'Gemini AI Original'],
+        en: ['Bear', 'beanie', 'navy', 'duffel', 'Gemini AI Original'],
+        ja: ['クマ', 'ニット帽', 'ダッフルコート', '冬ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l336', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#FAF6EB', '#EADEC9', '#D7C1A3', '#AF8E69'],
+      title: { ko: '버터 옐로 블라우스 & 화이트 데님 스프링 룩북', en: 'Butter Yellow Blouse & White Denim Spring Lookbook', ja: 'バターパンのブラウスと白デニムの春ルックブック' },
+      caption: {
+        ko: '버터 옐로 퍼프 소매 블라우스와 하이웨이스트 화이트 데님, 바스켓 백을 팔레트와 함께 담은 스프링 룩북. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A butter-yellow puff-sleeve blouse, high-waist white denim and basket bag with a palette — a spring lookbook page. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'バターパンのパフスリーブブラウスとハイウエストの白デニム、バスケットバッグをパレット付きで描いた春のルックブック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['블라우스', '화이트데님', '룩북', '봄', 'Gemini AI Original'],
+        en: ['Butter', 'yellow', 'blouse', 'white', 'Gemini AI Original'],
+        ja: ['バターパン', 'ブラウス', '白デニム', '春ルックブック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l337', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F7F4E8', '#E0DBCC', '#BDB8A9', '#8A7D68'],
+      title: { ko: '민트 크롭 데님 재킷 & 테니스 스커트 룩', en: 'Mint Cropped Denim Jacket & Tennis Skirt Look', ja: 'ミントのクロップドデニムジャケットとテニススカートのルック' },
+      caption: {
+        ko: '민트빛 크롭 데님 재킷에 화이트 테니스 스커트, 스니커즈로 가벼워 보이는 봄 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A mint cropped denim jacket over a white tennis skirt and sneakers — a light spring look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'ミント色のクロップドデニムジャケットに白のテニススカート、スニーカーを合わせた軽やかな春ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['민트', '데님재킷', '테니스스커트', '봄', 'Gemini AI Original'],
+        en: ['Mint', 'cropped', 'denim', 'jacket', 'Gemini AI Original'],
+        ja: ['ミント', 'クロップドデニムジャケット', 'テニススカート', 'ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l338', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#F5F4EF', '#D7C9C4', '#A89695', '#63514A'],
+      title: { ko: '라벤더 니트 조끼 & 체크 프레피 룩', en: 'Lavender Knit Vest & Check Preppy Look', ja: 'ラベンダーのニットベストとチェックのプレッピールック' },
+      caption: {
+        ko: '라벤더 니트 조끼 안에 흰 셔츠를 받쳐 입고 회색 체크 스커트로 프레피 스타일을 완성한 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A white shirt under a lavender knit vest with a grey check skirt — a preppy style look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'ラベンダーのニットベストに白シャツを重ね、グレーのチェックスカートでプレッピースタイルを完成させたルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['니트조끼', '라벤더', '체크스커트', '프레피', 'Gemini AI Original'],
+        en: ['Lavender', 'knit', 'vest', 'check', 'Gemini AI Original'],
+        ja: ['ラベンダー', 'ニットベスト', 'チェック', 'プレッピールック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l339', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'grey', 'pink'],
+      palette: ['#F7F0E0', '#69747E', '#E5C7AF', '#BF9176'],
+      title: { ko: '피치 리본 블라우스 & 데님 멜빵 원피스', en: 'Peach Ribbon Blouse & Denim Overall Dress', ja: 'ピーチのリボンブラウスとデニムのオーバーオールワンピ' },
+      caption: {
+        ko: '피치 컬러 리본 블라우스에 데님 멜빵 원피스를 겹쳐 입고 크로스백을 멘 발랄한 소녀. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'A peach ribbon blouse layered under a denim overall dress, crossbody bag on — a cheerful girl. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'ピーチ色のリボンブラウスにデニムのオーバーオールワンピを重ね、斜め掛けバッグをした元気な女の子。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['리본블라우스', '멜빵원피스', '데님', '봄', 'Gemini AI Original'],
+        en: ['Peach', 'ribbon', 'blouse', 'denim', 'Gemini AI Original'],
+        ja: ['ピーチ', 'リボンブラウス', 'デニム', 'オーバーオールワンピ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l340', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['ivory', 'beige', 'green', 'grey'],
+      palette: ['#F7EFDF', '#D9C4AC', '#504B51', '#B58A72'],
+      title: { ko: '레드 세일러 리본 & 플리츠 스커트 룩', en: 'Red Sailor Ribbon & Pleated Skirt Look', ja: '赤いセーラーリボンとプリーツスカートのルック' },
+      caption: {
+        ko: '빨간 세일러 리본이 달린 흰 블라우스와 네이비 플리츠 스커트, 니삭스로 마무리한 교복풍 룩. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'A white blouse with a red sailor ribbon, navy pleated skirt and knee socks — a school-uniform style look. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '赤いセーラーリボンの付いた白ブラウスと紺のプリーツスカート、ニーハイソックスでまとめた制服風ルック。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['세일러리본', '플리츠스커트', '교복풍', '여름', 'Gemini AI Original'],
+        en: ['Red', 'sailor', 'ribbon', 'pleated', 'Gemini AI Original'],
+        ja: ['赤いセーラーリボン', 'プリーツスカート', 'ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l341', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#EEE7D7', '#DECEB5', '#B69475', '#705A4C'],
+      title: { ko: '뽀글이 플리스 재킷 & 양털 부츠 겨울 데일리 룩', en: 'Fluffy Fleece Jacket & Sheepskin Boots Winter Look', ja: 'もこもこフリースジャケットとムートンブーツの冬デイリー' },
+      caption: {
+        ko: '뽀글이 플리스 재킷에 데님, 양털 부츠를 매치하고 커피를 든 따뜻한 겨울 데일리 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A fluffy fleece jacket, jeans and sheepskin boots — a warm winter daily look with a coffee in hand. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'もこもこフリースジャケットにデニム、ムートンブーツを合わせてコーヒーを持つ温かい冬のデイリールック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['플리스', '무스탕부츠', '데일리', '겨울', 'Gemini AI Original'],
+        en: ['Fluffy', 'fleece', 'jacket', 'sheepskin', 'Gemini AI Original'],
+        ja: ['もこもこフリースジャケット', 'ムートンブーツ', '冬デイリー', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l342', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F6F6F1', '#E3D6D1', '#C6B1B1', '#947870'],
+      title: { ko: '라벤더 가디건 & 화이트 프릴 스커트 수채화 룩', en: 'Lavender Cardigan & White Frill Skirt Watercolor Look', ja: 'ラベンダーのカーディガンと白のフリルスカートの水彩ルック' },
+      caption: {
+        ko: '라벤더 가디건에 화이트 프릴 미니스커트, 스니커즈로 사랑스럽게 코디한 수채화 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A lavender cardigan, white frill mini skirt and sneakers — a sweet watercolor look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'ラベンダーのカーディガンに白のフリルミニスカート、スニーカーを合わせた可愛い水彩ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['가디건', '프릴스커트', '라벤더', '봄', 'Gemini AI Original'],
+        en: ['Lavender', 'cardigan', 'white', 'frill', 'Gemini AI Original'],
+        ja: ['ラベンダー', 'カーディガン', 'フリルスカート', '水彩ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l343', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'pink', 'beige', 'red'],
+      palette: ['#F1F0EB', '#E1D4C2', '#CAA590', '#9F654E'],
+      title: { ko: '체리 원피스 & 밀짚모자 여름 룩', en: 'Cherry Dress & Straw Hat Summer Look', ja: 'さくらんぼ柄ワンピと麦わら帽子の夏ルック' },
+      caption: {
+        ko: '빨간 체리 자수가 흩날리는 화이트 원피스에 밀짚모자를 쓰고 바구니를 든 여름 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A white dress scattered with red cherries, straw hat on and basket in hand — a summer look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '赤いさくらんぼの刺繍が散る白いワンピースに麦わら帽子をかぶり、籠を持つ夏ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['체리원피스', '밀짚모자', '여름', '바구니', 'Gemini AI Original'],
+        en: ['Cherry', 'dress', 'straw', 'hat', 'Gemini AI Original'],
+        ja: ['さくらんぼ柄ワンピ', '麦わら帽子', '夏ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l344', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'pink', 'beige', 'brown'],
+      palette: ['#F0EFE9', '#D3D1C9', '#AFA191', '#8A6A50'],
+      title: { ko: '하늘색 패딩 조끼 & 코듀로이 팬츠 겨울 룩', en: 'Sky-blue Padded Vest & Corduroy Pants Winter Look', ja: '空色のダウンベストとコーデュロイパンツの冬ルック' },
+      caption: {
+        ko: '하늘색 패딩 조끼를 베이지 후드 위에 걸치고 갈색 코듀로이 팬츠를 매치한 겨울 캐주얼 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A sky-blue padded vest over a beige hoodie with brown corduroy pants — a casual winter look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '空色のダウンベストをベージュのフーディの上に重ね、茶色のコーデュロイパンツを合わせた冬のカジュアルルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['패딩조끼', '코듀로이', '비니', '겨울', 'Gemini AI Original'],
+        en: ['Sky-blue', 'padded', 'vest', 'corduroy', 'Gemini AI Original'],
+        ja: ['空色', 'ダウンベスト', 'コーデュロイパンツ', '冬ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l345', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'green', 'pink', 'beige'],
+      palette: ['#F7F2E7', '#6F6E72', '#E6CBB4', '#D9957C'],
+      title: { ko: '코랄 니트 & 데님 버튼 스커트 룩', en: 'Coral Knit & Denim Button Skirt Look', ja: 'コーラルのニットとデニムボタンスカートのルック' },
+      caption: {
+        ko: '코랄빛 니트에 허리 버튼이 있는 데님 스커트, 머리에 꽃핀을 꽂은 상큼한 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A coral knit with a button-front denim skirt and flower pins in her hair — a fresh look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'コーラル色のニットにボタン付きのデニムスカート、髪に花ピンを飾った爽やかなルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['코랄니트', '데님스커트', '봄', '꽃핀', 'Gemini AI Original'],
+        en: ['Coral', 'knit', 'denim', 'button', 'Gemini AI Original'],
+        ja: ['コーラル', 'ニット', 'デニムボタンスカート', 'ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l346', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#F1F0EC', '#D9C6AD', '#A78D76', '#584C46'],
+      title: { ko: '토끼 귀 비니 & 베이지 더블코트 겨울 룩', en: 'Bunny-ear Beanie & Beige Double Coat Winter Look', ja: 'うさぎ耳ニット帽とベージュのダブルコートの冬ルック' },
+      caption: {
+        ko: '토끼 귀가 달린 니트 비니와 타탄 스카프, 베이지 더블코트로 따뜻하게 코디한 겨울 룩. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'A bunny-ear knit beanie, tartan scarf and beige double coat — a snug winter look. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'うさぎ耳のニット帽にタータンマフラー、ベージュのダブルコートで暖かくコーデした冬ルック。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['토끼비니', '더블코트', '타탄스카프', '겨울', 'Gemini AI Original'],
+        en: ['Bunny-ear', 'beanie', 'beige', 'double', 'Gemini AI Original'],
+        ja: ['うさぎ耳ニット帽', 'ベージュ', 'ダブルコート', '冬ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l347', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'brown'],
+      palette: ['#F5F4EE', '#E0DAC6', '#BCB396', '#7F664C'],
+      title: { ko: '연두 프릴 블라우스 & 아이보리 와이드 팬츠 룩', en: 'Light Green Frill Blouse & Ivory Wide Pants Look', ja: '黄緑のフリルブラウスとアイボリーのワイドパンツのルック' },
+      caption: {
+        ko: '연두프릴 블라우스에 아이보리 와이드 팬츠를 매치하고 손에 들꽃을 쥔 봄 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A pale green frill blouse with ivory wide-leg pants, holding a bunch of wildflowers — a spring look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '黄緑のフリルブラウスにアイボリーのワイドパンツを合わせ、野花を手に持つ春ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['프릴블라우스', '와이드팬츠', '연두', '봄', 'Gemini AI Original'],
+        en: ['Light', 'green', 'frill', 'blouse', 'Gemini AI Original'],
+        ja: ['黄緑', 'フリルブラウス', 'アイボリー', 'ワイドパンツ', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l348', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#F5EDDB', '#D4BCA6', '#9F887F', '#61484D'],
+      title: { ko: '스트라이프 럭비 티 & 데님 쇼츠 캐주얼 룩', en: 'Striped Rugby Tee & Denim Shorts Casual Look', ja: 'ストライプのラグビーTとデニムショートのカジュアルルック' },
+      caption: {
+        ko: '빨강·네이비 스트라이프 럭비 티에 데님 쇼츠, 줄무늬 양말을 매치한 발랄한 캐주얼 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A red-and-navy striped rugby tee, denim shorts and striped socks — a playful casual look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '赤と紺のストライプのラグビーTにデニムショート、縞ソックスを合わせた元気なカジュアルルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['럭비티', '데님쇼츠', '스트라이프', '여름', 'Gemini AI Original'],
+        en: ['Striped', 'rugby', 'tee', 'denim', 'Gemini AI Original'],
+        ja: ['ストライプ', 'ラグビーT', 'デニムショート', 'カジュアルルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l349', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'pink', 'beige', 'green'],
+      palette: ['#F5F5F0', '#D1D3CB', '#C9B47F', '#717070'],
+      title: { ko: '노란 레인코트 & 투명 우산 비 오는 날 룩', en: 'Yellow Raincoat & Clear Umbrella Rainy Day Look', ja: '黄色いレインコートと透明傘の雨の日ルック' },
+      caption: {
+        ko: '노란 레인코트에 데님, 무지개빛 레인부츠를 신고 투명 우산을 받은 비 오는 날 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A yellow raincoat, jeans and rainbow rain boots under a clear umbrella — a rainy day look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '黄色いレインコートにデニム、レインボーのレインブーツを履いて透明傘をさす雨の日ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['레인코트', '우산', '레인부츠', '비', 'Gemini AI Original'],
+        en: ['Yellow', 'raincoat', 'clear', 'umbrella', 'Gemini AI Original'],
+        ja: ['黄色いレインコート', '透明傘', '日ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l350', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#F8F3E8', '#DCCBB3', '#AE9276', '#6B513E'],
+      title: { ko: '아이보리 케이블 니트 판초 겨울 룩', en: 'Ivory Cable Knit Poncho Winter Look', ja: 'アイボリーのケーブルニットポンチョの冬ルック' },
+      caption: {
+        ko: '아이보리 케이블 니트 판초에 니트 비니와 양털 부츠를 매치하고 커피를 든 겨울 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'An ivory cable-knit poncho with a knit beanie and sheepskin boots, coffee in hand — a winter look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'アイボリーのケーブルニットポンチョにニット帽とムートンブーツを合わせ、コーヒーを持つ冬ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['판초', '케이블니트', '겨울', '커피', 'Gemini AI Original'],
+        en: ['Ivory', 'cable', 'knit', 'poncho', 'Gemini AI Original'],
+        ja: ['アイボリー', 'ケーブルニットポンチョ', '冬ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l351', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F6F5F0', '#E9D6C9', '#D7AC9F', '#A77868'],
+      title: { ko: '더스티 로즈 랩 원피스 & 스트랩 샌들 수채화 룩', en: 'Dusty Rose Wrap Dress & Strap Sandals Watercolor Look', ja: 'ダスティローズのラップワンピとストラップサンダルの水彩ルック' },
+      caption: {
+        ko: '더스티 로즈 컬러 랩 원피스의 허리 리본을 묶고 스트랩 샌들을 신은 우아한 수채화 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A dusty rose wrap dress tied at the waist with strappy sandals — a graceful watercolor look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'ダスティローズのラップワンピの腰リボンを結び、ストラップサンダルを合わせた優雅な水彩ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['랩원피스', '더스티로즈', '샌들', '봄', 'Gemini AI Original'],
+        en: ['Dusty', 'rose', 'wrap', 'dress', 'Gemini AI Original'],
+        ja: ['ダスティローズ', 'ラップワンピ', 'ストラップサンダル', '水彩ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l352', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'pink', 'grey', 'navy'],
+      palette: ['#EEEDE7', '#D2CABD', '#9F9385', '#443D3A'],
+      title: { ko: '파리 눈 오는 거리 시어링 코트 겨울 룩', en: 'Shearling Coat on a Snowy Paris Street', ja: '雪のパリの街でシアリングコートの冬ルック' },
+      caption: {
+        ko: '눈 내리는 파리 거리에서 시어링 코트에 니트 비니, 선글라스로 커피를 든 겨울 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'On a snowy Paris street, a shearling coat, knit beanie and sunglasses, coffee in hand — a winter look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '雪の降るパリの街で、シアリングコートにニット帽、サングラスでコーヒーを持つ冬ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['시어링코트', '파리', '겨울', '선글라스', 'Gemini AI Original'],
+        en: ['Shearling', 'coat', 'snowy', 'paris', 'Gemini AI Original'],
+        ja: ['パリ', 'シアリングコート', '冬ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l353', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'black', 'green', 'beige'],
+      palette: ['#F3F2EC', '#322B29', '#736A66', '#C7C1B9'],
+      title: { ko: '차콜 트렌치 & 버건디 머플러 겨울 룩', en: 'Charcoal Trench & Burgundy Scarf Winter Look', ja: 'チャコールのトレンチとボルドーマフラーの冬ルック' },
+      caption: {
+        ko: '차콜 트렌치코트에 버건디 머플러와 선글라스, 블랙 톤온톤으로 무장한 시크한 겨울 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A charcoal trench coat, burgundy scarf and sunglasses — a sleek, tonal winter look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'チャコールのトレンチコートにボルドーのマフラーとサングラス、黒のトーンオントーンで決めたクールな冬ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['트렌치코트', '버건디머플러', '시크', '겨울', 'Gemini AI Original'],
+        en: ['Charcoal', 'trench', 'burgundy', 'scarf', 'Gemini AI Original'],
+        ja: ['チャコール', 'トレンチ', 'ボルドーマフラー', '冬ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l354', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'pink', 'brown', 'grey'],
+      palette: ['#F7F2E7', '#D6C5B1', '#564B46', '#9F8570'],
+      title: { ko: '아이보리 숏패딩 & 귀마개 체크 스커트 겨울 룩', en: 'Ivory Puffer & Ear Muffs Check Skirt Winter Look', ja: 'アイボリーのショートダウンと耳当て、チェックスカートの冬ルック' },
+      caption: {
+        ko: '아이보리 숏패딩에 귀마개와 체크 스커트, 니트 레깅스로 귀엽게 끝낸 겨울 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'An ivory short puffer with ear muffs, check skirt and knit leggings — a cute winter look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'アイボリーのショートダウンに耳当てとチェックスカート、ニットレギンスで可愛く仕上げた冬ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['숏패딩', '귀마개', '체크스커트', '겨울', 'Gemini AI Original'],
+        en: ['Ivory', 'puffer', 'ear', 'muffs', 'Gemini AI Original'],
+        ja: ['アイボリー', 'ショートダウン', '耳当て', 'チェックスカート', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l355', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'brown', 'pink', 'grey'],
+      palette: ['#F5F4F0', '#64563B', '#D0C7BA', '#A58B72'],
+      title: { ko: '포레스트 그린 퀼팅 재킷 윈터 룩북', en: 'Forest Green Quilted Jacket Winter Lookbook', ja: 'フォレストグリーンのキルティングジャケットの冬ルックブック' },
+      caption: {
+        ko: '포레스트 그린 퀼팅 재킷과 아이보리 케이블 니트, 코듀로이 팬츠를 팔레트와 함께 담은 윈터 룩북. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A forest green quilted jacket, ivory cable knit and corduroy trousers with a palette — a winter lookbook sheet. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'フォレストグリーンのキルティングジャケット、アイボリーのケーブルニット、コーデュロイパンツをパレット付きで描いた冬のルックブック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['퀼팅재킷', '룩북', '코듀로이', '겨울', 'Gemini AI Original'],
+        en: ['Forest', 'green', 'quilted', 'jacket', 'Gemini AI Original'],
+        ja: ['フォレストグリーン', 'キルティングジャケット', '冬ルックブック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l356', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'pink', 'navy', 'grey'],
+      palette: ['#F2F2ED', '#D1C8BD', '#494349', '#A09184'],
+      title: { ko: '눈 오는 거리 네이비 더플코트 & 타탄 머플러', en: 'Navy Duffel Coat & Tartan Scarf on a Snowy Street', ja: '雪の街で紺のダッフルコートとタータンマフラー' },
+      caption: {
+        ko: '눈 내리는 유럽 거리, 네이비 더플코트와 타탄 머플러, 비니 차림으로 핫초코를 든 겨울 룩. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'On a snowy European street, a navy duffel coat, tartan scarf and beanie, hot cocoa in hand. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '雪の降るヨーロッパの街で、紺のダッフルコートとタータンマフラー、ニット帽姿でホットココアを持つ冬ルック。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['더플코트', '타탄머플러', '눈', '겨울', 'Gemini AI Original'],
+        en: ['Navy', 'duffel', 'coat', 'tartan', 'Gemini AI Original'],
+        ja: ['ダッフルコート', 'タータンマフラー', 'イラスト', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l357', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'grey', 'beige', 'navy'],
+      palette: ['#F6EFE1', '#A5805D', '#CEB291', '#40362D'],
+      title: { ko: '카멜 케이프 코트 & 롱부츠 수채화 룩', en: 'Camel Cape Coat & Tall Boots Watercolor Look', ja: 'キャメルのケープコートとロングブーツの水彩ルック' },
+      caption: {
+        ko: '케이프처럼 떨어지는 카멜 코트를 벨트로 묶고 블랙 롱부츠와 쇼퍼백을 든 우아한 수채화 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A camel cape coat belted at the waist with black tall boots and a shopper bag — an elegant watercolor look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'ケープのように広がるキャメルのコートをベルトで結び、黒のロングブーツとショッパーバッグを持つ優雅な水彩ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['케이프코트', '롱부츠', '카멜', '겨울', 'Gemini AI Original'],
+        en: ['Camel', 'cape', 'coat', 'tall', 'Gemini AI Original'],
+        ja: ['キャメル', 'ケープコート', 'ロングブーツ', '水彩ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l358', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'beige', 'grey'],
+      palette: ['#F5F4EF', '#E1E1DD', '#BEBEB9', '#989288'],
+      title: { ko: '파스텔 블루 야상 & 케이블 니트 설원 룩', en: 'Pastel Blue Parka & Cable Knit Snowfield Look', ja: 'パステルブルーのパーカとケーブルニットの雪原ルック' },
+      caption: {
+        ko: '파스텔 블루 야상에 화이트 케이블 니트와 스노우부츠, 비니로 포근하게 입은 설원 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A pastel blue parka, white cable knit, snow boots and beanie — a cozy snowfield look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'パステルブルーのパーカに白のケーブルニット、スノーブーツ、ニット帽で暖かく着た雪原ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['야상', '케이블니트', '설원', '겨울', 'Gemini AI Original'],
+        en: ['Pastel', 'blue', 'parka', 'cable', 'Gemini AI Original'],
+        ja: ['パステルブルー', 'パーカ', 'ケーブルニット', '雪原ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l359', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'pink', 'brown', 'grey'],
+      palette: ['#F5F3EE', '#D8CDBE', '#523829', '#9F8876'],
+      title: { ko: '브라운 퍼 코트 & 아이보리 데님 겨울 룩', en: 'Brown Fur Coat & Ivory Denim Winter Look', ja: 'ブラウンのファーコートとアイボリーのデニムの冬ルック' },
+      caption: {
+        ko: '브라운 퍼 코트 안에 아이보리 터틀넥과 아이보리 데님을 입고 숄더백을 멘 겨울 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'An ivory turtleneck and ivory denim under a brown fur coat, shoulder bag on — a winter look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: 'ブラウンのファーコートの下にアイボリーのタートルネックとアイボリーデニムを合わせ、ショルダーバッグを掛けた冬ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['퍼코트', '아이보리데님', '브라운', '겨울', 'Gemini AI Original'],
+        en: ['Brown', 'fur', 'coat', 'ivory', 'Gemini AI Original'],
+        ja: ['ブラウン', 'ファーコート', 'アイボリー', 'デニム', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l360', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'brown', 'grey', 'beige'],
+      palette: ['#F2F1EC', '#5B393A', '#9C6C64', '#CFBFB3'],
+      title: { ko: '레드 베레모 & 케이블 가디건 체크 스커트 룩', en: 'Red Beret & Cable Cardigan Check Skirt Look', ja: '赤いベレー帽とケーブルカーディガン、チェックスカートのルック' },
+      caption: {
+        ko: '빨간 베레모와 버건디 케이블 가디건, 타탄 체크 스커트에 핫초코를 든 겨울 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A red beret, burgundy cable cardigan and tartan check skirt, hot cocoa in hand — a winter look. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '赤いベレー帽にボルドーのケーブルカーディガン、タータンチェックスカート、ホットココアを持つ冬ルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['베레모', '케이블가디건', '체크스커트', '겨울', 'Gemini AI Original'],
+        en: ['Red', 'beret', 'cable', 'cardigan', 'Gemini AI Original'],
+        ja: ['赤いベレー帽', 'ケーブルカーディガン', 'チェックスカート', 'ルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l361', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['ivory', 'beige', 'pink', 'brown'],
+      palette: ['#F4F3EE', '#BD9686', '#DFCBBA', '#85604F'],
+      title: { ko: '핑크 베레모 & 케이블 니트 핫초코 룩', en: 'Pink Beret & Cable Knit Hot Cocoa Look', ja: 'ピンクのベレー帽とケーブルニットのホットココアルック' },
+      caption: {
+        ko: '연분홍 베레모와 핑크 체크 스커트, 케이블 니트 차림으로 핫초코 컵을 두 손으로 감싼 룩. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A pastel pink beret, pink check skirt and cable knit, cupping a cup of hot cocoa with both hands. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '淡いピンクのベレー帽とピンクのチェックスカート、ケーブルニット姿でホットココアのカップを両手に包むルック。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['베레모', '케이블니트', '핫초코', '겨울', 'Gemini AI Original'],
+        en: ['Pink', 'beret', 'cable', 'knit', 'Gemini AI Original'],
+        ja: ['ピンク', 'ベレー帽', 'ケーブルニット', 'ホットココアルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l362', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'pink', 'beige', 'grey'],
+      palette: ['#F2F1E7', '#D2CFB9', '#B8B18C', '#8C825C'],
+      title: { ko: '물웅덩이 노란 장화 & 강아지 산책', en: 'Yellow Boots in a Puddle & Puppy Walk', ja: '水たまりで黄色い長靴と子犬の散歩' },
+      caption: {
+        ko: '비 온 뒤 물웅덩이를 노란 장화로 첨벙이며 강아지와 즐겁게 뛰노는 소녀. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'A girl splashing through a puddle in yellow rain boots, playing happily with her puppy. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '雨上がりの水たまりを黄色い長靴でぴちゃぴちゃと歩き、子犬と楽しく駆け回る女の子。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['장화', '물웅덩이', '강아지', '봄비', 'Gemini AI Original'],
+        en: ['Yellow', 'boots', 'puddle', 'puppy', 'Gemini AI Original'],
+        ja: ['水たまり', '黄色い長靴', '子犬', '散歩', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l363', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'brown'],
+      palette: ['#F4F3EE', '#DFD3CE', '#C0A9A4', '#786354'],
+      title: { ko: '연보라 가디건 & 데이지 꽃다발 프릴 스커트', en: 'Lilac Cardigan & Daisy Bouquet Frill Skirt', ja: '薄紫のカーディガンとデイジーの花束、フリルスカート' },
+      caption: {
+        ko: '연보라 가디건에 화이트 프릴 스커트를 입고 데이지 꽃다발을 안은 사랑스러운 소녀. Gemini AI 오리지널 패션 일러스트 (Gemini AI Original).',
+        en: 'A lilac cardigan and white frill skirt, hugging a bouquet of daisies — a lovely girl. A Gemini AI original fashion illustration (Gemini AI Original).',
+        ja: '薄紫のカーディガンに白のフリルスカート、デイジーの花束を抱えた可愛い女の子。Gemini AIオリジナルファッションイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['가디건', '데이지', '프릴스커트', '봄', 'Gemini AI Original'],
+        en: ['Lilac', 'cardigan', 'daisy', 'bouquet', 'Gemini AI Original'],
+        ja: ['薄紫', 'カーディガン', 'デイジー', '花束', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l364', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['pink', 'ivory', 'beige', 'brown'],
+      palette: ['#E1CDB2', '#F6EEDE', '#C2A488', '#956F53'],
+      title: { ko: '곰돌이 후드와 삼색 고양이, 눈 오는 창가', en: 'Bear Hood & Calico Cat by the Snowy Window', ja: 'クマのフードと三毛猫、雪の窓辺' },
+      caption: {
+        ko: '눈 내리는 창가 소파에 곰돌이 후드를 쓰고 웅크려 앉아 케이크를 든 소녀 옆에 삼색 고양이. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'Curled up on a sofa by a snowy window in a bear hood with cake, a calico cat beside her. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '雪の降る窓辺のソファで、クマのフードをかぶって丸くなり、ケーキを持つ女の子のそばに三毛猫。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['곰돌이후드', '고양이', '눈', '겨울', 'Gemini AI Original'],
+        en: ['Bear', 'hood', 'calico', 'cat', 'Gemini AI Original'],
+        ja: ['クマ', 'フード', '三毛猫', '窓辺', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l365', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'beige', 'grey'],
+      palette: ['#E4D9B6', '#F2F2EB', '#C3B991', '#9A8D69'],
+      title: { ko: '노란 깅엄 원피스 & 자전거 바구니 강아지', en: 'Yellow Gingham Dress & Bicycle Basket Puppy', ja: '黄色いギンガムワンピと自転車かごの子犬' },
+      caption: {
+        ko: '노란 깅엄 원피스를 입고 꽃이 핀 길을 자전거를 타며 바구니 속 강아지와 달린다. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'In a yellow gingham dress riding a bicycle down a flowered path with a puppy in the basket. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '黄色いギンガムワンピース姿で、花咲く道を自転車に乗り、かごの子犬と走る。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['깅엄원피스', '자전거', '강아지', '봄', 'Gemini AI Original'],
+        en: ['Yellow', 'gingham', 'dress', 'bicycle', 'Gemini AI Original'],
+        ja: ['黄色いギンガムワンピ', '自転車かご', '子犬', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l366', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'beige', 'brown'],
+      palette: ['#F5EFDF', '#C0A079', '#E1C9A4', '#8C6D4D'],
+      title: { ko: '세이지 앞치마 곰돌이 쿠키 베이킹과 고양이', en: 'Sage Apron Bear Cookie Baking & Cat', ja: 'セージ色のエプロンでクマのクッキー作りと猫' },
+      caption: {
+        ko: '세이지 앞치마를 두르고 밀대를 굴려 곰돌이 쿠키를 만드는 소녀, 작업대 위 고양이와 화분들. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'In a sage apron rolling out dough for bear-shaped cookies, with a cat and potted herbs on the counter. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'セージ色のエプロン姿で麺棒を転がし、クマ型クッキーを作る女の子。カウンターに猫と鉢植え。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['앞치마', '쿠키', '베이킹', '고양이', 'Gemini AI Original'],
+        en: ['Sage', 'apron', 'bear', 'cookie', 'Gemini AI Original'],
+        ja: ['セージ色', 'エプロン', 'クマ', 'クッキー作り', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l367', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'grey', 'green'],
+      palette: ['#D4C89A', '#F2EADA', '#A6A271', '#605F55'],
+      title: { ko: '벚꽃 공원 세일러복 비눗방울 놀이', en: 'Sailor Uniform & Soap Bubbles in a Cherry Blossom Park', ja: '桜の公園でセーラー服とシャボン玉' },
+      caption: {
+        ko: '벚꽃이 흩날리는 공원에서 세일러복 차림으로 비눗방울을 날리며 웃는 소녀. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'In a cherry-blossom park, a girl in a sailor uniform laughs while blowing soap bubbles. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '桜が舞う公園で、セーラー服姿でシャボン玉を飛ばしながら笑う女の子。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['벚꽃', '세일러복', '비눗방울', '봄', 'Gemini AI Original'],
+        en: ['Sailor', 'uniform', 'soap', 'bubbles', 'Gemini AI Original'],
+        ja: ['公園', 'セーラー服', 'シャボン玉', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l368', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#F3F2EC', '#D2C9BC', '#A9917A', '#514D44'],
+      title: { ko: '눈 오는 골목 붕어빵 포장마차와 체크 머플러', en: 'Snowy Alley Bungeoppang Stall & Check Scarf', ja: '雪の路地のたい焼き屋台とチェックマフラー' },
+      caption: {
+        ko: '눈 내리는 골목 포장마차 앞에서 귀마개와 체크 머플러 차림으로 붕어빵을 베어 무는 소녀. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'Before a snowy alley stall, in ear muffs and a check scarf, biting into a warm fish-shaped bun. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '雪の降る路地の屋台の前で、耳当てとチェックマフラー姿でたい焼きをかじる女の子。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['붕어빵', '포장마차', '머플러', '겨울', 'Gemini AI Original'],
+        en: ['Snowy', 'alley', 'bungeoppang', 'stall', 'Gemini AI Original'],
+        ja: ['路地', 'たい焼き屋台', 'チェックマフラー', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l369', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'brown'],
+      palette: ['#DFCEA5', '#F3EFE2', '#B5AC80', '#81755D'],
+      title: { ko: '데님 멜빵 원피스 피크닉 스케치와 낮잠 강아지', en: 'Denim Overall Dress Picnic Sketch & Napping Puppy', ja: 'デニムのオーバーオールワンピのピクニックと寝ている子犬' },
+      caption: {
+        ko: '체크 피크닉 매트 위에서 데님 멜빵 원피스를 입고 스케치북에 그림을 그리는 소녀 옆에 자는 강아지. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'On a check picnic mat in a denim overall dress sketching in a notebook while a puppy sleeps beside her. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: 'チェックのピクニックマットの上、デニムのオーバーオールワンピ姿でスケッチブックに絵を描く女の子のそばで寝る子犬。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['멜빵원피스', '피크닉', '스케치', '강아지', 'Gemini AI Original'],
+        en: ['Denim', 'overall', 'dress', 'picnic', 'Gemini AI Original'],
+        ja: ['デニム', 'オーバーオールワンピ', 'ピクニック', '寝ている子犬', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l370', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'green', 'beige'],
+      palette: ['#1D2739', '#414A51', '#756F61', '#D8B990'],
+      title: { ko: '별자리 가디건과 등불, 반딧불이 밤숲', en: 'Constellation Cardigan, Lantern & Fireflies in the Night Forest', ja: '星座のカーディガンとランタン、蛍の夜の森' },
+      caption: {
+        ko: '반딧불이 날아다니는 밤숲에서 별자리 가디건을 입고 따뜻한 등불을 손에 든 소녀. 수채화풍 Gemini AI 오리지널 일러스트 (Gemini AI Original).',
+        en: 'In a night forest alive with fireflies, wearing a constellation cardigan and holding a glowing lantern. A watercolor-style Gemini AI original illustration (Gemini AI Original).',
+        ja: '蛍が舞う夜の森で、星座柄のカーディガンを着て温かいランタンを手にする女の子。水彩風のGemini AIオリジナルイラスト（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['별자리', '등불', '반딧불', '밤숲', 'Gemini AI Original'],
+        en: ['Constellation', 'cardigan', 'lantern', 'fireflies', 'Gemini AI Original'],
+        ja: ['星座', 'カーディガン', 'ランタン', 'Gemini AI Original']
       }
     }
   ].map(function (l, i) {

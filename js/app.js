@@ -1,5 +1,5 @@
-/* 룩북ON v5 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
-   v5: 서비스 워커 v5(껍데기만 프리캐시·네트워크 우선) 등록 · 첫 화면 상위 12장은 loading="eager" 즉시 로드 */
+/* 룩북ON v6 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v6: AI 오리지널 370장([산이] 메일 200장 + Gemini 129장 + 자체 41장) · 서비스 워커 v6(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✦ AI Original · 산이 / ✦ Gemini AI Original / ✨ AI Original · 룩북ON */
 (function () {
   'use strict';
 
@@ -91,11 +91,14 @@
   function colorName(c) { return t('color_' + c); }
 
   /* ---------- unified item accessors ---------- */
-  function isGeminiLook(it) {
-    if (!it || it.kind !== 'look') return false;
-    var all = ((it.tags && it.tags.ko) || []).concat((it.tags && it.tags.en) || [], (it.tags && it.tags.ja) || []).join(' ');
-    return all.toLowerCase().indexOf('gemini') >= 0;
+  function aiCreditKind(it) {
+    if (!it || it.kind !== 'look') return 'self';
+    var all = ((it.tags && it.tags.ko) || []).concat((it.tags && it.tags.en) || [], (it.tags && it.tags.ja) || []).join(' ').toLowerCase();
+    if (all.indexOf('gemini') >= 0) return 'gemini';
+    if (all.indexOf('sani') >= 0 || all.indexOf('산이') >= 0) return 'sani';
+    return 'self';
   }
+  function isGeminiLook(it) { return aiCreditKind(it) === 'gemini'; }
   var LOOK_STYLE_CACHE = {};
   function itemStyles(it) {
     if (!it) return [];
@@ -150,9 +153,9 @@
         '<a class="cr-src" href="' + esc(it.source_url) + '" target="_blank" rel="noopener noreferrer">Unsplash</a>' +
         '</div>';
     }
-    var gem = isGeminiLook(it);
-    return '<div class="cred cred-ai' + (gem ? ' is-gem' : '') + '"><span class="cr-ai">' +
-      (gem ? '✦ Gemini AI Original' : '✨ AI Original · 룩북ON') + '</span></div>';
+    var kind = aiCreditKind(it);
+    return '<div class="cred cred-ai' + (kind === 'gemini' ? ' is-gem' : (kind === 'sani' ? ' is-sani' : '')) + '"><span class="cr-ai">' +
+      (kind === 'gemini' ? '✦ Gemini AI Original' : (kind === 'sani' ? '✦ AI Original · 산이' : '✨ AI Original · 룩북ON')) + '</span></div>';
   }
 
   /* ---------- toast ---------- */
@@ -699,11 +702,13 @@
     var aiCredit = $('#dAiCredit');
     aiCredit.hidden = !isLook;
     if (isLook) {
-      var gem = isGeminiLook(it);
-      aiCredit.className = 'd-ai-credit' + (gem ? ' is-gem' : '');
-      aiCredit.innerHTML = gem
+      var kind = aiCreditKind(it);
+      aiCredit.className = 'd-ai-credit' + (kind === 'gemini' ? ' is-gem' : (kind === 'sani' ? ' is-sani' : ''));
+      aiCredit.innerHTML = kind === 'gemini'
         ? '<b>✦ Gemini AI Original</b><span>' + esc(t('aiCreditGem')) + '</span>'
-        : '<b>✨ AI Original · 룩북ON</b><span>' + esc(t('aiCreditSelf')) + '</span>';
+        : (kind === 'sani'
+          ? '<b>✦ AI Original · 산이</b><span>' + esc(t('aiCreditSani')) + '</span>'
+          : '<b>✨ AI Original · 룩북ON</b><span>' + esc(t('aiCreditSelf')) + '</span>');
     }
 
     // 팔레트 (AI 오리지널 + Unsplash) — 탭하면 HEX 복사
@@ -1248,7 +1253,7 @@
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
       // v5: 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다
-      navigator.serviceWorker.register('./sw.js?v=5', { updateViaCache: 'none' })
+      navigator.serviceWorker.register('./sw.js?v=6', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }
