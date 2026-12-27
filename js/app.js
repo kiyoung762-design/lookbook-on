@@ -1,10 +1,9 @@
-/* 룩북ON v3 — AI 오리지널 + Unsplash 인물·패션 화보 + 세계 CC0 명화 매거진 */
+/* 룩북ON v4 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭) */
 (function () {
   'use strict';
 
   var LB = window.LOOKBOOK;
   var I18N = window.LB_I18N;
-  var ARCH = window.LB_ARCHIVE;
   var UNSPLASH = window.LB_UNSPLASH;
   var LOOKS = LB.looks;
   var CATS = LB.categories;
@@ -54,12 +53,13 @@
     bvBoard: 'default',
     filtered: [], shown: 0
   };
-  var TABS = ['all', 'ai', 'unsplash', 'archive'];
+  var TABS = ['all', 'ai', 'unsplash'];
   var STYLES = ['minimal', 'outer', 'resort'];
+  /* 실제로 남아 있는 항목만 칩으로 보여 준다 — AI 오리지널 104장의 6개 카테고리 + Unsplash 화보의 5개 카테고리 */
   function catsForTab(tab) {
     if (tab === 'unsplash') return ['fashion', 'street', 'portrait', 'beauty', 'mood'];
-    if (tab === 'ai' || tab === 'archive') return CATS;
-    return ['fashion', 'street', 'portrait', 'beauty', 'character', 'hanbok', 'mood', 'art', 'arch'];
+    if (tab === 'ai') return CATS;
+    return ['fashion', 'street', 'portrait', 'beauty', 'mood', 'character', 'hanbok', 'art', 'arch'];
   }
   function stylesForTab(tab) {
     return (tab === 'all' || tab === 'ai' || tab === 'unsplash') ? STYLES : [];
@@ -76,32 +76,7 @@
   function saveBoards() { store.set(LS.boards, boards); }
   function boardName(b) { return b.name || t('defaultBoard'); }
   function isSaved(id) { return boards.some(function (b) { return b.items.indexOf(id) >= 0; }); }
-  function getItem(id) { return AI_BY_ID[id] || (ARCH.get ? ARCH.get(id) : null) || (UNSPLASH.get ? UNSPLASH.get(id) : null) || null; }
-
-  /* ---------- archive source helpers ---------- */
-  var SRC_META = {
-    met: { short: 'The Met', ko: '메트로폴리탄 미술관', en: 'The Metropolitan Museum of Art', site: 'https://www.metmuseum.org' },
-    cma: { short: 'CMA', ko: '클리블랜드 미술관', en: 'Cleveland Museum of Art', site: 'https://www.clevelandart.org' }
-  };
-  function sourceShort(k) {
-    var s = (ARCH.sources || []).filter(function (x) { return x.key === k; })[0];
-    return (s && s.short) || (SRC_META[k] && SRC_META[k].short) || k;
-  }
-  function sourceName(k) {
-    var s = (ARCH.sources || []).filter(function (x) { return x.key === k; })[0];
-    if (s) return S.lang === 'ko' ? (s.nameKo || s.name) : s.name;
-    var m = SRC_META[k] || { en: k, ko: k };
-    return S.lang === 'ko' ? m.ko : m.en;
-  }
-  /* 카드·상세에 쓰는 정확한 소장처 표기 (세계 명화) */
-  function sourceBadge(k) {
-    if (k === 'cma') return 'Cleveland Museum of Art · CC0';
-    if (k === 'met') return 'The Met · CC0';
-    return (sourceShort(k) || k) + ' · CC0';
-  }
-  function artistLabel(it) {
-    return (it && it.artist) ? it.artist : t('unknownArtist');
-  }
+  function getItem(id) { return AI_BY_ID[id] || (UNSPLASH.get ? UNSPLASH.get(id) : null) || null; }
 
   /* ---------- i18n ---------- */
   function t(k) {
@@ -125,6 +100,7 @@
     if (!it) return [];
     if (it.kind === 'unsplash') return it.styles || [];
     if (it.kind !== 'look') return [];
+    /* AI 오리지널: 태그·캡션의 키워드로 실전 무드 태그를 판정한다 */
     if (LOOK_STYLE_CACHE[it.id]) return LOOK_STYLE_CACHE[it.id];
     var txt = ((it.tags && it.tags.ko) || []).concat((it.tags && it.tags.en) || [], (it.tags && it.tags.ja) || []).join(' ').toLowerCase();
     var cap = (((it.caption && it.caption.ko) || '') + ' ' + ((it.caption && it.caption.en) || '')).toLowerCase();
@@ -138,35 +114,22 @@
   }
   function itemTitle(it) {
     if (it.kind === 'look') return it.title[S.lang] || it.title.ko;
-    if (it.kind === 'unsplash') return it.title || ('Photo by ' + it.author);
-    return it.title || ('No. ' + it.sid);
+    return it.title || ('Photo by ' + it.author);
   }
   function itemSub(it) {
     if (it.kind === 'look') return catName(it.cat) + ' · ' + seasonName(it.season);
-    if (it.kind === 'unsplash') return 'Unsplash · ' + catName(it.cat);
-    return sourceShort(it.src) + ' · ' + catName(it.cat);
+    return 'Unsplash · ' + catName(it.cat);
   }
   function itemCaption(it) {
     if (it.kind === 'look') return it.caption[S.lang] || it.caption.ko;
-    if (it.kind === 'unsplash') return 'Photo by ' + it.author + ' on Unsplash';
-    var bits = [];
-    if (it.artist) bits.push(it.artist);
-    if (it.year) bits.push(it.year);
-    return bits.join(' · ');
+    return 'Photo by ' + it.author + ' on Unsplash';
   }
   function itemTags(it) {
     if (it.kind === 'look') return it.tags[S.lang] || it.tags.ko;
-    if (it.kind === 'unsplash') {
-      var uout = [catName(it.cat), 'Unsplash', it.author];
-      (it.styles || []).forEach(function (s) { uout.push(t('style_' + s)); });
-      if (it.color_key) uout.push(colorName(it.color_key));
-      return uout.filter(Boolean).slice(0, 6);
-    }
-    var out = [catName(it.cat), sourceShort(it.src)];
-    if (it.year) out.push(it.year);
-    out.push(it.artist ? it.artist : t('unknownArtist'));
-    if (it.origin) out.push(it.origin);
-    return out.slice(0, 6);
+    var uout = [catName(it.cat), 'Unsplash', it.author];
+    (it.styles || []).forEach(function (s) { uout.push(t('style_' + s)); });
+    if (it.color_key) uout.push(colorName(it.color_key));
+    return uout.filter(Boolean).slice(0, 6);
   }
   function itemFull(it) { return it.kind === 'look' ? it.src : it.full; }
   function itemBig(it) { return it.kind === 'look' ? it.src : it.full; }
@@ -184,14 +147,6 @@
         '<a class="cr-a" href="' + esc(it.author_url) + '" target="_blank" rel="noopener noreferrer" title="Photo by ' + esc(it.author) + ' on Unsplash">📷 ' + esc(it.author) + '</a>' +
         '<span class="cr-dot"> · </span>' +
         '<a class="cr-src" href="' + esc(it.source_url) + '" target="_blank" rel="noopener noreferrer">Unsplash</a>' +
-        '</div>';
-    }
-    if (it.kind === 'archive') {
-      var page = it.page || '#';
-      return '<div class="cred cred-arch">' +
-        '<a class="cr-a cr-mus" href="' + esc(page) + '" target="_blank" rel="noopener noreferrer">🏛 ' + esc(sourceBadge(it.src)) + '</a>' +
-        '<span class="cr-dot"> · </span>' +
-        '<span class="cr-au">' + esc(artistLabel(it)) + '</span>' +
         '</div>';
     }
     var gem = isGeminiLook(it);
@@ -236,11 +191,6 @@
       parts.push('인물', '패션', '스트릿', '뷰티', '무드', 'portrait', 'fashion', 'street', 'beauty', 'mood');
       if (it.color_key) parts.push(it.color_key, colorName(it.color_key));
       (it.styles || []).forEach(function (s) { parts.push(s, t('style_' + s)); });
-    } else {
-      parts.push(it.title, it.artist || t('unknownArtist'), it.year, it.medium, it.origin, it.src, sourceShort(it.src), sourceName(it.src));
-      parts.push('CC0', 'public domain', '퍼블릭 도메인', '아카이브', 'archive', '세계 명화', '명화', 'masterpiece');
-      Object.keys(SRC_META).forEach(function (k) { parts.push(SRC_META[k].ko, SRC_META[k].en, SRC_META[k].short); });
-      parts.push('Cleveland Museum of Art', 'The Met', '클리블랜드 미술관', '메트로폴리탄 미술관');
     }
     return parts.join(' ').toLowerCase();
   }
@@ -248,8 +198,7 @@
   function baseList() {
     if (S.tab === 'ai') return LOOKS;
     if (S.tab === 'unsplash') return UNSPLASH.items;
-    if (S.tab === 'archive') return ARCH.items;
-    return LOOKS.concat(UNSPLASH.items, ARCH.items);
+    return LOOKS.concat(UNSPLASH.items);
   }
 
   function computeFiltered() {
@@ -261,8 +210,7 @@
       if (S.season && (it.kind !== 'look' || it.season !== S.season)) return false;
       if (S.color) {
         if (it.kind === 'look') { if (it.colors.indexOf(S.color) < 0) return false; }
-        else if (it.kind === 'unsplash') { if (it.color_key !== S.color) return false; }
-        else return false;
+        else if (it.color_key !== S.color) return false;
       }
       if (q && haystack(it).indexOf(q) < 0) return false;
       return true;
@@ -295,7 +243,7 @@
       catWrap.appendChild(b);
     });
 
-    // 실전 무드 태그 (미니멀 · 아우터·겨울 · 리조트·여름) — 세계 명화 탭에서는 숨김
+    // 실전 무드 태그 (미니멀 · 아우터·겨울 · 리조트·여름)
     var styleWrap = $('#styleChips');
     styleWrap.innerHTML = '';
     var styles = stylesForTab(S.tab);
@@ -364,13 +312,11 @@
     if (TABS.indexOf(tab) < 0) return;
     S.tab = tab;
     S.order = null;
-    if (tab === 'archive' || tab === 'unsplash') S.season = null;
-    if (tab === 'archive') S.color = null;
+    if (tab === 'unsplash') S.season = null;
     if (S.cat !== 'all' && catsForTab(tab).indexOf(S.cat) < 0) S.cat = 'all';
     if (S.style && stylesForTab(tab).indexOf(S.style) < 0) S.style = null;
     updateModeUI();
     renderChips();
-    renderArchStrip();
     renderUsStrip();
     applyFilter();
     var tabBtn = $('#modes .mode.on');
@@ -385,34 +331,11 @@
   }
 
   function updateCounts() {
-    var ai = LOOKS.length, arch = ARCH.items.length, us = UNSPLASH.items.length;
+    var ai = LOOKS.length, us = UNSPLASH.items.length;
     $('#cAi').textContent = fmt(ai);
     $('#cUs').textContent = us ? fmt(us) : '…';
-    $('#cArch').textContent = arch ? fmt(arch) : '…';
-    $('#cAll').textContent = arch ? fmt(ai + us + arch) : fmt(ai);
-    renderArchStrip();
+    $('#cAll').textContent = us ? fmt(ai + us) : fmt(ai);
     renderUsStrip();
-  }
-
-  function renderArchStrip() {
-    var strip = $('#archStrip');
-    var show = S.tab === 'archive' || (S.tab === 'all' && window.innerWidth >= 640);
-    if (!show) { strip.hidden = true; return; }
-    strip.hidden = false;
-    var wrap = $('#archSrcs');
-    wrap.innerHTML = '';
-    if (!ARCH.sources.length) {
-      wrap.appendChild(el('span', 'src-chip', esc(t('loadingArchive'))));
-      return;
-    }
-    ARCH.sources.forEach(function (s) {
-      wrap.appendChild(el('span', 'src-chip',
-        esc(s.nameKo || s.short) + ' <b>' + fmt(s.count) + '</b><span class="sc-cc0">CC0</span>'));
-    });
-    var totalLabel = S.lang === 'ko' ? '총 ' + fmt(ARCH.total) + '점'
-      : (S.lang === 'ja' ? '計 ' + fmt(ARCH.total) + '点' : fmt(ARCH.total) + ' works');
-    wrap.appendChild(el('span', 'src-chip', '<b>' + esc(totalLabel) + '</b>'));
-    $('#archNote').textContent = t('archNote');
   }
 
   function renderUsStrip() {
@@ -426,7 +349,7 @@
       wrap.appendChild(el('span', 'src-chip', esc(t('loadingUnsplash'))));
       return;
     }
-    wrap.appendChild(el('span', 'src-chip', 'Unsplash <b>' + fmt(UNSPLASH.total) + '</b><span class="sc-cc0">PHOTO</span>'));
+    wrap.appendChild(el('span', 'src-chip', 'Unsplash <b>' + fmt(UNSPLASH.total) + '</b><span class="sc-tag">PHOTO</span>'));
     var cats = (UNSPLASH.meta && UNSPLASH.meta.cats) || {};
     (UNSPLASH.catOrder || []).forEach(function (c) {
       if (!cats[c]) return;
@@ -444,15 +367,6 @@
     var id = card ? card.dataset.id : null;
     function ok() {
       img.classList.add('ld');
-      if (!id) return;
-      var it = getItem(id);
-      if (it && it.kind === 'archive' && img.naturalWidth && img.naturalHeight) {
-        if (!it.w || !it.h) {
-          it.w = img.naturalWidth; it.h = img.naturalHeight;
-          var ph = img.parentNode;
-          if (ph && ph.classList && ph.classList.contains('ph')) ph.style.aspectRatio = it.w + '/' + it.h;
-        }
-      }
     }
     function fail() {
       // Unsplash 썸네일이 순간 실패하면 상세용(regular)으로 한 번 다시 시도
@@ -489,10 +403,9 @@
   function buildCard(it, o) {
     o = o || {};
     var mode = o.mode || 'main';
-    var isArch = it.kind === 'archive';
     var isUs = it.kind === 'unsplash';
     var card = document.createElement('article');
-    card.className = 'card' + (isArch ? ' is-arch' : '') + (isUs ? ' is-unsplash' : '') + ' has-cred';
+    card.className = 'card' + (isUs ? ' is-unsplash' : '') + ' has-cred';
     card.dataset.id = it.id;
     card.tabIndex = 0;
     card.setAttribute('role', 'button');
@@ -505,7 +418,6 @@
     var html = '<div class="ph" style="aspect-ratio:' + ratio + '">' +
       '<img src="' + esc(it.thumb) + '" alt="' + esc(itemTitle(it)) + '"' + dim +
       ' loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
-      (isArch ? '<span class="src-tag">CC0</span>' : '') +
       (mode === 'main' ? '<div class="ov-grad"></div>' +
         '<div class="c-info"><h3>' + esc(itemTitle(it)) + '</h3><p>' + esc(itemSub(it)) + '</p></div>' : '') +
       '</div>' + creditHtml(it);
@@ -571,7 +483,6 @@
     if (active) key = 'countFiltered';
     else if (S.tab === 'ai') key = 'countLook';
     else if (S.tab === 'unsplash') key = 'countUnsplash';
-    else if (S.tab === 'archive') key = 'countArchive';
     else key = 'countAll';
     $('#resultCount').textContent = tf(key, fmt(total));
   }
@@ -728,32 +639,21 @@
       }
       return usame.concat(uauthor, uother).slice(0, 6);
     }
-    // archive: 같은 카테고리·같은 미술관 우선
-    var same = [], other = [], all = ARCH.items, n = all.length;
-    if (!n) return [];
-    var start = it.index != null ? it.index : 0;
-    for (var k = 1; k < n && (same.length < 6 || other.length < 12); k++) {
-      var x = all[(start + k * 37) % n];
-      if (!x || x.dead || x.id === it.id || x.cat !== it.cat) continue;
-      if (x.src === it.src) { if (same.length < 6) same.push(x); }
-      else if (other.length < 12) other.push(x);
-    }
-    return same.concat(other).slice(0, 6);
+    return [];
   }
 
   function renderDetail(id) {
     var it = getItem(id);
     if (!it) return;
-    var isArch = it.kind === 'archive';
     var isUs = it.kind === 'unsplash';
     var isLook = it.kind === 'look';
     var img = $('#dImg');
     img.onerror = function () {
-      if ((isArch || isUs) && img.src !== it.thumb) img.src = it.thumb;
+      if (isUs && img.src !== it.thumb) img.src = it.thumb;
     };
     img.src = itemBig(it);
     img.alt = itemTitle(it);
-    if (isArch || isUs) { img.removeAttribute('width'); img.removeAttribute('height'); img.setAttribute('referrerpolicy', 'no-referrer'); }
+    if (isUs) { img.removeAttribute('width'); img.removeAttribute('height'); img.setAttribute('referrerpolicy', 'no-referrer'); }
     else { img.width = it.w; img.height = it.h; img.removeAttribute('referrerpolicy'); }
     var zoom = $('#dZoom');
     zoom.classList.remove('zoomed');
@@ -761,20 +661,14 @@
 
     var rl = ratioLabel(it);
     $('#dRatio').textContent = rl || '';
-    $('#dRatio').hidden = isArch || !rl;
+    $('#dRatio').hidden = !rl;
 
     $('#dCat').textContent = catName(it.cat);
-    $('#dSeason').textContent = isArch ? sourceShort(it.src) : (isUs ? 'Unsplash' : seasonName(it.season));
-    $('#dCc0').hidden = !isArch;
+    $('#dSeason').textContent = isUs ? 'Unsplash' : seasonName(it.season);
     $('#dTitle').textContent = itemTitle(it);
 
     var sub = $('#dSub');
-    if (isArch) {
-      var bits = [artistLabel(it)];
-      if (it.year) bits.push(it.year);
-      sub.textContent = bits.join(' · ');
-      sub.hidden = false;
-    } else if (isUs) {
+    if (isUs) {
       sub.textContent = it.author + ' · ' + catName(it.cat);
       sub.hidden = false;
     } else { sub.hidden = true; sub.textContent = ''; }
@@ -782,18 +676,6 @@
     var cap = $('#dCap');
     if (isLook) { cap.hidden = false; cap.textContent = itemCaption(it); }
     else { cap.hidden = true; cap.textContent = ''; }
-
-    // archive info box (세계 명화 — CC0 미술관)
-    $('#dArch').hidden = !isArch;
-    if (isArch) {
-      $('#dLic').textContent = t('cc0');
-      $('#dSrc').textContent = sourceBadge(it.src);
-      var artEl = $('#dArtist');
-      if (artEl) artEl.textContent = artistLabel(it) + (it.year ? ' · ' + it.year : '');
-      var medRow = $('#dMedRow');
-      medRow.hidden = !it.medium;
-      $('#dMed').textContent = it.medium || '';
-    }
 
     // Unsplash 출처 박스 — Photo by {작가} on Unsplash + 작가 링크 + Unsplash 링크(utm)
     var usBox = $('#dUnsplash');
@@ -821,20 +703,18 @@
 
     // 팔레트 (AI 오리지널 + Unsplash) — 탭하면 HEX 복사
     var extra = $('#dAiExtra');
-    extra.hidden = isArch;
-    if (!isArch) {
-      var pal = $('#dPalette');
-      pal.innerHTML = '';
-      var hexes = isUs ? (it.colors || []) : (it.palette || []);
-      hexes.forEach(function (hex) {
-        var b = el('button', 'sw', '<i style="background:' + hex + '"></i><span>' + esc(hex) + '</span>');
-        b.type = 'button';
-        b.dataset.hex = hex;
-        b.setAttribute('aria-label', hex + ' ' + t('copied'));
-        b.addEventListener('click', function () { copyText(hex); toast(t('copied') + ' · ' + hex); });
-        pal.appendChild(b);
-      });
-    }
+    extra.hidden = false;
+    var pal = $('#dPalette');
+    pal.innerHTML = '';
+    var hexes = isUs ? (it.colors || []) : (it.palette || []);
+    hexes.forEach(function (hex) {
+      var b = el('button', 'sw', '<i style="background:' + hex + '"></i><span>' + esc(hex) + '</span>');
+      b.type = 'button';
+      b.dataset.hex = hex;
+      b.setAttribute('aria-label', hex + ' ' + t('copied'));
+      b.addEventListener('click', function () { copyText(hex); toast(t('copied') + ' · ' + hex); });
+      pal.appendChild(b);
+    });
 
     var tg = $('#dTags');
     tg.innerHTML = '';
@@ -853,13 +733,7 @@
     var a = $('#dDown');
     var dtx = $('#dDownTx');
     a.hidden = false;
-    if (isArch) {
-      a.href = it.full;
-      a.removeAttribute('download');
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      dtx.textContent = t('openOriginal');
-    } else if (isUs) {
+    if (isUs) {
       a.hidden = true;
       a.setAttribute('href', '#');
       a.removeAttribute('download');
@@ -875,11 +749,8 @@
     }
     var pg = $('#dPage');
     var pgSpan = pg.querySelector('span');
-    if (pg.firstChild && pg.firstChild.nodeType === 3) pg.firstChild.nodeValue = isUs ? '↗ ' : '🏛 ';
-    if (isArch && it.page) {
-      pg.hidden = false; pg.href = it.page; pg.target = '_blank'; pg.rel = 'noopener noreferrer';
-      if (pgSpan) pgSpan.textContent = t('sourcePage');
-    } else if (isUs) {
+    if (pg.firstChild && pg.firstChild.nodeType === 3) pg.firstChild.nodeValue = '↗ ';
+    if (isUs) {
       pg.hidden = false; pg.href = it.page_url; pg.target = '_blank'; pg.rel = 'noopener noreferrer';
       if (pgSpan) pgSpan.textContent = t('viewUnsplash');
     } else { pg.hidden = true; pg.setAttribute('href', '#'); }
@@ -893,23 +764,6 @@
 
     var infoEl = $('#dInfo'); if (infoEl) infoEl.scrollTop = 0;
     var cardEl = $('.detail-card'); if (cardEl) cardEl.scrollTop = 0;
-  }
-
-  function downloadArchive(it) {
-    fetch(it.full).then(function (r) {
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return r.blob();
-    }).then(function (b) {
-      var u = URL.createObjectURL(b);
-      var a = document.createElement('a');
-      a.href = u; a.download = 'lookbookon-' + it.src + '-' + it.sid + '.jpg';
-      document.body.appendChild(a); a.click(); document.body.removeChild(a);
-      setTimeout(function () { URL.revokeObjectURL(u); }, 4000);
-      toast(t('download') + ' ✓');
-    }).catch(function () {
-      window.open(it.full, '_blank', 'noopener');
-      toast(t('openNewTab'));
-    });
   }
 
   function updateDetailBoards(it) {
@@ -1009,7 +863,6 @@
   /* ---------- boards view ---------- */
   function openBoardsView(boardId) {
     if (boardId) S.bvBoard = boardId;
-    if (!ARCH.loaded && !ARCH.loading) ARCH.load();
     var cur = boards.filter(function (b) { return b.id === S.bvBoard; })[0];
     if (!cur || (cur.id === 'default' && cur.items.length === 0)) {
       var withItems = boards.filter(function (b) { return b.items.length > 0; })
@@ -1106,7 +959,7 @@
     }
     $('#ssBg').style.backgroundImage = 'url("' + it.thumb + '")';
     $('#ssCount').textContent = (ss.i + 1) + ' / ' + fmt(ss.list.length);
-    $('#ssCat').textContent = catName(it.cat) + ' · ' + (it.kind === 'archive' ? sourceShort(it.src) : (it.kind === 'unsplash' ? 'Unsplash' : seasonName(it.season)));
+    $('#ssCat').textContent = catName(it.cat) + ' · ' + (it.kind === 'unsplash' ? 'Unsplash' : seasonName(it.season));
     $('#ssTitle').textContent = itemTitle(it);
     $('#ssCap').textContent = itemCaption(it);
     ss.elapsed = 0;
@@ -1162,8 +1015,8 @@
     document.body.removeChild(ta);
   }
 
-  /* ---------- archive updates ---------- */
-  function refreshAfterArchiveUpdate() {
+  /* ---------- data updates (Unsplash 샤드가 다 불러와졌을 때) ---------- */
+  function refreshFeed() {
     updateCounts();
     if (S.tab === 'ai') return;
     var newF = computeFiltered();
@@ -1190,26 +1043,12 @@
       applyFilter();
     }
   }
-  var archFirst = true;
-  function hookArchive() {
-    ARCH.onUpdate(function () {
-      updateCounts();
-      if (!ARCH.loaded) {
-        // 미리보기 도착
-        if (archFirst) { archFirst = false; refreshAfterArchiveUpdate(); }
-        return;
-      }
-      refreshAfterArchiveUpdate();
-      if (!$('#boardsView').hidden) renderBoardsView();
-      if (!$('#boardSheet').hidden) renderBoardSheet();
-    });
-  }
   function hookUnsplash() {
     if (!UNSPLASH || !UNSPLASH.onUpdate) return;
     UNSPLASH.onUpdate(function () {
       updateCounts();
       if (!UNSPLASH.loaded) return;
-      refreshAfterArchiveUpdate();
+      refreshFeed();
       if (!$('#boardsView').hidden) renderBoardsView();
       if (!$('#boardSheet').hidden) renderBoardSheet();
     });
@@ -1222,7 +1061,7 @@
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute('content', t('metaDesc'));
     $$('[data-i18n]').forEach(function (n) {
-      // 동적으로 덮어쓴 텍스트(아카이브 버튼 등)는 renderDetail이 다시 설정
+      // 동적으로 덮어쓴 텍스트(출처 버튼 등)는 renderDetail이 다시 설정
       n.textContent = t(n.dataset.i18n);
     });
     $$('[data-i18n-ph]').forEach(function (n) { n.setAttribute('placeholder', t(n.dataset.i18nPh)); });
@@ -1299,13 +1138,6 @@
     $('#dPrev').addEventListener('click', function () { stepDetail(-1); });
     $('#dNext').addEventListener('click', function () { stepDetail(1); });
     $('#dSave').addEventListener('click', function () { if (S.detailId) openBoardSheet(S.detailId); });
-    $('#dDown').addEventListener('click', function (e) {
-      var it = S.detailId ? getItem(S.detailId) : null;
-      if (it && it.kind === 'archive') {
-        e.preventDefault();
-        downloadArchive(it);
-      }
-    });
     var dz = $('#dZoom');
     function toggleZoom() {
       var on = dz.classList.toggle('zoomed');
@@ -1417,11 +1249,9 @@
   function init() {
     updateModeUI();
     wire();
-    hookArchive();
     hookUnsplash();
     applyLang();
     setupObserver();
-    ARCH.load();
     if (UNSPLASH && UNSPLASH.load) UNSPLASH.load();
     registerSW();
   }

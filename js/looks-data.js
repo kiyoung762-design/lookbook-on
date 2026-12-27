@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (104장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (113장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -1679,6 +1679,150 @@ window.LOOKBOOK = {
         ko: ['루프탑', '블랙수트', '서울야경', '올블랙', 'Gemini AI Original'],
         en: ['rooftop', 'black suit', 'seoul night', 'all black', 'Gemini AI Original'],
         ja: ['ルーフトップ', '黒スーツ', 'ソウル夜景', 'オールブラック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l105', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['navy', 'grey', 'beige', 'ivory'],
+      palette: ['#1F2A44', '#8B8A87', '#D6CBB8', '#EDE9E2'],
+      title: { ko: '네이비 롱코트 횡단보도 스트릿 룩', en: 'Navy Long Coat on the Crosswalk', ja: 'ネイビーロングコートの横断歩道ストリートルック' },
+      caption: {
+        ko: '서울 거리 횡단보도 위, 네이비 롱코트에 그레이 니트와 베이지 슬랙스를 매치한 데일리 스트릿 룩. 화이트 스니커즈와 캔버스 토트백으로 힘을 뺀 미니멀한 실루엣 (Gemini AI Original).',
+        en: 'On a crosswalk in Seoul, a navy long coat over a grey knit and beige slacks — a daily street look softened by white sneakers and a canvas tote, clean and minimal (Gemini AI Original).',
+        ja: 'ソウルの横断歩道、ネイビーのロングコートにグレーのニットとベージュのスラックスを合わせたデイリーストリートルック。白のスニーカーとキャンバストートで抜け感を出したミニマルなシルエット（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['네이비코트', '롱코트', '스트릿', '미니멀', 'Gemini AI Original'],
+        en: ['navy coat', 'long coat', 'street', 'minimal', 'Gemini AI Original'],
+        ja: ['ネイビーコート', 'ロングコート', 'ストリート', 'ミニマル', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l106', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['brown', 'blue', 'ivory', 'black'],
+      palette: ['#6B4A33', '#2F4A70', '#EFE8DC', '#1E1C1A'],
+      title: { ko: '브라운 스웨이드 재킷 & 생지 데님 룩', en: 'Brown Suede Jacket & Raw Denim', ja: 'ブラウンスエードジャケットと生デニム' },
+      caption: {
+        ko: '가로수길을 걷는 브라운 스웨이드 재킷과 진청 생지 데님 팬츠. 아이보리 니트와 버건디 가방이 가을 햇살 속에서 따뜻한 대비를 이룬다 (Gemini AI Original).',
+        en: 'A brown suede jacket with raw indigo denim strolling a tree-lined Seoul street — an ivory knit and burgundy bag add a warm contrast under autumn sun (Gemini AI Original).',
+        ja: '並木道を歩くブラウンスエードジャケットと濃紺の生デニム。アイボリーのニットとバーガンディのバッグが秋の日差しの中で温かなコントラストを描く（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['스웨이드재킷', '생지데님', '브라운', '가을', 'Gemini AI Original'],
+        en: ['suede jacket', 'raw denim', 'brown', 'autumn', 'Gemini AI Original'],
+        ja: ['スエードジャケット', '生デニム', 'ブラウン', '秋', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l107', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['ivory', 'grey', 'black', 'beige'],
+      palette: ['#E4D6B8', '#F2EFE9', '#4A4643', '#1B1B1C'],
+      title: { ko: '크림 트위드 재킷 카페 무드 룩', en: 'Cream Tweed Jacket, Cafe Mood', ja: 'クリームツイードジャケットのカフェムード' },
+      caption: {
+        ko: '붉은 벽돌 카페 창가에 앉아 크림 트위드 재킷과 그레이 니트, 다크 그레이 슬랙스를 입고 커피잔을 든다. 블랙 핸드백이 크림 톤에 무게를 더하는 오피스 캐주얼 룩 (Gemini AI Original).',
+        en: 'Seated by a red-brick cafe window in a cream tweed jacket over a grey knit and dark grey slacks, coffee in hand — a black handbag gives weight to the cream palette in this office-casual look (Gemini AI Original).',
+        ja: '赤レンガのカフェの窓辺で、クリーム色のツイードジャケットにグレーのニット、ダークグレーのスラックスを合わせてコーヒーを手に。黒のハンドバッグがクリームトーンに重みを添えるオフィスカジュアルルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['트위드재킷', '카페', '크림', '오피스룩', 'Gemini AI Original'],
+        en: ['tweed jacket', 'cafe', 'cream', 'office look', 'Gemini AI Original'],
+        ja: ['ツイードジャケット', 'カフェ', 'クリーム', 'オフィスルック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l108', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['black', 'green', 'grey', 'brown'],
+      palette: ['#1D1C1B', '#6B6A45', '#3B3B3A', '#8E8D88'],
+      title: { ko: '블랙 레더 블레이저 & 플리츠 스커트 룩', en: 'Black Leather Blazer & Pleated Skirt', ja: 'ブラックレザーブレザーとプリーツスカート' },
+      caption: {
+        ko: '광택 있는 블랙 레더 블레이저 아래 차콜 터틀넥과 카키 플리츠 스커트를 매치했다. 블랙 앵클부츠까지 이어지는 도시적인 미니멀 룩 (Gemini AI Original).',
+        en: 'A glossy black leather blazer over a charcoal turtleneck and a khaki pleated skirt, finished with black ankle boots — an urban, minimal look (Gemini AI Original).',
+        ja: '光沢のあるブラックレザーブレザーの下にチャコールのタートルネックとカーキのプリーツスカートを合わせた。黒のアンクルブーツまで続く都会的なミニマルルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['레더블레이저', '플리츠스커트', '블랙', '미니멀', 'Gemini AI Original'],
+        en: ['leather blazer', 'pleated skirt', 'black', 'minimal', 'Gemini AI Original'],
+        ja: ['レザーブレザー', 'プリーツスカート', 'ブラック', 'ミニマル', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l109', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ['beige', 'grey', 'black', 'ivory'],
+      palette: ['#8D8378', '#1F1F1F', '#E8E4DC', '#5B554E'],
+      title: { ko: '체크 더블 블레이저 오피스 출근 룩', en: 'Checked Double Blazer, Office Commute', ja: 'チェックダブルブレザーのオフィス通勤ルック' },
+      caption: {
+        ko: '잔체크 더블 블레이저에 블랙 스트레이트 팬츠와 로퍼를 매치한 출근 룩. 테이크아웃 커피를 손에 든 채 오피스 거리를 걷는 단정한 실루엣 (Gemini AI Original).',
+        en: 'A subtle checked double-breasted blazer with black straight trousers and loafers for the commute — a neat silhouette walking the office district with a takeaway coffee in hand (Gemini AI Original).',
+        ja: 'チェック柄のダブルブレザーに黒のストレートパンツとローファーを合わせた通勤ルック。テイクアウトコーヒーを手にオフィス街を歩く端正なシルエット（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['체크블레이저', '더블블레이저', '오피스룩', '출근룩', 'Gemini AI Original'],
+        en: ['checked blazer', 'double blazer', 'office look', 'commute', 'Gemini AI Original'],
+        ja: ['チェックブレザー', 'ダブルブレザー', 'オフィスルック', '通勤', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l110', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['beige', 'ivory', 'blue', 'brown'],
+      palette: ['#8A836C', '#EFE8DC', '#3E5F86', '#6B4A33'],
+      title: { ko: '카키 트렌치코트 청계천 데일리 룩', en: 'Khaki Trench Coat by Cheonggyecheon', ja: 'カーキトレンチコートの清渓川デイリールック' },
+      caption: {
+        ko: '청계천 돌난간에 기대어 카키 트렌치코트와 아이보리 니트, 블루 데님을 입은 데일리 룩. 브라운 크로스백과 로퍼가 가을 물길 위에서 편안한 무드를 만든다 (Gemini AI Original).',
+        en: 'Leaning on the stone railing of Cheonggyecheon stream in a khaki trench coat, ivory knit and blue denim — a brown crossbody bag and loafers complete the relaxed daily look beside the autumn water (Gemini AI Original).',
+        ja: '清渓川の石の欄干にもたれ、カーキのトレンチコートにアイボリーニット、ブルーデニムを合わせたデイリールック。ブラウンのクロスボディバッグとローファーが秋の水辺で心和むムードを作る（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['트렌치코트', '청계천', '카키', '데일리룩', 'Gemini AI Original'],
+        en: ['trench coat', 'cheonggyecheon', 'khaki', 'daily look', 'Gemini AI Original'],
+        ja: ['トレンチコート', '清渓川', 'カーキ', 'デイリールック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l111', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['brown', 'beige', 'navy', 'ivory'],
+      palette: ['#B0855A', '#D9CBB4', '#25324A', '#5A3E2A'],
+      title: { ko: '카멜 코트 한옥 골목 클래식 룩', en: 'Camel Coat in a Hanok Alley', ja: 'キャメルコートの韓屋路地クラシックルック' },
+      caption: {
+        ko: '한옥 기와 담장이 이어지는 골목을 카멜 울 코트와 베이지 터틀넥, 다크 네이비 데님으로 걷는다. 브라운 레더백과 앵클부츠가 클래식한 가을 룩을 완성한다 (Gemini AI Original).',
+        en: 'Walking a hanok alley of tiled walls in a camel wool coat, beige turtleneck and dark navy denim — a brown leather bag and ankle boots finish the classic autumn look (Gemini AI Original).',
+        ja: '韓屋の瓦塀が続く路地を、キャメルのウールコートにベージュのタートルネック、ダークネイビーデニムで歩く。ブラウンのレザーバッグとアンクルブーツがクラシックな秋のルックを完成させる（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['카멜코트', '한옥', '골목', '클래식', 'Gemini AI Original'],
+        en: ['camel coat', 'hanok', 'alley', 'classic', 'Gemini AI Original'],
+        ja: ['キャメルコート', '韓屋', '路地', 'クラシック', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l112', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ['black', 'ivory', 'grey', 'navy'],
+      palette: ['#1D1C1B', '#E6DFD0', '#3A3B3F', '#171718'],
+      title: { ko: '블랙 레더 롱코트 도심 출근 룩', en: 'Black Leather Long Coat, City Commute', ja: 'ブラックレザーロングコートの都心通勤ルック' },
+      caption: {
+        ko: '도심 빌딩 사이를 블랙 레더 롱코트에 아이보리 트라우저, 블랙 로퍼로 걷는다. 짙은 니트와 레더의 조합이 단정하면서도 강한 미니멀 출근 룩 (Gemini AI Original).',
+        en: 'Striding between city towers in a black leather long coat, ivory trousers and black loafers — a dark knit under leather makes a sharp, minimal commute look (Gemini AI Original).',
+        ja: '都心のビルの間を、ブラックレザーのロングコートにアイボリーのトラウザー、黒のローファーで歩く。ダークなニットとレザーの組み合わせが端正かつ力強いミニマル通勤ルック（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['레더롱코트', '블랙', '출근룩', '미니멀', 'Gemini AI Original'],
+        en: ['leather long coat', 'black', 'commute', 'minimal', 'Gemini AI Original'],
+        ja: ['レザーロングコート', 'ブラック', '通勤', 'ミニマル', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l113', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ['brown', 'black', 'beige', 'navy'],
+      palette: ['#B38757', '#1B1B1C', '#24344F', '#2B2A2C'],
+      title: { ko: '카멜 롱코트 야경 모던 룩', en: 'Camel Long Coat, Seoul Night', ja: 'キャメルロングコートの夜景モダンルック' },
+      caption: {
+        ko: '네온이 번지는 서울 밤거리, 카멜 롱코트에 블랙 니트와 블랙 스트레이트 팬츠를 매치한 모던 룩. 스트랩 샌들이 어두운 도시 불빛 아래 대비를 더한다 (Gemini AI Original).',
+        en: 'On a neon-lit Seoul street at night, a camel long coat over a black knit and black straight trousers — a modern look where strappy sandals catch the city lights (Gemini AI Original).',
+        ja: 'ネオンがにじむソウルの夜道、キャメルのロングコートに黒のニットと黒のストレートパンツを合わせたモダンルック。ストラップサンダルが暗い街明かりの中でコントラストを添える（Gemini AI Original）。'
+      },
+      tags: {
+        ko: ['카멜롱코트', '야경', '서울', '모던', 'Gemini AI Original'],
+        en: ['camel long coat', 'night', 'seoul', 'modern', 'Gemini AI Original'],
+        ja: ['キャメルロングコート', '夜景', 'ソウル', 'モダン', 'Gemini AI Original']
       }
     }
   ].map(function (l, i) {

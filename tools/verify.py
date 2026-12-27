@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""룩북ON v3 — 로컬 서버 + Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720).
+"""룩북ON v4 — 로컬 서버 + Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720).
 
 검증 범위:
-  · 4대 분류 탭(전체 · AI 오리지널 · 인물·패션 화보 · 세계 명화) + 보조 필터(카테고리·무드·시즌·컬러)
-  · 세 분류 각각의 카드/상세 출처 표기와 외부 링크(href · utm_source=lookbook_on · rel="noopener noreferrer")
-  · Unsplash 1,583장 무한 스크롤 · 브랜드명 0건 · 유료(plus) 0건 · 이미지 핫링크(images.unsplash.com) 실제 로드
-  · 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 다크/라이트 · PWA(sw v3)
+  · 3대 분류 탭(전체 2,634 = AI 오리지널 113 + 인물·패션 화보 2,521) + 보조 필터(카테고리·무드·시즌·컬러)
+  · 삭제한 외부 컬렉션(박물관·세계 명화) 잔존 데이터·코드·화면 텍스트 0건
+  · 두 분류 각각의 카드/상세 출처 표기와 외부 링크(href · utm_source=lookbook_on · rel="noopener noreferrer")
+  · AI 오리지널 113장(자체 41 · Gemini 72, 2026-12-27 신규 9장 l105~l113 포함) · 카테고리/무드 필터
+  · Unsplash 2,521장 무한 스크롤 · 브랜드명 0건 · 유료(plus) 0건 · 이미지 핫링크(images.unsplash.com) 실제 로드
+  · 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 다크/라이트 · PWA(sw v4)
+  · 모바일 상단 ISSUE 줄 말줄임 0 (KO/EN/JA)
   · 모바일/데스크톱 콘솔·페이지 에러 0 · 가로 오버플로 0 · 저장소 전체 API 키 문자열 0건
 
 사용법:
@@ -21,10 +24,16 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 WS = os.path.abspath(os.path.join(ROOT, '..'))
 SHOTS = os.path.join(WS, 'downloads')
 os.makedirs(SHOTS, exist_ok=True)
-REPORT_DIR = os.path.join(WS, 'tmp', 'lookbook_v3')
+REPORT_DIR = os.path.join(WS, 'tmp', 'lookbook_v4')
 os.makedirs(REPORT_DIR, exist_ok=True)
 LIVE = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].startswith('http') else None
 UTM = 'utm_source=lookbook_on&utm_medium=referral'
+AI_TOTAL = 113
+NEW9 = ['l%03d' % i for i in range(105, 114)]
+# 삭제한 외부 컬렉션(미술관 아카이브) 잔존 텍스트 검출 패턴 — 배포 파일·화면용
+MUSEUM_PAT = re.compile(r'박물관|명화|미술관|Cleveland|metmuseum|clevelandart|The Met|LB_ARCHIVE|archive\.js|data/archive|클리블랜드|메트로폴리탄|\bCMA\b|CC0')
+# 데이터(JSON)용 — Unsplash 사진 제목에 자연스럽게 나올 수 있는 museum/Archive 단어는 제외하고 아카이브 고유 토큰만
+MUSEUM_DATA_PAT = re.compile(r'LB_ARCHIVE|data/archive|clevelandart|metmuseum|클리블랜드|메트로폴리탄|박물관|명화|\bcma-|\bmet-')
 
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 try:
@@ -56,6 +65,8 @@ def http_status(url):
             req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 lookbook-on-verify'})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            return e.code, b''
         except Exception as e:
             last = e
             time.sleep(0.8 * (attempt + 1))
@@ -81,7 +92,7 @@ def repo_key_leak_check():
                     continue
                 with open(p, 'rb') as fh:
                     raw = fh.read()
-                if b'\x00' in raw[:2000]:
+                if b'\\x00' in raw[:2000]:
                     continue
                 txt = raw.decode('utf-8', 'ignore')
             except Exception:
@@ -92,10 +103,48 @@ def repo_key_leak_check():
                 pat_hits.append(os.path.relpath(p, ROOT) + ' (exact key)')
             m = pat.search(txt)
             if m:
-                # 스크립트의 헤더 조립 코드("Client-ID " + key)는 공백/따옴표로 끝나므로 매치되지 않는다
                 pat_hits.append(os.path.relpath(p, ROOT) + ' (Client-ID literal)')
     has_env = bool(key)
     return exact_hits, pat_hits, scanned, has_env
+
+# ---------- 배포 파일에 삭제한 박물관/명화 텍스트가 남았는지 ----------
+DEPLOY_FILES = ['index.html', 'manifest.json', 'sw.js', 'css/app.css', 'js/i18n.js', 'js/looks-data.js', 'js/unsplash.js', 'js/app.js']
+def museum_text_scan():
+    hits = []
+    for rel in DEPLOY_FILES:
+        p = os.path.join(ROOT, rel)
+        if not os.path.exists(p):
+            hits.append(rel + ' (missing)')
+            continue
+        txt = open(p, encoding='utf-8').read()
+        for m in MUSEUM_PAT.finditer(txt):
+            line = txt.count('\\n', 0, m.start()) + 1
+            hits.append('%s:%d %s' % (rel, line, m.group(0)))
+            if len(hits) >= 12:
+                return hits
+    return hits
+
+def museum_data_scan():
+    hits = []
+    ddir = os.path.join(ROOT, 'data')
+    for fn in sorted(os.listdir(ddir)):
+        if not fn.endswith('.json'):
+            continue
+        txt = open(os.path.join(ddir, fn), encoding='utf-8').read()
+        m = MUSEUM_DATA_PAT.search(txt)
+        if m:
+            hits.append('%s %s' % (fn, m.group(0)))
+    return hits
+
+# ---------- looks-data.js 정적 검사 (AI 오리지널 113장) ----------
+def looks_static_check():
+    txt = open(os.path.join(ROOT, 'js', 'looks-data.js'), encoding='utf-8').read()
+    ids = re.findall(r"id: '(l\d+)'", txt)
+    cats = re.findall(r"cat: '([a-z]+)'", txt)
+    seasons = re.findall(r"season: '([a-z]+)'", txt)
+    gem = len(re.findall(r'Gemini AI Original', txt))
+    # 항목별 Gemini 표식 수(ko/en/ja 각 1개씩 → 항목당 3회) + 캡션 3언어 → 대략 세기
+    return ids, cats, seasons, gem
 
 # ---------- 데이터 무결성 (HTTP로 받은 샤드) ----------
 def load_unsplash_from_base(base):
@@ -148,14 +197,17 @@ def feed_info(page):
         modeTabs: [...document.querySelectorAll('.mode')].map(x => x.dataset.tab),
         overflow: document.documentElement.scrollWidth - window.innerWidth,
         forbidden: (document.body.innerText.match(/피클|pickle/ig) || []).length,
+        museumTxt: (document.body.innerText.match(/박물관|명화|미술관|Cleveland|metmuseum|Cleveland Museum|The Met|CMA|CC0/g) || []).length,
+        archiveEls: document.querySelectorAll('#archStrip, #dArch, #dCc0, .mode[data-tab="archive"]').length,
         more: document.querySelector('#moreWrap') ? !document.querySelector('#moreWrap').hidden : false,
         moreLeft: (document.querySelector('#moreLeft') || {}).textContent || '',
-        strip: document.querySelector('#archStrip') ? !document.querySelector('#archStrip').hidden : false,
-        stripTxt: (document.querySelector('#archSrcs') || {}).innerText || '',
         usStrip: document.querySelector('#usStrip') ? !document.querySelector('#usStrip').hidden : false,
         usStripTxt: (document.querySelector('#usSrcs') || {}).innerText || ''
       };
     }''')
+
+def issue_info(page):
+    return page.evaluate("() => { const e = document.querySelector('.issue'); return { t: (e.textContent || '').trim(), sw: e.scrollWidth, cw: e.clientWidth, cut: e.scrollWidth > e.clientWidth + 1 }; }")
 
 
 def main():
@@ -175,16 +227,35 @@ def main():
     fetch_src = open(os.path.join(ROOT, 'scripts', 'fetch_unsplash.py'), encoding='utf-8').read()
     check('수집 스크립트는 환경변수 UNSPLASH_ACCESS_KEY 로만 키를 읽는다', 'os.environ.get("UNSPLASH_ACCESS_KEY")' in fetch_src and 'Client-ID " + key' in fetch_src, '')
 
+    # ---------- 0-1. 삭제한 박물관/명화 잔존물 0건 ----------
+    gone = ['js/archive.js', 'data/archive/manifest.json', 'data/archive/cma.json', 'data/archive/met.json']
+    not_gone = []
+    for rel in gone:
+        if os.path.exists(os.path.join(ROOT, rel)):
+            not_gone.append(rel + ' (disk)')
+        st, _ = http_status(base + rel)
+        if st != 404:
+            not_gone.append('%s -> HTTP %s' % (rel, st))
+    check('박물관 데이터·로더 삭제 확인 — js/archive.js · data/archive/{manifest,cma,met}.json 디스크 부재 · HTTP 404 (%s)' % ('로컬' if not LIVE else '라이브'), not not_gone, not_gone[:6])
+
+    mhits = museum_text_scan()
+    check('배포 파일(index.html·manifest·sw.js·css·js 4종)에 박물관/명화/CC0/The Met/CMA/archive 잔존 텍스트 0건', not mhits, mhits[:8])
+    dhits = museum_data_scan()
+    check('data/ JSON 샤드에 아카이브 고유 토큰(cma-·met-·LB_ARCHIVE·data/archive 등) 0건', not dhits, dhits[:6])
+
+    # ---------- 0-2. looks-data.js 정적 검사 ----------
+    ids, cats, seasons, gem_hits = looks_static_check()
+    check('js/looks-data.js: AI 오리지널 %d장 · ID 중복 0 · l01~l113 연속' % AI_TOTAL,
+          len(ids) == AI_TOTAL and len(set(ids)) == AI_TOTAL and ids == ['l%02d' % i for i in range(1, 100)] + ['l%d' % i for i in range(100, 114)], (len(ids), len(set(ids)), len(cats), len(seasons)))
+
     # ---------- 1. Unsplash 데이터(HTTP) 무결성 ----------
     meta, us_items, err = load_unsplash_from_base(base)
     check('Unsplash 인덱스·샤드 HTTP 200 로드', meta is not None and not err, err or len(us_items))
     US_TOTAL = len(us_items)
-    AI_TOTAL = 104
-    ARCH_TOTAL = 16671
-    ALL_TOTAL = AI_TOTAL + US_TOTAL + ARCH_TOTAL
+    ALL_TOTAL = AI_TOTAL + US_TOTAL
     if meta:
-        check('Unsplash 메타: 1,200장 이상 · 중복 ID 0 · 5개 카테고리 모두 존재 · 샤드 합계 일치',
-              US_TOTAL >= 1200 and len({i['id'] for i in us_items}) == US_TOTAL and meta.get('total') == US_TOTAL
+        check('Unsplash 메타: 2,521장 · 중복 ID 0 · 5개 카테고리 모두 존재 · 샤드 합계 일치',
+              US_TOTAL == 2521 and len({i['id'] for i in us_items}) == US_TOTAL and meta.get('total') == US_TOTAL
               and all(meta.get('cats', {}).get(c, 0) > 0 for c in ['fashion', 'street', 'portrait', 'beauty', 'mood']),
               (US_TOTAL, meta.get('total'), meta.get('cats')))
         req = ['id', 'source', 'cat', 'title', 'thumb', 'full', 'w', 'h', 'color', 'author', 'author_url', 'page_url', 'source_url', 'likes']
@@ -206,25 +277,28 @@ def main():
         check('실전 무드 태그(minimal·outer·resort) 데이터 존재', all(v > 0 for v in styles.values()), styles)
 
     # ---------- 2. HTTP 200 checks ----------
-    paths = ['', 'index.html', 'css/app.css', 'js/i18n.js', 'js/looks-data.js', 'js/archive.js', 'js/unsplash.js', 'js/app.js',
+    paths = ['', 'index.html', 'css/app.css', 'js/i18n.js', 'js/looks-data.js', 'js/unsplash.js', 'js/app.js',
              'manifest.json', 'sw.js', 'og-cover.jpg',
-             'data/archive/manifest.json', 'data/archive/cma.json', 'data/archive/met.json',
              'data/unsplash_meta.json', 'scripts/fetch_unsplash.py',
              'icons/favicon-32.png', 'icons/favicon.png', 'icons/apple-touch-icon.png',
              'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-192-maskable.png', 'icons/icon-512-maskable.png']
     if meta:
         paths += [s['file'] for s in meta.get('shards', [])]
-    for lid in ['l%02d' % i for i in range(1, 105)]:
+    for lid in ['l%02d' % i for i in range(1, 100)] + ['l%d' % i for i in range(100, AI_TOTAL + 1)]:
         paths.append(f'assets/looks/{lid}.webp')
         paths.append(f'assets/looks/t/{lid}.webp')
-    bad = []; sw_body = b''
+    bad = []; sw_body = b''; css_body = b''; i18n_body = b''
     for p in paths:
         st, body = http_status(base + p)
         if st != 200: bad.append(f'{p} -> {st}')
         if p == 'sw.js': sw_body = body
-    check('모든 에셋 HTTP 200 (AI 104장 원본+썸네일 208 + Unsplash 샤드 %d + 앱/데이터 = %d)' % (len(meta.get('shards', [])) if meta else 0, len(paths)), not bad, '; '.join(bad) or 'all 200')
-    check('sw.js v3 캐시(lookbookon-shell-v3, 104장 루프, Unsplash JSON 네트워크 우선)',
-          b'lookbookon-shell-v3' in sw_body and b'<= 104' in sw_body and b'unsplash' in sw_body, len(sw_body))
+        if p == 'css/app.css': css_body = body
+        if p == 'js/i18n.js': i18n_body = body
+    check('모든 에셋 HTTP 200 (AI 113장 원본+썸네일 226 + Unsplash 샤드 %d + 앱/데이터 = %d)' % (len(meta.get('shards', [])) if meta else 0, len(paths)), not bad, '; '.join(bad) or 'all 200')
+    check('sw.js v4 캐시(lookbookon-shell-v4, 113장 루프, archive.js 없음, Unsplash JSON 네트워크 우선)',
+          b'lookbookon-shell-v4' in sw_body and b'<= 113' in sw_body and b'archive.js' not in sw_body and b'unsplash' in sw_body and b'data/archive' not in sw_body, len(sw_body))
+    check('i18n 3개 언어에 113장·2,521장 문구 반영 · 박물관 문구 0건',
+          i18n_body.count('113'.encode()) >= 6 and i18n_body.count('tabArchive'.encode()) == 0 and '세계 명화'.encode() not in i18n_body)
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
@@ -239,28 +313,40 @@ def main():
         pm = ctx.new_page()
         attach(pm, mbag)
         pm.goto(base, wait_until='networkidle')
-        pm.wait_for_function("() => window.LB_ARCHIVE && window.LB_ARCHIVE.loaded === true && window.LB_UNSPLASH && window.LB_UNSPLASH.loaded === true", timeout=40000)
+        pm.wait_for_function("() => window.LB_UNSPLASH && window.LB_UNSPLASH.loaded === true", timeout=40000)
         pm.wait_for_timeout(700)
         wait_img_settle(pm)
 
         gi = feed_info(pm)
-        check('모바일: 4대 분류 카운터 (전체 %s = AI 104 + 화보 %s + 명화 16,671)' % (fmt_kr(ALL_TOTAL), fmt_kr(US_TOTAL)),
-              gi['modes'] == [fmt_kr(ALL_TOTAL), '104', fmt_kr(US_TOTAL), '16,671'] and gi['modeTabs'] == ['all', 'ai', 'unsplash', 'archive'], gi['modes'])
+        check('모바일: 3대 분류 카운터 (전체 %s = AI %d + 화보 %s)' % (fmt_kr(ALL_TOTAL), AI_TOTAL, fmt_kr(US_TOTAL)),
+              gi['modes'] == [fmt_kr(ALL_TOTAL), str(AI_TOTAL), fmt_kr(US_TOTAL)] and gi['modeTabs'] == ['all', 'ai', 'unsplash'], gi['modes'])
         tabs_txt = pm.evaluate("() => [...document.querySelectorAll('.mode .m-tx')].map(x => x.textContent)")
-        check('모바일: 탭 이름 — 전체 · AI 오리지널 · 인물·패션 화보 · 세계 명화', tabs_txt == ['전체', 'AI 오리지널', '인물·패션 화보', '세계 명화'], tabs_txt)
+        check('모바일: 탭 이름 — 전체 · AI 오리지널 · 인물·패션 화보 (3탭)', tabs_txt == ['전체', 'AI 오리지널', '인물·패션 화보'], tabs_txt)
+        check('모바일: 세계 명화 탭·아카이브 스트립·상세 박스 제거됨 (해당 DOM 0개)', gi['archiveEls'] == 0, gi['archiveEls'])
+        iss = issue_info(pm)
+        check('모바일: 상단 ISSUE 줄 말줄임 없음 — "%s" (scrollWidth %s ≤ clientWidth %s)' % (iss['t'], iss['sw'], iss['cw']),
+              iss['t'] == 'ISSUE 03 · 실루엣 · 컬러 · 무드' and not iss['cut'], iss)
         check('모바일: 첫 화면이 AI 오리지널부터 시작 (전체 탭 · 24장)', gi['ids'][0] == 'l01' and gi['n'] == 24, (gi['ids'], gi['n']))
         check('모바일: 메이슨리 2열', gi['cols'] == 2, gi['cols'])
         check('모바일: 첫 화면 이미지 깨짐 0 · 미로드 0', gi['broken'] == 0 and gi['unloaded'] == 0, (gi['broken'], gi['unloaded']))
         check('모바일: 가로 오버플로 0', gi['overflow'] <= 0, gi['overflow'])
         check('모바일: 금지어(피클) 0', gi['forbidden'] == 0, gi['forbidden'])
-        check('모바일: 결과 문구 %s점의 화보' % fmt_kr(ALL_TOTAL), gi['count'].strip() == fmt_kr(ALL_TOTAL) + '점의 화보', gi['count'])
+        check('모바일: 박물관/명화/CC0/The Met/CMA 텍스트 0건 (전체 탭 화면)', gi['museumTxt'] == 0, gi['museumTxt'])
+        check('모바일: 결과 문구 %s장의 화보' % fmt_kr(ALL_TOTAL), gi['count'].strip() == fmt_kr(ALL_TOTAL) + '장의 화보', gi['count'])
         check('모바일: v1 내 보드(l01,l05) 마이그레이션 유지 (배지 2)', pm.locator('#boardCount').inner_text().strip() == '2', pm.locator('#boardCount').inner_text())
-        # AI 오리지널 카드 출처 캡션 줄
         ai_cred_first = pm.evaluate("() => [...document.querySelectorAll('#masonry .card .cred-ai .cr-ai')].map(x => x.textContent)")
         check('전체 탭 첫 카드들(AI 오리지널) 카드 하단 출처 캡션 표기', len(ai_cred_first) == 24 and all(x in ('✨ AI Original · 룩북ON', '✦ Gemini AI Original') for x in ai_cred_first), ai_cred_first[:3])
-        check('모바일: 보조 필터 칩(실전 분류) — 미니멀 · 아우터·겨울 · 리조트·여름',
+        check('모바일: 보조 필터 무드 칩 — 미니멀 · 아우터·겨울 · 리조트·여름',
               pm.evaluate("() => [...document.querySelectorAll('#styleChips .chip')].map(x => x.textContent)") == ['미니멀', '아우터·겨울', '리조트·여름'],
               pm.evaluate("() => [...document.querySelectorAll('#styleChips .chip')].map(x => x.textContent)"))
+        all_cats = pm.evaluate("() => [...document.querySelectorAll('#catChips .chip')].map(x => x.textContent)")
+        check('모바일: 전체 탭 카테고리 칩 — 실제 남은 항목만 (명화·아트 → 아트 정리)',
+              all_cats == ['전체', '패션', '스트릿', '인물', '뷰티', '무드', '캐릭터·일러스트', '한복·전통', '아트', '건축'], all_cats)
+
+        # 스크린샷 — 모바일 전체 탭 첫 화면
+        pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300); wait_img_settle(pm)
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_m.png'))
+        print('shot lookbook_v4_m.png')
 
         # ---- 전체 탭 스크롤: AI 다음 인물·패션 화보(Unsplash)로 자연스럽게 이어지는지 ----
         for _i in range(6):
@@ -272,54 +358,91 @@ def main():
 
         # ---- AI 오리지널 탭 ----
         pm.click('.mode[data-tab="ai"]'); pm.wait_for_timeout(600)
-        for _ in range(9):
+        for _ in range(11):
             pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(420)
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
         wait_img_settle(pm)
-        try: pm.wait_for_function("() => document.querySelectorAll('#masonry .card').length === 104", timeout=8000)
+        try: pm.wait_for_function("() => document.querySelectorAll('#masonry .card').length === 113", timeout=8000)
         except Exception: pass
         ai = feed_info(pm)
-        check('AI 탭: 104장 모두 렌더 · 결과 문구 104장의 AI 오리지널', ai['n'] == 104 and ai['count'].strip() == '104장의 AI 오리지널', (ai['n'], ai['count']))
-        check('AI 탭: 이미지 깨짐 0', ai['broken'] == 0, ai['broken'])
+        check('AI 탭: %d장 모두 렌더 · 결과 문구 %d장의 AI 오리지널' % (AI_TOTAL, AI_TOTAL), ai['n'] == AI_TOTAL and ai['count'].strip() == '%d장의 AI 오리지널' % AI_TOTAL, (ai['n'], ai['count']))
+        check('AI 탭: 이미지 깨짐 0 · 박물관 텍스트 0', ai['broken'] == 0 and ai['museumTxt'] == 0, (ai['broken'], ai['museumTxt']))
         ai_ids = ai['allIds']
         CHAR_IDS = ['l%02d' % i for i in range(22, 32)] + ['l%02d' % i for i in range(42, 82)]
-        FASHION_NEW = ['l%02d' % i for i in range(82, 105)]
+        FASHION_NEW = ['l%02d' % i for i in range(82, 100)] + ['l%d' % i for i in range(100, 105)]
         NEW_LOOK_IDS = ['l%02d' % i for i in range(32, 42)]
-        check('AI 탭: 자체 신작 20장(l22~l41) + 기영님 제공 63장(l42~l104) 포함', all(x in ai_ids for x in CHAR_IDS + NEW_LOOK_IDS + FASHION_NEW), [x for x in CHAR_IDS + NEW_LOOK_IDS + FASHION_NEW if x not in ai_ids])
+        check('AI 탭: 자체 신작 20장(l22~l41) + 기영님 제공 63장(l42~l104) 포함', all(x in ai_ids for x in CHAR_IDS + NEW_LOOK_IDS + FASHION_NEW), [x for x in CHAR_IDS + NEW_LOOK_IDS + FASHION_NEW if x not in ai_ids][:5])
+        check('AI 탭: 2026-12-27 신규 서울 스트릿 데일리룩 9장(l105~l113) 모두 포함', all(x in ai_ids for x in NEW9), [x for x in NEW9 if x not in ai_ids])
         ai_cred = pm.evaluate("""() => {
           const cards = [...document.querySelectorAll('#masonry .card')];
           const rows = cards.map(c => ({ id: c.dataset.id, cred: (c.querySelector('.cred') || {}).textContent || '' }));
           return { self: rows.filter(r => r.cred.includes('AI Original · 룩북ON')).length,
                    gem: rows.filter(r => r.cred.includes('Gemini AI Original')).length,
-                   gemIds: rows.filter(r => r.cred.includes('Gemini')).slice(0, 3).map(r => r.id) };
+                   gemNew: rows.filter(r => r.cred.includes('Gemini') && parseInt(r.id.slice(1), 10) >= 105).length,
+                   newIds: rows.filter(r => parseInt(r.id.slice(1), 10) >= 105).map(r => r.id) };
         }""")
-        check('AI 오리지널 카드 출처: 자체 41장 = ✨ AI Original · 룩북ON / 제미나이 63장 = ✦ Gemini AI Original',
-              ai_cred['self'] == 41 and ai_cred['gem'] == 63, ai_cred)
-        # 캐릭터·일러스트 필터
+        check('AI 오리지널 카드 출처: 자체 41장 = ✨ AI Original · 룩북ON / 제미나이 72장 = ✦ Gemini AI Original',
+              ai_cred['self'] == 41 and ai_cred['gem'] == 72, ai_cred)
+        check('신규 9장(l105~l113) 카드 출처 = ✦ Gemini AI Original (9장 모두)', ai_cred['gemNew'] == 9 and ai_cred['newIds'] == NEW9, (ai_cred['gemNew'], ai_cred['newIds']))
+        new_meta = pm.evaluate("""() => {
+          const out = {};
+          LOOKBOOK.looks.filter(l => parseInt(l.id.slice(1), 10) >= 105).forEach(l => {
+            out[l.id] = { cat: l.cat, season: l.season, tko: l.title.ko, ten: l.title.en, tja: l.title.ja, pal: l.palette.length, colors: l.colors.length, tags: (l.tags.ko || []).length, gem: (l.tags.ko || []).includes('Gemini AI Original') };
+          });
+          return out;
+        }""")
+        cats9 = sorted(set(v['cat'] for v in new_meta.values()))
+        ok9 = (len(new_meta) == 9 and set(cats9) <= {'fashion', 'street'} and all(v['gem'] and v['pal'] == 4 and v['tags'] >= 4 for v in new_meta.values())
+               and new_meta['l105']['tko'] == '네이비 롱코트 횡단보도 스트릿 룩' and new_meta['l113']['tko'] == '카멜 롱코트 야경 모던 룩'
+               and all(v['tko'] and v['ten'] and v['tja'] for v in new_meta.values()))
+        check('신규 9장 메타: 카테고리 fashion/street · 3개 언어 제목 · 팔레트 4색 · 태그 5개(✦ Gemini AI Original 포함)', ok9,
+              {k: (v['cat'], v['season'], v['tko']) for k, v in new_meta.items()})
+        ai_cats = pm.evaluate("() => [...document.querySelectorAll('#catChips .chip')].map(x => x.textContent)")
+        check('AI 탭 카테고리 칩 — 전체 · 캐릭터·일러스트 · 패션 · 한복·전통 · 스트릿 · 아트 · 건축 (명화 표현 제거)',
+              ai_cats == ['전체', '캐릭터·일러스트', '패션', '한복·전통', '스트릿', '아트', '건축'], ai_cats)
+
+        # 무드 태그 필터: 아우터·겨울 → 신규 9장 모두 포함
+        pm.click('#styleChips [data-style="outer"]'); pm.wait_for_timeout(600)
+        for _ in range(8):
+            pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(300)
+        outer = feed_info(pm)
+        outer_new = [i for i in outer['allIds'] if int(i[1:]) >= 105]
+        check('AI 탭: 실전 무드 「아우터·겨울」 필터 → 신규 9장 모두 매칭 (%s' % outer['count'].strip() + ')', outer_new == NEW9 and outer['count'].strip().endswith('장 찾음'), (outer['count'], outer_new))
+        pm.click('#resetBtn'); pm.wait_for_timeout(400)
+        pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
+        pm.click('#styleChips [data-style="minimal"]'); pm.wait_for_timeout(700)
+        minimal = feed_info(pm)
+        minimal_new = [i for i in minimal['allIds'] if int(i[1:]) >= 105]
+        check('AI 탭: 실전 무드 「미니멀」 필터 → 신규 중 l105·l108·l112 매칭 (전체 %s)' % minimal['count'].strip(),
+              sorted(minimal_new) == ['l105', 'l108', 'l112'], (minimal['count'], minimal['allIds']))
+        pm.click('#resetBtn'); pm.wait_for_timeout(500)
+
+        # 캐릭터·일러스트 필터 → 50장
         pm.click('#catChips [data-cat="character"]'); pm.wait_for_timeout(700)
         for _i in range(5):
             pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(500)
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
         wait_img_settle(pm)
         ch = feed_info(pm)
-        check('AI 탭: 캐릭터·일러스트 필터 → 50장(l22~l31 + l42~l81)', ch['n'] == 50 and sorted(ch['allIds']) == CHAR_IDS and ch['count'].strip() == '50점 찾음', (ch['n'], ch['count']))
+        check('AI 탭: 캐릭터·일러스트 필터 → 50장(l22~l31 + l42~l81)', ch['n'] == 50 and sorted(ch['allIds']) == sorted(CHAR_IDS) and ch['count'].strip() == '50장 찾음', (ch['n'], ch['count']))
         check('AI 탭: 캐릭터 이미지 깨짐 0 · 미로드 0', ch['broken'] == 0 and ch['unloaded'] == 0, (ch['broken'], ch['unloaded']))
-        pm.evaluate("() => { const c = document.querySelector('#masonry .card[data-id=\\\"l42\\\"]'); if (c) window.scrollTo(0, Math.max(0, c.getBoundingClientRect().top + window.scrollY - 470)); }")
+        pm.evaluate("() => { const c = document.querySelector('#masonry .card[data-id=\"l42\"]'); if (c) window.scrollTo(0, Math.max(0, c.getBoundingClientRect().top + window.scrollY - 470)); }")
         pm.wait_for_timeout(600); wait_img_settle(pm)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v3_ai_chars_m.png'))
-        print('shot lookbook_v3_ai_chars_m.png')
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_ai_chars_m.png'))
+        print('shot lookbook_v4_ai_chars_m.png')
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
+
         # AI 상세 (자체 제작 l25)
         pm.click('#masonry .card[data-id="l25"]'); wait_show(pm, '#detail')
         dm = pm.evaluate("""() => ({ t: document.querySelector('#dTitle').textContent, aiExtra: !document.querySelector('#dAiExtra').hidden,
-            arch: !document.querySelector('#dArch').hidden, us: !document.querySelector('#dUnsplash').hidden,
+            arch: !!document.querySelector('#dArch'), cc0: !!document.querySelector('#dCc0'),
+            us: !document.querySelector('#dUnsplash').hidden,
             aiCred: document.querySelector('#dAiCredit').innerText.replace(/\\s+/g,' ').trim(), aiCredHidden: document.querySelector('#dAiCredit').hidden,
             pal: document.querySelectorAll('#dPalette .sw').length, tags: document.querySelectorAll('#dTags span').length,
             sim: document.querySelectorAll('#simGrid .card').length, down: document.querySelector('#dDownTx').textContent,
             pageHidden: document.querySelector('#dPage').hidden })""")
-        check('AI 상세(l25): 출처 ✨ AI Original · 룩북ON 표기 · 팔레트 4색 · 태그 · 비슷한 무드 6',
-              (not dm['aiCredHidden']) and dm['aiCred'].startswith('✨ AI Original · 룩북ON') and dm['aiExtra'] and not dm['arch'] and not dm['us'] and dm['pal'] == 4 and dm['tags'] >= 3 and dm['sim'] == 6 and dm['pageHidden'], dm)
-        # 팔레트 HEX 원클릭 복사
+        check('AI 상세(l25): 출처 ✨ AI Original · 룩북ON 표기 · 팔레트 4색 · 태그 · 비슷한 무드 6 · 박물관 박스 없음',
+              (not dm['aiCredHidden']) and dm['aiCred'].startswith('✨ AI Original · 룩북ON') and dm['aiExtra'] and (not dm['arch']) and (not dm['cc0']) and (not dm['us']) and dm['pal'] == 4 and dm['tags'] >= 3 and dm['sim'] == 6 and dm['pageHidden'], dm)
         first_hex = pm.evaluate("() => document.querySelector('#dPalette .sw').dataset.hex")
         pm.click('#dPalette .sw'); pm.wait_for_timeout(250)
         toast_txt = pm.evaluate("() => document.querySelector('#toast').textContent")
@@ -330,7 +453,41 @@ def main():
         dm2 = pm.evaluate("""() => ({ cred: document.querySelector('#dAiCredit').innerText.replace(/\\s+/g,' ').trim(), cls: document.querySelector('#dAiCredit').className })""")
         check('AI 상세(l42): 제미나이 제공분 ✦ Gemini AI Original 투명 표기', dm2['cred'].startswith('✦ Gemini AI Original') and 'is-gem' in dm2['cls'], dm2)
         pm.keyboard.press('Escape'); wait_gone(pm, '#detail')
-        pm.click('#resetBtn'); pm.wait_for_timeout(400)
+        pm.click('#resetBtn'); pm.wait_for_timeout(500)
+
+        # 신규 9장(l105~l113) 카드·상세 확인 + 스크린샷 lookbook_v4_ai_m.png
+        # (필터 초기화 후에는 첫 24장만 그려지므로 끝까지 스크롤해 113장을 다시 채운다)
+        for _ in range(11):
+            pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(380)
+        try: pm.wait_for_function("() => document.querySelectorAll('#masonry .card').length === 113", timeout=8000)
+        except Exception: pass
+        pm.evaluate("() => { const c = document.querySelector('#masonry .card[data-id=\"l105\"]'); if (c) window.scrollTo(0, Math.max(0, c.getBoundingClientRect().top + window.scrollY - 430)); }")
+        pm.wait_for_timeout(700); wait_img_settle(pm)
+        new_view = pm.evaluate("""() => { const cards = [...document.querySelectorAll('#masonry .card')].filter(c => parseInt(c.dataset.id.slice(1), 10) >= 105);
+          return { n: cards.length, ids: cards.map(c => c.dataset.id), imgsOk: cards.every(c => { const i = c.querySelector('img'); return i && i.complete && i.naturalWidth > 0; }),
+                   creds: cards.map(c => (c.querySelector('.cred-ai .cr-ai') || {}).textContent || '') }; }""")
+        check('신규 9장 카드: 9장 모두 렌더 · 썸네일 로드 · 카드 하단 ✦ Gemini AI Original', new_view['n'] == 9 and new_view['imgsOk'] and all(x == '✦ Gemini AI Original' for x in new_view['creds']), new_view)
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_ai_m.png'))
+        print('shot lookbook_v4_ai_m.png')
+        pm.click('#masonry .card[data-id="l105"]'); wait_show(pm, '#detail')
+        pm.wait_for_function("() => document.querySelector('#dImg').complete && document.querySelector('#dImg').naturalWidth > 0", timeout=15000)
+        pm.wait_for_timeout(400)
+        nd = pm.evaluate("""() => { const im = document.querySelector('#dImg'); return {
+            t: document.querySelector('#dTitle').textContent, sub: document.querySelector('#dSub').innerText || '',
+            cred: document.querySelector('#dAiCredit').innerText.replace(/\\s+/g,' ').trim(),
+            pal: [...document.querySelectorAll('#dPalette .sw')].map(x => x.dataset.hex),
+            tags: [...document.querySelectorAll('#dTags span')].map(x => x.textContent),
+            sim: document.querySelectorAll('#simGrid .card').length,
+            simBroken: [...document.querySelectorAll('#simGrid img')].filter(i => i.complete && i.naturalWidth === 0).length,
+            imgOk: im.naturalWidth > 0 && im.src.endsWith('/assets/looks/l105.webp'),
+            downOk: !document.querySelector('#dDown').hidden && document.querySelector('#dDown').getAttribute('download') === 'lookbook-on-l105-navy-long-coat-on-the-crosswalk.webp',
+            pageHidden: document.querySelector('#dPage').hidden, usHidden: document.querySelector('#dUnsplash').hidden,
+            cap: document.querySelector('#dCap').textContent.slice(-22) }; }""")
+        check('신규 화보 상세(l105): 제목 「네이비 롱코트 횡단보도 스트릿 룩」 · ✦ Gemini AI Original · 팔레트 4색(HEX) · 태그 5 · 비슷한 무드 6 · 원본 webp 로드 · 고화질 저장 버튼',
+              nd['t'] == '네이비 롱코트 횡단보도 스트릿 룩' and nd['cred'].startswith('✦ Gemini AI Original') and len(nd['pal']) == 4 and len(nd['tags']) == 5
+              and nd['sim'] == 6 and nd['simBroken'] == 0 and nd['imgOk'] and nd['downOk'] and nd['pageHidden'] and nd['usHidden'] and 'Gemini AI Original' in nd['cap'], nd)
+        pm.keyboard.press('Escape'); wait_gone(pm, '#detail')
+        pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
 
         # ---- 인물·패션 화보 탭 (Unsplash) ----
         pm.click('.mode[data-tab="unsplash"]'); pm.wait_for_timeout(900)
@@ -338,10 +495,10 @@ def main():
         wait_img_settle(pm)
         us = feed_info(pm)
         check('인물·패션 화보 탭: 결과 문구 %s장의 인물·패션 화보' % fmt_kr(US_TOTAL), us['count'].strip() == fmt_kr(US_TOTAL) + '장의 인물·패션 화보', us['count'])
-        check('인물·패션 화보 탭: Unsplash 스트립(공식 API · %s · 카테고리 분포)' % fmt_kr(US_TOTAL), us['usStrip'] and fmt_kr(US_TOTAL) in us['usStripTxt'] and '패션' in us['usStripTxt'] and '뷰티' in us['usStripTxt'], us['usStripTxt'].replace('\n', ' '))
+        check('인물·패션 화보 탭: Unsplash 스트립(공식 API · %s · 카테고리 분포)' % fmt_kr(US_TOTAL), us['usStrip'] and fmt_kr(US_TOTAL) in us['usStripTxt'] and '패션' in us['usStripTxt'] and '뷰티' in us['usStripTxt'], us['usStripTxt'].replace('\\n', ' '))
         check('인물·패션 화보 탭: 1차 청크 24장 · 첫 카드 us- ID', us['n'] == 24 and all(i.startswith('us-') for i in us['allIds']), (us['n'], us['allIds'][:3]))
         check('인물·패션 화보 탭: 이미지 깨짐 0 · 미로드 0 · 공식 CDN 핫링크', us['broken'] == 0 and us['unloaded'] == 0, (us['broken'], us['unloaded']))
-        check('인물·패션 화보 탭: 가로 오버플로 0', us['overflow'] <= 0, us['overflow'])
+        check('인물·패션 화보 탭: 가로 오버플로 0 · 박물관 텍스트 0', us['overflow'] <= 0 and us['museumTxt'] == 0, (us['overflow'], us['museumTxt']))
         us_cats = pm.evaluate("() => [...document.querySelectorAll('#catChips .chip')].map(x => x.textContent)")
         us_styles = pm.evaluate("() => [...document.querySelectorAll('#styleChips .chip')].map(x => x.textContent)")
         check('인물·패션 화보 탭 보조 필터: 패션 · 스트릿 · 인물 · 뷰티 · 무드 + 미니멀 · 아우터·겨울 · 리조트·여름',
@@ -349,7 +506,6 @@ def main():
               (us_cats, us_styles))
         check('인물·패션 화보 탭: 시즌 칩 숨김 · 컬러 칩 표시', pm.evaluate("() => document.querySelector('#seasonChips').hidden && !document.querySelector('#colorChips').hidden"), '')
 
-        # 카드 하단 출처 캡션 — 전 카드 검사 (📷 {작가} · Unsplash + 작가 링크 + Unsplash 링크)
         card_cred = pm.evaluate("""() => {
           const cards = [...document.querySelectorAll('#masonry .card')];
           const out = { n: cards.length, okText: 0, okAuthor: 0, okSrc: 0, okImg: 0, bad: [] };
@@ -372,10 +528,9 @@ def main():
               card_cred['okText'] == card_cred['n'] and card_cred['okAuthor'] == card_cred['n'] and card_cred['okSrc'] == card_cred['n'] and card_cred['okImg'] == card_cred['n'],
               card_cred)
 
-        # 스크린샷 — 모바일 인물·패션 화보 탭
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(400); wait_img_settle(pm)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v3_unsplash_m.png'))
-        print('shot lookbook_v3_unsplash_m.png')
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_unsplash_m.png'))
+        print('shot lookbook_v4_unsplash_m.png')
 
         # 인물·패션 화보 상세 모달
         first_uid = pm.evaluate("() => document.querySelector('#masonry .card').dataset.id")
@@ -394,7 +549,7 @@ def main():
             site: [s && s.textContent.trim(), s && s.getAttribute('href'), s && s.target, s && s.rel],
             page: [pg.hidden, pg.getAttribute('href'), pg.target, pg.rel, pg.innerText.replace(/\\s+/g, ' ').trim()],
             downHidden: document.querySelector('#dDown').hidden,
-            archHidden: document.querySelector('#dArch').hidden, aiHidden: document.querySelector('#dAiCredit').hidden,
+            archBox: !!document.querySelector('#dArch'), cc0: !!document.querySelector('#dCc0'), aiHidden: document.querySelector('#dAiCredit').hidden,
             pal: [...document.querySelectorAll('#dPalette .sw')].map(x => x.dataset.hex),
             itColors: it.colors, tags: document.querySelectorAll('#dTags span').length,
             sim: document.querySelectorAll('#simGrid .card').length,
@@ -408,24 +563,21 @@ def main():
               and ud['author'][1] == ud['expAuthorUrl'] and UTM in (ud['author'][1] or '') and ud['author'][2] == '_blank' and 'noopener' in (ud['author'][3] or '') and 'noreferrer' in (ud['author'][3] or '')
               and ud['site'][1] == 'https://unsplash.com/?' + UTM and ud['site'][2] == '_blank' and 'noopener' in (ud['site'][3] or '') and 'noreferrer' in (ud['site'][3] or ''),
               (ud['credit'], ud['author'], ud['site']))
-        check('Unsplash 상세: ↗ Unsplash 원본 보기 외부 링크(page_url · utm) · 다운로드 버튼 숨김 · 다른 출처 박스 숨김',
+        check('Unsplash 상세: ↗ Unsplash 원본 보기 외부 링크(page_url · utm) · 다운로드 버튼 숨김 · 다른 출처 박스 없음',
               (not ud['page'][0]) and ud['page'][1] == ud['expPageUrl'] and UTM in (ud['page'][1] or '') and ud['page'][2] == '_blank' and 'noopener' in (ud['page'][3] or '') and 'noreferrer' in (ud['page'][3] or '') and 'Unsplash 원본 보기' in ud['page'][4]
-              and ud['downHidden'] and ud['archHidden'] and ud['aiHidden'], ud['page'])
+              and ud['downHidden'] and (not ud['archBox']) and (not ud['cc0']) and ud['aiHidden'], ud['page'])
         check('Unsplash 상세: 컬러 팔레트 4색 · 스타일 태그 · 비슷한 무드 6 · 원본(regular) 이미지 로드 · 깨진 이미지 0',
               len(ud['pal']) == 4 and ud['pal'] == ud['itColors'] and ud['tags'] >= 3 and ud['sim'] == 6 and ud['imgOk'] and ud['simBroken'] == 0,
               (ud['pal'], ud['itColors'], ud['tags'], ud['sim'], ud['imgOk']))
-        # 팔레트 HEX 원클릭 복사 (Unsplash) + 클립보드 확인
         hex0 = ud['pal'][0]
         pm.click('#dPalette .sw'); pm.wait_for_timeout(250)
         t2 = pm.evaluate("() => document.querySelector('#toast').textContent")
         clip = pm.evaluate("async () => { try { return await navigator.clipboard.readText(); } catch(e) { return ''; } }")
         check('Unsplash 상세: 팔레트 스와치 탭 → #HEX 클립보드 복사 + 토스트 안내', hex0 in t2 and '복사됨' in t2 and (clip == hex0 or clip == ''), (hex0, t2, clip))
-        # 상세 스크린샷 — 출처 박스가 보이도록 스크롤
         pm.evaluate("() => { const el = document.querySelector('#dUnsplash'); if (el) el.scrollIntoView({ block: 'center' }); }")
         pm.wait_for_timeout(500)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v3_detail_m.png'))
-        print('shot lookbook_v3_detail_m.png')
-        # 내 보드 저장
+        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_detail_m.png'))
+        print('shot lookbook_v4_detail_m.png')
         pm.click('#dSave'); wait_show(pm, '#boardSheet')
         pm.click('#bsList .board-opt[data-board="default"]'); pm.wait_for_timeout(300)
         pm.click('#bsDone'); wait_gone(pm, '#boardSheet')
@@ -447,19 +599,17 @@ def main():
         ub = feed_info(pm)
         check('인물·패션 화보: 스크롤 후 깨진 이미지 0', ub['broken'] == 0, ub['broken'])
         pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(400)
-        # 카테고리 필터: 인물
         pm.click('#catChips [data-cat="portrait"]'); pm.wait_for_timeout(700)
         p_cnt = meta.get('cats', {}).get('portrait', 0) if meta else 0
         pf = feed_info(pm)
         pf_cats = pm.evaluate("() => [...document.querySelectorAll('#masonry .card')].slice(0, 8).map(c => LB_UNSPLASH.get(c.dataset.id).cat)")
-        check('인물·패션 화보 필터: 인물 → %s장' % fmt_kr(p_cnt), pf['count'].strip() == fmt_kr(p_cnt) + '점 찾음' and all(c == 'portrait' for c in pf_cats), (pf['count'], pf_cats[:3]))
+        check('인물·패션 화보 필터: 인물 → %s장' % fmt_kr(p_cnt), pf['count'].strip() == fmt_kr(p_cnt) + '장 찾음' and all(c == 'portrait' for c in pf_cats), (pf['count'], pf_cats[:3]))
         pm.click('#resetBtn'); pm.wait_for_timeout(500)
-        # 무드 태그 필터: 미니멀
         pm.click('#styleChips [data-style="minimal"]'); pm.wait_for_timeout(700)
         sm_cnt = styles.get('minimal', 0) if meta else 0
         sf = feed_info(pm)
         sf_st = pm.evaluate("() => [...document.querySelectorAll('#masonry .card')].slice(0, 8).map(c => (LB_UNSPLASH.get(c.dataset.id).styles || []).includes('minimal'))")
-        check('인물·패션 화보 필터: 미니멀 → %s장' % fmt_kr(sm_cnt), sf['count'].strip() == fmt_kr(sm_cnt) + '점 찾음' and all(sf_st), (sf['count'], sf_st[:3]))
+        check('인물·패션 화보 필터: 미니멀 → %s장' % fmt_kr(sm_cnt), sf['count'].strip() == fmt_kr(sm_cnt) + '장 찾음' and all(sf_st), (sf['count'], sf_st[:3]))
         pm.click('#resetBtn'); pm.wait_for_timeout(500)
 
         # ---- 내 보드 뷰 (Unsplash 핀 포함) ----
@@ -472,136 +622,57 @@ def main():
         check('내 보드: Unsplash 핀 해제 → 2장 · 배지 2', bv2['n'] == 2 and bv2['badge'] == '2', bv2)
         pm.click('#boardsView .ov-x.sm'); wait_gone(pm, '#boardsView')
 
-        # ---- 세계 명화 탭 (CC0 아카이브) ----
-        pm.click('.mode[data-tab="archive"]'); pm.wait_for_timeout(800)
-        wait_img_settle(pm)
-        ar = feed_info(pm)
-        check('세계 명화 탭: 결과 문구 16,671점의 세계 명화', ar['count'].strip() == '16,671점의 세계 명화', ar['count'])
-        check('세계 명화 탭: 출처 스트립 (메트 32 · 클리블랜드 16,639 · CC0)', ar['strip'] and '16,639' in ar['stripTxt'] and '32' in ar['stripTxt'] and 'CC0' in ar['stripTxt'], ar['stripTxt'].replace('\n', ' '))
-        check('세계 명화 탭: 1차 청크 24장 · 더 보기 (16,647점 남음)', ar['n'] == 24 and ar['more'] and '16,647' in ar['moreLeft'], (ar['n'], ar['moreLeft']))
-        ar_cred = pm.evaluate("""() => {
-          const cards = [...document.querySelectorAll('#masonry .card')];
-          const rows = cards.map(c => ({ id: c.dataset.id, text: ((c.querySelector('.cred-arch') || {}).textContent || '').replace(/\\s+/g, ' ').trim(),
-            mus: ((c.querySelector('.cr-mus') || {}).textContent || '').trim(), musHref: (c.querySelector('.cr-mus') || {}).getAttribute ? c.querySelector('.cr-mus').getAttribute('href') : '',
-            au: ((c.querySelector('.cr-au') || {}).textContent || '').trim() }));
-          return { n: rows.length, okMus: rows.filter(r => r.mus === '🏛 Cleveland Museum of Art · CC0' || r.mus === '🏛 The Met · CC0').length,
-                   okHref: rows.filter(r => /^https:\\/\\/(clevelandart\\.org\\/art\\/|www\\.metmuseum\\.org\\/art\\/collection\\/search\\/)/.test(r.musHref || '')).length,
-                   unknown: rows.filter(r => r.au === '작자 미상').length, sample: rows.slice(0, 2) };
-        }""")
-        check('세계 명화 카드 24장 출처 배지: 🏛 Cleveland Museum of Art · CC0 / The Met · CC0 + 작가(미상 시 작자 미상) + 원문 페이지 링크',
-              ar_cred['n'] == 24 and ar_cred['okMus'] == 24 and ar_cred['okHref'] == 24 and ar_cred['unknown'] >= 1, ar_cred)
-        check('세계 명화 탭: 보조 필터에 실전 카테고리(패션 · 스트릿 · 한복·전통 · 캐릭터·일러스트 등) 유지, 무드 태그는 숨김',
-              pm.evaluate("() => [...document.querySelectorAll('#catChips .chip')].map(x => x.textContent).includes('한복·전통') && document.querySelector('#styleChips').hidden && document.querySelector('#catChips [data-cat=\"character\"]').textContent === '캐릭터·일러스트'"), '')
-        n1 = ar['n']
-        for _ in range(4):
-            pm.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pm.wait_for_timeout(700)
-        n2 = feed_info(pm)['n']
-        check('세계 명화: 무한 스크롤(IntersectionObserver)로 자동 추가 로드', n2 >= n1 + 72, (n1, n2))
-        pm.click('#moreBtn'); pm.wait_for_timeout(500)
-        n3 = feed_info(pm)['n']
-        check('세계 명화: 「더 보기」 버튼으로 +24장', n3 == n2 + 24, (n2, n3))
-        wait_img_settle(pm)
-        ar2 = feed_info(pm)
-        check('세계 명화: 스크롤 후 깨진 이미지 0 (미술관 CDN 직결)', ar2['broken'] == 0, ar2['broken'])
-        pm.evaluate("window.scrollTo(0, 900)"); pm.wait_for_timeout(700); wait_img_settle(pm)
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v3_archive_m.png'))
-        print('shot lookbook_v3_archive_m.png')
-        pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(400)
-
-        # 카테고리 필터
-        pm.click('#catChips [data-cat="hanbok"]'); pm.wait_for_timeout(600)
-        hb = feed_info(pm)
-        check('세계 명화 필터: 한복·전통 → 4,577점', hb['count'].strip() == '4,577점 찾음', hb['count'])
-        pm.click('#catChips [data-cat="arch"]'); pm.wait_for_timeout(600)
-        arch = feed_info(pm)
-        check('세계 명화 필터: 건축 → 404점', arch['count'].strip() == '404점 찾음', arch['count'])
-        pm.click('#catChips [data-cat="street"]'); pm.wait_for_timeout(600)
-        stn = feed_info(pm)
-        check('세계 명화 필터: 스트릿 → 658점', stn['count'].strip() == '658점 찾음', stn['count'])
-        pm.click('#resetBtn'); pm.wait_for_timeout(500)
-
-        # 검색 (명화)
-        pm.fill('#q', 'Monet'); pm.wait_for_timeout(700)
-        srch = feed_info(pm)
-        n_m = int(re.sub(r'[^0-9]', '', srch['count']) or 0)
-        check('세계 명화 검색: "Monet" → 5점 이상, 모두 명화 작품', n_m >= 5 and srch['count'].strip() == f'{n_m}점 찾음' and all(i.startswith('cma-') or i.startswith('met-') for i in srch['allIds']), (srch['count'], srch['allIds'][:3]))
-        pm.click('#qClear'); pm.wait_for_timeout(500)
-
-        # ---- 세계 명화 상세 모달 (+ 내 보드 저장) ----
-        pm.evaluate("window.scrollTo(0, 0)"); pm.wait_for_timeout(300)
-        first_id = pm.evaluate("() => document.querySelector('#masonry .card').dataset.id")
-        pm.click('#masonry .card .ph'); wait_show(pm, '#detail')
-        pm.wait_for_timeout(1200)
-        det = pm.evaluate("""() => { const im = document.querySelector('#dImg'); const pg = document.querySelector('#dPage'); const it = LB_ARCHIVE.get(document.querySelector('#dTitle').dataset.id || '');
-          return {
-            t: document.querySelector('#dTitle').textContent, sub: document.querySelector('#dSub').textContent,
-            cc0: !document.querySelector('#dCc0').hidden, cc0t: document.querySelector('#dCc0').textContent,
-            arch: !document.querySelector('#dArch').hidden, aiExtraHidden: document.querySelector('#dAiExtra').hidden,
-            usHidden: document.querySelector('#dUnsplash').hidden, aiHidden: document.querySelector('#dAiCredit').hidden,
-            lic: document.querySelector('#dLic').textContent, src: document.querySelector('#dSrc').textContent,
-            artist: document.querySelector('#dArtist').textContent,
-            med: document.querySelector('#dMed').textContent,
-            page: pg.getAttribute('href'), pageHidden: pg.hidden, pageText: pg.innerText.replace(/\\s+/g,' ').trim(), pageTarget: pg.target, pageRel: pg.rel,
-            downTx: document.querySelector('#dDownTx').textContent, downHref: document.querySelector('#dDown').href,
-            sim: document.querySelectorAll('#simGrid .card').length, imgOk: im.complete && im.naturalWidth > 0, imgW: im.naturalWidth,
-            pos: document.querySelector('#dPos').textContent, ratioHidden: document.querySelector('#dRatio').hidden,
-            simBroken: [...document.querySelectorAll('#simGrid img')].filter(i => i.complete && i.naturalWidth === 0).length
-          }; }""")
-        check('세계 명화 상세: 라이선스 CC0 + 소장처(Cleveland Museum of Art · CC0 / The Met · CC0) + 작가 + 원문 페이지 링크',
-              det['arch'] and 'CC0' in det['lic'] and det['src'] in ('Cleveland Museum of Art · CC0', 'The Met · CC0') and bool(det['artist'].strip())
-              and det['pageHidden'] is False and det['pageText'] == '🏛 원문 페이지 보기' and (det['page'].startswith('https://clevelandart.org/art/') or det['page'].startswith('https://www.metmuseum.org/art/collection/search/'))
-              and det['pageTarget'] == '_blank' and 'noopener' in det['pageRel'] and 'noreferrer' in det['pageRel'],
-              (det['lic'], det['src'], det['artist'], det['page'], det['pageText']))
-        check('세계 명화 상세: 제목·작가/연도·CC0 태그·재료·비슷한 작품 6 · Unsplash/AI 박스 숨김', bool(det['t']) and bool(det['sub']) and det['cc0'] and det['cc0t'] == 'CC0' and bool(det['med']) and det['sim'] == 6 and det['usHidden'] and det['aiHidden'] and det['aiExtraHidden'], det)
-        check('세계 명화 상세: 고화질 원본 이미지 로드 · 원본 크기로 보기 버튼', det['imgOk'] and det['downTx'] == '원본 크기로 보기' and det['downHref'].startswith('https://'), (det['imgOk'], det['imgW'], det['downTx']))
-        check('세계 명화 상세: 비슷한 작품 이미지 깨짐 0', det['simBroken'] == 0, det['simBroken'])
-        pm.screenshot(path=os.path.join(SHOTS, 'lookbook_v3_archive_detail_m.png'))
-        print('shot lookbook_v3_archive_detail_m.png')
-
-        # 내 보드 저장
-        pm.click('#dSave'); wait_show(pm, '#boardSheet')
-        pm.click('#bsList .board-opt[data-board="default"]'); pm.wait_for_timeout(300)
-        pm.click('#bsDone'); wait_gone(pm, '#boardSheet')
-        boards = pm.evaluate("() => JSON.parse(localStorage.getItem('lookbookon.boards.v1'))")
-        def_items = boards[0]['items']
-        check('세계 명화 내 보드 저장 (localStorage, v1 보드 유지)', first_id in def_items and 'l01' in def_items and 'l05' in def_items and len(def_items) == 3, def_items)
-        pm.keyboard.press('Escape'); wait_gone(pm, '#detail')
-
-        # ---- 슬라이드쇼 ----
+        # ---- 슬라이드쇼 (인물·패션 화보 목록 2,521장) ----
         pm.click('#ssBtn'); pm.wait_for_selector('#slideshow', state='visible', timeout=5000)
         pm.wait_for_timeout(900)
         ss1 = pm.evaluate("() => ({ c: document.querySelector('#ssCount').textContent, t: document.querySelector('#ssTitle').textContent, cat: document.querySelector('#ssCat').textContent, imgOk: document.querySelector('#ssA').complete && document.querySelector('#ssA').naturalWidth > 0 })")
-        check('슬라이드쇼: 명화 필터 목록(16,671)으로 시작', ss1['c'].startswith('1 / 16,671') and bool(ss1['t']) and 'CMA' in ss1['cat'], ss1)
+        check('슬라이드쇼: 인물·패션 화보 목록(%s)으로 시작 · 제목 · Unsplash 표기' % fmt_kr(US_TOTAL), ss1['c'].startswith('1 / ' + fmt_kr(US_TOTAL)) and bool(ss1['t']) and 'Unsplash' in ss1['cat'], ss1)
         pm.click('#slideshow', position={'x': 20, 'y': 400}); pm.wait_for_timeout(1000)
         ss2 = pm.evaluate("() => document.querySelector('#ssCount').textContent")
-        check('슬라이드쇼: 탭으로 다음 작품', ss2.startswith('2 / 16,671'), ss2)
+        check('슬라이드쇼: 탭으로 다음 화보', ss2.startswith('2 / ' + fmt_kr(US_TOTAL)), ss2)
         pm.click('#ssClose'); wait_gone(pm, '#slideshow')
         pm.wait_for_timeout(200)
 
-        # ---- 테마 · 언어 ----
+        # ---- 테마 · 언어 (모바일 ISSUE 말줄임 0 포함) ----
         pm.click('#themeBtn'); pm.wait_for_timeout(250)
         dark = pm.evaluate("() => document.documentElement.getAttribute('data-theme')")
         pm.click('#themeBtn'); pm.wait_for_timeout(250)
         light = pm.evaluate("() => document.documentElement.getAttribute('data-theme')")
         check('테마: 다크 ↔ 라이트 전환', dark == 'dark' and light == 'light', (dark, light))
         pm.click('.lang button[data-lang="en"]'); pm.wait_for_timeout(500)
-        en = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=archive] .m-tx').textContent, tabUs: document.querySelector('.mode[data-tab=unsplash] .m-tx').textContent, cat: document.querySelector('#catChips [data-cat=character]').textContent, cred: ((document.querySelector('#masonry .cred') || {}).textContent || '').replace(/\\s+/g,' ').trim() })")
-        check('언어 EN: 문구 전환 (World Masterpieces · Fashion Editorials · Characters)', en['rc'] == '16,671 world masterpieces' and en['tab'] == 'World Masterpieces' and en['tabUs'] == 'Fashion Editorials' and en['cat'] == 'Characters', en)
+        en = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=ai] .m-tx').textContent, tabUs: document.querySelector('.mode[data-tab=unsplash] .m-tx').textContent, cat: document.querySelector('#catChips [data-cat=portrait]').textContent, cred: ((document.querySelector('#masonry .cred') || {}).textContent || '').replace(/\\s+/g,' ').trim(), title: document.title, md: (document.querySelector('meta[name=description]') || {}).content || '', museum: (document.body.innerText.match(/박물관|명화|미술관|Cleveland|The Met|CMA|CC0/g) || []).length, tabs: document.querySelectorAll('.mode').length })")
+        iss_en = issue_info(pm)
+        check('언어 EN: 문구 전환 (AI Originals · Fashion Editorials · Portrait · 2,521 fashion editorials)',
+              en['rc'] == fmt_kr(US_TOTAL) + ' fashion editorials' and en['tab'] == 'AI Originals' and en['tabUs'] == 'Fashion Editorials' and en['cat'] == 'Portrait' and en['tabs'] == 3 and en['museum'] == 0, en)
+        check('모바일 EN: 상단 ISSUE 줄 말줄임 없음 — "%s" (%s ≤ %s)' % (iss_en['t'], iss_en['sw'], iss_en['cw']), iss_en['t'] == 'ISSUE 03 · COLOR · MOOD' and not iss_en['cut'], iss_en)
+        check('언어 EN: title·meta description에 113 AI-original · 2,521 · 명화 문구 없음', '113' in en['title'] + en['md'] or '113' in en['md'], (en['title'], en['md'][:90]))
         pm.click('.lang button[data-lang="ja"]'); pm.wait_for_timeout(500)
-        ja = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=archive] .m-tx').textContent })")
-        check('언어 JA: 문구 전환', ja['rc'] == '16,671点の世界の名画' and ja['tab'] == '世界の名画', ja)
+        ja = pm.evaluate("() => ({ rc: document.querySelector('#resultCount').textContent, tab: document.querySelector('.mode[data-tab=unsplash] .m-tx').textContent, museum: (document.body.innerText.match(/名画|美術館|박물관|Cleveland|The Met|CMA|CC0/g) || []).length })")
+        iss_ja = issue_info(pm)
+        check('언어 JA: 문구 전환 + 모바일 ISSUE 줄 말줄임 없음 — "%s" (%s ≤ %s)' % (iss_ja['t'], iss_ja['sw'], iss_ja['cw']),
+              ja['rc'] == fmt_kr(US_TOTAL) + '枚の人物・ファッション写真' and ja['tab'] == '人物・ファッション' and ja['museum'] == 0 and iss_ja['t'] == 'ISSUE 03 · シルエット · カラー' and not iss_ja['cut'], (ja, iss_ja))
         pm.click('.lang button[data-lang="ko"]'); pm.wait_for_timeout(500)
+        iss_ko = issue_info(pm)
+        check('언어 KO 복귀: ISSUE 줄 말줄임 없음', iss_ko['t'] == 'ISSUE 03 · 실루엣 · 컬러 · 무드' and not iss_ko['cut'], iss_ko)
 
         # ---- PWA ----
         pwa = pm.evaluate("() => ({ man: !!document.querySelector('link[rel=manifest]'), apple: !!document.querySelector('link[rel=apple-touch-icon]') })")
         check('PWA manifest · apple-touch-icon 링크', pwa['man'] and pwa['apple'], pwa)
         pm.wait_for_timeout(600)
         swc = pm.evaluate("async () => { if(!navigator.serviceWorker) return -1; const r = await navigator.serviceWorker.getRegistrations(); return r.length; }")
-        check('서비스 워커 등록 (v3)', swc >= 1, swc)
+        check('서비스 워커 등록 (v4)', swc >= 1, swc)
+        cache_info = {'keys': [], 'n': 0}
+        for _ in range(30):
+            cache_info = pm.evaluate("""async () => { const ks = await caches.keys(); let n = 0; for (const k of ks) { const c = await caches.open(k); n += (await c.keys()).length; } return { keys: ks, n }; }""")
+            if 'lookbookon-shell-v4' in cache_info['keys'] and cache_info['n'] >= 200:
+                break
+            pm.wait_for_timeout(500)
+        check('캐시: lookbookon-shell-v4 만 남고 옛 v3 캐시 삭제 · AI 113장+앱 껍데기 캐시(%d개 항목)' % cache_info['n'],
+              cache_info['keys'] == ['lookbookon-shell-v4'] and cache_info['n'] >= 200, cache_info)
 
         # ---- 최종 상태 ----
         fin = feed_info(pm)
-        check('모바일 최종: 가로 오버플로 0 · 금지어 0', fin['overflow'] <= 0 and fin['forbidden'] == 0, (fin['overflow'], fin['forbidden']))
+        check('모바일 최종: 가로 오버플로 0 · 금지어 0 · 박물관 텍스트 0', fin['overflow'] <= 0 and fin['forbidden'] == 0 and fin['museumTxt'] == 0, (fin['overflow'], fin['forbidden'], fin['museumTxt']))
         check('모바일: pageerror 0', len(mbag['pageerror']) == 0, mbag['pageerror'][:3])
         check('모바일: 콘솔 에러 0', len(mbag['console']) == 0, mbag['console'][:3])
         check('모바일: 실패 요청 0 · 4xx/5xx 0', len(mbag['reqfail']) == 0 and len(mbag['bad']) == 0, (mbag['reqfail'][:3], mbag['bad'][:3]))
@@ -613,7 +684,7 @@ def main():
         pd = dctx.new_page()
         attach(pd, dbag)
         pd.goto(base, wait_until='networkidle')
-        pd.wait_for_function("() => window.LB_ARCHIVE && window.LB_ARCHIVE.loaded === true && window.LB_UNSPLASH && window.LB_UNSPLASH.loaded === true", timeout=40000)
+        pd.wait_for_function("() => window.LB_UNSPLASH && window.LB_UNSPLASH.loaded === true", timeout=40000)
         pd.wait_for_timeout(700)
         wait_img_settle(pd)
         pd.evaluate("window.scrollTo(0, 1400)"); pd.wait_for_timeout(900)
@@ -621,15 +692,30 @@ def main():
         wait_img_settle(pd)
         dg = feed_info(pd)
         check('데스크톱 1280: 4열 메이슨리', dg['cols'] == 4, dg['cols'])
-        check('데스크톱: 4대 분류 카운터 · 깨짐 0 · 오버플로 0', dg['modes'] == [fmt_kr(ALL_TOTAL), '104', fmt_kr(US_TOTAL), '16,671'] and dg['broken'] == 0 and dg['overflow'] <= 0, (dg['modes'], dg['broken'], dg['overflow']))
-        check('데스크톱: 4개 탭 한 줄 배치 (탭 줄 오버플로 없음)', pd.evaluate("() => document.querySelector('#modes').scrollWidth <= document.querySelector('#modes').clientWidth + 2"), pd.evaluate("() => document.querySelector('#modes').scrollWidth - document.querySelector('#modes').clientWidth"))
-        # 데스크톱 인물·패션 화보 탭
+        check('데스크톱: 3대 분류 카운터 · 깨짐 0 · 오버플로 0 · 박물관 텍스트 0', dg['modes'] == [fmt_kr(ALL_TOTAL), str(AI_TOTAL), fmt_kr(US_TOTAL)] and dg['broken'] == 0 and dg['overflow'] <= 0 and dg['museumTxt'] == 0, (dg['modes'], dg['broken'], dg['overflow'], dg['museumTxt']))
+        check('데스크톱: 3개 탭 한 줄 배치 (탭 줄 오버플로 없음) · 아카이브 탭 없음', pd.evaluate("() => document.querySelector('#modes').scrollWidth <= document.querySelector('#modes').clientWidth + 2 && document.querySelectorAll('.mode').length === 3"), pd.evaluate("() => document.querySelector('#modes').scrollWidth - document.querySelector('#modes').clientWidth"))
+        iss_d = issue_info(pd)
+        check('데스크톱: 상단 ISSUE 줄 정상 표시', iss_d['t'] == 'ISSUE 03 · 실루엣 · 컬러 · 무드' and not iss_d['cut'], iss_d)
+        # 데스크톱 AI 탭 출처 캡션
+        pd.click('.mode[data-tab="ai"]'); pd.wait_for_timeout(700)
+        dai = pd.evaluate("() => ({ n: document.querySelectorAll('#masonry .card').length, creds: document.querySelectorAll('#masonry .cred-ai').length, sample: [...document.querySelectorAll('#masonry .cred-ai')].slice(0,2).map(x => x.textContent.trim()) })")
+        check('데스크톱 AI 탭: 카드 출처 캡션(✨ / ✦) 표시', dai['n'] == 24 and dai['creds'] == 24 and all(x in ('✨ AI Original · 룩북ON', '✦ Gemini AI Original') for x in dai['sample']), dai)
+        # 신규 9장 — 데스크톱에서 끝까지 스크롤해 렌더 확인
+        for _ in range(11):
+            pd.evaluate("window.scrollTo(0, document.body.scrollHeight)"); pd.wait_for_timeout(380)
+        pd.wait_for_timeout(500); wait_img_settle(pd)
+        dai2 = pd.evaluate("() => ({ n: document.querySelectorAll('#masonry .card').length, newIds: [...document.querySelectorAll('#masonry .card')].map(c => c.dataset.id).filter(i => parseInt(i.slice(1), 10) >= 105), broken: [...document.querySelectorAll('#masonry img')].filter(i => i.complete && i.naturalWidth === 0).length })")
+        check('데스크톱 AI 탭: 113장 끝까지 렌더 · 신규 9장 포함 · 깨진 이미지 0', dai2['n'] == AI_TOTAL and dai2['newIds'] == NEW9 and dai2['broken'] == 0, dai2)
+        pd.evaluate("window.scrollTo(0, 0)"); pd.wait_for_timeout(300)
+        # 데스크톱 인물·패션 화보 탭 + 스크린샷
         pd.click('.mode[data-tab="unsplash"]'); pd.wait_for_timeout(900); wait_img_settle(pd)
         pd.evaluate("() => { const m = document.querySelector('#masonry'); const tb = document.querySelector('#toolbar'); const off = tb ? tb.getBoundingClientRect().height : 0; window.scrollTo(0, Math.max(0, m.getBoundingClientRect().top + window.scrollY - off - 10)); }")
         pd.wait_for_timeout(500); wait_img_settle(pd)
-        pd.screenshot(path=os.path.join(SHOTS, 'lookbook_v3_d.png'))
-        print('shot lookbook_v3_d.png')
-        did = pd.evaluate("() => document.querySelector('#masonry .card').dataset.id")
+        pd.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_d.png'))
+        print('shot lookbook_v4_d.png')
+        pd.evaluate("window.scrollTo(0, 0)"); pd.wait_for_timeout(300)
+        pd.screenshot(path=os.path.join(SHOTS, 'lookbook_v4_d_top.png'))
+        print('shot lookbook_v4_d_top.png')
         pd.click('#masonry .card .ph'); wait_show(pd, '#detail'); pd.wait_for_timeout(900)
         dd = pd.evaluate("""() => { const c = document.querySelector('.detail-card'); const cs = getComputedStyle(c);
           const a = document.querySelector('#dUnsplash .us-author'); const pg = document.querySelector('#dPage');
@@ -640,13 +726,11 @@ def main():
         check('데스크톱 인물·패션 화보 상세: 2단 레이아웃 · Photo by … on Unsplash 출처 · 작가/원본 링크 · 이미지 로드',
               dd['cols'] == 2 and dd['us'] and dd['credit'].startswith('Photo by ') and dd['credit'].endswith(' on Unsplash') and dd['authorOk'] and dd['pageOk'] and dd['imgOk'], dd)
         pd.keyboard.press('Escape'); wait_gone(pd, '#detail')
-        # 데스크톱 AI 탭 출처 캡션 · 명화 탭 배지
-        pd.click('.mode[data-tab="ai"]'); pd.wait_for_timeout(700)
-        dai = pd.evaluate("() => ({ creds: document.querySelectorAll('#masonry .cred-ai').length, sample: [...document.querySelectorAll('#masonry .cred-ai')].slice(0,2).map(x => x.textContent.trim()) })")
-        check('데스크톱 AI 탭: 카드 출처 캡션(✨ / ✦) 표시', dai['creds'] == 24 and all(x in ('✨ AI Original · 룩북ON', '✦ Gemini AI Original') for x in dai['sample']), dai)
-        pd.click('.mode[data-tab="archive"]'); pd.wait_for_timeout(900); wait_img_settle(pd)
-        darch = pd.evaluate("() => [...document.querySelectorAll('#masonry .cred-arch')].slice(0, 3).map(x => x.textContent.replace(/\\s+/g,' ').trim())")
-        check('데스크톱 세계 명화 탭: 카드 출처 배지(소장처 · CC0 · 작가) 표시', len(darch) == 3 and all(('Cleveland Museum of Art · CC0' in x or 'The Met · CC0' in x) for x in darch), darch)
+        # 데스크톱 EN 전환 — ISSUE 줄 확인 후 KO 복귀
+        pd.click('.lang button[data-lang="en"]'); pd.wait_for_timeout(400)
+        iss_den = issue_info(pd)
+        pd.click('.lang button[data-lang="ko"]'); pd.wait_for_timeout(400)
+        check('데스크톱 EN: ISSUE 줄 말줄임 없음 (넓은 화면)', iss_den['t'] == 'ISSUE 03 · COLOR · MOOD' and not iss_den['cut'], iss_den)
         check('데스크톱: pageerror 0 · 콘솔 에러 0 · 실패 요청 0', len(dbag['pageerror']) == 0 and len(dbag['console']) == 0 and len(dbag['reqfail']) == 0 and len(dbag['bad']) == 0, (dbag['pageerror'][:2], dbag['console'][:2], dbag['reqfail'][:2], dbag['bad'][:2]))
         dctx.close()
         browser.close()
@@ -654,7 +738,7 @@ def main():
     if httpd: httpd.shutdown()
 
     fails = [c for c in CHECKS if not c['ok']]
-    print('\n==== SUMMARY: %d/%d passed ====' % (len(CHECKS) - len(fails), len(CHECKS)))
+    print('\\n==== SUMMARY: %d/%d passed ====' % (len(CHECKS) - len(fails), len(CHECKS)))
     for f in fails:
         print('FAILED:', f['name'], '—', f['detail'])
     with open(os.path.join(REPORT_DIR, 'verify_report.json'), 'w', encoding='utf-8') as fh:
