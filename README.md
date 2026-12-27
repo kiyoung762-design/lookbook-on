@@ -1,6 +1,6 @@
-# 룩북ON (LOOKBOOK ON) v6 — 실루엣 · 컬러 · 무드 레퍼런스
+# 룩북ON (LOOKBOOK ON) v7 — 실루엣 · 컬러 · 무드 레퍼런스
 
-**인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 370장 + Unsplash 인물·패션 화보 3,858장(합계 4,228장)을
+**인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 380장 + Unsplash 인물·패션 화보 3,858장(합계 4,238장)을
 핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
 
 - 라이브: https://kiyoung762-design.github.io/lookbook-on/
@@ -20,13 +20,17 @@
 > `sw.js` 캐시 `lookbookon-shell-v6`, 자산 `?v=6`.
 >
 > 2026-12-27 한국 여성 화보: 1차(10시) **+687장** → 2차(12시) **+650장** — Unsplash 2,521 → **3,858장**, 전체 3,578 → **4,228장**.
+>
+> v7(2026-12-27): **`멋진 남성 일러스트 10장` 메일 10장 추가** — `AI 오리지널` 370 → **380장**, 전체 4,228 → **4,238장**.
+> 메일(`1a2b57b5ea6cf5c6`, 12:11)의 첨부 10장을 원본 864×1152 그대로 `webp` + 썸네일 560px로만 변환해 `l371~l380`(`character`)에 추가했습니다. SHA-256/dHash 중복 0 · 크롭·표식 제거 0(우하단 ✦ 표식 유지).
+> 메일 본문에 생성 모델 표기가 없어 `✦ AI Original · 산이`로 투명하게 표기합니다. `sw.js` 캐시 `lookbookon-shell-v7`, 자산 `?v=7`.
 
 ## 3대 분류 (상단 탭)
 
 | 탭 | 내용 | 개수 | 출처 표기 |
 |---|---|---|---|
-| **전체** | 두 세계를 섞은 믹스 피드 (AI 오리지널 → 인물·패션 화보) | 4,228 | 카드 하단 캡션 줄 |
-| **✨ AI 오리지널** | 자체 제작 41장 + 기영님 제공 Gemini AI Original 129장(채팅 57 포함) + 산이 메일 AI 오리지널 200장(실사 50 · 일러스트 150) | 370 | `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` / `✦ AI Original · 산이` (원본 그대로) |
+| **전체** | 두 세계를 섞은 믹스 피드 (AI 오리지널 → 인물·패션 화보) | 4,238 | 카드 하단 캡션 줄 |
+| **✨ AI 오리지널** | 자체 제작 41장 + 기영님 제공 Gemini AI Original 129장(채팅 57 포함) + 산이 메일 AI 오리지널 210장(실사 50 · 일러스트 150 · 남성 일러스트 10) | 380 | `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` / `✦ AI Original · 산이` (원본 그대로) |
 | **📸 인물·패션 화보** | Unsplash 공식 API 고화질 인물·패션·스트릿 화보 | 3,858 | 카드 `📷 {작가} · Unsplash` · 상세 `Photo by {작가} on Unsplash` (작가 프로필 링크 + Unsplash 링크, utm) |
 
 ### 보조 필터 (탭 아래 칩 — 실제 남은 항목만)
@@ -67,13 +71,14 @@ python3 lookbook-on/scripts/fetch_unsplash.py --purge-brands  # 기존 데이터
 - 새 사진은 같은 브랜드 필터 · 유료 제외 · `styles`(미니멀/아우터/리조트) 태그 · 4색 팔레트 · 컬러 키 매핑을 거쳐 샤드에 다시 쓰입니다.
 - 쿼리 103개(기본 56개: 패션·스트릿·인물·뷰티·무드 + 한국 여성 전용 47개)를 페이지 커서가 작은 순서대로 라운드로빈 호출합니다. `--preset korean`은 한국 여성 전용 47개만, `--preset base`는 기본 56개만 호출합니다(기본값 `all`).
 
-## AI 오리지널 370장
+## AI 오리지널 380장
 
-- **자체 제작 41장**(l01~l41) + **기영님 제공 Gemini 129장**(l42~l113 기존 72장 + 채팅 대기 l314~l370 57장) + **산이 메일 200장**(l114~l313).
+- **자체 제작 41장**(l01~l41) + **기영님 제공 Gemini 129장**(l42~l113 기존 72장 + 채팅 대기 l314~l370 57장) + **산이 메일 210장**(l114~l313 + l371~l380).
+  - **2026-12-27 `멋진 남성 일러스트 10장` 메일 10장**(l371~l380, `character` 10): 가을 파리 롱코트 · 노을 해안도로 모터사이클 · 파리 카페 테라스 · 네온 골목 테크웨어 · 노을 옥상 후디 · 별빛 기사 · 서재 크림 니트 · 벚꽃 한복 · 스포트라이트 라이브 · 비 오는 거리 트렌치코트. 메일 본문에 생성 모델 표기가 없어 `✦ AI Original · 산이` 표기, 우하단 ✦ 표식은 그대로 둡니다.
   - **2026-12-27 `[산이]` 메일 200장**: 실사 여성 인물·화보 50장(l114~l163, `fashion` 41 · `street` 8 · `hanbok` 1) + 귀여운 여자 일러스트 150장(l164~l313, `character` 145 · `hanbok` 4 · `fashion` 1). 메일 본문에는 생성 모델 표기가 없어 `✦ AI Original · 산이`로 투명하게 표기합니다(상세 모달에 “메일 본문에는 생성 모델이 명시되지 않아 제공처만 표기” 안내).
   - **채팅 대기 Gemini 57장**(l314~l370): 동화풍 일러스트 24장(`character`) + 수채화 패션 스케치·룩 33장(`fashion`) — `✦ Gemini AI Original` 표기, 원본의 ✦ 표식 유지.
   - **서울 스트릿 데일리룩 9장**(l105~l113)은 2026-12-27 1차 추가분(`fashion` 4 · `street` 5).
-- 분포: `character` 219 · `fashion` 104 · `street` 23 · `hanbok` 11 · `arch` 7 · `art` 6.
+- 분포: `character` 229 · `fashion` 104 · `street` 23 · `hanbok` 11 · `arch` 7 · `art` 6.
 - 상세 모달에 `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` / `✦ AI Original · 산이` 출처 표기가 들어가며, 원본 이미지는 크롭하거나 표식을 지우지 않았습니다.
 
 ## 구조
@@ -81,15 +86,15 @@ python3 lookbook-on/scripts/fetch_unsplash.py --purge-brands  # 기존 데이터
 ```
 index.html            앱 셸 (3대 분류 탭 · 보조 필터 · Unsplash 스트립 · 상세 출처 박스)
 css/app.css           웜 아이보리 매거진 테마 + 출처 캡션/상세 스타일
-js/looks-data.js      AI 오리지널 370장 메타데이터 (제목·캡션·태그 KO/EN/JA, 팔레트, 카테고리·시즌·컬러·비율)
+js/looks-data.js      AI 오리지널 380장 메타데이터 (제목·캡션·태그 KO/EN/JA, 팔레트, 카테고리·시즌·컬러·비율)
 js/unsplash.js        Unsplash 화보 로더 (meta → 샤드 병렬 로드)
 js/i18n.js            KO / EN / JA 문구
 js/app.js             3탭 · 필터(카테고리/무드/시즌/컬러) · 메이슨리 · 무한 스크롤 · 출처 캡션 · 상세 모달 · 내 보드 · 슬라이드쇼
 data/unsplash_*.json  Unsplash 화보 메타데이터 샤드 + meta 인덱스 (이미지 미포함)
 scripts/fetch_unsplash.py  Unsplash 수집·병합·브랜드 필터·스타일 태그 스크립트 (환경변수 UNSPLASH_ACCESS_KEY)
-assets/looks/         AI 오리지널 원본 webp 370장 (l01~l370) · t/ 썸네일(가로 560)
+assets/looks/         AI 오리지널 원본 webp 380장 (l01~l380) · t/ 썸네일(가로 560)
 icons/                PWA·파비콘 아이콘 8종
-manifest.json · sw.js sw.js v6: lookbookon-shell-v6 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시(v1~v5) 삭제 + 자동 새로고침)
+manifest.json · sw.js sw.js v7: lookbookon-shell-v7 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시(v1~v6) 삭제 + 자동 새로고침)
 tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷
 ```
 
@@ -108,10 +113,10 @@ LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/
 LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/tools/verify.py https://kiyoung762-design.github.io/lookbook-on/
 ```
 
-검증 항목에는 3대 분류 탭(전체 4,228 · AI 오리지널 370 · 인물·패션 화보 3,858) · 삭제한 외부 컬렉션 잔존 텍스트 0건(화면·코드·저장소) ·
+검증 항목에는 3대 분류 탭(전체 4,238 · AI 오리지널 380 · 인물·패션 화보 3,858) · 삭제한 외부 컬렉션 잔존 텍스트 0건(화면·코드·저장소) ·
 Unsplash 3,858장 무한 스크롤 · 명품 브랜드명 0건 · 두 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 모바일 ISSUE 줄 말줄임 0 · 모바일/데스크톱 콘솔·페이지 에러 0 · 오버플로 0 · 저장소 전체 API 키 문자열 0건이 포함됩니다.
 
-검증 스크린샷: `downloads/lookbook_v5_check_m.png` · `downloads/lookbook_v5_unsplash_m.png` · `downloads/lookbook_v5_ai_m.png` · `downloads/lookbook_v5_d.png` · 이번 배치 `downloads/lookbook_sani_m.png` · `downloads/lookbook_sani_ai_d.png`
+검증 스크린샷: `downloads/lookbook_v5_check_m.png` · `downloads/lookbook_v5_unsplash_m.png` · `downloads/lookbook_v5_ai_m.png` · `downloads/lookbook_v5_d.png` · 산이 배치 `downloads/lookbook_sani_m.png` · `downloads/lookbook_sani_ai_d.png` · 이번 배치 `downloads/lookbook_male10_m.png`
 
 배포: `main` 소스 → `gh-pages` 브랜치 → GitHub Pages.

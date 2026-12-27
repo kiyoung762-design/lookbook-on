@@ -1,5 +1,5 @@
-/* 룩북ON v6 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
-   v6: AI 오리지널 370장([산이] 메일 200장 + Gemini 129장 + 자체 41장) · 서비스 워커 v6(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✦ AI Original · 산이 / ✦ Gemini AI Original / ✨ AI Original · 룩북ON */
+/* 룩북ON v7 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v7: AI 오리지널 380장([산이] 메일 210장 + Gemini 129장 + 자체 41장) · 서비스 워커 v7(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✦ AI Original · 산이 / ✦ Gemini AI Original / ✨ AI Original · 룩북ON */
 (function () {
   'use strict';
 
@@ -1253,7 +1253,7 @@
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
       // v5: 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다
-      navigator.serviceWorker.register('./sw.js?v=6', { updateViaCache: 'none' })
+      navigator.serviceWorker.register('./sw.js?v=7', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }

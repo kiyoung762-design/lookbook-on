@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (370장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (380장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -5935,6 +5935,166 @@ window.LOOKBOOK = {
         ko: ['별자리', '등불', '반딧불', '밤숲', 'Gemini AI Original'],
         en: ['Constellation', 'cardigan', 'lantern', 'fireflies', 'Gemini AI Original'],
         ja: ['星座', 'カーディガン', 'ランタン', 'Gemini AI Original']
+      }
+    },
+    {
+      id: 'l371', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['ivory', 'beige', 'grey', 'navy'],
+      palette: ['#F2F0E9', '#CCBFAB', '#9C866E', '#3A3837'],
+      title: { ko: '가을 파리, 차콜 롱코트의 남자', en: 'Charcoal Overcoat on an Autumn Paris Street', ja: '秋のパリ、チャコールコートの彼' },
+      caption: {
+        ko: '단풍 든 파리 거리를 검정 터틀넥에 차콜 더블 롱코트, 가죽 서류가방을 들고 걷는 남성. 하우스만 양식 건물과 검정 가로등이 가을 공기를 더한다. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Strolling a leaf-strewn Paris street in a black turtleneck and charcoal double-breasted overcoat, leather briefcase in hand, past Haussmann facades and a black street lamp. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '落ち葉のパリの通りを、黒のタートルネックにチャコールのダブルコート、革の書類カバンを手に歩く男性。オスマン様式の建物と黒い街灯が秋の空気を添える。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['롱코트', '터틀넥', '파리', '가을', '산이 AI Original'],
+        en: ['overcoat', 'turtleneck', 'paris', 'autumn', 'Sani AI Original'],
+        ja: ['コート', 'タートルネック', 'パリ', '秋', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l372', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'brown', 'black', 'grey'],
+      palette: ['#E7BD90', '#624C3C', '#231F1B', '#97755B'],
+      title: { ko: '노을 해안도로, 가죽 재킷과 모터사이클', en: 'Leather Jacket & Motorcycle on a Sunset Coastal Road', ja: '夕焼けの海岸道路、レザージャケットとバイク' },
+      caption: {
+        ko: '주황빛 노을이 번지는 해안도로, 블랙 가죽 재킷과 선글라스 차림으로 빈티지 모터사이클에 기대선 남성. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Leaning on a vintage motorcycle beside a coastal road at sunset, in a black leather jacket, dark sunglasses and boots. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '橙色の夕焼けに染まる海岸道路で、黒いレザージャケットとサングラス姿でビンテージバイクにもたれる男性。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['가죽재킷', '모터사이클', '노을', '바이크', '산이 AI Original'],
+        en: ['leather jacket', 'motorcycle', 'sunset', 'biker', 'Sani AI Original'],
+        ja: ['レザージャケット', 'バイク', '夕焼け', 'ロード', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l373', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'grey', 'ivory', 'navy'],
+      palette: ['#CCB694', '#967E60', '#F1EADA', '#3F4045'],
+      title: { ko: '파리 카페 테라스, 네이비 블레이저', en: 'Navy Blazer at a Paris Cafe Terrace', ja: 'パリのカフェテラス、ネイビーブレザー' },
+      caption: {
+        ko: '줄무늬 차양이 달린 파리 카페 테라스, 네이비 블레이저와 흰 셔츠 차림으로 에스프레소를 홀짝이는 남성. 대리석 탁자 위엔 선글라스와 신문. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Sipping an espresso on a striped-awning Paris cafe terrace in a navy blazer and white shirt, sunglasses and a newspaper resting on the marble table. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '縞模様の日除けが付いたパリのカフェテラスで、ネイビーのブレザーと白シャツ姿でエスプレッソをすする男性。大理石のテーブルにはサングラスと新聞。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['카페', '블레이저', '파리', '테라스', '산이 AI Original'],
+        en: ['cafe', 'blazer', 'paris', 'terrace', 'Sani AI Original'],
+        ja: ['カフェ', 'ブレザー', 'パリ', 'テラス', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l374', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'grey', 'beige'],
+      palette: ['#23262F', '#424555', '#6F6B81', '#B3A3B9'],
+      title: { ko: '네온 골목, 사이버 테크웨어', en: 'Techwear in the Rainy Neon Alley', ja: 'ネオンの路地、サイバーテックウェア' },
+      caption: {
+        ko: '분홍빛 네온 간판이 번지는 비 오는 골목, 청록·주황 라인이 빛나는 블랙 테크웨어 롱코트를 입은 검은 머리 남성. 젖은 노면에 네온이 반사된다. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'In a rainy alley lit by pink neon signs, a black-haired young man in a black techwear long coat traced with cyan and amber light lines; neon reflections pool on the wet pavement. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ピンクのネオン看板がにじむ雨の路地で、シアンとオレンジのラインが光る黒いテックウェアのロングコートを着た黒髪の男性。濡れた路面にネオンが映り込む。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['테크웨어', '네온', '사이버펑크', '야경', '산이 AI Original'],
+        en: ['techwear', 'neon', 'cyberpunk', 'night city', 'Sani AI Original'],
+        ja: ['テックウェア', 'ネオン', 'サイバーパンク', '夜景', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l375', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['green', 'navy', 'grey'],
+      palette: ['#494A56', '#686571', '#2D2C2F', '#AB847C'],
+      title: { ko: '노을 지는 옥상, 블랙 후디', en: 'Black Hoodie on a Rooftop at Dusk', ja: '夕暮れの屋上、黒パーカー' },
+      caption: {
+        ko: '보랏빛 노을이 깔린 도시를 내려다보는 옥상, 블랙 후디와 카고 조거팬츠, 스니커즈 차림으로 난간에 기대선 남성. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Leaning on the railing of a rooftop above a city skyline at violet dusk, in a black hoodie, olive cargo joggers and grey sneakers. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '紫がかった夕焼けの街を見下ろす屋上で、黒パーカーとカーゴジョガーパンツ、スニーカー姿で手すりにもたれる男性。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['후디', '옥상', '노을', '스트릿', '산이 AI Original'],
+        en: ['hoodie', 'rooftop', 'dusk', 'street', 'Sani AI Original'],
+        ja: ['パーカー', '屋上', '夕焼け', 'ストリート', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l376', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['black', 'navy', 'green', 'grey'],
+      palette: ['#1A202C', '#333C48', '#4F5A6A', '#828C98'],
+      title: { ko: '별빛 아래 은빛 기사', en: 'Silver Knight under the Starry Sky', ja: '星空の下の銀の騎士' },
+      caption: {
+        ko: '은하수가 흐르는 밤하늘과 초승달 아래, 낡은 망토를 펄럭이며 큰 검을 짚고 바위 언덕에 선 은빛 판금 갑옷의 기사. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'A knight in silver plate armor plants a great sword on a rocky outcrop beneath a crescent moon and the Milky Way, a tattered dark cape billowing behind. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '天の川と三日月の下、ボロボロのマントをなびかせ、大剣を突き立てて岩場に立つ銀の板金鎧の騎士。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['기사', '갑옷', '별하늘', '판타지', '산이 AI Original'],
+        en: ['knight', 'armor', 'starry sky', 'fantasy', 'Sani AI Original'],
+        ja: ['騎士', '鎧', '星空', 'ファンタジー', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l377', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'ivory', 'beige'],
+      palette: ['#997657', '#F0EDE4', '#5D3C27', '#CAB396'],
+      title: { ko: '서재의 크림 니트, 책 읽는 오후', en: 'Cream Cable Knit, Reading in the Study', ja: '書斎のクリームニット、読書の午後' },
+      caption: {
+        ko: '책이 빼곡한 서재의 가죽 안락의자에 앉아 크림색 케이블 니트와 둥근 안경 차림으로 책장을 넘기는 남성. 옆 탁자엔 김이 나는 커피. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Seated in a leather armchair in a book-lined study, a man in a cream cable-knit sweater and round glasses turns a page, a steaming cup at his side. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '本の並ぶ書斎の革張りアームチェアに座り、クリーム色のケーブルニットと丸眼鏡姿でページをめくる男性。脇のテーブルには湯気の立つコーヒー。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['니트', '독서', '서재', '안경', '산이 AI Original'],
+        en: ['knit sweater', 'reading', 'study', 'glasses', 'Sani AI Original'],
+        ja: ['ニット', '読書', '書斎', '眼鏡', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l378', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['ivory', 'navy', 'beige', 'grey'],
+      palette: ['#F6F2E7', '#303137', '#CEBEB0', '#79716C'],
+      title: { ko: '벚꽃 아래 검은 한복', en: 'Black Hanbok under Cherry Blossoms', ja: '桜の下の黒い韓服' },
+      caption: {
+        ko: '활짝 핀 벚꽃 가지 아래, 흰 깃과 노리개를 단 검은 한복을 입고 고개를 돌린 남성. 수채화 붓결로 그려진 봄 장면. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Beneath a branch of full cherry blossoms, a man in a black hanbok with a white collar and tassel ornament turns his head; a watercolor scene of spring. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '満開の桜の枝の下、白い襟と房飾りを付けた黒い韓服姿で顔を向ける男性。水彩の筆致で描かれた春の情景。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['한복', '벚꽃', '봄', '수채화', '산이 AI Original'],
+        en: ['hanbok', 'cherry blossom', 'spring', 'watercolor', 'Sani AI Original'],
+        ja: ['韓服', '桜', '春', '水彩', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l379', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['brown', 'black', 'red', 'gold'],
+      palette: ['#594233', '#2D2623', '#9C6B41', '#D8A96B'],
+      title: { ko: '스포트라이트 아래 어쿠스틱 라이브', en: 'Acoustic Live under the Spotlight', ja: 'スポットライトの下のアコースティックライブ' },
+      caption: {
+        ko: '무대 위 따뜻한 스포트라이트를 받으며 어쿠스틱 기타를 튕기고 마이크에 대고 노래하는 데님 재킷 차림의 뮤지션. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Under warm stage spotlights, a musician in a denim jacket strums an acoustic guitar and sings into the microphone, drums and amps behind him. An original illustration received by Sani mail (Sani AI Original).',
+        ja: 'ステージの暖かなスポットライトを浴び、デニムジャケット姿でアコースティックギターを弾きマイクに向かって歌うミュージシャン。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['어쿠스틱기타', '공연', '스포트라이트', '뮤지션', '산이 AI Original'],
+        en: ['acoustic guitar', 'live stage', 'spotlight', 'musician', 'Sani AI Original'],
+        ja: ['アコースティックギター', 'ライブ', 'スポットライト', 'ミュージシャン', 'Sani AI Original']
+      }
+    },
+    {
+      id: 'l380', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'beige', 'ivory', 'brown'],
+      palette: ['#91847D', '#C0B4A8', '#F2F1EC', '#595150'],
+      title: { ko: '비 오는 거리, 베이지 트렌치코트', en: 'Beige Trench Coat on a Rainy Street', ja: '雨の街、ベージュのトレンチコート' },
+      caption: {
+        ko: '빗줄기 내리는 저녁 거리, 투명 우산을 들고 베이지 트렌치코트에 검정 터틀넥·슬랙스를 입고 걷는 남성. 젖은 노면에 상점 불빛이 번진다. 산이 메일로 받은 오리지널 일러스트 (산이 AI Original).',
+        en: 'Walking a rainy evening street with a clear umbrella, a man in a belted beige trench coat over a black turtleneck, warm shop lights shimmering on the wet road. An original illustration received by Sani mail (Sani AI Original).',
+        ja: '雨の降る夕暮れの街を、透明の傘を持ち、ベージュのトレンチコートに黒のタートルネックとスラックス姿で歩く男性。濡れた路面に店の明かりがにじむ。サニメールで受け取ったオリジナルイラスト（Sani AI Original）。'
+      },
+      tags: {
+        ko: ['트렌치코트', '우산', '비', '도시', '산이 AI Original'],
+        en: ['trench coat', 'umbrella', 'rain', 'city', 'Sani AI Original'],
+        ja: ['トレンチコート', '傘', '雨', '街', 'Sani AI Original']
       }
     }
   ].map(function (l, i) {
