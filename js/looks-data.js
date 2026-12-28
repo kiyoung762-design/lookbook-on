@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (410장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (465장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -6576,7 +6576,887 @@ window.LOOKBOOK = {
         en: ["glasses", "wavy bob", "cardigan", "navy", "AI Original · LOOKBOOK ON"],
         ja: ["眼鏡", "ウェーブボブ", "カーディガン", "ネイビー", "AI Original · ルックブックON"]
       }
-    }
+    },
+    {
+      id: 'l411', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['black', 'ivory', 'green', 'beige'],
+      palette: ['#ACA590', '#E4D7C8', '#2F2F2D', '#6E705A'],
+      title: { ko: "벽돌 캠퍼스 길, 단발머리와 바시티 재킷", en: "Bob Hair & Varsity Jacket on a Brick Campus Lane", ja: "レンガのキャンパス通り、ボブヘアとバーシティジャケット" },
+      caption: {
+        ko: "새 학기 초록이 오른 벽돌 캠퍼스 길, 앞머리를 나란히 내린 검은 단발머리 소녀가 화이트·블랙 바시티 재킷의 깃을 여미고 카메라를 바라본다. 나무 그림자와 붉은 벽돌 건물이 이어지는 맑은 오전. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a brick campus lane fresh with new-term green, a girl with a black bob and neat fringe tugs at the collar of her white-and-black varsity jacket and looks to the camera. Morning light falls through the trees along the red-brick buildings. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "新学期の緑が芽吹くレンガのキャンパス通り、前髪をそろえた黒のボブヘアの少女が白黒のバーシティジャケットの襟を整えてカメラを見つめる。木漏れ日と赤レンガの校舎が続く晴れた午前。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["단발머리", "바시티재킷", "캠퍼스", "봄", "AI Original · 룩북ON"],
+        en: ["bob hair", "varsity jacket", "campus", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["ボブヘア", "バーシティジャケット", "キャンパス", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l412', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'brown', 'ivory', 'black'],
+      palette: ['#B7A290', '#826C59', '#E5D7C7', '#342C27'],
+      title: { ko: "카페 창가, 턱을 괸 단발머리", en: "Chin in Hand at a Café Window", ja: "カフェの窓辺、頬杖をつくボブヘア" },
+      caption: {
+        ko: "햇살 드는 통창 너머 거리를 등지고 앉아 한 손으로 턱을 괸 채 따뜻하게 웃는다. 머그컵의 김이 오르는 나무 창가 자리, 화이트·블랙 바시티 재킷 차림. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Seated with her back to the sunlit street beyond the tall window, she rests her chin on one hand and smiles warmly. Steam rises from a mug at the wooden window counter, in her white-and-black varsity jacket. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "日差しが差し込む大きな窓の向こうの通りを背に座り、片手で頬杖をついて温かく微笑む。マグカップから湯気が立つ木の窓辺、白黒のバーシティジャケット姿。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "창가", "머그컵", "바시티재킷", "AI Original · 룩북ON"],
+        en: ["cafe", "window seat", "mug", "varsity jacket", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "窓辺", "マグカップ", "バーシティジャケット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l413', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#1F2023', '#98938C', '#DFD4C9', '#5F5F5C'],
+      title: { ko: "전동차 안, 창가로 돌린 고개", en: "A Turn of the Head Inside the Subway Car", ja: "電車の中、窓の方へ向けた横顔" },
+      caption: {
+        ko: "손잡이와 승객들로 붐비는 전동차 안, 흰 깃에 단추를 단 화이트·블랙 바시티 재킷을 입고 창가 쪽으로 고개를 돌린다. 형광등과 차창의 반사가 차갑게 흐르는 출근길. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Inside a crowded subway car, she wears a white-and-black varsity jacket with a snap-button black collar and turns her head toward the window. Fluorescent light and reflections drift coldly across the commute. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "つり革と乗客で混み合う電車の中で、黒襟にスナップボタンの白黒バーシティジャケットを着て窓の方へ顔を向ける。蛍光灯と車窓の反射が冷たく流れる通勤の朝。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["전동차", "출근길", "바시티재킷", "단발머리", "AI Original · 룩북ON"],
+        en: ["subway", "commute", "varsity jacket", "bob hair", "AI Original · LOOKBOOK ON"],
+        ja: ["電車", "通勤", "バーシティジャケット", "ボブヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l414', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'black', 'ivory', 'navy'],
+      palette: ['#9A9A9A', '#676664', '#2D2E2F', '#D7D3CF'],
+      title: { ko: "비 오는 골목, 투명 우산", en: "Clear Umbrella on a Rainy Street", ja: "雨の路地、透明な傘" },
+      caption: {
+        ko: "가늘게 비가 내리는 거리, 투명 우산을 든 검은 단발머리 소녀가 젖은 보도를 걸으며 미소 짓는다. 화이트·블랙 바시티 재킷에 어깨 가방을 메고, 간판 불빛이 물기 위로 번진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Under a thin rain she walks the wet pavement with a clear umbrella and a small smile. A white-and-black varsity jacket, a shoulder bag, and shop signs glowing across the damp street. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "細かな雨が降る通りで、透明な傘をさした黒のボブヘアの少女が濡れた歩道を歩きながら微笑む。白黒のバーシティジャケットにショルダーバッグ、看板の灯りが濡れた路面ににじむ。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["투명우산", "비오는거리", "바시티재킷", "단발머리", "AI Original · 룩북ON"],
+        en: ["clear umbrella", "rainy street", "varsity jacket", "bob hair", "AI Original · LOOKBOOK ON"],
+        ja: ["透明傘", "雨の通り", "バーシティジャケット", "ボブヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l415', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'black', 'ivory'],
+      palette: ['#84674F', '#B49C83', '#392E27', '#E7D6C2'],
+      title: { ko: "서가 사이, 펼친 책 한 권", en: "An Open Book Among the Library Stacks", ja: "書架の間、開いた本を一冊" },
+      caption: {
+        ko: "나무 서가가 이어지는 도서관 복도, 크림빛 에코백을 멘 단발머리 소녀가 펼친 책을 내려다본다. 화이트·블랙 바시티 재킷 소매가 책등 위로 내려앉는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a library aisle lined with wooden shelves, a bob-haired girl with a cream tote bag looks down at an open book. The sleeve of her white-and-black varsity jacket rests above the pages. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "木の書架が続く図書館の通路、クリーム色のトートバッグを肩に掛けたボブヘアの少女が開いた本を見下ろす。白黒のバーシティジャケットの袖がページの上に重なる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도서관", "독서", "서가", "에코백", "AI Original · 룩북ON"],
+        en: ["library", "reading", "bookshelf", "tote bag", "AI Original · LOOKBOOK ON"],
+        ja: ["図書館", "読書", "書架", "エコバッグ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l416', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['ivory', 'gold', 'beige', 'black'],
+      palette: ['#EBDAC3', '#CAAB95', '#2B2525', '#816D5E'],
+      title: { ko: "노을 강변 난간에 기대어", en: "Leaning on the Riverside Rail at Sunset", ja: "夕焼けの川辺、手すりにもたれて" },
+      caption: {
+        ko: "해가 낮게 기운 강변 난간에 두 팔을 얹고 노을을 받는다. 바람에 살짝 흩어진 검은 단발머리, 화이트·블랙 바시티 재킷. 강 건너로 도시의 실루엣이 잠긴다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "She rests both arms on a riverside railing as the low sun pours gold across the water. Black bob hair lifting in the breeze, a white-and-black varsity jacket, and the city skyline settling beyond the river. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕日が低く傾く川辺の手すりに両腕をのせ、夕焼けを浴びる。風に少し乱れた黒のボブヘア、白黒のバーシティジャケット。川の向こうに街のシルエットが沈む。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "강변", "바시티재킷", "황금빛", "AI Original · 룩북ON"],
+        en: ["sunset", "riverside", "varsity jacket", "golden hour", "AI Original · LOOKBOOK ON"],
+        ja: ["夕焼け", "川辺", "バーシティジャケット", "黄金色", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l417', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['navy', 'ivory', 'grey', 'black'],
+      palette: ['#313234', '#ACA9A4', '#E2DCD4', '#737270'],
+      title: { ko: "편의점 음료 냉장고 앞", en: "In Front of the Convenience Store Drink Cooler", ja: "コンビニのドリンク冷蔵庫の前で" },
+      caption: {
+        ko: "불 켜진 편의점 음료 냉장고 앞, 캔 음료수를 하나 집어 든 채 뒤돌아본다. 백팩을 멘 화이트·블랙 바시티 재킷 차림, 냉장고 불빛이 얼굴을 밝힌다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In front of the lit drink coolers at a convenience store, she glances back holding a canned drink. A backpack and white-and-black varsity jacket, cooler light brightening her face. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灯りのついたコンビニのドリンク冷蔵庫の前、缶飲料を手にして振り返る。バックパックを背負った白黒のバーシティジャケット姿、冷蔵庫の光が顔を照らす。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["편의점", "음료수", "백팩", "바시티재킷", "AI Original · 룩북ON"],
+        en: ["convenience store", "drink", "backpack", "varsity jacket", "AI Original · LOOKBOOK ON"],
+        ja: ["コンビニ", "飲み物", "バックパック", "バーシティジャケット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l418', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['green', 'navy', 'grey', 'ivory'],
+      palette: ['#75765F', '#30322F', '#AAA488', '#E6D7C3'],
+      title: { ko: "공원 돌계단에 앉아", en: "Sitting on Park Stone Steps", ja: "公園の石段に腰かけて" },
+      caption: {
+        ko: "초록이 짙은 공원 돌계단에 두 손을 가지런히 올리고 앉아 정면을 바라본다. 검은 단발머리와 화이트·블랙 바시티 재킷, 뒤로 나무 그늘이 이어진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Sitting on broad stone steps in a leafy park with her hands folded on her knees, she faces the camera directly. A black bob, white-and-black varsity jacket, and tree shade stretching behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "緑の濃い公園の石段に両手をそろえて腰を下ろし、正面を見つめる。黒のボブヘアと白黒のバーシティジャケット、背中には木陰が広がる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["공원", "돌계단", "바시티재킷", "봄", "AI Original · 룩북ON"],
+        en: ["park", "stone steps", "varsity jacket", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["公園", "石段", "バーシティジャケット", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l419', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['ivory', 'brown', 'beige', 'black'],
+      palette: ['#AC9E90', '#EADFD1', '#7B6B5E', '#2D2927'],
+      title: { ko: "햇살 드는 책상, 노트를 펼치고", en: "At a Sunlit Desk with an Open Notebook", ja: "日差しの机でノートを広げて" },
+      caption: {
+        ko: "창가 책상에 노트북과 펼친 노트를 올리고 공부에 빠져 있다. 턱에 손을 댄 채 펜을 쥔 차분한 표정, 화이트·블랙 바시티 재킷. 오후 햇살이 종이 위로 길게 드리운다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Deep in study at a window desk with a laptop and an open notebook, she rests her hand by her chin, a pen held loosely, in her white-and-black varsity jacket. Afternoon light stretches long across the pages. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "窓際の机にノートパソコンと開いたノートを広げ、勉強に集中する。顎に手をのせペンを握る落ち着いた表情、白黒のバーシティジャケット。午後の光が紙の上へ長く伸びる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["책상", "노트북", "공부", "햇살", "AI Original · 룩북ON"],
+        en: ["desk", "laptop", "studying", "sunlight", "AI Original · LOOKBOOK ON"],
+        ja: ["机", "ノートパソコン", "勉強", "日差し", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l420', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'black', 'brown'],
+      palette: ['#ECD7D0', '#C0A59A', '#191719', '#756557'],
+      title: { ko: "벚꽃 그늘 아래, 아이스커피", en: "Iced Drink Under Cherry Blossoms", ja: "桜の木陰でアイスドリンク" },
+      caption: {
+        ko: "활짝 핀 벚꽃 길, 한 손에 아이스커피를 들고 검은 단발머리와 화이트·블랙 바시티 재킷을 보여준다. 흩날리는 꽃잎이 어깨와 소매 위로 내려앉는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Along a path of full-bloom cherry trees she holds an iced drink, black bob and white-and-black varsity jacket on show. Drifting petals settle across her shoulders and sleeves. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "満開の桜並木、片手にアイスドリンクを持ち黒のボブヘアと白黒のバーシティジャケットを見せる。舞い落ちる花びらが肩や袖にそっと積もる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["벚꽃", "아이스커피", "바시티재킷", "봄", "AI Original · 룩북ON"],
+        en: ["cherry blossom", "iced drink", "varsity jacket", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["桜", "アイスドリンク", "バーシティジャケット", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l421', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['green', 'brown', 'ivory', 'grey'],
+      palette: ['#AD9B80', '#323B32', '#7F6F54', '#E4D6C0'],
+      title: { ko: "가을 캠퍼스 길, 그린 바시티 재킷", en: "Green Varsity Jacket on an Autumn Campus Path", ja: "秋のキャンパス通り、グリーンのバーシティジャケット" },
+      caption: {
+        ko: "낙엽이 깔린 가을 캠퍼스 길, 그린 몸판에 크림 소매를 단 바시티 재킷과 회색 후디를 겹쳐 입고 환하게 웃는다. 백팩을 멘 채 지나가는 학생들 뒤로 노란 단풍이 번진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On an autumn campus path strewn with fallen leaves, she smiles brightly in a green varsity jacket with cream sleeves layered over a grey hoodie. A backpack on her shoulders, yellow foliage glowing behind passing students. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "落ち葉が敷かれた秋のキャンパス通り、グリーンの身頃にクリーム色の袖のバーシティジャケットとグレーのフーディーを重ね着して明るく笑う。バックパックを背負い、行き交う学生の後ろに黄色い紅葉が広がる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["가을", "캠퍼스", "그린재킷", "후디", "AI Original · 룩북ON"],
+        en: ["autumn", "campus", "green jacket", "hoodie", "AI Original · LOOKBOOK ON"],
+        ja: ["秋", "キャンパス", "グリーンジャケット", "フーディー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l422', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'ivory', 'brown', 'beige'],
+      palette: ['#39373C', '#746658', '#AB9784', '#E3D4C3'],
+      title: { ko: "테라스 카페, 둥근 안경과 네이비 트랙 재킷", en: "Round Glasses & a Navy Track Jacket at a Terrace Café", ja: "テラスカフェ、丸眼鏡とネイビーのトラックジャケット" },
+      caption: {
+        ko: "야외 테라스 카페의 나무 테이블에 앉아 커피잔을 앞에 두고 생각에 잠긴다. 둥근 안경과 네이비·화이트 트랙 재킷, 뒤로 벽돌 건물과 화분이 이어진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "At a wooden table on an outdoor café terrace she sits with a coffee cup, lost in thought. Round glasses and a navy-and-white track jacket, with brick buildings and potted plants behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "屋外テラスカフェの木のテーブルに座り、コーヒーカップを前に物思いにふける。丸眼鏡とネイビー×白のトラックジャケット、背後にはレンガの建物と植木鉢が続く。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["테라스카페", "안경", "트랙재킷", "네이비", "AI Original · 룩북ON"],
+        en: ["terrace cafe", "glasses", "track jacket", "navy", "AI Original · LOOKBOOK ON"],
+        ja: ["テラスカフェ", "眼鏡", "トラックジャケット", "ネイビー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l423', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['blue', 'navy', 'grey', 'black'],
+      palette: ['#575A5E', '#302F30', '#898177', '#DEC6B3'],
+      title: { ko: "저녁 거리, 데님 재킷과 이어폰", en: "Denim Jacket & Earphones on an Evening Street", ja: "夕方の街、デニムジャケットとイヤホン" },
+      caption: {
+        ko: "불빛이 켜지기 시작한 저녁 거리, 셔파 카라 데님 재킷에 이어폰을 꽂고 지하철 입구 쪽에 서 있다. 크로스백을 멘 채 오가는 사람들 사이로 담담한 시선을 던진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On an evening street as the shop lights come on, she stands near a subway entrance in a sherpa-collar denim jacket with earphones in. A crossbody bag at her side, she casts a calm look across the passing crowd. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灯りがともり始めた夕方の街、シアーカラーのデニムジャケットにイヤホンを着け、地下鉄の入り口付近に立つ。クロスボディバッグを掛け、行き交う人々の間で穏やかな視線を向ける。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["데님재킷", "이어폰", "저녁거리", "단발머리", "AI Original · 룩북ON"],
+        en: ["denim jacket", "earphones", "evening street", "bob hair", "AI Original · LOOKBOOK ON"],
+        ja: ["デニムジャケット", "イヤホン", "夕方の街", "ボブヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l424', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'navy', 'ivory', 'black'],
+      palette: ['#765942', '#3B312C', '#A68F7A', '#DFCEB7'],
+      title: { ko: "레코드숍, 헤드폰을 목에 걸고", en: "Headphones Around the Neck in a Record Shop", ja: "レコードショップ、ヘッドホンを首に下げて" },
+      caption: {
+        ko: "나무 선반 가득 앨범이 꽂힌 레코드숍, 헤드폰을 목에 걸고 재킷을 살펴본다. 네이비 몸판에 크림 소매, 스트라이프 시보리가 들어간 바시티 재킷. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a record shop with wooden bins full of album sleeves, she leafs through a jacket with headphones around her neck. A navy varsity jacket with cream sleeves and striped ribbing. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "木製の棚にアルバムがぎっしり並ぶレコードショップで、ヘッドホンを首に掛けてジャケットを手に取る。ネイビーの身頃にクリーム色の袖、ストライプのリブが入ったバーシティジャケット。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["레코드숍", "헤드폰", "바시티재킷", "앨범", "AI Original · 룩북ON"],
+        en: ["record shop", "headphones", "varsity jacket", "album", "AI Original · LOOKBOOK ON"],
+        ja: ["レコードショップ", "ヘッドホン", "バーシティジャケット", "アルバム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l425', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'gold', 'grey', 'ivory'],
+      palette: ['#37393C', '#63615D', '#978A79', '#BABBBC'],
+      title: { ko: "비 내리는 골목, 노란 재킷과 투명 우산", en: "Yellow Jacket & Clear Umbrella on a Rainy Alley", ja: "雨の路地、イエローのジャケットと透明な傘" },
+      caption: {
+        ko: "빗줄기가 내리는 골목에서 투명 우산을 받쳐 들고 정면을 바라본다. 노란색과 네이비 투톤 재킷에 크림빛 에코백, 젖은 아스팔트에 간판 불빛이 반짝인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Holding a clear umbrella in a rain-lined alley, she looks straight ahead. A yellow-and-navy two-tone jacket and a cream tote bag; shop lights glint on the wet asphalt. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨脚の強まる路地で透明な傘をさし、正面を見つめる。イエローとネイビーのツートンジャケットにクリーム色のトートバッグ、濡れたアスファルトに看板の灯りがきらめく。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["투명우산", "노란재킷", "비오는골목", "에코백", "AI Original · 룩북ON"],
+        en: ["clear umbrella", "yellow jacket", "rainy alley", "tote bag", "AI Original · LOOKBOOK ON"],
+        ja: ["透明傘", "イエロージャケット", "雨の路地", "エコバッグ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l426', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['brown', 'beige', 'ivory'],
+      palette: ['#8A694D', '#553C2C', '#BCA182', '#EADECB'],
+      title: { ko: "서점 한켠, 코듀로이 재킷과 책", en: "A Bookshop Corner, Corduroy Jacket and a Book", ja: "書店の片隅、コーデュロイジャケットと本" },
+      caption: {
+        ko: "햇살이 드는 서점 창가에서 펼친 책을 두 손으로 받쳐 든다. 밤색 코듀로이 재킷 안에 줄무늬 티셔츠, 등에는 백팩. 책장과 화분이 편안한 오후를 만든다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "By a sunlit bookshop window she holds an open book in both hands. A brown corduroy jacket over a striped tee, a backpack on her back, shelves and potted plants filling the quiet afternoon. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "日差しが差す書店の窓辺で、開いた本を両手に持つ。茶色のコーデュロイジャケットにボーダーTシャツ、背中にはバックパック。本棚と観葉植物が穏やかな午後をつくる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서점", "코듀로이재킷", "독서", "백팩", "AI Original · 룩북ON"],
+        en: ["bookshop", "corduroy jacket", "reading", "backpack", "AI Original · LOOKBOOK ON"],
+        ja: ["書店", "コーデュロイジャケット", "読書", "バックパック", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l427', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'gold', 'ivory', 'brown'],
+      palette: ['#F0D9B5', '#C0A186', '#93755C', '#504238'],
+      title: { ko: "노을 강변 산책길, 아이스커피 한 잔", en: "Iced Coffee on a Sunset Riverside Walk", ja: "夕焼けの川辺の散歩道、アイスコーヒーを片手に" },
+      caption: {
+        ko: "노을로 물든 강변 산책길, 베이지 플리스 재킷 차림으로 난간에 기대 아이스커피를 든다. 강물 위로 노을이 번지고 다리와 도시가 멀리 보인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a riverside walk painted by sunset, she leans against the railing in a beige fleece jacket with an iced coffee in hand. Sunset spreads across the water, a bridge and the city far beyond. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けに染まる川辺の散歩道、ベージュのフリースジャケットで手すりにもたれ、アイスコーヒーを手にする。川面に夕焼けが広がり、橋と街が遠くに見える。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "강변", "플리스재킷", "아이스커피", "AI Original · 룩북ON"],
+        en: ["sunset", "riverside", "fleece jacket", "iced coffee", "AI Original · LOOKBOOK ON"],
+        ja: ["夕焼け", "川辺", "フリースジャケット", "アイスコーヒー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l428', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['navy', 'grey', 'ivory', 'black'],
+      palette: ['#2D3036', '#999B96', '#CDC9BF', '#6B6E68'],
+      title: { ko: "버스 정류장, 네이비 트랙 재킷", en: "Navy Track Jacket at the Bus Stop", ja: "バス停、ネイビーのトラックジャケット" },
+      caption: {
+        ko: "유리로 둘러싸인 버스 정류장에 서서 이어폰을 낀 채 건너편 도로를 바라본다. 흰 선을 댄 네이비 트랙 재킷, 백팩. 지나가는 차와 가로수가 차분한 아침을 만든다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Standing in a glass bus shelter with earphones in, she looks across the road. A navy track jacket traced with white lines, a backpack on her shoulders, cars and street trees passing in a quiet morning. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ガラス張りのバス停に立ち、イヤホンを着けて道路の向こうを見つめる。白いラインのネイビーのトラックジャケットにバックパック。行き交う車と街路樹が落ち着いた朝をつくる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["버스정류장", "트랙재킷", "이어폰", "네이비", "AI Original · 룩북ON"],
+        en: ["bus stop", "track jacket", "earphones", "navy", "AI Original · LOOKBOOK ON"],
+        ja: ["バス停", "トラックジャケット", "イヤホン", "ネイビー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l429', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['beige', 'brown', 'ivory', 'gold'],
+      palette: ['#C3AC93', '#9F8064', '#E4D3BE', '#55473E'],
+      title: { ko: "빵집 진열대 앞, 베이지 니트 가디건", en: "Beige Knit Cardigan at the Bakery Display", ja: "パン屋のショーケース前、ベージュのニットカーディガン" },
+      caption: {
+        ko: "갓 구운 빵이 가득한 진열대를 가리키며 환하게 웃는다. 베이지 골지 니트 가디건 안에 화이트 티셔츠, 따뜻한 나무 인테리어의 빵집. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "She points at a display case full of fresh loaves and smiles brightly, in a beige ribbed knit cardigan over a white tee. Warm wooden shelves of a neighborhood bakery behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "焼きたてのパンが並ぶショーケースを指さして明るく笑う。ベージュのリブニットカーディガンに白Tシャツ、温かみのある木のインテリアのパン屋。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["빵집", "니트가디건", "베이크드굿즈", "베이지", "AI Original · 룩북ON"],
+        en: ["bakery", "knit cardigan", "bakery goods", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["パン屋", "ニットカーディガン", "焼き菓子", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l430', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['red', 'ivory', 'grey', 'black'],
+      palette: ['#A9A298', '#7C5C55', '#DAD2C6', '#3C3031'],
+      title: { ko: "24시 편의점, 레드 바시티 재킷", en: "Red Varsity Jacket in a 24-Hour Convenience Store", ja: "24時間コンビニ、レッドのバーシティジャケット" },
+      caption: {
+        ko: "밤이 깊은 편의점 안, 캔 음료를 두 손으로 감싸 쥐고 장을 본다. 그레이 후디 위에 레드·크림 바시티 재킷, 창밖으로 야간 거리의 네온이 스친다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Inside a convenience store late at night, she cradles a canned drink in both hands while shopping. A red-and-cream varsity jacket over a grey hoodie; night-street neon slips past the window. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜も更けたコンビニの中、缶飲料を両手で包み込むように持ちながら買い物をする。グレーのフーディーの上に赤とクリーム色のバーシティジャケット、窓の外には夜の街のネオンが流れる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["편의점", "레드재킷", "야간", "후디", "AI Original · 룩북ON"],
+        en: ["convenience store", "red jacket", "night", "hoodie", "AI Original · LOOKBOOK ON"],
+        ja: ["コンビニ", "レッドジャケット", "夜間", "フーディー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l431', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['grey', 'green', 'brown', 'ivory'],
+      palette: ['#A89A7E', '#736D52', '#393832', '#D9CBB9'],
+      title: { ko: "가을 공원 벤치, 그레이 스웨트셔츠", en: "Grey Sweatshirt on an Autumn Park Bench", ja: "秋の公園のベンチ、グレーのスウェット" },
+      caption: {
+        ko: "낙엽이 흩어진 공원 벤치에 앉아 무릎 위에 책을 올리고 환하게 웃는다. 오버핏 그레이 스웨트셔츠에 어두운 일자 바지, 뒤로 단풍 나무가 이어진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a park bench scattered with fallen leaves she laughs brightly, a book resting on her lap. An oversized grey sweatshirt and dark straight trousers, autumn trees stretching behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "落ち葉の散る公園のベンチに座り、膝の上に本を置いて明るく笑う。オーバーサイズのグレーのスウェットに濃色のストレートパンツ、背後に紅葉の木々が続く。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["가을", "공원벤치", "스웨트셔츠", "단풍", "AI Original · 룩북ON"],
+        en: ["autumn", "park bench", "sweatshirt", "fallen leaves", "AI Original · LOOKBOOK ON"],
+        ja: ["秋", "公園のベンチ", "スウェット", "紅葉", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l432', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['black', 'brown', 'gold', 'ivory'],
+      palette: ['#2C2B32', '#64544E', '#AB876C', '#E4C8AF'],
+      title: { ko: "야시장 포장마차, 호떡을 든 저녁", en: "Night Market Stalls, Holding a Hot Snack", ja: "夜市の屋台、揚げパンを手にした夜" },
+      caption: {
+        ko: "전구가 줄지어 매달린 야시장 포장마차 거리, 종이컵에 담긴 호떡을 두 손으로 들고 환하게 웃는다. 블랙 바시티 재킷 위로 시장 불빛이 반짝인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a night-market street strung with bulbs, she beams over a hot snack held in both hands in a paper cup. Market lights sparkle across her black varsity jacket. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "電球が連なる夜市の屋台通り、紙カップに入った揚げパンを両手に持ち明るく笑う。黒いバーシティジャケットの上に市場の灯りがきらめく。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["야시장", "포장마차", "호떡", "저녁", "AI Original · 룩북ON"],
+        en: ["night market", "food stalls", "street snack", "evening", "AI Original · LOOKBOOK ON"],
+        ja: ["夜市", "屋台", "ホットク", "夜", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l433', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['beige', 'ivory', 'black', 'brown'],
+      palette: ['#BCAB98', '#EDE7DB', '#353233', '#7D6D60'],
+      title: { ko: "교실 창가, 노트에 글을 쓰는 오후", en: "Writing in a Notebook by the Classroom Window", ja: "教室の窓際、ノートに綴る午後" },
+      caption: {
+        ko: "햇살 좋은 교실 창가 책상에 앉아 펜으로 노트를 적는다. 흰 소매 스트라이프를 댄 블랙 트랙 재킷, 옆에는 커피 잔과 공책. 창밖으로 학교 건물이 보인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "At a sunny classroom desk by the window she writes in a notebook with a pen. A black track jacket with white sleeve stripes, a coffee cup and stacked books beside her, school buildings beyond the glass. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "日当たりのよい教室の窓際の席で、ペンを持ってノートに書き込む。白い袖ラインの黒いトラックジャケット、傍らにコーヒーカップとノート。窓の外に校舎が見える。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["교실", "노트", "트랙재킷", "창가", "AI Original · 룩북ON"],
+        en: ["classroom", "notebook", "track jacket", "window", "AI Original · LOOKBOOK ON"],
+        ja: ["教室", "ノート", "トラックジャケット", "窓辺", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l434', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#D5D4D1', '#B2B2AF', '#878784', '#545451'],
+      title: { ko: "연필 스케치 — 긴 웨이브, 옆얼굴", en: "Pencil Sketch — Long Waves in Three-Quarter View", ja: "鉛筆スケッチ — 長いウェーブ、斜め向きの横顔" },
+      caption: {
+        ko: "흑연의 결을 그대로 살린 여성 초상 연필 스케치. 어깨 아래로 흐르는 긴 웨이브 헤어와 니트 목선을 부드러운 톤으로 잡고, 시선은 화면 왼쪽을 향한다. 밝은 종이 위 흑백 데생. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "A graphite portrait sketch of a woman, keeping the grain of the pencil intact. Long waves fall to the shoulders above a knit neckline, rendered in soft shading as her gaze drifts left. A monochrome drawing on pale paper. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "鉛筆の筆致をそのまま生かした女性の肖像スケッチ。肩の下へ流れる長いウェーブヘアとニットの襟元を柔らかな調子でとらえ、視線は画面の左へ向かう。明るい紙の上のモノクロデッサン。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "여성초상", "웨이브헤어", "흑백", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "portrait", "wavy hair", "monochrome", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "女性の肖像", "ウェーブヘア", "モノクロ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l435', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#D8D8D3', '#B6B5B0', '#8B8A86', '#5E5E5A'],
+      title: { ko: "연필 스케치 — 턱을 괸 여인의 미소", en: "Pencil Sketch — A Smile, Chin in Hand", ja: "鉛筆スケッチ — 頬杖をついた微笑み" },
+      caption: {
+        ko: "한 손으로 턱을 괸 채 카메라를 바라보며 옅게 웃는 여성. 느슨하게 쪽 묶은 머리와 깃을 세운 셔츠, 흑연 터치가 머리카락 한 올까지 살아 있다. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "A woman smiles faintly at the camera with her chin propped on one hand. Hair in a loose updo and an open shirt collar, every strand drawn with crisp graphite strokes. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "片手で顎をのせてカメラを見つめ、かすかに微笑む女性。ゆるくまとめた髪と襟を立てたシャツ、一本一本の髪まで鉛筆のタッチが息づく。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "여성초상", "쪽머리", "흑백", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "portrait", "updo", "monochrome", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "女性の肖像", "お団子ヘア", "モノクロ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l436', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#D2CEC3', '#B4AFA4', '#8C877D', '#59564F'],
+      title: { ko: "연필 스케치 — 밀짚모자의 여인", en: "Pencil Sketch — The Woman in a Straw Hat", ja: "鉛筆スケッチ — 麦わら帽子の女性" },
+      caption: {
+        ko: "넓은 챙의 밀짚모자를 쓰고 긴 웨이브 헤어를 어깨 위로 흘린 여성. 살짝 따뜻한 종이 위에 흑연과 목탄을 섞은 듯한 부드러운 스케치. 입가에 잔잔한 미소를 머금었다. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "A woman in a wide-brim straw hat with long waves spilling over her shoulders. Graphite and charcoal-like tones sit on slightly warm paper, a quiet smile at the corner of her mouth. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "つばの広い麦わら帽子をかぶり、長いウェーブヘアを肩に流した女性。やや温かみのある紙に鉛筆と木炭を混ぜたような柔らかなスケッチ。口元に静かな微笑みを浮かべる。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "밀짚모자", "웨이브헤어", "초상", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "straw hat", "wavy hair", "portrait", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "麦わら帽子", "ウェーブヘア", "肖像", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l437', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#DBDBD9', '#B5B5B2', '#8D8D8B', '#5A5A58'],
+      title: { ko: "연필 스케치 — 나무 의자에 기대어", en: "Pencil Sketch — Seated in a Wooden Chair", ja: "鉛筆スケッチ — 木の椅子にもたれて" },
+      caption: {
+        ko: "팔걸이가 있는 나무 의자에 비스듬히 앉아 뺨에 손을 대고 정면을 바라본다. 카디건 같은 셔츠 차림에 긴 웨이브 헤어, 의자 등받이의 결까지 세밀한 흑백 데생. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "Seated at an angle in a wooden armchair, cheek in hand, she meets the viewer directly. A shirt-jacket, long waves, and the grain of the chair back drawn in fine monochrome detail. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "肘掛けのある木の椅子に斜めに腰かけ、頬に手を当てて正面を見つめる。シャツジャケットに長いウェーブヘア、椅子の背の木目まで細やかに描いたモノクロデッサン。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "나무의자", "웨이브헤어", "포즈", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "wooden chair", "wavy hair", "pose", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "木の椅子", "ウェーブヘア", "ポーズ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l438', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#DEDDD9', '#C6C6C1', '#959490', '#585855'],
+      title: { ko: "연필 스케치 — 어깨 너머로 돌아본 눈길", en: "Pencil Sketch — A Glance Over the Shoulder", ja: "鉛筆スケッチ — 肩越しのまなざし" },
+      caption: {
+        ko: "몸을 돌린 채 어깨 너머로 카메라를 바라보는 여성. 바람에 흩날리는 듯한 긴 웨이브 헤어와 셔츠 깃, 입술을 살짝 벌린 자연스러운 표정. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "Turning away, she looks back over her shoulder at the viewer. Long waves lifting as if in a breeze, an open shirt collar, and a natural expression with lips slightly parted. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "体を向けたまま肩越しにカメラを見つめる女性。風になびくような長いウェーブヘアとシャツの襟、唇をわずかに開いた自然な表情。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "어깨너머", "웨이브헤어", "초상", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "over the shoulder", "wavy hair", "portrait", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "肩越し", "ウェーブヘア", "肖像", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l439', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#DDDDDA', '#B3B3B0', '#848481', '#4F4F4C'],
+      title: { ko: "연필 스케치 — 카메라를 든 소녀", en: "Pencil Sketch — Girl with a Camera", ja: "鉛筆スケッチ — カメラを手にした少女" },
+      caption: {
+        ko: "빈티지 카메라를 두 손으로 쥐고 렌즈를 살짝 내려다보며 카메라를 바라본다. 앞머리를 내린 긴 웨이브 헤어, 데님 재킷. 손등의 뼈와 렌즈의 원형 디테일이 또렷하다. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "Holding a vintage camera in both hands, she looks toward the viewer over the lens. Long waves with bangs and a denim jacket; the knuckles of her hands and the round lens are drawn in crisp detail. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ビンテージカメラを両手で持ち、レンズを少し下げてこちらを見つめる。前髪のある長いウェーブヘアにデニムジャケット。手の甲の骨格や丸いレンズの細部がくっきりしている。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "카메라", "데님재킷", "초상", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "camera", "denim jacket", "portrait", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "カメラ", "デニムジャケット", "肖像", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l440', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#D7D7D5', '#B2B2B0', '#868583', '#4D4D4B'],
+      title: { ko: "연필 스케치 — 창가, 한쪽 어깨로 흐른 긴 웨이브", en: "Pencil Sketch — Window Light on Long Waves", ja: "鉛筆スケッチ — 窓辺、片肩に流れるロングウェーブ" },
+      caption: {
+        ko: "창틀을 배경으로 한쪽 어깨 위로 긴 웨이브 헤어를 흘리고 옆을 바라본다. 라운드 니트 스웨터 차림, 창에서 들어오는 빛을 흑백 톤으로 조용히 그렸다. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "Against a window frame, long waves spill over one shoulder as she looks aside. A round-neck knit sweater and quiet window light rendered in soft monochrome tones. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "窓枠を背に、片肩へ長いウェーブヘアを流して横を向く。ラウンドネックのニットスウェーター姿、窓から差し込む光をモノクロの調子で静かに描いた。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "창가", "니트", "흑백", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "window", "knit", "monochrome", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "窓辺", "ニット", "モノクロ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l441', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#DBDBDB', '#B0B0B0', '#818181', '#4A4A49'],
+      title: { ko: "연필 스케치 — 후디와 헤드폰, 짧은 웨이브", en: "Pencil Sketch — Hoodie, Headphones & a Short Wavy Bob", ja: "鉛筆スケッチ — フーディーとヘッドホン、短いウェーブ" },
+      caption: {
+        ko: "앞머리를 낸 짧은 웨이브 보브에 후디를 입고 목에는 헤드폰을 걸었다. 시선은 옆으로 흐르고 입가에는 옅은 미소. 캐주얼한 반신 초상 연필 데생. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "A short wavy bob with bangs, a hoodie, and headphones resting around her neck. Her gaze drifts to the side with a faint smile; a casual half-length portrait in pencil. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "前髪のある短いウェーブボブにフーディーを着て、首にはヘッドホンを掛ける。視線は横へ流れ、口元にはかすかな笑み。カジュアルな半身の肖像鉛筆デッサン。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "후디", "헤드폰", "숏보브", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "hoodie", "headphones", "short bob", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "フーディー", "ヘッドホン", "ショートボブ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l442', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#DCDBD9', '#C8C7C5', '#9E9E9B', '#686865'],
+      title: { ko: "연필 스케치 — 나른한 쪽머리와 캐미솔", en: "Pencil Sketch — Loose Updo & a Camisole", ja: "鉛筆スケッチ — ゆるいお団子とキャミソール" },
+      caption: {
+        ko: "머리를 느슨하게 올려 묶고 시선을 아래로 내린 여성. 캐미솔의 가는 어깨끈과 쇄골 선을 흑연의 부드러운 톤으로 담았다. 창가의 나른한 오후 같은 분위기. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "Hair loosely gathered up, her eyes lowered. The thin camisole straps and the line of her collarbone are drawn in soft graphite tones, like a languid afternoon by a window. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "髪をゆるくまとめ上げ、視線を下へ落とす女性。キャミソールの細い肩ひもと鎖骨のラインを鉛筆の柔らかな調子で描いた。窓辺のまどろむ午後のような空気。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "캐미솔", "쪽머리", "흑백", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "camisole", "updo", "monochrome", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "キャミソール", "お団子", "モノクロ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l443', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#DFDFDC', '#C8C7C5', '#9B9A98', '#62615F'],
+      title: { ko: "연필 스케치 — 머리를 묶어 올리는 순간", en: "Pencil Sketch — Tying Up Her Hair", ja: "鉛筆スケッチ — 髪を結い上げる瞬間" },
+      caption: {
+        ko: "한 팔을 머리 위로 올려 포니테일을 묶어 올리는 중인 여성. 소매를 걷어 올린 셔츠, 올라간 팔과 어깨의 선이 힘 있게 그려졌다. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "One arm raised overhead, she gathers her hair into a ponytail. A rolled-sleeve shirt, the lifted arm and shoulder drawn with confident lines. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "片腕を頭の上へ上げ、ポニーテールを結い上げている途中の女性。袖をまくったシャツ、上げた腕と肩の線が力強く描かれている。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "포니테일", "셔츠", "포즈", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "ponytail", "shirt", "pose", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "ポニーテール", "シャツ", "ポーズ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l444', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#DEDEDD', '#B1B0AF', '#82817F', '#4E4E4C'],
+      title: { ko: "연필 스케치 — 빛을 올려다보는 미소", en: "Pencil Sketch — A Smile Looking Up to the Light", ja: "鉛筆スケッチ — 光を見上げる微笑み" },
+      caption: {
+        ko: "고개를 들어 왼쪽 위를 바라보며 환하게 웃는다. 어깨 위로 흐른 긴 웨이브 헤어와 칼라 셔츠, 빛을 받은 얼굴이 밝다. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "Chin lifted toward the upper left, she smiles brightly. Long waves across her shoulders and a collared shirt, her face bright in the light. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "顔を上げて左上を見つめ、明るく微笑む。肩に流れる長いウェーブヘアと襟付きシャツ、光を受けた顔が明るい。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "미소", "웨이브헤어", "셔츠", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "smile", "wavy hair", "shirt", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "微笑み", "ウェーブヘア", "シャツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l445', w: 864, h: 1152, cat: 'character', season: 'all',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#D6D6D6', '#A8A8A7', '#727270', '#373837'],
+      title: { ko: "연필 스케치 — 손등에 턱을 대고", en: "Pencil Sketch — Chin Resting on Her Hand", ja: "鉛筆スケッチ — 手の甲に顎をのせて" },
+      caption: {
+        ko: "손등에 턱을 대고 카메라를 바라보며 다정하게 웃는다. 어둡고 풍성한 긴 웨이브 헤어와 라운드 니트 스웨터, 흑연의 짙은 명암이 시선을 끈다. 룩북ON의 AI 오리지널 연필 스케치 (AI Original · 룩북ON).",
+        en: "Chin resting on the back of her hand, she smiles warmly at the viewer. Dark, full long waves and a round-neck knit sweater, with rich graphite shading drawing the eye. An AI-original pencil sketch by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "手の甲に顎をのせ、カメラを見つめて優しく微笑む。濃く豊かな長いウェーブヘアとラウンドネックのニットスウェーター、鉛筆の濃い陰影が目を引く。ルックブックONのAIオリジナル鉛筆スケッチ（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["연필스케치", "니트", "웨이브헤어", "미소", "AI Original · 룩북ON"],
+        en: ["pencil sketch", "knit", "wavy hair", "smile", "AI Original · LOOKBOOK ON"],
+        ja: ["鉛筆スケッチ", "ニット", "ウェーブヘア", "微笑み", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l446', w: 824, h: 708, cat: 'character', season: 'spring',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFD', '#CCCCCC', '#404040', '#8D8D8D'],
+      title: { ko: "캠퍼스 산책, 봄빛 니트 가디건", en: "Campus Stroll — Spring Knit Cardigan", ja: "キャンパスの散歩、春のニットカーディガン" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「01 캠퍼스 산책」. 짧은 단발머리에 도톰한 니트 가디건을 걸치고 크로스백 끈을 잡은 채 환하게 웃는다. 데생 느낌의 깔끔한 외곽선과 옷 주름의 해칭이 살아 있다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "From the 20 webtoon-style black-and-white line sketches, No. 01 Campus Stroll: a short bob and a chunky knit cardigan, one hand on her crossbody strap, smiling brightly. Clean contours and hatched folds in a sketch-like finish. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「01 キャンパスの散歩」。短いボブヘアに厚手のニットカーディガンを羽織り、ショルダーバッグの紐を握って明るく笑う。デッサン調のすっきりした輪郭と服のシワのハッチングが生きている。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "단발머리", "니트가디건", "캠퍼스", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "short bob", "knit cardigan", "campus", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "ボブヘア", "ニットカーディガン", "キャンパス", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l447', w: 828, h: 708, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FAFAFA', '#C7C7C7', '#363636', '#868686'],
+      title: { ko: "비 오는 날 카페, 따뜻한 한 잔", en: "Rainy-Day Café, a Warm Cup", ja: "雨の日のカフェ、温かな一杯" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「02 비 오는 날 카페」. 낮게 묶은 머리에 트렌치코트를 입고, 비 내리는 창가에서 두 손으로 머그컵을 감싸 쥐고 있다. 컵에서 피어오르는 김이 창밖의 빗줄기와 겹친다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 02 Rainy-Day Café: hair in a low bun, a trench coat, and both hands wrapped around a mug by a rain-streaked window. Steam curling from the cup overlaps the rain lines outside. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「02 雨の日のカフェ」。低くまとめた髪にトレンチコートを着て、雨の窓辺で両手をマグカップに添えて包み込む。カップから立ちのぼる湯気が窓の雨筋と重なる。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "비오는날", "카페", "머그컵", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "rainy day", "cafe", "mug", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "雨の日", "カフェ", "マグカップ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l448', w: 824, h: 708, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFC', '#C1C1C0', '#282928', '#757574'],
+      title: { ko: "시티 러너, 하이포니테일과 집업 후디", en: "City Runner — High Ponytail & Zip Hoodie", ja: "シティランナー、ハイポニーテールとジップフーディー" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「03 시티 러너」. 머리띠를 하고 꼬리를 높게 묶은 여성이 집업 후디를 입고 달리듯 팔을 흔들며 나아간다. 바람에 날리는 포니테일과 활기찬 표정이 시원하다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 03 City Runner: a headband and a high ponytail, a zip-up hoodie, and arms pumping as she breaks into a run. The ponytail flying in the wind and her lively expression feel brisk and fresh. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「03 シティランナー」。ヘアバンドで髪を高く結んだ女性がジップフーディーを着て、走り出すように腕を振る。風になびくポニーテールと元気な表情が爽やか。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "포니테일", "후디", "러너", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "ponytail", "hoodie", "runner", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "ポニーテール", "フーディー", "ランナー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l449', w: 828, h: 708, cat: 'character', season: 'winter',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FCFCFC', '#0D0D0D', '#4F4F4F', '#A0A09F'],
+      title: { ko: "밴드 보컬, 가죽 재킷과 마이크", en: "Band Vocalist — Leather Jacket & Microphone", ja: "バンドボーカル、レザージャケットとマイク" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「04 밴드 보컬」. 긴 생머리에 앞머리를 내리고 가죽 재킷을 걸친 채 마이크를 쥐고 노래한다. 다른 한 손은 들어 올려 관객을 향하고, 눈을 감은 표정이 열정적이다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 04 Band Vocalist: long straight hair with bangs, a leather jacket, one hand gripping the microphone and the other raised toward the crowd, eyes closed in passionate song. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「04 バンドボーカル」。長いストレートヘアに前髪、レザージャケットを着てマイクを握り歌う。もう片方の手を上げて観客へ向け、目を閉じた表情が情熱的。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "밴드보컬", "마이크", "가죽재킷", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "band vocalist", "microphone", "leather jacket", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "バンドボーカル", "マイク", "レザージャケット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l450', w: 824, h: 708, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#F8F8F8', '#C6C6C5', '#868685', '#232323'],
+      title: { ko: "서점 탐험가, 둥근 안경과 책", en: "Bookshop Explorer — Round Glasses & a Book", ja: "書店の探検家、丸眼鏡と本" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「05 서점 탐험가」. 짧은 검은 단발머리에 둥근 안경을 쓰고, 책장 가득한 서점에서 한 권을 꺼내 든다. 크로스백과 셔츠 차림, 호기심 어린 눈빛이 반짝인다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 05 Bookshop Explorer: a short black bob and round glasses, pulling a book from the shelves of a shop packed wall to wall. A crossbody bag and an open shirt, with bright, curious eyes. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「05 書店の探検家」。短い黒のボブヘアに丸眼鏡をかけ、本棚の並ぶ書店で一冊を手に取る。ショルダーバッグとシャツ姿、好奇心あふれる瞳が輝く。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "서점", "안경", "단발머리", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "bookshop", "glasses", "short bob", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "書店", "眼鏡", "ボブヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l451', w: 828, h: 708, cat: 'character', season: 'spring',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FCFCFC', '#C6C6C5', '#2A2A2A', '#7E7E7E'],
+      title: { ko: "퓨전 한복, 부채를 든 소녀", en: "Fusion Hanbok — Girl with a Folding Fan", ja: "フュージョン韓服、扇子を持つ少女" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「06 퓨전 한복」. 머리를 땋아 리본으로 묶고, 깃과 치마가 어우러진 퓨전 한복을 입고 접부채를 활짝 펼쳐 들었다. 차분한 미소와 우아한 자태가 고전적이다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 06 Fusion Hanbok: hair braided and tied with a ribbon, a fusion hanbok of jeogori and skirt, and a folding fan opened wide. A composed smile and graceful bearing give a classic air. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「06 フュージョン韓服」。髪を編んでリボンで結び、チョゴリとスカートを組み合わせたフュージョン韓服を着て、扇子を大きく広げて持つ。落ち着いた微笑みと優雅な佇まいが古典的。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "퓨전한복", "부채", "한복", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "fusion hanbok", "folding fan", "hanbok", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "フュージョン韓服", "扇子", "韓服", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l452', w: 824, h: 708, cat: 'character', season: 'winter',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FCFCFC', '#B9B9B8', '#191919', '#676666'],
+      title: { ko: "사이버 해커, 고글과 태블릿", en: "Cyber Hacker — Goggles & Tablet", ja: "サイバーハッカー、ゴーグルとタブレット" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「07 사이버 해커」. 이마 위로 고글을 올리고 테크웨어 재킷을 입은 채 태블릿을 들고 있다. 짧은 단발머리와 날카로운 눈빛, 어깨의 스트랩이 사이버펑크 분위기를 더한다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 07 Cyber Hacker: goggles pushed up on her forehead, a techwear jacket, and a tablet in hand. A short bob, sharp eyes, and shoulder straps heighten the cyberpunk mood. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「07 サイバーハッカー」。おでこにゴーグルを上げ、テックウェアジャケットを着てタブレットを持つ。短いボブヘアと鋭い視線、肩のストラップがサイバーパンクの雰囲気を高める。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "사이버펑크", "고글", "태블릿", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "cyberpunk", "goggles", "tablet", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "サイバーパンク", "ゴーグル", "タブレット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l453', w: 824, h: 708, cat: 'character', season: 'spring',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFD', '#353535', '#C1C1C1', '#797979'],
+      title: { ko: "베이커리 셰프, 짤주머니를 들고", en: "Bakery Chef with a Piping Bag", ja: "ベーカリーシェフ、絞り袋を手に" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「08 베이커리 셰프」. 머리수건을 두른 높은 번 헤어에 앞치마를 입고, 짤주머니를 든 채 환하게 웃는다. 작업대 위 반죽과 소매 주름이 생생하다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 08 Bakery Chef: a high bun wrapped in a headscarf, an apron, and a piping bag in hand with a bright smile. Dough on the workbench and the folds of her sleeves look vivid. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「08 ベーカリーシェフ」。ヘッドタオルを巻いた高いお団子ヘアにエプロンを着け、絞り袋を手にして明るく笑う。作業台の生地や袖のシワがいきいきと描かれている。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "베이커리", "앞치마", "짤주머니", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "bakery", "apron", "piping bag", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "ベーカリー", "エプロン", "絞り袋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l454', w: 828, h: 708, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FCFCFC', '#C8C8C7', '#8C8C8C', '#3F3F3F'],
+      title: { ko: "판타지 마법사, 불꽃 지팡이", en: "Fantasy Mage with a Flame Staff", ja: "ファンタジーの魔法使い、炎の杖" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「09 판타지 마법사」. 끝이 뾰족한 마녀 모자와 망토를 걸치고, 끝에서 불꽃이 피어오르는 지팡이를 세웠다. 긴 웨이브 헤어가 흩날리고 한 손으로 마법을 부리듯 손을 펼친다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 09 Fantasy Mage: a pointed witch hat and cloak, a staff with flame blooming at its tip, long waves drifting, and one hand spread as if casting a spell. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「09 ファンタジーの魔法使い」。とがった魔女帽子とマントをまとい、先端に炎が立ちのぼる杖を立てる。長いウェーブヘアがなびき、片手を広げて魔法をかけるよう。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "판타지", "마법사", "지팡이", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "fantasy", "mage", "staff", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "ファンタジー", "魔法使い", "杖", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l455', w: 824, h: 708, cat: 'character', season: 'winter',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFC', '#C6C6C6', '#303131', '#7D7D7D'],
+      title: { ko: "겨울 출근길, 털모자와 앞치마", en: "Winter Commute — Beanie & Apron", ja: "冬の通勤路、ニット帽とエプロン" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「10 겨울 출근길」. 폼폼이 달린 니트 비니에 목도리를 두르고 앞치마를 한 채 밀대를 굴려 반죽을 민다. 이른 아침 일터로 나가는 상큼한 표정. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 10 Winter Commute: a pom-pom knit beanie, a scarf, and an apron as she rolls out dough with a rolling pin. A fresh, bright look for an early-morning walk to work. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「10 冬の通勤路」。ポンポン付きのニット帽とマフラーを身に着け、エプロン姿で麺棒を転がして生地を伸ばす。早朝の職場へ向かうさわやかな表情。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "겨울", "비니", "앞치마", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "winter", "beanie", "apron", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "冬", "ニット帽", "エプロン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l456', w: 824, h: 708, cat: 'character', season: 'summer',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFD', '#C5C5C5', '#434342', '#888888'],
+      title: { ko: "해변 휴양, 넓은 챙 모자", en: "Seaside Holiday — Wide-Brim Hat", ja: "海辺の休暇、つば広の帽子" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「11 해변 휴양」. 넓은 챙의 모자를 눌러쓰고 긴 웨이브 헤어를 흘린 채 카디건을 걸치고 서 있다. 손끝으로 머리카락을 만지는 한가로운 자세가 휴양지 분위기를 낸다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 11 Seaside Holiday: a wide-brim hat, long waves flowing, a light cardigan, and fingers idly touching her hair — a relaxed resort pose. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「11 海辺の休暇」。つばの広い帽子をかぶり、長いウェーブヘアを流してカーディガンを羽織って立つ。指先で髪に触れるのんびりした姿がリゾートの雰囲気を出す。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "해변", "챙모자", "웨이브헤어", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "seaside", "wide-brim hat", "wavy hair", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "海辺", "つば広帽子", "ウェーブヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l457', w: 824, h: 704, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFC', '#C4C4C3', '#353535', '#808080'],
+      title: { ko: "일러스트레이터, 펜을 든 손", en: "Illustrator with a Stylus", ja: "イラストレーター、ペンを握る手" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「12 일러스트레이터」. 머리를 높이 묶고 후디를 입은 채 작업대에 기대어 태블릿에 펜을 대고 있다. 화면을 응시하는 진지한 눈매와 작업등 불빛이 차분하다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 12 Illustrator: hair tied high, a hoodie, leaning over the worktable with a stylus on a tablet. Her serious gaze at the screen and the desk-lamp light feel calm and focused. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「12 イラストレーター」。髪を高く結びフーディーを着て、作業台にもたれタブレットにペンを当てる。画面を見つめる真剣な眼差しと作業灯の光が落ち着いている。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "일러스트레이터", "태블릿", "후디", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "illustrator", "tablet", "hoodie", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "イラストレーター", "タブレット", "フーディー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l458', w: 828, h: 708, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFC', '#C1C1C0', '#818181', '#3F3F3F'],
+      title: { ko: "궁수 레인저, 활을 당기다", en: "Archer Ranger Drawing a Bow", ja: "弓兵レンジャー、弓を引く" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「13 궁수 레인저」. 깃털 장식 모자에 땋은 머리, 등에는 화살통을 메고 활시위를 팽팽히 당겨 조준한다. 가죽 흉갑과 스트랩의 디테일이 날카롭다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 13 Archer Ranger: a feathered cap, braided hair, a quiver on her back, drawing the bowstring taut to aim. The leather cuirass and strap details are sharp. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「13 弓兵レンジャー」。羽飾りの帽子に三つ編み、背中に矢筒を背負い、弓の弦をぴんと引いて狙いを定める。革の胸当てとストラップの細部が鋭い。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "궁수", "활", "레인저", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "archer", "bow", "ranger", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "弓兵", "弓", "レンジャー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l459', w: 824, h: 708, cat: 'character', season: 'winter',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FCFCFC', '#A7A7A7', '#151515', '#5A5A5A'],
+      title: { ko: "레트로 DJ, 턴테이블 위의 손", en: "Retro DJ at the Turntables", ja: "レトロDJ、ターンテーブルの手" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「14 레트로 DJ」. 헤드폰을 끼고 가죽 재킷을 입은 채 턴테이블과 믹서 양쪽에 손을 얹고 있다. 짧은 웨이브 보브와 장난스러운 미소가 경쾌하다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 14 Retro DJ: headphones on, leather jacket, hands resting on the turntable and mixer. A short wavy bob and a playful smile keep it light. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「14 レトロDJ」。ヘッドホンを着けレザージャケットを着て、ターンテーブルとミキサーの両方に手を置く。短いウェーブボブと茶目っ気のある笑みが軽やか。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "DJ", "턴테이블", "헤드폰", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "DJ", "turntable", "headphones", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "DJ", "ターンテーブル", "ヘッドホン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l460', w: 828, h: 708, cat: 'character', season: 'spring',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FDFDFD', '#8C8C8C', '#C3C3C3', '#434343'],
+      title: { ko: "플로리스트, 꽃다발과 가위", en: "Florist with Scissors & Bouquet", ja: "フローリスト、花束とはさみ" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「15 플로리스트」. 앞치마를 입고 한 손에 꽃가위, 다른 손에 계절 꽃다발을 든 채 부드럽게 웃는다. 반쯤 묶어 올린 머리와 잎사귀 디테일이 싱그럽다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 15 Florist: an apron, flower scissors in one hand and a seasonal bouquet in the other, smiling softly. Half-tied hair and leafy details feel fresh. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「15 フローリスト」。エプロンを着け、片手にはさみ、もう片方に季節の花束を持って柔らかく微笑む。半ば結い上げた髪と葉の細部がみずみずしい。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "플로리스트", "꽃다발", "앞치마", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "florist", "bouquet", "apron", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "フローリスト", "花束", "エプロン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l461', w: 824, h: 708, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FBFBFA', '#B9B9B9', '#131312', '#5F605F'],
+      title: { ko: "야간 드라이브, 캡모자와 커피", en: "Night Drive — Cap & Coffee", ja: "夜のドライブ、キャップとコーヒー" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「16 야간 드라이브」. 야구 모자와 바시티 재킷 차림으로 운전석에 앉아, 한 손으로 챙을 만지고 다른 손에는 커피 컵을 들었다. 핸들과 시트의 곡선이 밤 운전의 분위기를 낸다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 16 Night Drive: a baseball cap and varsity jacket in the driver seat, one hand on the brim and a coffee cup in the other. The curves of the steering wheel and seat set the mood of a night drive. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「16 夜のドライブ」。ベースボールキャップとバーシティジャケット姿で運転席に座り、片手でつばに触れ、もう片方にコーヒーカップを持つ。ハンドルとシートの曲線が夜のドライブの雰囲気を出す。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "자동차", "야간", "커피", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "car", "night", "coffee", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "車", "夜", "コーヒー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l462', w: 828, h: 704, cat: 'character', season: 'spring',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FEFEFD', '#C0C1C0', '#3D3D3D', '#80807F'],
+      title: { ko: "발레리나, 우아한 포즈", en: "Ballerina in Mid-Pose", ja: "バレリーナ、優雅なポーズ" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「17 발레리나」. 머리를 단단히 묶고 레오타드를 입은 무용수가 한쪽 다리를 들어 올린 채 팔을 길게 뻗는다. 목과 등, 손끝의 선이 유연하게 이어진다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 17 Ballerina: hair in a tight bun, a leotard, one leg lifted and an arm stretched long. The lines of neck, back and fingertips flow together gracefully. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「17 バレリーナ」。髪を固く結い、レオタード姿のダンサーが片脚を上げて腕を長く伸ばす。首や背中、指先の線がしなやかにつながる。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "발레리나", "발레", "포즈", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "ballerina", "ballet", "pose", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "バレリーナ", "バレエ", "ポーズ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l463', w: 824, h: 704, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FCFDFC', '#C5C5C5', '#3F3F3F', '#858584'],
+      title: { ko: "스팀펑크 정비사, 렌치를 들고", en: "Steampunk Mechanic with a Wrench", ja: "スチームパンクの整備士、レンチを手に" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「18 스팀펑크 정비사」. 고글을 이마에 올리고 멜빵 작업복을 입은 채 렌치를 쥐고 자신 있게 웃는다. 곱슬기 있는 짧은 머리와 작업복 주머니 디테일이 귀엽다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 18 Steampunk Mechanic: goggles up on her forehead, overalls, a wrench in hand and a confident grin. Curly short hair and pocket details on the workwear are charming. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「18 スチームパンクの整備士」。ゴーグルをおでこに上げ、つなぎの作業服を着てレンチを握り自信たっぷりに笑う。くせのある短い髪と作業着のポケットの細部がかわいい。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "스팀펑크", "정비사", "렌치", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "steampunk", "mechanic", "wrench", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "スチームパンク", "整備士", "レンチ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l464', w: 828, h: 704, cat: 'character', season: 'autumn',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FCFCFC', '#ACACAC', '#202120', '#60605F'],
+      title: { ko: "사진작가, 셔터를 누르는 순간", en: "Photographer Raising the Camera", ja: "写真家、シャッターを切る瞬間" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「19 사진작가」. 짧은 단발머리에 재킷을 입고 두 손으로 카메라를 들어 눈 높이로 겨눈다. 한쪽 눈을 감고 셔터를 누리라는 듯 팽팽한 집중력이 전해진다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 19 Photographer: a short bob and a jacket, raising a camera to eye level with both hands. One eye shut, the focus before the shutter is palpable. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「19 写真家」。短いボブヘアにジャケットを着て、両手でカメラを目線の高さに構える。片目を閉じ、シャッターを切る直前の張りつめた集中が伝わる。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "사진작가", "카메라", "셔터", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "photographer", "camera", "shutter", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "写真家", "カメラ", "シャッター", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l465', w: 824, h: 704, cat: 'character', season: 'winter',
+      colors: ['black', 'grey', 'ivory'],
+      palette: ['#FBFBFA', '#CBCBCA', '#8F8F8F', '#464646'],
+      title: { ko: "별빛 정령, 등불을 든 소녀", en: "Starlight Spirit with a Lantern", ja: "星明かりの精霊、ランタンを持つ少女" },
+      caption: {
+        ko: "웹툰용 흑백 선화 20종 중 「20 별빛 정령」. 양갈래로 묶은 긴 머리에 망토를 걸치고, 한 손에 들고 있는 랜턴의 불빛이 은은하다. 망토 리본과 레이스 디테일이 동화 같은 판타지 분위기를 자아낸다. 룩북ON의 AI 오리지널 선화 (AI Original · 룩북ON).",
+        en: "No. 20 Starlight Spirit: long twin-tails and a cloak, a lantern glowing softly in one hand. A ribbon at the collar and lace details give the scene a fairy-tale fantasy air. An AI-original line illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ウェブトゥーン用モノクロ線画20種より「20 星明かりの精霊」。長いツインテールにマントをまとい、片手に持つランタンの灯りがほのかに揺れる。襟のリボンとレースの細部がおとぎ話のようなファンタジー感を醸す。ルックブックONのAIオリジナル線画（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웹툰선화", "판타지", "등불", "트윈테일", "AI Original · 룩북ON"],
+        en: ["webtoon line art", "fantasy", "lantern", "twintails", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェブトゥーン線画", "ファンタジー", "ランタン", "ツインテール", "AI Original · ルックブックON"]
+      }
+    },
   ].map(function (l, i) {
     l.thumb = 'assets/looks/t/' + l.id + '.webp';
     l.src = 'assets/looks/' + l.id + '.webp';
