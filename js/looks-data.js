@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (465장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (485장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -7455,6 +7455,326 @@ window.LOOKBOOK = {
         ko: ["웹툰선화", "판타지", "등불", "트윈테일", "AI Original · 룩북ON"],
         en: ["webtoon line art", "fantasy", "lantern", "twintails", "AI Original · LOOKBOOK ON"],
         ja: ["ウェブトゥーン線画", "ファンタジー", "ランタン", "ツインテール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l466', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['navy', 'ivory', 'gold', 'green'],
+      palette: ['#414D5A', '#6E767D', '#E1DDD1', '#A7A9A8'],
+      title: { ko: "눈 내린 숲, 등불을 든 망토 소녀", en: "Lantern Girl in a Snow-Dusted Forest", ja: "雪の森、ランタンを手にしたマントの少女" },
+      caption: {
+        ko: "눈이 소복이 쌓인 소나무 숲, 짙은 네이비 망토에 아이보리 원피스를 입은 소녀가 은은한 등불을 두 손으로 들고 포근하게 웃는다. 별이 쏟아지는 밤하늘과 금빛 불빛이 어우러진 동화풍 수채화. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a pine forest softly blanketed in snow, a girl in a deep navy cloak over an ivory dress holds a glowing lantern in both hands and smiles warmly. A storybook watercolor where a starry night sky meets golden lamplight. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪が静かに降り積もる松の森、深いネイビーのマントにアイボリーのワンピースをまとった少女が、淡く光るランタンを両手に持ってやわらかく微笑む。星空と金色の灯りが溶け合う絵本風の水彩画。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["판타지", "등불", "겨울숲", "수채화", "AI Original · 룩북ON"],
+        en: ["fantasy", "lantern", "winter forest", "watercolor", "AI Original · LOOKBOOK ON"],
+        ja: ["ファンタジー", "ランタン", "冬の森", "水彩画", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l467', w: 864, h: 1152, cat: 'character', season: 'spring',
+      colors: ['pink', 'green', 'ivory', 'beige'],
+      palette: ['#D1C3AC', '#ECE3D2', '#AC9C88', '#7B7060'],
+      title: { ko: "벚꽃 궁궐, 연분홍 한복 소녀", en: "Hanbok Girl in a Cherry-Blossom Palace", ja: "桜舞う宮殿、淡いピンクの韓服の少女" },
+      caption: {
+        ko: "벚꽃이 흩날리는 궁궐 돌담길, 연분홍 저고리에 연두빛 치마를 입은 소녀가 꽃잎을 밟으며 미소 짓는다. 기와지붕과 회랑이 이어지는 봄날의 수채화 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a palace stone path strewn with cherry petals, a girl in a pastel pink jeogori and pale jade skirt smiles as petals drift around her. A spring watercolor illustration of tiled roofs and wooden corridors. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "桜の花びらが舞う宮殿の石畳、淡いピンクのチョゴリに薄緑のチマを合わせた少女が花びらを踏みしめて微笑む。瓦屋根と回廊が続く春の日の水彩イラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "벚꽃", "궁궐", "봄", "AI Original · 룩북ON"],
+        en: ["hanbok", "cherry blossom", "palace", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "桜", "宮殿", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l468', w: 864, h: 1152, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'black', 'grey'],
+      palette: ['#734E32', '#9F7D5D', '#382316', '#C6B197'],
+      title: { ko: "비 오는 카페 창가, 라테 한 잔", en: "Rainy Café Window, One Latte", ja: "雨のカフェの窓辺、ラテを一杯" },
+      caption: {
+        ko: "낙엽 지는 가을 거리를 등진 카페 창가, 베이지 트렌치코트에 크림 니트 목도리를 두른 여성이 따뜻한 라테를 두 손으로 감싼다. 빗방울 맺힌 유리 너머로 금빛 가로등이 번진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "At a café window facing an autumn street, a woman in a beige trench coat and cream knit scarf warms her hands around a latte. Golden streetlights blur beyond the rain-streaked glass. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "落ち葉の舞う秋の通りに背を向けたカフェの窓辺、ベージュのトレンチコートにクリーム色のニットマフラーを巻いた女性が、温かいラテを両手で包み込む。雨粒のついたガラスの向こうに金色の街灯がにじむ。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페창가", "가을비", "트렌치코트", "라테", "AI Original · 룩북ON"],
+        en: ["cafe window", "autumn rain", "trench coat", "latte", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェの窓辺", "秋の雨", "トレンチコート", "ラテ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l469', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['blue', 'ivory', 'green', 'beige'],
+      palette: ['#D1CFC3', '#86B1D1', '#A59A80', '#696D51'],
+      title: { ko: "여름 해안도로, 자전거와 수국", en: "Summer Coast Road, Bicycle & Hydrangeas", ja: "夏の海沿いの道、自転車と紫陽花" },
+      caption: {
+        ko: "파란 바다가 펼쳐진 여름 해안도로, 밀짚모자에 하얀 원피스를 입은 소녀가 꽃바구니를 단 자전거를 타고 달린다. 길가 수국과 뭉게구름이 햇살을 받는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a summer coast road beside a deep blue sea, a girl in a straw hat and white sundress rides a bicycle with a flower basket on the handlebar. Hydrangeas and billowing clouds glow in the sunlight. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "青い海が広がる夏の海沿いの道、麦わら帽子と白いワンピースの少女が、花かごを付けた自転車をこいで走る。道端の紫陽花と入道雲が陽射しを浴びる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["여름바다", "자전거", "수국", "밀짚모자", "AI Original · 룩북ON"],
+        en: ["summer sea", "bicycle", "hydrangea", "straw hat", "AI Original · LOOKBOOK ON"],
+        ja: ["夏の海", "自転車", "紫陽花", "麦わら帽子", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l470', w: 1024, h: 1024, cat: 'character', season: 'spring',
+      colors: ['ivory', 'green', 'gold', 'blue'],
+      palette: ['#E9E7DA', '#A0A47B', '#CBC6A3', '#6F7B58'],
+      title: { ko: "은방울꽃 들판의 수채화 소녀", en: "Watercolor Girl in a Lily-of-the-Valley Field", ja: "すずらんの野原の水彩の少女" },
+      caption: {
+        ko: "새벽빛이 내려앉은 들판, 하얀 원피스의 소녀가 은방울꽃을 가득 담은 바구니를 들고 서 있다. 옅은 안개와 부드러운 물 번짐이 살아 있는 수채화. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a field washed by dawn light, a girl in a white dress stands holding a wicker basket full of lily-of-the-valley. Soft mist and gentle watercolor blooms keep the piece delicate. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜明けの光が降りそそぐ野原、白いワンピースの少女がすずらんをいっぱいに詰めたかごを手に立っている。淡い霧とやわらかな水の滲みが息づく水彩画。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["수채화", "은방울꽃", "들꽃", "새벽", "AI Original · 룩북ON"],
+        en: ["watercolor", "lily of the valley", "wildflower", "dawn", "AI Original · LOOKBOOK ON"],
+        ja: ["水彩画", "すずらん", "野花", "夜明け", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l471', w: 1152, h: 864, cat: 'character', season: 'autumn',
+      colors: ['brown', 'gold', 'red', 'green'],
+      palette: ['#926938', '#BA8F57', '#654A28', '#DBBD88'],
+      title: { ko: "가을 숲 소풍, 동물 친구들", en: "Autumn Woodland Picnic with Animal Friends", ja: "秋の森のピクニック、動物の仲間たち" },
+      caption: {
+        ko: "단풍 든 숲속 나무 아래, 목도리를 두른 여우와 랜턴을 든 토끼, 도토리 바구니를 멘 고슴도치가 소풍을 즐긴다. 도토리와 버섯이 가득한 가을빛 동화풍 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Under a tree in an autumn wood, a fox in a scarf, a rabbit with a lantern and a hedgehog with an acorn basket share a picnic. A storybook illustration filled with acorns, mushrooms and golden fall light. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "紅葉の森の木の下で、マフラーを巻いたキツネとランタンを持つウサギ、どんぐりのかごを背負ったハリネズミがピクニックを楽しむ。どんぐりとキノコがあふれる秋色の絵本風イラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["동물친구", "가을숲", "소풍", "동화", "AI Original · 룩북ON"],
+        en: ["animal friends", "autumn forest", "picnic", "storybook", "AI Original · LOOKBOOK ON"],
+        ja: ["動物の仲間", "秋の森", "ピクニック", "童話", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l472', w: 832, h: 1248, cat: 'character', season: 'winter',
+      colors: ['brown', 'ivory', 'green', 'grey'],
+      palette: ['#412D20', '#674A34', '#9F7D5D', '#BEB4AA'],
+      title: { ko: "눈 오는 창가의 서재, 고양이와 책", en: "Library by a Snowy Window, Cat & Books", ja: "雪の窓辺の書斎、猫と本" },
+      caption: {
+        ko: "눈 내리는 통창 옆 오래된 서재, 크림빛 터틀넥 니트에 체크 스커트를 입은 소녀가 사다리에 앉아 책을 읽는다. 책 더미 위에서 주황빛 고양이가 낮잠을 잔다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In an old library beside a tall window where snow falls, a girl in a cream turtleneck and plaid skirt reads from a wooden ladder while an orange cat naps on the books. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の降る大きな窓のそばの古い書斎、クリーム色のタートルネックにチェックのスカートを合わせた少女が、はしごに腰かけて本を読む。本の山の上ではオレンジ色の猫が昼寝をしている。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["겨울서재", "고양이", "독서", "창가", "AI Original · 룩북ON"],
+        en: ["winter library", "cat", "reading", "window seat", "AI Original · LOOKBOOK ON"],
+        ja: ["冬の書斎", "猫", "読書", "窓辺", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l473', w: 864, h: 1152, cat: 'character', season: 'winter',
+      colors: ['navy', 'gold', 'ivory', 'red'],
+      palette: ['#585358', '#272F40', '#817F83', '#C0BBB6'],
+      title: { ko: "별이 쏟아지는 옥상, 망원경 소녀", en: "Stargazing on a Rooftop with a Telescope", ja: "星空の屋上、望遠鏡の少女" },
+      caption: {
+        ko: "은하수가 흐르는 겨울 밤, 눈 덮인 옥상에서 소녀가 황동 망원경에 눈을 대고 별을 관측한다. 한 손에는 김이 오르는 핫초코, 빨간 목도리와 네이비 패딩이 눈빛을 받는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a snow-covered rooftop under a winter Milky Way, a girl leans into a brass telescope to watch the stars, a steaming mug of hot cocoa in her other hand. A red scarf and navy quilted coat catch the starlight. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "天の川が流れる冬の夜、雪の積もった屋上で少女が真鍮の望遠鏡をのぞき込み星を観測する。片手には湯気の立つホットココア、赤いマフラーとネイビーのキルティングコートが星明かりを浴びる。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["천체관측", "망원경", "겨울밤", "은하수", "AI Original · 룩북ON"],
+        en: ["stargazing", "telescope", "winter night", "milky way", "AI Original · LOOKBOOK ON"],
+        ja: ["天体観測", "望遠鏡", "冬の夜", "天の川", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l474', w: 1152, h: 864, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'green', 'gold'],
+      palette: ['#EFE3D3', '#E2C2A9', '#BDB07D', '#8A7959'],
+      title: { ko: "벚꽃 아래 봄 소풍, 코기와 함께", en: "Spring Picnic Under the Cherry Tree with a Corgi", ja: "桜の木の下で春のピクニック、コーギーと" },
+      caption: {
+        ko: "만개한 벚나무 아래 피크닉 매트를 펼치고, 연한 가디건 차림의 소녀가 바구니에서 딸기를 꺼낸다. 옆에서 코기가 고개를 갸웃하며 앉아 있다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Beneath a cherry tree in full bloom, a girl in a light cardigan spreads a checkered picnic blanket and reaches into a basket of strawberries while a corgi tilts its head beside her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "満開の桜の木の下にピクニックマットを広げ、淡いカーディガン姿の少女がかごから苺を取り出す。そばではコーギーが首をかしげて座っている。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["벚꽃소풍", "코기", "봄", "피크닉", "AI Original · 룩북ON"],
+        en: ["cherry blossom", "corgi", "spring", "picnic", "AI Original · LOOKBOOK ON"],
+        ja: ["桜のピクニック", "コーギー", "春", "ピクニック", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l475', w: 864, h: 1152, cat: 'character', season: 'summer',
+      colors: ['green', 'navy', 'gold', 'ivory'],
+      palette: ['#1C3230', '#354F46', '#737658', '#C3B793'],
+      title: { ko: "여름밤 반딧불이 들판의 소녀", en: "Firefly Meadow on a Summer Night", ja: "夏の夜、蛍の野原の少女" },
+      caption: {
+        ko: "초승달이 뜬 여름밤 풀밭, 하얀 원피스의 소녀가 반딧불이를 가득 담은 유리병을 두 손으로 감싼다. 짙은 청록 하늘과 연둣빛 불빛이 어우러진 몽환적인 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a summer night meadow under a crescent moon, a girl in a white cotton dress cups a glass jar full of fireflies. Deep teal sky and lime-gold lights give the scene a dreamy glow. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "三日月の浮かぶ夏の夜の草原、白いワンピースの少女が蛍をいっぱいに集めたガラス瓶を両手で包み込む。深い青緑の空と黄緑色の光が溶け合う幻想的なイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["반딧불이", "여름밤", "유리병", "초승달", "AI Original · 룩북ON"],
+        en: ["fireflies", "summer night", "glass jar", "crescent moon", "AI Original · LOOKBOOK ON"],
+        ja: ["蛍", "夏の夜", "ガラス瓶", "三日月", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l476', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#736A5C', '#A29687', '#403B31', '#D3C8BD'],
+      title: { ko: "밀라노 새벽, 아이보리 실크 트렌치", en: "Ivory Silk Trench at Dawn in Milan", ja: "ミラノの夜明け、アイボリーのシルクトレンチ" },
+      caption: {
+        ko: "이른 아침 밀라노의 자갈길, 오버사이즈 아이보리 실크 트렌치에 크림 터틀넥을 받쳐 입고 천천히 걸어간다. 얕은 심도의 골든 라이트가 실크의 흐름을 살린다. 룩북ON의 AI 오리지널 패션 화보 (AI Original · 룩북ON).",
+        en: "On the cobblestones of Milan at first light, a woman walks slowly in an oversized ivory silk trench over a cream turtleneck. Golden light and shallow depth of field follow the fall of the silk. An AI-original fashion editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "早朝のミラノの石畳を、オーバーサイズのアイボリーのシルクトレンチにクリーム色のタートルネックを合わせてゆっくりと歩く。浅い被写界深度のゴールデンライトがシルクの流れを際立たせる。ルックブックONのAIオリジナルファッションルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["트렌치코트", "밀라노", "실크", "모닝룩", "AI Original · 룩북ON"],
+        en: ["trench coat", "milan", "silk", "morning look", "AI Original · LOOKBOOK ON"],
+        ja: ["トレンチコート", "ミラノ", "シルク", "モーニングルック", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l477', w: 1024, h: 1024, cat: 'fashion', season: 'winter',
+      colors: ['black', 'beige', 'brown', 'grey'],
+      palette: ['#7C6D5B', '#5C4633', '#15120E', '#B18969'],
+      title: { ko: "스튜디오 모노크롬, 블랙 터틀넥과 카멜 코트", en: "Studio Monochrome: Black Turtleneck & Camel Coat", ja: "スタジオのモノクローム、黒タートルとキャメルコート" },
+      caption: {
+        ko: "따뜻한 회색 스튜디오 배경, 블랙 터틀넥 위에 카멜 울 코트를 걸치고 미니멀한 골드 이어링을 더했다. 옆에서 드리운 부드러운 빛이 테일러링의 선을 살린다. 룩북ON의 AI 오리지널 패션 화보 (AI Original · 룩북ON).",
+        en: "Against a warm grey studio backdrop, a black turtleneck sits under a camel wool coat with minimal gold earrings. Soft side light traces the line of the tailoring. An AI-original fashion editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "温かみのあるグレーのスタジオ背景、黒のタートルネックの上にキャメルのウールコートをはおり、ミニマルなゴールドのイヤリングを添えた。横から差す柔らかな光がテーラリングのラインを浮かび上がらせる。ルックブックONのAIオリジナルファッションルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["터틀넥", "카멜코트", "스튜디오", "모노크롬", "AI Original · 룩북ON"],
+        en: ["turtleneck", "camel coat", "studio", "monochrome", "AI Original · LOOKBOOK ON"],
+        ja: ["タートルネック", "キャメルコート", "スタジオ", "モノクローム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l478', w: 832, h: 1248, cat: 'hanbok', season: 'winter',
+      colors: ['green', 'ivory', 'black', 'grey'],
+      palette: ['#221A15', '#463E37', '#7F7977', '#B3B4B7'],
+      title: { ko: "황혼의 궁궐, 에메랄드 한복", en: "Emerald Hanbok at a Palace at Dusk", ja: "夕暮れの宮殿、エメラルドの韓服" },
+      caption: {
+        ko: "해 질 녘 궁궐의 나무 기둥 사이, 깊은 에메랄드빛 저고리에 아이보리 치마를 입은 여성이 서 있다. 한쪽 등불이 따뜻한 빛을 드리우고, 냉기 어린 공기에 입김이 번진다. 룩북ON의 AI 오리지널 한복 화보 (AI Original · 룩북ON).",
+        en: "Between the wooden pillars of a palace at dusk, a woman stands in a deep emerald jeogori and ivory skirt. A single lantern casts warm light as breath fades into the cold winter air. An AI-original hanbok editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れの宮殿の木の柱の間に、深いエメラルド色のチョゴリとアイボリーのチマをまとった女性が立っている。片方の灯籠が温かい光を落とし、冷たい空気に息が白く滲む。ルックブックONのAIオリジナル韓服ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "궁궐", "에메랄드", "겨울", "AI Original · 룩북ON"],
+        en: ["hanbok", "palace", "emerald", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "宮殿", "エメラルド", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l479', w: 864, h: 1152, cat: 'hanbok', season: 'spring',
+      colors: ['pink', 'green', 'ivory', 'beige'],
+      palette: ['#9E9482', '#776F57', '#C8BCB3', '#47442B'],
+      title: { ko: "봄날 담장 아래, 벚꽃과 한복", en: "Spring Blossoms & Hanbok by a Stone Wall", ja: "春の塀の下、桜と韓服" },
+      caption: {
+        ko: "만개한 벚꽃 가지 아래, 연분홍 저고리에 연두빛 치마, 노리개를 단 여성이 돌담 옆에 서서 꽃가지를 손에 쥐고 미소 짓는다. 봄 햇살이 한복의 은은한 자수를 비춘다. 룩북ON의 AI 오리지널 한복 화보 (AI Original · 룩북ON).",
+        en: "Under branches heavy with cherry blossom, a woman in a pastel pink jeogori, jade skirt and norigae stands by a stone wall, a flowering twig in her hand and a soft smile on her face. Spring light catches the subtle embroidery. An AI-original hanbok editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "満開の桜の枝の下、淡いピンクのチョゴリに薄緑のチマ、ノリゲを下げた女性が石塀のそばに立ち、花の枝を手に取って微笑む。春の陽射しが韓服の繊細な刺繍を照らす。ルックブックONのAIオリジナル韓服ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "벚꽃", "노리개", "봄", "AI Original · 룩북ON"],
+        en: ["hanbok", "cherry blossom", "norigae", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "桜", "ノリゲ", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l480', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ['grey', 'black', 'ivory', 'brown'],
+      palette: ['#4A4135', '#6C6154', '#26221C', '#A49B90'],
+      title: { ko: "비 오는 서울 골목, 차콜 블레이저", en: "Rainy Seoul Alley, Charcoal Blazer", ja: "雨のソウルの路地、チャコールブレザー" },
+      caption: {
+        ko: "가랑비가 내리는 밤의 서울 골목, 오버사이즈 차콜 블레이저에 화이트 티셔츠, 와이드 트라우저를 입고 젖은 노면을 걸어온다. 멀리 번진 도시의 불빛이 아스팔트에 반사된다. 룩북ON의 AI 오리지널 스트릿 화보 (AI Original · 룩북ON).",
+        en: "On a rainy Seoul alley at night, a woman in an oversized charcoal blazer, white tee and wide trousers walks across wet pavement. Distant city lights melt into reflections on the asphalt. An AI-original street editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "小雨の降る夜のソウルの路地、オーバーサイズのチャコールブレザーに白Tシャツ、ワイドトラウザーを合わせて濡れた路面を歩いてくる。遠くににじむ街の灯りがアスファルトに映り込む。ルックブックONのAIオリジナルストリートルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울골목", "비오는밤", "블레이저", "스트릿", "AI Original · 룩북ON"],
+        en: ["seoul alley", "rainy night", "blazer", "street style", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウルの路地", "雨の夜", "ブレザー", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l481', w: 1152, h: 864, cat: 'street', season: 'spring',
+      colors: ['brown', 'blue', 'beige', 'grey'],
+      palette: ['#9E8F7E', '#615B4F', '#D3C8BD', '#302D22'],
+      title: { ko: "도쿄 뒷골목, 레더 재킷과 데님", en: "Tokyo Backstreet, Leather Jacket & Denim", ja: "東京の裏路地、レザージャケットとデニム" },
+      caption: {
+        ko: "햇살 좋은 도쿄 주택가 골목, 블랙 레더 재킷에 그레이 스웻셔츠, 와이드 데님을 입은 남성이 자전거가 세워진 길을 걸어간다. 오후의 부드러운 그림자가 필름 사진처럼 번진다. 룩북ON의 AI 오리지널 스트릿 화보 (AI Original · 룩북ON).",
+        en: "On a sunlit residential backstreet of Tokyo, a man in a black leather jacket, grey sweatshirt and wide denim walks past parked bicycles. Soft afternoon shadows spread like a film photograph. An AI-original street editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "陽の当たる東京の住宅街の路地、黒いレザージャケットにグレーのスウェット、ワイドデニムを合わせた男性が、自転車の並ぶ道を歩く。午後の柔らかな影がフィルム写真のように広がる。ルックブックONのAIオリジナルストリートルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도쿄", "레더재킷", "데님", "스트릿", "AI Original · 룩북ON"],
+        en: ["tokyo", "leather jacket", "denim", "street style", "AI Original · LOOKBOOK ON"],
+        ja: ["東京", "レザージャケット", "デニム", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l482', w: 1024, h: 1024, cat: 'art', season: 'all',
+      colors: ['beige', 'gold', 'blue', 'ivory'],
+      palette: ['#86735D', '#DAC9B2', '#55412C', '#B09575'],
+      title: { ko: "빛과 유리, 세 개의 화병", en: "Light & Glass, Three Vases", ja: "光とガラス、三つの花瓶" },
+      caption: {
+        ko: "베이지빛 회벽과 테이블 위, 호박색·코발트블루·투명 유리 화병 세 개가 길고 기하학적인 그림자를 드리운다. 비스듬히 드는 자연광이 만든 미니멀한 정물 아트. 룩북ON의 AI 오리지널 아트 화보 (AI Original · 룩북ON).",
+        en: "On a beige plaster wall and tabletop, three glass vases, amber, cobalt and clear, cast long geometric shadows. A minimalist still life shaped by slanting daylight. An AI-original art editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ベージュの漆喰の壁とテーブルの上、アンバー・コバルトブルー・透明の三つのガラス花瓶が長い幾何学の影を落とす。斜めに差す自然光がつくるミニマルな静物アート。ルックブックONのAIオリジナルアートルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["정물", "유리화병", "그림자", "미니멀", "AI Original · 룩북ON"],
+        en: ["still life", "glass vase", "shadow", "minimal", "AI Original · LOOKBOOK ON"],
+        ja: ["静物", "ガラス花瓶", "影", "ミニマル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l483', w: 1152, h: 864, cat: 'art', season: 'all',
+      colors: ['red', 'gold', 'black', 'brown'],
+      palette: ['#171111', '#461211', '#7D382B', '#AF8356'],
+      title: { ko: "붉은 실크의 파도", en: "Wave of Crimson Silk", ja: "紅いシルクの波" },
+      caption: {
+        ko: "짙은 차콜 배경 위로 깊은 크림슨과 금빛 실크가 공중에서 물결처럼 휘날린다. 측광이 만든 곡선의 명암이 한 폭의 판화처럼 우아하다. 룩북ON의 AI 오리지널 아트 화보 (AI Original · 룩북ON).",
+        en: "Deep crimson and gold silk billows like a wave against a charcoal ground. Side light carves elegant curves of light and shade. An AI-original art editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "深いチャコールの背景に、深紅と金色のシルクが波のように舞い上がる。サイドライトが描く曲線の明暗が一枚の版画のように優雅だ。ルックブックONのAIオリジナルアートルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["실크", "추상", "붉은빛", "곡선", "AI Original · 룩북ON"],
+        en: ["silk", "abstract", "crimson", "curve", "AI Original · LOOKBOOK ON"],
+        ja: ["シルク", "抽象", "紅", "曲線", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l484', w: 1152, h: 864, cat: 'arch', season: 'all',
+      colors: ['grey', 'blue', 'ivory', 'black'],
+      palette: ['#524F4D', '#292521', '#D0CBC4', '#5A7FA5'],
+      title: { ko: "빛과 그림자의 콘크리트 안뜰", en: "Concrete Courtyard in Light and Shadow", ja: "光と影のコンクリートの中庭" },
+      caption: {
+        ko: "브루탈리즘 콘크리트 건축물의 안뜰, 휘어진 계단과 벽면이 기하학적인 빛과 그림자를 만든다. 맑은 파란 하늘이 콘크리트의 회색빛과 대비된다. 룩북ON의 AI 오리지널 건축 화보 (AI Original · 룩북ON).",
+        en: "In the courtyard of a brutalist concrete building, sweeping staircases and walls cut geometric patterns of light and shadow under a clear blue sky. An AI-original architecture editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ブルータリズムのコンクリート建築の中庭、曲線を描く階段と壁が幾何学的な光と影をつくる。澄んだ青空がコンクリートの灰色と対照をなす。ルックブックONのAIオリジナル建築ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["건축", "브루탈리즘", "콘크리트", "빛그림자", "AI Original · 룩북ON"],
+        en: ["architecture", "brutalism", "concrete", "light and shadow", "AI Original · LOOKBOOK ON"],
+        ja: ["建築", "ブルータリズム", "コンクリート", "光と影", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l485', w: 832, h: 1248, cat: 'arch', season: 'all',
+      colors: ['grey', 'ivory', 'gold', 'green'],
+      palette: ['#797266', '#A7A094', '#443D31', '#D7D5CF'],
+      title: { ko: "유리 천장 아래 나선 계단", en: "Spiral Staircase Under a Glass Roof", ja: "ガラスの天井の下、螺旋階段" },
+      caption: {
+        ko: "높은 유리 아트리움 한가운데 하얀 나선 계단이 공중을 감아 오른다. 아침 햇살이 강철 트러스 사이로 쏟아져 바닥에 금빛 무늬를 남긴다. 룩북ON의 AI 오리지널 건축 화보 (AI Original · 룩북ON).",
+        en: "A white spiral staircase winds upward through a tall glass atrium. Morning sun pours through the steel trusses, leaving golden patterns on the floor. An AI-original architecture editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "高いガラスのアトリウムの中央を、白い螺旋階段が空中へと渦を巻いて上る。朝の陽射しが鉄骨のトラスの間から降りそそぎ、床に金色の模様を描く。ルックブックONのAIオリジナル建築ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["건축", "아트리움", "나선계단", "유리천장", "AI Original · 룩북ON"],
+        en: ["architecture", "atrium", "spiral staircase", "glass roof", "AI Original · LOOKBOOK ON"],
+        ja: ["建築", "アトリウム", "螺旋階段", "ガラス天井", "AI Original · ルックブックON"]
       }
     },
   ].map(function (l, i) {
