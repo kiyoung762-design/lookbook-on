@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (390장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (410장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -6255,6 +6255,326 @@ window.LOOKBOOK = {
         ko: ['테크웨어', '네온', '바이저', '사이버펑크', 'AI Original · 룩북ON'],
         en: ['techwear', 'neon', 'visor', 'cyberpunk', 'AI Original · LOOKBOOK ON'],
         ja: ['テックウェア', 'ネオン', 'バイザー', 'サイバーパンク', 'AI Original · ルックブックON']
+      }
+    },
+    {
+      id: 'l391', w: 852, h: 908, cat: 'character', season: 'winter',
+      colors: ['navy', 'brown', 'black', 'grey'],
+      palette: ['#2F3D55', '#3A2C27', '#E7D2C0', '#22232B'],
+      title: { ko: "둥근 안경과 네이비 케이블 카디건", en: "Round Glasses & a Navy Cable Cardigan", ja: "丸眼鏡とネイビーのケーブルカーディガン" },
+      caption: {
+        ko: "어깨선까지 오는 짙은 갈색 숏 보브에 잔머리를 내리고, 가느다란 둥근 안경 너머로 잔잔히 웃는다. 네이비 케이블 니트 카디건의 단추를 여민 단정한 차림. 크림빛 스튜디오 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A neat dark-brown bob with wispy bangs and thin round glasses, smiling quietly in a buttoned navy cable-knit cardigan against a cream studio backdrop — a frontal bust illustration. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "肩まで届く濃い茶色のショートボブに後れ毛をたらし、細い丸眼鏡の向こうで静かに微笑む。ネイビーのケーブルニットカーディガンのボタンを留めた端正な装い。クリーム色のスタジオ背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["숏보브", "안경", "케이블카디건", "네이비", "AI Original · 룩북ON"],
+        en: ["bob hair", "glasses", "cable cardigan", "navy", "AI Original · LOOKBOOK ON"],
+        ja: ["ショートボブ", "眼鏡", "ケーブルカーディガン", "ネイビー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l392', w: 848, h: 908, cat: 'character', season: 'winter',
+      colors: ['beige', 'brown', 'ivory', 'grey'],
+      palette: ['#B9A18B', '#8C7565', '#EBD8C6', '#6B5545'],
+      title: { ko: "애쉬 브라운 웨이브와 베이지 터틀넥", en: "Ash-Brown Waves & a Beige Turtleneck", ja: "アッシュブラウンのウェーブとベージュのタートルネック" },
+      caption: {
+        ko: "어깨 아래로 흐르는 애쉬 브라운 긴 웨이브 헤어에 앞머리를 가볍게 내리고, 베이지 골지 터틀넥 니트로 목을 포근히 감쌌다. 눈매가 부드러운 잔잔한 미소. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Long ash-brown waves fall past the shoulders beneath soft bangs, and a beige ribbed turtleneck wraps the neck warmly; a calm smile and soft eyes against a cream backdrop. A frontal bust illustration. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "肩の下へ流れるアッシュブラウンのロングウェーブに前髪を軽く下ろし、ベージュのリブタートルネックで首元を暖かく包む。柔らかな目元と静かな微笑み。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웨이브헤어", "터틀넥", "베이지", "니트", "AI Original · 룩북ON"],
+        en: ["wavy hair", "turtleneck", "beige", "knit", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェーブヘア", "タートルネック", "ベージュ", "ニット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l393', w: 848, h: 908, cat: 'character', season: 'autumn',
+      colors: ['green', 'brown', 'beige', 'red'],
+      palette: ['#8E8A55', '#A4623F', '#ECD4BD', '#6E4A30'],
+      title: { ko: "구리빛 보브, 주근깨와 올리브 니트", en: "Copper Bob, Freckles & an Olive Knit", ja: "カッパー色のボブ、そばかすとオリーブニット" },
+      caption: {
+        ko: "턱선을 감싸는 구리빛 웨이브 숏 보브에 앞머리를 맞추고, 콧등과 볼에 옅게 흩어진 주근깨. 올리브 그린 라운드 니트를 입고 환하게 웃는다. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A chin-length copper wavy bob with bangs plays host to light freckles across the nose and cheeks; an olive-green crew-neck knit and a warm, bright smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "顎まわりを包むカッパー色のウェーブショートボブに前髪をそろえ、鼻筋と頬に淡く散るそばかす。オリーブグリーンのクルーネックニットを着て明るく微笑む。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["구리빛", "보브", "주근깨", "올리브", "AI Original · 룩북ON"],
+        en: ["copper hair", "bob", "freckles", "olive", "AI Original · LOOKBOOK ON"],
+        ja: ["カッパー", "ボブ", "そばかす", "オリーブ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l394', w: 852, h: 908, cat: 'character', season: 'winter',
+      colors: ['beige', 'brown', 'ivory', 'pink'],
+      palette: ['#F0E2CE', '#7A5B49', '#EAD0BC', '#D9BBA2'],
+      title: { ko: "높이 묶은 번 헤어와 크림 후디", en: "High Messy Bun & a Cream Hoodie", ja: "高いお団子ヘアとクリーム色のフーディー" },
+      caption: {
+        ko: "정수리 위로 높게 묶어 올린 갈색 번 헤어에 옆머리를 자연스럽게 내리고, 크림색 후디의 스트링을 늘어뜨린 편안한 차림. 입을 벌려 환하게 웃는 표정. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Brown hair gathered into a high, slightly messy bun with loose side strands, dressed down in a cream hoodie with dangling drawstrings and a wide, open smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "頭頂で高く結んだ茶色のお団子ヘアにサイドの後れ毛を自然にたらし、クリーム色のフーディーの紐を垂らした楽な装い。口を開けて明るく笑う表情。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["번헤어", "후디", "크림", "활짝웃음", "AI Original · 룩북ON"],
+        en: ["messy bun", "hoodie", "cream", "bright smile", "AI Original · LOOKBOOK ON"],
+        ja: ["お団子ヘア", "フーディー", "クリーム", "満面の笑み", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l395', w: 852, h: 904, cat: 'character', season: 'autumn',
+      colors: ['black', 'ivory', 'grey', 'brown'],
+      palette: ['#232120', '#E7D4C4', '#3D3835', '#8A776E'],
+      title: { ko: "블랙 블레이저, 쿨한 숏 보브", en: "Black Blazer & a Cool Short Bob", ja: "黒のブレザー、クールなショートボブ" },
+      caption: {
+        ko: "짙은 갈색 숏 보브를 한쪽으로 쓸어 넘기고 작은 링 귀걸이를 달았다. 화이트 티셔츠 위에 블랙 블레이저를 걸친 오피스룩, 담담한 표정과 또렷한 눈매. 연회색 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A dark-brown short bob swept to one side and small hoop earrings, a black blazer over a white tee in a clean office look — a composed expression and clear eyes against a pale grey backdrop. A frontal bust illustration. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "濃い茶色のショートボブを片側に流し、小さなリングピアスをつけた。白Tシャツの上に黒のブレザーを羽織ったオフィスルック、落ち着いた表情と澄んだ目元。薄いグレーの背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["블레이저", "숏보브", "오피스룩", "링귀걸이", "AI Original · 룩북ON"],
+        en: ["blazer", "short bob", "office look", "hoop earrings", "AI Original · LOOKBOOK ON"],
+        ja: ["ブレザー", "ショートボブ", "オフィスルック", "リングピアス", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l396', w: 848, h: 904, cat: 'character', season: 'spring',
+      colors: ['pink', 'black', 'brown', 'ivory'],
+      palette: ['#F0CFC4', '#2F2624', '#EAD7C6', '#B7A29A'],
+      title: { ko: "진주 헤어핀과 블랙 웨이브", en: "Pearl Hair Clip & Black Waves", ja: "パールのヘアクリップと黒のウェーブ" },
+      caption: {
+        ko: "가슴까지 흐르는 블랙 긴 웨이브 헤어를 한쪽 귀 뒤로 넘겨 실버 펄 헤어핀으로 고정하고, 작은 진주 귀걸이를 달았다. 소매가 살짝 부푼 핑크 V넥 카디건 차림, 부드러운 미소. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Long black waves flowing to the chest, tucked behind one ear with a pearl hair clip and a tiny pearl earring; a soft pink V-neck cardigan with lightly puffed sleeves and a gentle smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "胸まで流れる黒のロングウェーブを片耳の後ろへ寄せ、シルバーパールのヘアクリップで留め、小さなパールのピアスをつけた。袖がふんわりしたピンクのVネックカーディガン姿、柔らかな微笑み。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["긴웨이브", "헤어핀", "핑크", "카디건", "AI Original · 룩북ON"],
+        en: ["long waves", "hair clip", "pink", "cardigan", "AI Original · LOOKBOOK ON"],
+        ja: ["ロングウェーブ", "ヘアクリップ", "ピンク", "カーディガン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l397', w: 848, h: 904, cat: 'character', season: 'spring',
+      colors: ['grey', 'brown', 'ivory', 'beige'],
+      palette: ['#A98965', '#F1EFE8', '#D8D6D0', '#6F5540'],
+      title: { ko: "스트라이프 티와 짧은 머리", en: "Striped Tee & Tousled Short Hair", ja: "ボーダーTとボサボサのショートヘア" },
+      caption: {
+        ko: "볕에 바랜 듯한 골든 브라운 머리를 짧고 자연스럽게 부스스하게 기른 스타일. 화이트 바탕에 차콜 스트라이프가 굵게 들어간 라운드 티셔츠를 입고 담담하게 정면을 바라본다. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Short, tousled golden-brown hair left naturally messy, paired with a white crew-neck tee banded in bold charcoal stripes and a calm, direct gaze. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "日に焼けたようなゴールデンブラウンの髪を短く自然に無造作に。白地にチャコールの太いボーダーが入ったクルーTを着て、穏やかに正面を見つめる。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["숏헤어", "스트라이프", "티셔츠", "데일리", "AI Original · 룩북ON"],
+        en: ["short hair", "striped tee", "casual", "daily", "AI Original · LOOKBOOK ON"],
+        ja: ["ショートヘア", "ボーダー", "Tシャツ", "デイリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l398', w: 852, h: 904, cat: 'character', season: 'winter',
+      colors: ['green', 'brown', 'blue', 'ivory'],
+      palette: ['#6F9E9C', '#45332B', '#E3CFBF', '#2F3A3B'],
+      title: { ko: "양갈래 번 헤어와 청록 케이블 니트", en: "Double Low Buns & a Teal Cable Knit", ja: "両お団子ヘアとティールのケーブルニット" },
+      caption: {
+        ko: "앞머리를 낸 짙은 갈색 머리를 양쪽 귀 아래로 낮게 묶어 동그랗게 말아 올렸다. 청록빛 케이블 니트를 입고 눈을 크게 뜬 채 환하게 웃는다. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Dark-brown hair with bangs twisted into two low, round buns beneath the ears, a teal cable-knit sweater and wide, bright smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "前髪のある濃い茶色の髪を両耳の下で低く結び、くるんと丸くお団子に。ティール色のケーブルニットを着て、目を大きく見開き明るく笑う。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["양갈래번", "케이블니트", "청록", "활짝웃음", "AI Original · 룩북ON"],
+        en: ["double buns", "cable knit", "teal", "bright smile", "AI Original · LOOKBOOK ON"],
+        ja: ["ツインお団子", "ケーブルニット", "ティール", "満面の笑み", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l399', w: 852, h: 904, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'ivory', 'grey'],
+      palette: ['#33364A', '#4A3A32', '#EED9C7', '#8F8479'],
+      title: { ko: "하이 포니테일과 네이비 스웨트셔츠", en: "High Ponytail & a Navy Sweatshirt", ja: "ハイポニーテールとネイビーのスウェット" },
+      caption: {
+        ko: "앞머리를 낸 갈색 머리를 높이 묶어 긴 하이 포니테일을 만들고 볼 옆으로 잔머리를 흘렸다. 가슴팍에 화이트 레터링이 들어간 네이비 스웨트셔츠, 고개를 살짝 기울인 장난스러운 미소. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Brown hair with bangs tied into a high ponytail, loose wisps framing the cheeks, and a navy sweatshirt printed with white lettering across the chest — a slight head tilt and a playful smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "前髪のある茶色の髪を高く結んで長いハイポニーテールにし、頬まわりに後れ毛をたらした。胸元に白いレタリングの入ったネイビーのスウェット、首を少し傾けた茶目っ気のある微笑み。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["하이포니테일", "스웨트셔츠", "네이비", "캐주얼", "AI Original · 룩북ON"],
+        en: ["high ponytail", "sweatshirt", "navy", "casual", "AI Original · LOOKBOOK ON"],
+        ja: ["ハイポニーテール", "スウェット", "ネイビー", "カジュアル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l400', w: 848, h: 904, cat: 'character', season: 'autumn',
+      colors: ['beige', 'brown', 'ivory', 'grey'],
+      palette: ['#EFE2CD', '#3F2E27', '#E9D6C4', '#C6AE97'],
+      title: { ko: "둥근 안경, 크림 니트 베스트", en: "Round Glasses & a Cream Knit Vest", ja: "丸眼鏡とクリームのニットベスト" },
+      caption: {
+        ko: "앞머리를 낸 짙은 갈색 보브에 둥근 안경을 썼다. 화이트 칼라 셔츠 위에 크림빛 니트 베스트를 겹쳐 입은 단정한 학생 룩, 부드럽게 웃는 표정. 연회색 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A dark-brown bob with bangs and round glasses, a cream knit vest layered over a white collared shirt — a neat student look with a soft smile on a pale grey backdrop. A frontal bust illustration. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "前髪のある濃い茶色のボブに丸眼鏡を合わせた。白いカラーシャツの上にクリーム色のニットベストを重ねた清楚な学生ルック、柔らかく微笑む表情。薄いグレーの背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["안경", "니트베스트", "보브", "셔츠", "AI Original · 룩북ON"],
+        en: ["glasses", "knit vest", "bob", "collared shirt", "AI Original · LOOKBOOK ON"],
+        ja: ["眼鏡", "ニットベスト", "ボブ", "シャツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l401', w: 848, h: 904, cat: 'character', season: 'spring',
+      colors: ['pink', 'brown', 'beige', 'ivory'],
+      palette: ['#F0C6AE', '#7E6048', '#EBD3BE', '#5F4533'],
+      title: { ko: "체스트넛 웨이브와 피치 블라우스", en: "Chestnut Waves & a Peach Blouse", ja: "チェスナットのウェーブとピーチのブラウス" },
+      caption: {
+        ko: "어깨에 닿는 밝은 밤색 웨이브 헤어를 가운데에서 자연스럽게 갈라 내렸다. 피치빛 칼라 블라우스의 깃을 펼치고 나른하게 웃는 표정. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Medium chestnut waves parted naturally down the middle, a peach collared blouse with a relaxed open neckline and a serene smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "肩に届く明るい栗色のウェーブヘアを真ん中で自然に分けた。ピーチ色のカラーブラウスの襟を開き、穏やかに微笑む表情。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["웨이브헤어", "블라우스", "피치", "미소", "AI Original · 룩북ON"],
+        en: ["wavy hair", "blouse", "peach", "smile", "AI Original · LOOKBOOK ON"],
+        ja: ["ウェーブヘア", "ブラウス", "ピーチ", "微笑み", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l402', w: 852, h: 904, cat: 'character', season: 'autumn',
+      colors: ['grey', 'brown', 'ivory', 'beige'],
+      palette: ['#CDC3B8', '#6E5545', '#F1DAC7', '#9A8576'],
+      title: { ko: "로우 포니테일과 그레이 카디건", en: "Low Ponytail & a Grey Cardigan", ja: "ローポニーテールとグレーのカーディガン" },
+      caption: {
+        ko: "밤색 머리를 목덜미에서 낮게 묶어 한쪽 어깨로 흘리고, 볼 옆으로 잔머리를 자연스럽게 내렸다. 화이트 이너 위에 라이트 그레이 카디건을 걸친 나른한 차림, 눈웃음이 번지는 표정. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Brown hair tied low at the nape and draped over one shoulder, loose strands framing the face, a light grey cardigan over a white inner top and a smile that reaches the eyes. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "茶色の髪をうなじで低く結んで片肩へ流し、頬まわりに後れ毛を自然に下ろした。白のインナーの上にライトグレーのカーディガンを羽織ったゆるやかな装い、目元まで笑う表情。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["로우포니테일", "카디건", "그레이", "내추럴", "AI Original · 룩북ON"],
+        en: ["low ponytail", "cardigan", "grey", "natural", "AI Original · LOOKBOOK ON"],
+        ja: ["ローポニーテール", "カーディガン", "グレー", "ナチュラル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l403', w: 852, h: 908, cat: 'character', season: 'autumn',
+      colors: ['beige', 'black', 'brown', 'ivory'],
+      palette: ['#DFCDB8', '#2B2523', '#EFE4D6', '#3E3937'],
+      title: { ko: "생머리와 베이지 트렌치 재킷", en: "Straight Black Hair & a Beige Trench Jacket", ja: "ストレート黒髪とベージュのトレンチジャケット" },
+      caption: {
+        ko: "앞머리를 나란히 자른 블랙 생머리가 가슴 아래까지 떨어진다. 작은 귀걸이를 달고, 블랙 톱 위에 베이지 트렌치 재킷의 라펠을 세워 걸친 시크한 차림. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Long, straight black hair with a neat fringe falling past the chest, small earrings, and a beige trench jacket with its lapels up over a black top — a chic, composed look on a cream backdrop. A frontal bust illustration. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "前髪をそろえた黒のストレートロングが胸の下まで落ちる。小さなピアスをつけ、黒のトップスの上にベージュのトレンチジャケットの襟を立てて羽織ったシックな装い。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["생머리", "트렌치재킷", "베이지", "시크", "AI Original · 룩북ON"],
+        en: ["straight hair", "trench jacket", "beige", "chic", "AI Original · LOOKBOOK ON"],
+        ja: ["ストレートヘア", "トレンチジャケット", "ベージュ", "シック", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l404', w: 848, h: 908, cat: 'character', season: 'winter',
+      colors: ['gold', 'brown', 'beige', 'ivory'],
+      palette: ['#DFB06E', '#5F4231', '#F3D8BF', '#B1875A'],
+      title: { ko: "머스터드 니트와 짧은 머리, 환한 웃음", en: "Mustard Knit & a Bright Smile", ja: "マスタードニットとショートヘア、弾ける笑顔" },
+      caption: {
+        ko: "볼륨감 있게 부스스한 짙은 갈색 짧은 머리에 앞머리를 내렸다. 머스터드 옐로 케이블 니트를 입고 입을 크게 벌려 환하게 웃는다. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Short, voluminous dark-brown hair with a tousled fringe, a mustard-yellow cable-knit sweater and a bright, open laugh. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ボリュームのある無造作な濃い茶色のショートヘアに前髪を下ろした。マスタードイエローのケーブルニットを着て、口を大きく開け明るく笑う。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["숏헤어", "머스터드", "케이블니트", "활짝웃음", "AI Original · 룩북ON"],
+        en: ["short hair", "mustard", "cable knit", "bright smile", "AI Original · LOOKBOOK ON"],
+        ja: ["ショートヘア", "マスタード", "ケーブルニット", "満面の笑み", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l405', w: 848, h: 908, cat: 'character', season: 'spring',
+      colors: ['blue', 'brown', 'beige', 'ivory'],
+      palette: ['#5E84A6', '#9B7B5C', '#F0D7C1', '#A9B7C3'],
+      title: { ko: "옆으로 땋은 갈색 머리와 데님 셔츠", en: "Side Braid & a Denim Shirt", ja: "サイド三つ編みとデニムシャツ" },
+      caption: {
+        ko: "밝은 갈색 머리를 가운데 갈라 한쪽 어깨로 굵게 땋아 내렸다. 화이트 티셔츠 위에 블루 데님 셔츠를 열어 입고, 눈가에 옅은 미소를 띤다. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Light brown hair parted in the middle and woven into a thick braid over one shoulder, a blue denim shirt worn open over a white tee and a soft smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "明るい茶色の髪を真ん中で分け、片肩へ太く三つ編みにして下ろした。白Tシャツの上にブルーデニムシャツを開けて羽織り、目元に淡い微笑みを浮かべる。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["옆땋기", "데님셔츠", "브라운", "데일리", "AI Original · 룩북ON"],
+        en: ["side braid", "denim shirt", "brown", "daily", "AI Original · LOOKBOOK ON"],
+        ja: ["サイド三つ編み", "デニムシャツ", "ブラウン", "デイリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l406', w: 852, h: 908, cat: 'character', season: 'spring',
+      colors: ['pink', 'black', 'brown', 'beige'],
+      palette: ['#D5BFD8', '#3A302E', '#EFE0D4', '#8A7E9B'],
+      title: { ko: "라벤더 니트와 펜던트 목걸이", en: "Lavender Knit & a Delicate Pendant", ja: "ラベンダーニットとペンダントネックレス" },
+      caption: {
+        ko: "가운데에서 갈라진 커튼 앞머리와 어깨 길이의 짙은 흑갈색 머리. 라벤더빛 라운드 니트 위로 가느다란 체인 목걸이의 작은 펜던트가 떨어진다. 잔잔하게 웃는 표정. 연회색 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Shoulder-length dark hair with curtain bangs parted in the middle, a lavender crew-neck knit and a fine chain necklace with a small round pendant; a quiet smile on a pale grey backdrop. A frontal bust illustration. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "真ん中で分かれたカーテンバングと肩丈の濃い黒茶色の髪。ラベンダー色のクルーネックニットの上に細いチェーンネックレスの小さなペンダントが落ちる。静かに微笑む表情。薄いグレーの背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["라벤더", "니트", "목걸이", "미디움헤어", "AI Original · 룩북ON"],
+        en: ["lavender", "knit", "necklace", "medium hair", "AI Original · LOOKBOOK ON"],
+        ja: ["ラベンダー", "ニット", "ネックレス", "ミディアムヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l407', w: 852, h: 908, cat: 'character', season: 'all',
+      colors: ['ivory', 'brown', 'beige', 'grey'],
+      palette: ['#F4EFE8', '#5A463D', '#F0DBC9', '#C2AB9E'],
+      title: { ko: "긴 갈색 웨이브와 화이트 셔츠", en: "Long Brown Waves & a White Shirt", ja: "長い茶色のウェーブと白シャツ" },
+      caption: {
+        ko: "가운데 갈라 어깨 아래로 흐르는 짙은 갈색 긴 웨이브 헤어. 깃을 살짝 열어젖힌 화이트 버튼다운 셔츠를 입고 부드럽게 웃는다. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Long, deep-brown waves parted down the middle and flowing past the shoulders, a white button-down shirt with its collar softly open and a gentle smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "真ん中で分かれ肩の下へ流れる濃い茶色のロングウェーブ。襟を少し開けた白のボタンダウンシャツを着て柔らかく微笑む。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["긴웨이브", "화이트셔츠", "브라운", "클래식", "AI Original · 룩북ON"],
+        en: ["long waves", "white shirt", "brown", "classic", "AI Original · LOOKBOOK ON"],
+        ja: ["ロングウェーブ", "白シャツ", "ブラウン", "クラシック", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l408', w: 848, h: 908, cat: 'character', season: 'spring',
+      colors: ['red', 'brown', 'ivory', 'beige'],
+      palette: ['#A64E45', '#7A4E3C', '#F3DAC8', '#5A3A2B'],
+      title: { ko: "양갈래 땋은 머리와 레드 스트라이프 티", en: "Twin Braids & a Red Striped Tee", ja: "二つ三つ編みと赤のボーダーT" },
+      caption: {
+        ko: "앞머리를 낸 갈색 머리를 양쪽으로 길게 땋아 어깨 앞으로 늘어뜨렸다. 화이트 가로줄이 들어간 레드 스트라이프 티셔츠를 입고 소년처럼 맑게 웃는다. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Brown hair with bangs woven into two long braids falling over the shoulders, a red tee crossed by white stripes and a bright, open smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "前髪のある茶色の髪を左右に長く三つ編みにし、肩の前へ垂らした。白い横縞の入った赤のボーダーTシャツを着て、快活に微笑む。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["양갈래", "땋은머리", "스트라이프", "레드", "AI Original · 룩북ON"],
+        en: ["twin braids", "braids", "striped tee", "red", "AI Original · LOOKBOOK ON"],
+        ja: ["二つ三つ編み", "三つ編み", "ボーダーT", "レッド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l409', w: 848, h: 908, cat: 'character', season: 'winter',
+      colors: ['green', 'beige', 'brown', 'ivory'],
+      palette: ['#5A735C', '#B7A48C', '#F1E4D6', '#8B8A72'],
+      title: { ko: "애쉬 블론드 보브와 포레스트 후디", en: "Ash-Blonde Bob & a Forest Green Hoodie", ja: "アッシュブロンドのボブとフォレストのフーディー" },
+      caption: {
+        ko: "재처럼 차분한 애쉬 블론드 보브에 앞머리를 나란히 내리고, 포레스트 그린 후디의 후드를 목 뒤로 젖혀 입었다. 눈가에 잔잔한 미소가 번지는 표정. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A calm ash-blonde bob with a neat fringe, a forest-green hoodie with the hood resting behind the neck and a soft, lingering smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灰がかった落ち着いたアッシュブロンドのボブに前髪をそろえ、フォレストグリーンのフーディーをフードを後ろへ倒して着た。目元に静かな微笑みが広がる表情。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["애쉬블론드", "보브", "후디", "포레스트", "AI Original · 룩북ON"],
+        en: ["ash blonde", "bob", "hoodie", "forest green", "AI Original · LOOKBOOK ON"],
+        ja: ["アッシュブロンド", "ボブ", "フーディー", "フォレストグリーン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l410', w: 852, h: 908, cat: 'character', season: 'autumn',
+      colors: ['navy', 'brown', 'black', 'ivory'],
+      palette: ['#3A3F57', '#3F3532', '#EEDCCB', '#23262F'],
+      title: { ko: "안경 쓴 웨이브 보브와 네이비 가디건", en: "Wavy Bob with Glasses & a Navy Cardigan", ja: "眼鏡をかけたウェーブボブとネイビーカーディガン" },
+      caption: {
+        ko: "앞머리를 낸 어두운 갈색 웨이브 보브에 둥근 안경을 썼다. 화이트 톱 위에 네이비 가디건을 걸치고 머리카락을 귀 뒤로 넘긴 차분한 미소. 크림빛 배경의 정면 반신 일러스트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A dark-brown wavy bob with bangs and round glasses, a navy cardigan over a white top, hair tucked behind the ears and a composed smile. A frontal bust illustration on a cream backdrop. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "前髪のある暗めの茶色のウェーブボブに丸眼鏡を合わせた。白のトップスの上にネイビーのカーディガンを羽織り、髪を耳の後ろへかけた落ち着いた微笑み。クリーム色の背景の正面バストアップイラスト。ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["안경", "웨이브보브", "가디건", "네이비", "AI Original · 룩북ON"],
+        en: ["glasses", "wavy bob", "cardigan", "navy", "AI Original · LOOKBOOK ON"],
+        ja: ["眼鏡", "ウェーブボブ", "カーディガン", "ネイビー", "AI Original · ルックブックON"]
       }
     }
   ].map(function (l, i) {

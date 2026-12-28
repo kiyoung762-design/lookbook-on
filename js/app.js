@@ -1,5 +1,5 @@
-/* 룩북ON v10 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
-   v10: 메일 「멋진 남자 일러스트 1~10번」 10장 추가 → AI 오리지널 390장(룩북ON 261장 + Gemini 129장) · 껍데기 ?v=10
+/* 룩북ON v11 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v11: 「룩북ON」 20명 일러스트 그리드(4×5) 20장 추가 → AI 오리지널 410장(룩북ON 281장 + Gemini 129장) · 껍데기 ?v=11
    v9: 스크롤을 내린 채 다른 메인 탭·카테고리·무드·시즌·컬러·검색·필터 초기화·셔플·언어·내 보드·홈(로고)을 고르면 피드가 즉시 맨 위부터 보인다 (scrollTopInstant)
        — 상세 모달 열기·닫기, 핀 저장, 더 보기·무한 스크롤 추가 로드는 스크롤 위치를 그대로 유지한다
    v8: AI 오리지널 380장(룩북ON 251장 + Gemini 129장) · 서비스 워커(껍데기만 프리캐시·네트워크 우선) 등록 · 출처 표기 ✨ AI Original · 룩북ON / ✦ Gemini AI Original */
@@ -1305,8 +1305,8 @@
     if (!('serviceWorker' in navigator)) return;
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
-      // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v10)
-      navigator.serviceWorker.register('./sw.js?v=10', { updateViaCache: 'none' })
+      // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v11)
+      navigator.serviceWorker.register('./sw.js?v=11', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }
