@@ -2,7 +2,7 @@
 window.LB_I18N = {
   ko: {
     htmlTitle: '룩북ON — 실루엣 · 컬러 · 무드 레퍼런스 | AI 오리지널 · 인물·패션 화보',
-    metaDesc: '실루엣 · 컬러 · 무드 레퍼런스 무드보드. AI 오리지널 화보 485장과 Unsplash 인물·패션·스트릿 화보 7,544장을 핀터레스트처럼 흐르는 벽돌 피드로 감상하는 룩북 매거진.',
+    metaDesc: '실루엣 · 컬러 · 무드 레퍼런스 무드보드. AI 오리지널 화보 485장과 Unsplash 인물·패션·스트릿 화보 8,379장을 핀터레스트처럼 흐르는 벽돌 피드로 감상하는 룩북 매거진.',
     issue: 'ISSUE 03 · 실루엣 · 컬러 · 무드',
     tagline: '실루엣 · 컬러 · 무드 레퍼런스 — AI 오리지널과 인물·패션 화보를 흐르는 핀 위에.',
     searchPh: '제목 · 작가 · 무드 · 컬러 검색',
@@ -71,7 +71,7 @@ window.LB_I18N = {
   },
   en: {
     htmlTitle: 'LOOKBOOK ON — Silhouette · Color · Mood Reference | AI Originals · Fashion Editorials',
-    metaDesc: 'A fashion reference moodboard: 485 AI-original editorials and 7,544 Unsplash portrait, fashion and street photos, flowing like pins on a lookbook magazine.',
+    metaDesc: 'A fashion reference moodboard: 485 AI-original editorials and 8,379 Unsplash portrait, fashion and street photos, flowing like pins on a lookbook magazine.',
     issue: 'ISSUE 03 · COLOR · MOOD',
     tagline: 'Silhouette, color and mood references — AI originals and fashion editorials, flowing like pins.',
     searchPh: 'Search title, photographer, mood, color',
@@ -140,7 +140,7 @@ window.LB_I18N = {
   },
   ja: {
     htmlTitle: 'ルックブックON — シルエット・カラー・ムード リファレンス | AIオリジナル・人物ファッション写真',
-    metaDesc: 'シルエット・カラー・ムードのリファレンスムードボード。AIオリジナル485枚と、Unsplashの人物・ファッション・ストリート写真7,544枚をピンのように流れるフィードで楽しむルックブック。',
+    metaDesc: 'シルエット・カラー・ムードのリファレンスムードボード。AIオリジナル485枚と、Unsplashの人物・ファッション・ストリート写真8,379枚をピンのように流れるフィードで楽しむルックブック。',
     issue: 'ISSUE 03 · シルエット · カラー',
     tagline: 'シルエット・カラー・ムードのリファレンス — AIオリジナルと人物・ファッション写真をピンのように。',
     searchPh: 'タイトル・撮影者・ムード・カラーを検索',

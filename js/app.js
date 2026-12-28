@@ -1,5 +1,6 @@
-/* 룩북ON v14 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
-   v14: 2026-12-29 Unsplash 매일 자동 수집 +880장 → 인물·패션 화보 7,544장(총 8,029장) · 껍데기 ?v=14
+/* 룩북ON v15 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v15: 2026-12-29 Unsplash 매일 자동 수집 2회차 +835장 → 인물·패션 화보 8,379장(총 8,864장) · 껍데기 ?v=15
+   v14: 2026-12-29 Unsplash 매일 자동 수집 1회차 +880장 → 인물·패션 화보 7,544장(총 8,029장)
    v13: 2026-12-29 매일 새벽 AI 오리지널 20장(캐릭터 일러스트 10장 + 패션·한복·스트릿·아트·건축 화보 10장) 추가 → AI 오리지널 485장(룩북ON 356장 + Gemini 129장)
    v9: 스크롤을 내린 채 다른 메인 탭·카테고리·무드·시즌·컬러·검색·필터 초기화·셔플·언어·내 보드·홈(로고)을 고르면 피드가 즉시 맨 위부터 보인다 (scrollTopInstant)
        — 상세 모달 열기·닫기, 핀 저장, 더 보기·무한 스크롤 추가 로드는 스크롤 위치를 그대로 유지한다
@@ -1306,8 +1307,8 @@
     if (!('serviceWorker' in navigator)) return;
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
-      // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v14)
-      navigator.serviceWorker.register('./sw.js?v=14', { updateViaCache: 'none' })
+      // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v15)
+      navigator.serviceWorker.register('./sw.js?v=15', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }
