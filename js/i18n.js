@@ -1,4 +1,4 @@
-/* 룩북ON v16 — KO / EN / JA 문구 (3대 분류 · 출처 표기 · 실전 무드 태그) */
+/* 룩북ON v17 — KO / EN / JA 문구 (3대 분류 · 출처 표기 · 실전 무드 태그 · 오늘의 표지 커버) */
 window.LB_I18N = {
   ko: {
     htmlTitle: '룩북ON — 실루엣 · 컬러 · 무드 레퍼런스 | AI 오리지널 · 인물·패션 화보',
@@ -9,6 +9,7 @@ window.LB_I18N = {
     searchPhShort: '화보 검색',
     searchClear: '검색어 지우기',
     shuffle: '셔플',
+    coverBadge: 'COVER', coverKicker: 'COVER STORY', coverCta: '표지 화보 보기',
     boards: '내 보드',
     slideshow: '슬라이드쇼',
     all: '전체',
@@ -78,6 +79,7 @@ window.LB_I18N = {
     searchPhShort: 'Search looks',
     searchClear: 'Clear search',
     shuffle: 'Shuffle',
+    coverBadge: 'COVER', coverKicker: 'COVER STORY', coverCta: 'View cover story',
     boards: 'My Boards',
     slideshow: 'Slideshow',
     all: 'All',
@@ -147,6 +149,7 @@ window.LB_I18N = {
     searchPhShort: '写真を検索',
     searchClear: '検索をクリア',
     shuffle: 'シャッフル',
+    coverBadge: 'COVER', coverKicker: 'COVER STORY', coverCta: '表紙の写真を見る',
     boards: 'マイボード',
     slideshow: 'スライドショー',
     all: 'すべて',

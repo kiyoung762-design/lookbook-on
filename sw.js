@@ -1,24 +1,24 @@
-/* 룩북ON v16 서비스 워커 — 앱 껍데기(HTML·CSS·JS·아이콘)만 즉시 프리캐시한다. (v16: 2026-12-29 08:46 메일 「요청하신 캐릭터 이미지 3장 (상황별, 일본 감성, 한국 한복)」 60컷 고화질 크롭·업스케일 → AI 오리지널 545장 · 전체 8,924장 · 껍데기 ?v=16)
+/* 룩북ON v17 서비스 워커 — 앱 껍데기(HTML·CSS·JS·아이콘)만 즉시 프리캐시한다. (v17: 2026-12-29 랜덤 열기 — 방문마다 새 시드로 전체 8,924장 Fisher–Yates 셔플 + 오늘의 표지(히어로) 랜덤 커버 · 껍데기 ?v=17)
    v4까지는 install 단계에서 이미지 226장(약 27MB)을 addAll로 통째로 받아, 모바일에서 설치가 오래 걸리거나 실패해
    구버전 SW(v3)에 머물렀다. 그 상태에서 새 index.html만 내려오면 옛 SW가 ignoreSearch 캐시 매칭으로 옛 app.js를
    돌려줘 화면이 하얗게 깨졌다(사진이 안 나옴).
    v5부터는(그대로 유지):
      · install  — 핵심 앱 껍데기만(약 0.3MB) 받고 바로 skipWaiting(). 파일 하나가 실패해도 설치는 막지 않는다.
-     · activate — lookbookon-shell-v16 외 모든 구버전 캐시(v1~v15) 삭제 + clients.claim()
+     · activate — lookbookon-shell-v17 외 모든 구버전 캐시(v1~v16) 삭제 + clients.claim()
                   + 구버전 캐시가 있던 기기는 새 껍데기로 한 번 새로고침(깨진 화면에서 스스로 복구).
      · fetch    — HTML(navigate) · .js · .css · .json → 무조건 네트워크 우선(실패 시 캐시). ignoreSearch 사용 안 함!
                   assets/looks/* → 캐시 우선(없으면 네트워크에서 받아 캐시 저장)
                   외부 CDN(images.unsplash.com · fonts.googleapis.com 등) → SW가 손대지 않고 브라우저 직접 로드.
    저장한 보드(핀)는 이 기기의 localStorage에만 남는다. */
-const CACHE = 'lookbookon-shell-v16';
+const CACHE = 'lookbookon-shell-v17';
 const FILES = [
   './',
   './index.html',
-  './css/app.css?v=16',
-  './js/i18n.js?v=16',
-  './js/looks-data.js?v=16',
-  './js/unsplash.js?v=16',
-  './js/app.js?v=16',
+  './css/app.css?v=17',
+  './js/i18n.js?v=17',
+  './js/looks-data.js?v=17',
+  './js/unsplash.js?v=17',
+  './js/app.js?v=17',
   './manifest.json',
   './icons/favicon-32.png',
   './icons/favicon.png',
@@ -49,7 +49,7 @@ self.addEventListener('activate', (e) => {
     const oldShell = keys.filter((k) => k.indexOf('lookbookon-') === 0 && k !== CACHE);
     await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
-    // 옛 캐시(v1~v15)가 남아 있던 기기는 낡은 JS로 깨진 화면일 수 있으므로 새 껍데기로 한 번 새로고침
+    // 옛 캐시(v1~v16)가 남아 있던 기기는 낡은 JS로 깨진 화면일 수 있으므로 새 껍데기로 한 번 새로고침
     if (oldShell.length) {
       const cls = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
       cls.forEach((c) => { try { c.navigate(c.url); } catch (err) {} });

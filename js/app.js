@@ -1,4 +1,9 @@
-/* 룩북ON v16 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+/* 룩북ON v17 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v17: 2026-12-29 「룩북열면 첨화면부터 단조로운데 렌덤으로 열리게하고 모든사진 렌덤배치」
+        · 페이지를 열 때마다 새 시드(seed)로 전체 8,924장을 Fisher–Yates 셔플 — 같은 방문(세션) 안에서는 순서를 그대로 유지,
+          새로고침·🎲 셔플 버튼에서 다시 완전히 섞는다 (카테고리·탭 전환은 같은 셔플 순서를 필터링해서 보여 준다)
+        · 첫 화면 「오늘의 표지」 히어로 커버(#hero) — 매번 새로운 랜덤 화보(세로 구도 h/w ≥ 1.15 · 폭 800px 이상 고화질만 · 깨진 사진 제외),
+          진입·탭 전환·🎲 셔플 때 새 표지로 바뀐다
    v16: 2026-12-29 08:46 메일 「요청하신 캐릭터 이미지 3장(상황별·일본 감성·한국 한복)」 4×5 그리드 3장 → 60컷 정밀 크롭·4× 고화질 업스케일 추가 → AI 오리지널 545장(룩북ON 416장 + Gemini 129장 · 총 8,924장) · 껍데기 ?v=16
    v15: 2026-12-29 Unsplash 매일 자동 수집 2회차 +835장 → 인물·패션 화보 8,379장(총 8,864장)
    v14: 2026-12-29 Unsplash 매일 자동 수집 1회차 +880장 → 인물·패션 화보 7,544장(총 8,029장)
@@ -73,12 +78,146 @@
   var S = {
     lang: (function () { var v = store.get(LS.lang, null); return LANGS.indexOf(v) >= 0 ? v : 'ko'; })(),
     theme: store.get(LS.theme, null) === 'dark' ? 'dark' : 'light',
-    tab: 'all', cat: 'all', style: null, season: null, color: null, q: '', order: null,
+    tab: 'all', cat: 'all', style: null, season: null, color: null, q: '',
+    seed: 0,
     detailId: null, detailList: [],
     boardSheetLook: null,
     bvBoard: 'default',
     filtered: [], shown: 0
   };
+
+  /* ---------- v17: 방문마다 새 시드로 전체 Fisher–Yates 셔플 + 랜덤 표지(히어로) ---------- */
+  var ORDER = { pos: null };   // id → 셔플된 전체 순서(0..N-1)
+  var HERO = { id: null, tried: false };
+  var HERO_LS = 'lookbookon.hero.last';
+
+  function makeSeed() {
+    try {
+      if (window.crypto && window.crypto.getRandomValues) {
+        var a = new Uint32Array(1); window.crypto.getRandomValues(a);
+        if (a[0]) return a[0] >>> 0;
+      }
+    } catch (e) {}
+    return (((Date.now() & 0xFFFFFFFF) ^ Math.floor(Math.random() * 0xFFFFFFFF)) >>> 0) || 1;
+  }
+  function mulberry32(a) {
+    a = a >>> 0;
+    return function () {
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function fisherYates(arr, rnd) {
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(rnd() * (i + 1));
+      var tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+    }
+    return arr;
+  }
+  /* 지금 메모리에 있는 전체 화보(AI 오리지널 + 불러온 Unsplash)를 S.seed 로 섞어 위치 표를 만든다.
+     Unsplash 샤드가 다 불러와지면 같은 시드로 한 번 더 — 8,924장 전체가 한 통으로 섞인다. */
+  function buildOrder() {
+    var all = LOOKS.concat(UNSPLASH.items);
+    var ids = new Array(all.length);
+    for (var i = 0; i < all.length; i++) ids[i] = all[i].id;
+    fisherYates(ids, mulberry32(S.seed));
+    var pos = {};
+    for (var k = 0; k < ids.length; k++) pos[ids[k]] = k;
+    ORDER.pos = pos;
+  }
+  function reshuffle() {
+    S.seed = makeSeed();
+    buildOrder();
+  }
+  /* 표지(히어로) 후보 — 세로 구도(h/w ≥ 1.15) · 폭 800px 이상 · 높이 1000px 이상 고화질만, 깨진 사진·유료 제외
+     Unsplash는 제목이 흐림(blurry/blurred)·추상(abstract)으로 시작하거나 모션 블러·타임랩스인 사진도 표지에서 뺀다 */
+  function heroEligible(it) {
+    if (!it || it.dead) return false;
+    var w = it.w || 0, h = it.h || 0;
+    if (w < 800 || h < 1000) return false;
+    if (h * 100 < w * 115) return false;
+    if (it.kind === 'unsplash') {
+      if (it.plus || it.premium) return false;
+      if (/plus\.unsplash\.com/.test(it.full || '')) return false;
+      if (/^(a )?(blurry|blurred|abstract)|motion blur|time[- ]?lapse/i.test(it.title || '')) return false;
+    }
+    return true;
+  }
+  function heroPool() {
+    var base = S.tab === 'ai' ? LOOKS : (S.tab === 'unsplash' ? UNSPLASH.items : LOOKS.concat(UNSPLASH.items));
+    return base.filter(heroEligible);
+  }
+  function heroDataReady() {
+    if (S.tab === 'ai') return true;
+    return !!(UNSPLASH && (UNSPLASH.loaded || UNSPLASH.error));
+  }
+  function lastHeroGet() { try { return sessionStorage.getItem(HERO_LS); } catch (e) { return null; } }
+  function lastHeroSet(id) { try { sessionStorage.setItem(HERO_LS, id); } catch (e) {} }
+  function hasActiveFilter() {
+    return S.cat !== 'all' || !!S.style || !!S.season || !!S.color || S.q.trim() !== '';
+  }
+  function pickHero() {
+    var pool = heroPool();
+    HERO.tried = true;
+    if (!pool.length) { HERO.id = null; renderHero(); return; }
+    var cur = HERO.id, last = lastHeroGet();
+    var cand = pool;
+    if (pool.length > 1) {
+      var noPrev = pool.filter(function (it) { return it.id !== cur && it.id !== last; });
+      if (noPrev.length) cand = noPrev;
+      else if (cur) cand = pool.filter(function (it) { return it.id !== cur; });
+    }
+    var it = cand[Math.floor(Math.random() * cand.length)];
+    HERO.id = it.id;
+    lastHeroSet(it.id);
+    renderHero();
+  }
+  function heroOnTabChange() {
+    HERO.id = null; HERO.tried = false;
+    if (!heroDataReady()) { renderHero(); return; }
+    pickHero();
+  }
+  function renderHero() {
+    var wrap = $('#hero'), card = $('#heroCard');
+    if (!wrap || !card) return;
+    var it = HERO.id ? getItem(HERO.id) : null;
+    var waiting = !it && !HERO.tried;
+    if (hasActiveFilter() || (!waiting && !it) || (S.filtered.length === 0 && !waiting)) {
+      wrap.hidden = true;
+      return;
+    }
+    wrap.hidden = false;
+    if (waiting) {
+      wrap.classList.add('is-wait');
+      card.dataset.id = '';
+      return;
+    }
+    wrap.classList.remove('is-wait');
+    card.dataset.id = it.id;
+    card.setAttribute('aria-label', itemTitle(it));
+    var img = $('#heroImg');
+    var want = itemBig(it);
+    img.alt = itemTitle(it);
+    if (img.getAttribute('data-src') !== want) {
+      img.classList.remove('ld');
+      img.setAttribute('data-src', want);
+      if (it.kind === 'look') {
+        img.width = it.w; img.height = it.h; img.removeAttribute('referrerpolicy');
+      } else {
+        img.removeAttribute('width'); img.removeAttribute('height'); img.setAttribute('referrerpolicy', 'no-referrer');
+      }
+      img.src = want;
+    }
+    if (img.complete && img.naturalWidth > 0) img.classList.add('ld');
+    $('#heroTitle').textContent = itemTitle(it);
+    $('#heroSub').textContent = itemSub(it);
+    var cap = $('#heroCap');
+    if (it.kind === 'look') { cap.textContent = itemCaption(it); cap.hidden = false; }
+    else { cap.textContent = ''; cap.hidden = true; }
+    $('#heroCred').innerHTML = creditHtml(it);
+  }
   var TABS = ['all', 'ai', 'unsplash'];
   var STYLES = ['minimal', 'outer', 'resort'];
   /* 실제로 남아 있는 항목만 칩으로 보여 준다 — AI 오리지널 104장의 6개 카테고리 + Unsplash 화보의 5개 카테고리 */
@@ -243,9 +382,8 @@
       if (q && haystack(it).indexOf(q) < 0) return false;
       return true;
     });
-    if (S.order) {
-      var pos = {};
-      S.order.forEach(function (id, i) { pos[id] = i; });
+    if (ORDER.pos) {
+      var pos = ORDER.pos;
       arr.sort(function (a, b) {
         var pa = pos[a.id] != null ? pos[a.id] : 9e9;
         var pb = pos[b.id] != null ? pos[b.id] : 9e9;
@@ -267,7 +405,7 @@
       b.type = 'button';
       b.dataset.cat = o.key;
       b.setAttribute('aria-pressed', S.cat === o.key ? 'true' : 'false');
-      b.addEventListener('click', function () { S.cat = o.key; S.order = null; renderChips(); applyFilter(); scrollTopInstant(); });
+      b.addEventListener('click', function () { S.cat = o.key; renderChips(); applyFilter(); scrollTopInstant(); });
       catWrap.appendChild(b);
     });
 
@@ -284,7 +422,7 @@
       b.dataset.style = s;
       b.setAttribute('aria-pressed', S.style === s ? 'true' : 'false');
       b.addEventListener('click', function () {
-        S.style = S.style === s ? null : s; S.order = null; renderChips(); applyFilter(); scrollTopInstant();
+        S.style = S.style === s ? null : s; renderChips(); applyFilter(); scrollTopInstant();
       });
       styleWrap.appendChild(b);
     });
@@ -301,7 +439,7 @@
       b.dataset.season = s;
       b.setAttribute('aria-pressed', S.season === s ? 'true' : 'false');
       b.addEventListener('click', function () {
-        S.season = S.season === s ? null : s; S.order = null; renderChips(); applyFilter(); scrollTopInstant();
+        S.season = S.season === s ? null : s; renderChips(); applyFilter(); scrollTopInstant();
       });
       seaWrap.appendChild(b);
     });
@@ -321,7 +459,7 @@
       b.setAttribute('aria-label', colorName(c.key));
       b.setAttribute('aria-pressed', S.color === c.key ? 'true' : 'false');
       b.addEventListener('click', function () {
-        S.color = S.color === c.key ? null : c.key; S.order = null; renderChips(); applyFilter(); scrollTopInstant();
+        S.color = S.color === c.key ? null : c.key; renderChips(); applyFilter(); scrollTopInstant();
       });
       colWrap.appendChild(b);
     });
@@ -339,13 +477,13 @@
   function setTab(tab) {
     if (TABS.indexOf(tab) < 0) return;
     S.tab = tab;
-    S.order = null;
     if (tab === 'unsplash') S.season = null;
     if (S.cat !== 'all' && catsForTab(tab).indexOf(S.cat) < 0) S.cat = 'all';
     if (S.style && stylesForTab(tab).indexOf(S.style) < 0) S.style = null;
     updateModeUI();
     renderChips();
     renderUsStrip();
+    heroOnTabChange();
     applyFilter();
     var tabBtn = $('#modes .mode.on');
     var modesEl = $('#modes');
@@ -508,6 +646,7 @@
       loadMore();
     }
     updatePinStates();
+    renderHero();
   }
 
   function updateResultText(total, active) {
@@ -589,20 +728,22 @@
   }
 
   function resetFilters() {
-    S.cat = 'all'; S.style = null; S.season = null; S.color = null; S.q = ''; S.order = null;
+    S.cat = 'all'; S.style = null; S.season = null; S.color = null; S.q = '';
     $('#q').value = ''; $('#qClear').hidden = true;
     renderChips(); applyFilter(); scrollTopInstant();
   }
 
   /* 로고(LOOKBOOK ON) 탭 = 홈: 전체 탭 · 필터 초기화 · 맨 위로 */
   function goHome() {
+    var changedTab = S.tab !== 'all';
     S.tab = 'all';
-    S.cat = 'all'; S.style = null; S.season = null; S.color = null; S.q = ''; S.order = null;
+    S.cat = 'all'; S.style = null; S.season = null; S.color = null; S.q = '';
     var qi = $('#q'); if (qi) qi.value = '';
     var qc = $('#qClear'); if (qc) qc.hidden = true;
     updateModeUI();
     renderChips();
     renderUsStrip();
+    if (changedTab) heroOnTabChange();
     applyFilter();
     scrollTopInstant();
   }
@@ -1069,7 +1210,6 @@
   /* ---------- data updates (Unsplash 샤드가 다 불러와졌을 때) ---------- */
   function refreshFeed() {
     updateCounts();
-    if (S.tab === 'ai') return;
     var newF = computeFiltered();
     // 이미 그린 카드들이 새 목록의 앞부분과 같은 순서면 그대로 두고 이어 붙인다
     var cards = $$('#masonry .card:not(.dead)');
@@ -1089,6 +1229,7 @@
       $('#empty').hidden = newF.length > 0;
       $('#masonry').hidden = newF.length === 0;
       updateFeedFooter();
+      renderHero();
       maybeAutoFill();
     } else {
       applyFilter();
@@ -1098,8 +1239,15 @@
     if (!UNSPLASH || !UNSPLASH.onUpdate) return;
     UNSPLASH.onUpdate(function () {
       updateCounts();
-      if (!UNSPLASH.loaded) return;
+      if (!UNSPLASH.loaded) {
+        /* 불러오기 실패(오프라인)여도 AI 오리지널만으로 표지를 고른다 */
+        if (UNSPLASH.error && !HERO.id) pickHero();
+        return;
+      }
+      // v17: 샤드가 다 도착했으면 같은 시드로 8,924장 전체를 한 번 더 Fisher–Yates — 한 통으로 섞인다
+      buildOrder();
       refreshFeed();
+      if (!HERO.id) pickHero(); else renderHero();
       if (!$('#boardsView').hidden) renderBoardsView();
       if (!$('#boardSheet').hidden) renderBoardSheet();
     });
@@ -1156,31 +1304,50 @@
     // search
     var q = $('#q');
     q.addEventListener('input', function () {
-      S.q = q.value; S.order = null;
+      S.q = q.value;
       $('#qClear').hidden = q.value === '';
       applyFilter();
       scrollTopInstant();
     });
     q.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') { e.preventDefault(); S.q = q.value; S.order = null; applyFilter(); scrollTopInstant(); }
+      if (e.key === 'Enter') { e.preventDefault(); S.q = q.value; applyFilter(); scrollTopInstant(); }
     });
     $('#qClear').addEventListener('click', function () {
-      q.value = ''; S.q = ''; S.order = null; $('#qClear').hidden = true; applyFilter(); scrollTopInstant(); q.focus();
+      q.value = ''; S.q = ''; $('#qClear').hidden = true; applyFilter(); scrollTopInstant(); q.focus();
     });
-    // shuffle
+    // shuffle — v17: 새 시드로 전체 8,924장을 다시 Fisher–Yates 셔플하고, 오늘의 표지(히어로)도 새 무작위 화보로
     $('#shuffleBtn').addEventListener('click', function () {
-      var ids = computeFiltered().map(function (x) { return x.id; });
-      if (ids.length > 1) {
-        for (var i = ids.length - 1; i > 0; i--) {
-          var j = Math.floor(Math.random() * (i + 1));
-          var tmp = ids[i]; ids[i] = ids[j]; ids[j] = tmp;
-        }
-      }
-      S.order = ids;
+      reshuffle();
+      if (heroDataReady()) pickHero();
       applyFilter();
       scrollTopInstant();
       toast('🎲 ' + t('shuffle'));
     });
+    // 오늘의 표지(히어로) — 카드처럼 누르면 상세 모달, 이미지 로드 실패 시 다른 화보로 교체
+    var heroCard = $('#heroCard');
+    if (heroCard) {
+      heroCard.addEventListener('click', function (e) {
+        if (e.target.closest('a')) return;
+        if (HERO.id) openDetail(HERO.id);
+      });
+      heroCard.addEventListener('keydown', function (e) {
+        if (e.target.closest('a')) return;
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          if (HERO.id) openDetail(HERO.id);
+        }
+      });
+    }
+    var heroImg = $('#heroImg');
+    if (heroImg) {
+      heroImg.addEventListener('load', function () { heroImg.classList.add('ld'); });
+      heroImg.addEventListener('error', function () {
+        var bad = HERO.id ? getItem(HERO.id) : null;
+        if (bad) bad.dead = true;
+        HERO.id = null;
+        if (heroDataReady()) pickHero(); else renderHero();
+      });
+    }
     // 로고(LOOKBOOK ON) = 홈 (전체 탭 · 필터 초기화 · 맨 위로)
     var brandEl = $('.brand');
     if (brandEl) {
@@ -1308,8 +1475,8 @@
     if (!('serviceWorker' in navigator)) return;
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
-      // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v16)
-      navigator.serviceWorker.register('./sw.js?v=16', { updateViaCache: 'none' })
+      // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v17)
+      navigator.serviceWorker.register('./sw.js?v=17', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }
@@ -1317,12 +1484,17 @@
   }
 
   function init() {
+    // v17: 방문마다 새 시드로 전체를 섞고, 불러온 화보들이 준비되면 무작위 표지(히어로)를 고른다
+    S.seed = makeSeed();
+    buildOrder();
     updateModeUI();
     wire();
     hookUnsplash();
     applyLang();
     setupObserver();
     if (UNSPLASH && UNSPLASH.load) UNSPLASH.load();
+    // 네트워크가 아주 느려 Unsplash 샤드가 늦게 와도, 2.5초가 지나면 AI 오리지널에서 표지를 먼저 고른다(새로고침 없이 보이도록)
+    setTimeout(function () { if (!HERO.id && !UNSPLASH.loaded) pickHero(); }, 2500);
     registerSW();
   }
 
