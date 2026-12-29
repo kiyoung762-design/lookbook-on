@@ -1,11 +1,12 @@
-/* 룩북ON v23 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
-   v23: 2026-12-30 02:45 Unsplash 화보 42회 호출 +875장 → 인물·패션 화보 11,521장(전체 12,320장) · AI 오리지널 799장 유지 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=23
+/* 룩북ON v24 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v24: 2026-12-30 06:16 메일 3통 26장(훈남 실사 253~260 · 화보 톤 실사 여성 53~70) → AI 오리지널 825장(룩북ON 696 + Gemini 129) · 전체 12,346장 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=24
+   v23: 2026-12-30 02:45 Unsplash 화보 42회 호출 +875장 → 인물·패션 화보 11,521장(전체 12,346장) · AI 오리지널 799장 유지 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=23
    v21: 2026-12-29 23:18 메일 7통 70장(훈남 실사 1~50·61~80) → AI 오리지널 799장(룩북ON 670 + Gemini 129) · 전체 10,932장 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=21
    v20: 2026-12-29 22:45 Unsplash 화보 42회 호출 +1,014장 → 인물·패션 화보 10,133장(전체 10,932장 · Unsplash 단독 10,000장 돌파) · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=20
    v19: 2026-12-29 밤 메일 20통 184장(훈남 실사 182 + 화보 톤 실사 여성 2) → AI 오리지널 729장(룩북ON 600 + Gemini 129) · 전체 9,848장 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=19
    v18: 2026-12-29 21:45 Unsplash 화보 45회 호출 +740장 → 인물·패션 화보 9,119장(전체 9,664장) · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=18
    v17: 2026-12-29 「룩북열면 첨화면부터 단조로운데 렌덤으로 열리게하고 모든사진 렌덤배치」
-        · 페이지를 열 때마다 새 시드(seed)로 전체 12,320장을 Fisher–Yates 셔플 — 같은 방문(세션) 안에서는 순서를 그대로 유지,
+        · 페이지를 열 때마다 새 시드(seed)로 전체 12,346장을 Fisher–Yates 셔플 — 같은 방문(세션) 안에서는 순서를 그대로 유지,
           새로고침·🎲 셔플 버튼에서 다시 완전히 섞는다 (카테고리·탭 전환은 같은 셔플 순서를 필터링해서 보여 준다)
         · 첫 화면 「오늘의 표지」 히어로 커버(#hero) — 매번 새로운 랜덤 화보(세로 구도 h/w ≥ 1.15 · 폭 800px 이상 고화질만 · 깨진 사진 제외),
           진입·탭 전환·🎲 셔플 때 새 표지로 바뀐다
@@ -122,7 +123,7 @@
     return arr;
   }
   /* 지금 메모리에 있는 전체 화보(AI 오리지널 + 불러온 Unsplash)를 S.seed 로 섞어 위치 표를 만든다.
-     Unsplash 샤드가 다 불러와지면 같은 시드로 한 번 더 — 12,320장 전체가 한 통으로 섞인다. */
+     Unsplash 샤드가 다 불러와지면 같은 시드로 한 번 더 — 12,346장 전체가 한 통으로 섞인다. */
   function buildOrder() {
     var all = LOOKS.concat(UNSPLASH.items);
     var ids = new Array(all.length);
@@ -1255,7 +1256,7 @@
         if (UNSPLASH.error && !HERO.id) pickHero();
         return;
       }
-      // v17: 샤드가 다 도착했으면 같은 시드로 12,320장 전체를 한 번 더 Fisher–Yates — 한 통으로 섞인다
+      // v17: 샤드가 다 도착했으면 같은 시드로 12,346장 전체를 한 번 더 Fisher–Yates — 한 통으로 섞인다
       buildOrder();
       refreshFeed();
       if (!HERO.id) pickHero(); else renderHero();
@@ -1326,7 +1327,7 @@
     $('#qClear').addEventListener('click', function () {
       q.value = ''; S.q = ''; $('#qClear').hidden = true; applyFilter(); scrollTopInstant(); q.focus();
     });
-    // shuffle — v17: 새 시드로 전체 12,320장을 다시 Fisher–Yates 셔플하고, 오늘의 표지(히어로)도 새 무작위 화보로
+    // shuffle — v17: 새 시드로 전체 12,346장을 다시 Fisher–Yates 셔플하고, 오늘의 표지(히어로)도 새 무작위 화보로
     $('#shuffleBtn').addEventListener('click', function () {
       reshuffle();
       if (heroDataReady()) pickHero();
@@ -1487,7 +1488,7 @@
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
       // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v17)
-      navigator.serviceWorker.register('./sw.js?v=23', { updateViaCache: 'none' })
+      navigator.serviceWorker.register('./sw.js?v=24', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }
