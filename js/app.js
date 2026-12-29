@@ -132,16 +132,22 @@
     buildOrder();
   }
   /* 표지(히어로) 후보 — 세로 구도(h/w ≥ 1.15) · 폭 800px 이상 · 높이 1000px 이상 고화질만, 깨진 사진·유료 제외
-     Unsplash는 제목이 흐림(blurry/blurred)·추상(abstract)으로 시작하거나 모션 블러·타임랩스인 사진도 표지에서 뺀다 */
+     · 룩북 표지이므로 사람·옷이 주인공인 화보만: AI 오리지널은 아트·건축 제외(character·fashion·hanbok·street),
+       Unsplash는 제목에 사람(person·woman·man·model·portrait·face…)이 없는 풍경·소품 사진과 흐림(blurry/blurred)·추상(abstract)으로
+       시작하거나 모션 블러·타임랩스인 사진을 표지에서 뺀다 */
   function heroEligible(it) {
     if (!it || it.dead) return false;
     var w = it.w || 0, h = it.h || 0;
     if (w < 800 || h < 1000) return false;
     if (h * 100 < w * 115) return false;
-    if (it.kind === 'unsplash') {
+    if (it.kind === 'look') {
+      if (it.cat === 'art' || it.cat === 'arch') return false;
+    } else if (it.kind === 'unsplash') {
       if (it.plus || it.premium) return false;
       if (/plus\.unsplash\.com/.test(it.full || '')) return false;
-      if (/^(a )?(blurry|blurred|abstract)|motion blur|time[- ]?lapse/i.test(it.title || '')) return false;
+      var t = it.title || '';
+      if (/^(a )?(blurry|blurred|abstract)|motion blur|time[- ]?lapse/i.test(t)) return false;
+      if (!/\b(person|people|woman|women|man|men|girl|girls|boy|boys|lady|ladies|model|models|portrait|face|couple|bride|groom|child|kid|teen|female|male|someone|friend|friends|her|his|she|he)\b/i.test(t)) return false;
     }
     return true;
   }

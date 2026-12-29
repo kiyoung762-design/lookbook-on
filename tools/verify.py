@@ -954,8 +954,9 @@ def main():
           b'function mulberry32' in app_body and b'function fisherYates' in app_body and b'function buildOrder' in app_body and b'function reshuffle' in app_body
           and b'getRandomValues' in app_body and b'ORDER.pos' in app_body and b'fisherYates(ids, mulberry32(S.seed))' in app_body
           and b'function pickHero' in app_body and b'function renderHero' in app_body and b'function heroEligible' in app_body, '')
-    check('app.js v17 표지 안전 필터: 세로 구도(h*100 < w*115 제외) · 저해상도(w<800 || h<1000 제외) · 깨진 사진(dead)·유료(plus) 제외',
-          b'h * 100 < w * 115' in app_body and b'w < 800 || h < 1000' in app_body and b'it.dead' in app_body and b'plus\\.unsplash\\.com' in app_body, '')
+    check('app.js v17 표지 안전 필터: 세로 구도(h*100 < w*115 제외) · 저해상도(w<800 || h<1000 제외) · 깨진 사진(dead)·유료(plus) 제외 · 사람·옷이 주인공(제목에 person/woman/man/model… 없으면 제외 · AI art/arch 제외 · blurry/abstract/motion blur/time-lapse 제외)',
+          b'h * 100 < w * 115' in app_body and b'w < 800 || h < 1000' in app_body and b'it.dead' in app_body and b'plus\\.unsplash\\.com' in app_body
+          and b'person|people|woman|women|man|men' in app_body and b"it.cat === 'art' || it.cat === 'arch'" in app_body and b'motion blur|time[- ]?lapse' in app_body, '')
     check('index.html v17 히어로(오늘의 표지) 마크업: #hero · #heroCard · #heroImg · #heroTitle · #heroCred · coverCta/i18n 3개 언어',
           idx_body.count(b'id="hero"') == 1 and idx_body.count(b'id="heroCard"') == 1 and idx_body.count(b'id="heroImg"') == 1 and idx_body.count(b'id="heroTitle"') == 1
           and idx_body.count(b'id="heroCred"') == 1 and i18n_body.count(b'coverCta') == 3 and i18n_body.count(b'coverKicker') == 3, '')
