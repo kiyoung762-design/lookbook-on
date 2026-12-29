@@ -91,9 +91,10 @@ except Exception as e:  # pragma: no cover
     print('fetch_unsplash import skipped:', e)
 
 CHECKS = []
+T_START = time.time()
 def check(name, ok, detail=''):
     CHECKS.append({'name': name, 'ok': bool(ok), 'detail': str(detail)[:400]})
-    print(('PASS ' if ok else 'FAIL ') + name + (('  — ' + str(detail)[:300]) if detail else ''), flush=True)
+    print('[%6.1fs] ' % (time.time() - T_START) + ('PASS ' if ok else 'FAIL ') + name + (('  — ' + str(detail)[:300]) if detail else ''), flush=True)
 
 class Quiet(SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -106,13 +107,13 @@ def serve():
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     return httpd, port
 
-def http_status(url):
+def http_status(url, read_body=True):
     last = None
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 lookbook-on-verify'})
             with urllib.request.urlopen(req, timeout=30) as r:
-                return r.status, r.read()
+                return r.status, (r.read() if read_body else b'')
         except urllib.error.HTTPError as e:
             return e.code, b''
         except Exception as e:
@@ -683,9 +684,9 @@ def main():
     need_bodies = {'sw.js', 'css/app.css', 'js/i18n.js', 'index.html', 'js/app.js'}
     from concurrent.futures import ThreadPoolExecutor
     def _fetch_path(p):
-        st, body = http_status(base + p)
-        return p, st, (body if p in need_bodies else b'')
-    with ThreadPoolExecutor(max_workers=12) as _ex:
+        st, body = http_status(base + p, read_body=(p in need_bodies))
+        return p, st, body
+    with ThreadPoolExecutor(max_workers=20) as _ex:
         for p, st, body in _ex.map(_fetch_path, paths):
             if st != 200: bad.append(f'{p} -> {st}')
             if p == 'sw.js': sw_body = body
