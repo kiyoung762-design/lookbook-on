@@ -1,6 +1,6 @@
-# 룩북ON (LOOKBOOK ON) v15 — 실루엣 · 컬러 · 무드 레퍼런스
+# 룩북ON (LOOKBOOK ON) v16 — 실루엣 · 컬러 · 무드 레퍼런스
 
-**인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 485장 + Unsplash 인물·패션 화보 8,379장(합계 8,864장)을
+**인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 545장 + Unsplash 인물·패션 화보 8,379장(합계 8,924장)을
 핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
 
 - 라이브: https://kiyoung762-design.github.io/lookbook-on/
@@ -62,12 +62,19 @@
 > · 카테고리: 패션 +199(3,447) · 스트릿 1,600(변동 없음) · 인물 +297(1,689) · 뷰티 +172(984) · 무드 +167(659) · 무드 태그 미니멀 770 · 아우터·겨울 2,010 · 리조트·여름 1,875
 > · 쿼리 커서: 비완료 103개 = page 4 × 32개(한국 여성 쿼리 `korean woman outfit idea` ~ `korean woman makeup closeup`) · page 5 × 71개 · done 4개(`soft glam makeup` · `seoul street fashion woman` · `korean woman coffee shop` · `seoul street fashion`) → 다음 회차는 page 4 한국 여성 32개부터 이어서. `sw.js` 캐시 `lookbookon-shell-v15`, 자산 `?v=15`.
 
+> v16(2026-12-29 08:46): **메일 `요청하신 캐릭터 이미지 3장 (상황별, 일본 감성, 한국 한복)` 3장 → 60컷 고화질 크롭·업스케일 추가** — `AI 오리지널` 485 → **545장**, 전체 8,864 → **8,924장**.
+> · 3장 모두 864×1152 · 4열×5행 = 20칸 그리드(총 60컷) · 테두리·흰 여백을 픽셀 단위로 감지해 안쪽만 정밀 크롭(테두리·여백 0px) → **4× LANCZOS 업스케일 + UnsharpMask(2.4px·95%·threshold 2)** → **무손실 WebP** 원본(804~852×864~908) + 썸네일 가로 560px(q83)
+> · ① 상황별 20컷(l486~l505, `character`) — 카페 창가 안경·커피 · 스탠드 아래 초록 니트 노트 · 비 오는 거리 투명 우산 · 가로수길 스트라이프 티 · 공원 벤치 헤드폰 · 골목 셀카 데님 셔츠 · 버스 정류장 네이비 코트 · 부엌 체크 앞치마 · 딸기 쇼트케이크 · 창가 노트북 · 강아지 산책 · 채소 가게 · 소파 독서 · 터틀넥 머그컵 · 단풍잎 · 아침 러닝 · 도서관 빨간 책 · 전철 회색 후드 · 꽃다발 · 공원 피크닉
+> · ② 일본 감성 20컷(l506~l525, `character`) — 벚꽃길 꽃잎 · 초록 전철 건널목 · 자판기 · 바다 보이는 전철 · 강변 자전거 · 멜론소다 플로트 · 붉은 도리이 에마 · 유카타 수박 · 세일러복 골목 · 편의점 아이스바 · 시골 버스 정류장 · 여름 축제 카키고오리 · 라멘 카운터 · 해안도로 · 헌책방 · 노렌 꼬치 · 조용한 골목 원피스 · 수국 계단 카메라 · 노을 강변 · 처마 아래 풍령
+> · ③ 한국 한복 20컷(l526~l545, `hanbok`) — 돌담 분홍 한복 벚꽃 · 쪽빛 금박 저고리 · 흰 저고리 꽃바구니 · 눈 내리는 털 달린 붉은 한복 · 노란 저고리 부채 · 고름을 매는 순간 · 한옥 마루 차와 과자 · 연못가 푸른 한복 · 색동 저고리 복주머니 · 안경 현대 한복 · 연두 한복 벚꽃 가지 · 보랏빛 금박 궁궐 · 처마 끝 올려다보기 · 밤 한옥 등불 · 한옥 처마 아이스티 · 병풍 앞 초록 저고리 · 꽃 핀 정원 하늘빛 한복 · 꽃무늬 흰 저고리 검은 치마 · 가을 단풍 노란 치마 · 연보랏빛 저고리
+> · 4색 HEX 팔레트(60장 모두 고유) · 3개 언어 제목·캡션·태그 5개 · 표기 `✨ AI Original · 룩북ON`(「산이」·Gemini·명품·실존 인물 0) · 중복 0 · `sw.js` 캐시 `lookbookon-shell-v16`, 자산 `?v=16`. 검증 완료 후 해당 메일(`1a2bf0c220c85657`)은 휴지통으로 이동(기영님 승인).
+
 ## 3대 분류 (상단 탭)
 
 | 탭 | 내용 | 개수 | 출처 표기 |
 |---|---|---|---|
-| **전체** | 두 세계를 섞은 믹스 피드 (AI 오리지널 → 인물·패션 화보) | 8,864 | 카드 하단 캡션 줄 |
-| **✨ AI 오리지널** | 룩북ON AI 오리지널 356장(자체 41 + 유래 315 — 실사 50 · 일러스트 150 · 남성 일러스트 10 · 남자 일러스트 10 · 그리드 일러스트 20 · 단발머리 캐릭터 일러스트 23 · 여성 연필 스케치 12 · 웹툰 흑백 선화 20 · 수채화 캐릭터 일러스트 10 · 패션·한복·스트릿·아트·건축 화보 10) + 기영님 제공 Gemini AI Original 129장(채팅 57 포함) | 485 | `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` |
+| **전체** | 두 세계를 섞은 믹스 피드 (AI 오리지널 → 인물·패션 화보) | 8,924 | 카드 하단 캡션 줄 |
+| **✨ AI 오리지널** | 룩북ON AI 오리지널 416장(자체 41 + 유래 375 — 실사 50 · 일러스트 150 · 남성 일러스트 10 · 남자 일러스트 10 · 그리드 일러스트 20 · 단발머리 캐릭터 일러스트 23 · 여성 연필 스케치 12 · 웹툰 흑백 선화 20 · 수채화 캐릭터 일러스트 10 · 패션·한복·스트릿·아트·건축 화보 10 · 상황별 20 · 일본 감성 20 · 한국 한복 20) + 기영님 제공 Gemini AI Original 129장(채팅 57 포함) | 545 | `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` |
 | **📸 인물·패션 화보** | Unsplash 공식 API 고화질 인물·패션·스트릿 화보 | 8,379 | 카드 `📷 {작가} · Unsplash` · 상세 `Photo by {작가} on Unsplash` (작가 프로필 링크 + Unsplash 링크, utm) |
 
 ### 보조 필터 (탭 아래 칩 — 실제 남은 항목만)
@@ -108,34 +115,35 @@ python3 lookbook-on/scripts/fetch_unsplash.py --purge-brands  # 기존 데이터
 - 새 사진은 같은 브랜드 필터 · 유료 제외 · `styles`(미니멀/아우터/리조트) 태그 · 4색 팔레트 · 컬러 키 매핑을 거쳐 샤드에 다시 쓰입니다.
 - 쿼리 107개(기본 56개: 패션·스트릿·인물·뷰티·무드 + 한국 여성 전용 51개)를 페이지 커서가 작은 순서대로 라운드로빈 호출합니다. `--preset korean`은 한국 여성 전용 51개만, `--preset base`는 기본 56개만 호출합니다(기본값 `all`).
 
-## AI 오리지널 485장
+## AI 오리지널 545장
 
-- **룩북ON AI 오리지널 356장** = 자체 제작 41장(l01~l41) + 유래 315장(l114~l313 + l371~l485) · **기영님 제공 Gemini 129장**(l42~l113 기존 72장 + 채팅 대기 l314~l370 57장) = **485장**. v8부터 메일 유래분도 `✨ AI Original · 룩북ON`으로 표기합니다(태그·캡션의 「산이」 문구 제거).
+- **룩북ON AI 오리지널 416장** = 자체 제작 41장(l01~l41) + 유래 375장(l114~l313 + l371~l545) · **기영님 제공 Gemini 129장**(l42~l113 기존 72장 + 채팅 대기 l314~l370 57장) = **545장**. v8부터 메일 유래분도 `✨ AI Original · 룩북ON`으로 표기합니다(태그·캡션의 「산이」 문구 제거).
   - **2026-12-27 `[산이] 멋진 남자 일러스트 1~10번` 메일 10장**(l381~l390, `character` 10): 눈 내리는 밤거리 네이비 더블 코트 · 노을 해변 크림 수트와 레트로 카 · 햇살 드는 창가 블랙 수트의 커피 · 붉은 보름달 아래 블랙 레더 가운 · 비 오는 창가 가사를 쓰는 오후 · 햇살 드는 체육관 농구 소년 · 대숲의 검객 푸른 도포 · 노을 고가도로 블랙 바이커 · 서점의 크림 카디건 · 네온 빗길 실버 헤어 테크웨어. 표기 `✨ AI Original · 룩북ON`, 원본 그대로 유지.
   - **2026-12-28 4×5 일러스트 그리드(20명)**(l391~l410, `character` 20): 흰 구분선 픽셀 감지 정밀 크롭(테두리 0px) → 4× LANCZOS + UnsharpMask 고화질 업스케일(848~852×904~908) · 무손실 WebP. 둥근 안경 네이비 카디건 보브 · 애쉬 브라운 웨이브 터틀넥 · 구리빛 보브 주근깨 올리브 니트 · 번 헤어 크림 후디 · 블랙 블레이저 숏 보브 · 진주 헤어핀 블랙 웨이브 · 스트라이프 티 숏헤어 · 양갈래 로우 번 청록 니트 · 하이 포니테일 네이비 스웨트 · 둥근 안경 크림 니트 베스트 · 체스트넛 웨이브 피치 블라우스 · 로우 포니테일 그레이 카디건 · 생머리 베이지 트렌치 · 머스터드 니트 환한 웃음 · 사이드 브레이드 데님 셔츠 · 라벤더 니트 펜던트 · 긴 웨이브 화이트 셔츠 · 양갈래 땋은 머리 레드 스트라이프 · 애쉬 블론드 보브 포레스트 후디 · 안경 웨이브 보브 네이비 가디건.
   - **2026-12-28 밤 메일 5통 55장**(l411~l465, `character` 55): 단발머리 캐릭터 일러스트 23(1/2 12 + 2/2 11, l411~l433) · 여성 연필 스케치 12(대표 시안 2 l434~l435 + 추가 제작본 10 l436~l445) · 웹툰용 흑백 선화 20종(l446~l465 — 시트를 20패널로 정밀 크롭 + 4× 업스케일 824~828×704~708). 일러스트·스케치는 원본 864×1152 그대로 **무손실 WebP**(~0.9MB) + 썸네일 560px, 웹툰 선화도 무손실 WebP(177~414KB) + 썸네일 560px. 표기 `✨ AI Original · 룩북ON`.
   - **2026-12-29 매일 새벽 AI 오리지널 20장**(l466~l485): 캐릭터 일러스트 10장(l466~l475, `character`) + 화보 10장(l476~l485, `fashion` 2 · `hanbok` 2 · `street` 2 · `art` 2 · `arch` 2). 수채화 동화풍 캐릭터(눈 내린 숲 등불 · 벚꽃 궁궐 한복 · 비 오는 카페 창가 · 여름 해안도로 자전거 · 은방울꽃 들판 · 가을 숲 동물 친구들 · 눈 오는 창가 서재 · 별 보는 옥상 망원경 · 벚꽃 아래 봄 소풍 · 여름밤 반딧불이)와 에디토리얼 화보(밀라노 아이보리 실크 트렌치 · 스튜디오 모노크롬 카멜 코트 · 황혼 궁궐 에메랄드 한복 · 봄날 담장 벚꽃 한복 · 비 오는 서울 골목 차콜 블레이저 · 도쿄 뒷골목 레더 재킷 · 빛과 유리 화병 · 붉은 실크의 파도 · 콘크리트 안뜰 · 유리 천장 나선 계단). 원본 PNG는 `/workspace/assets/lookbook_raw/` 보관 · 앱에는 **webp q84** 원본(1024·1152·832px 폭 등) + 썸네일 560px(q80). 비율 3:4 9장 · 4:3 5장 · 1:1 3장 · 2:3 3장. 표기 `✨ AI Original · 룩북ON`.
+  - **2026-12-29 메일 「요청하신 캐릭터 이미지 3장 (상황별, 일본 감성, 한국 한복)」 60컷**(l486~l545): 상황별 20(l486~l505, `character`) · 일본 감성 20(l506~l525, `character`) · 한국 한복 20(l526~l545, `hanbok`). 864×1152 4×5 그리드 3장을 테두리·흰 여백 픽셀 감지로 정밀 크롭 → 4× LANCZOS + UnsharpMask 업스케일 → **무손실 WebP**(804~852×864~908) + 썸네일 560px. 표기 `✨ AI Original · 룩북ON`.
   - **2026-12-27 `멋진 남성 일러스트 10장` 메일 10장**(l371~l380, `character` 10): 가을 파리 롱코트 · 노을 해안도로 모터사이클 · 파리 카페 테라스 · 네온 골목 테크웨어 · 노을 옥상 후디 · 별빛 기사 · 서재 크림 니트 · 벚꽃 한복 · 스포트라이트 라이브 · 비 오는 거리 트렌치코트. 표기 `✨ AI Original · 룩북ON` (v8 통일), 우하단 ✦ 표식은 그대로 둡니다.
   - **2026-12-27 메일 유래 200장**: 실사 여성 인물·화보 50장(l114~l163, `fashion` 41 · `street` 8 · `hanbok` 1) + 귀여운 여자 일러스트 150장(l164~l313, `character` 145 · `hanbok` 4 · `fashion` 1). v8에서 표기를 `✨ AI Original · 룩북ON`으로 통일했습니다.
   - **채팅 대기 Gemini 57장**(l314~l370): 동화풍 일러스트 24장(`character`) + 수채화 패션 스케치·룩 33장(`fashion`) — `✦ Gemini AI Original` 표기, 원본의 ✦ 표식 유지.
   - **서울 스트릿 데일리룩 9장**(l105~l113)은 2026-12-27 1차 추가분(`fashion` 4 · `street` 5).
-- 분포: `character` 324 · `fashion` 106 · `street` 25 · `hanbok` 13 · `arch` 9 · `art` 8.
-- 상세 모달에 `✨ AI Original · 룩북ON`(356장) / `✦ Gemini AI Original`(129장) 출처 표기가 들어가며, 원본 이미지는 크롭하거나 표식을 지우지 않았습니다.
+- 분포: `character` 364 · `fashion` 106 · `street` 25 · `hanbok` 33 · `arch` 9 · `art` 8.
+- 상세 모달에 `✨ AI Original · 룩북ON`(416장) / `✦ Gemini AI Original`(129장) 출처 표기가 들어가며, 원본 이미지는 크롭하거나 표식을 지우지 않았습니다.
 
 ## 구조
 
 ```
 index.html            앱 셸 (3대 분류 탭 · 보조 필터 · Unsplash 스트립 · 상세 출처 박스)
 css/app.css           웜 아이보리 매거진 테마 + 출처 캡션/상세 스타일
-js/looks-data.js      AI 오리지널 485장 메타데이터 (제목·캡션·태그 KO/EN/JA, 팔레트, 카테고리·시즌·컬러·비율)
+js/looks-data.js      AI 오리지널 545장 메타데이터 (제목·캡션·태그 KO/EN/JA, 팔레트, 카테고리·시즌·컬러·비율)
 js/unsplash.js        Unsplash 화보 로더 (meta → 샤드 병렬 로드)
 js/i18n.js            KO / EN / JA 문구
 js/app.js             3탭 · 필터(카테고리/무드/시즌/컬러) · 메이슨리 · 무한 스크롤 · 출처 캡션 · 상세 모달 · 내 보드 · 슬라이드쇼
 data/unsplash_*.json  Unsplash 화보 메타데이터 샤드 + meta 인덱스 (이미지 미포함)
 scripts/fetch_unsplash.py  Unsplash 수집·병합·브랜드 필터·스타일 태그 스크립트 (환경변수 UNSPLASH_ACCESS_KEY)
-assets/looks/         AI 오리지널 원본 webp 485장 (l01~l485) · t/ 썸네일(가로 560)
+assets/looks/         AI 오리지널 원본 webp 545장 (l01~l545) · t/ 썸네일(가로 560)
 icons/                PWA·파비콘 아이콘 8종
-manifest.json · sw.js sw.js v15: lookbookon-shell-v15 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시(v1~v14) 삭제 + 자동 새로고침)
+manifest.json · sw.js sw.js v16: lookbookon-shell-v16 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시(v1~v15) 삭제 + 자동 새로고침)
 tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷
 ```
 
@@ -154,10 +162,10 @@ LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/
 LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/tools/verify.py https://kiyoung762-design.github.io/lookbook-on/
 ```
 
-검증 항목에는 3대 분류 탭(전체 8,864 · AI 오리지널 485 · 인물·패션 화보 8,379) · AI Original 표기 통일(`AI Original · 산이` 0건 · 배포 파일에 「산이」/「Sani」 0건 · 룩북ON 356 + Gemini 129 = 485) · 삭제한 외부 컬렉션 잔존 텍스트 0건(화면·코드·저장소) ·
+검증 항목에는 3대 분류 탭(전체 8,924 · AI 오리지널 545 · 인물·패션 화보 8,379) · AI Original 표기 통일(`AI Original · 산이` 0건 · 배포 파일에 「산이」/「Sani」 0건 · 룩북ON 416 + Gemini 129 = 545) · 삭제한 외부 컬렉션 잔존 텍스트 0건(화면·코드·저장소) ·
 Unsplash 8,379장 무한 스크롤 · 명품 브랜드명 0건 · 두 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 모바일 ISSUE 줄 말줄임 0 · 모바일/데스크톱 콘솔·페이지 에러 0 · 오버플로 0 · 저장소 전체 API 키 문자열 0건이 포함됩니다.
 
-검증 스크린샷: `downloads/lookbook_v5_check_m.png` · `downloads/lookbook_v5_unsplash_m.png` · `downloads/lookbook_v5_ai_m.png` · `downloads/lookbook_v5_d.png` · 산이 배치 `downloads/lookbook_sani_m.png` · `downloads/lookbook_sani_ai_d.png` · 이번 배치 `downloads/lookbook_ai20_1229_m.png` · `downloads/lookbook_ai20_1229_d.png` · 이전 배치 `downloads/lookbook_mail55_m.png`
+검증 스크린샷: `downloads/lookbook_v5_check_m.png` · `downloads/lookbook_v5_unsplash_m.png` · `downloads/lookbook_v5_ai_m.png` · `downloads/lookbook_v5_d.png` · 산이 배치 `downloads/lookbook_sani_m.png` · `downloads/lookbook_sani_ai_d.png` · 이번 배치 `downloads/lookbook_mail1229_live_m.png` · `downloads/lookbook_mail1229_live_d.png` · 이전 배치 `downloads/lookbook_ai20_1229_m.png` · `downloads/lookbook_ai20_1229_d.png` · `downloads/lookbook_mail55_m.png`
 
 배포: `main` 소스 → `gh-pages` 브랜치 → GitHub Pages.

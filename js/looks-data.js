@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (485장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (545장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -7775,6 +7775,966 @@ window.LOOKBOOK = {
         ko: ["건축", "아트리움", "나선계단", "유리천장", "AI Original · 룩북ON"],
         en: ["architecture", "atrium", "spiral staircase", "glass roof", "AI Original · LOOKBOOK ON"],
         ja: ["建築", "アトリウム", "螺旋階段", "ガラス天井", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l486', w: 808, h: 864, cat: 'character', season: 'autumn',
+      colors: ['beige', 'brown', 'ivory', 'grey'],
+      palette: ['#5D493A', '#877561', '#DEC9AD', '#C0AB8E'],
+      title: { ko: "카페 창가, 안경과 테이크아웃 커피", en: "By the Café Window — Glasses & Takeaway Coffee", ja: "カフェの窓辺、眼鏡とテイクアウトコーヒー" },
+      caption: {
+        ko: "카페 창가에 앉아 따뜻한 테이크아웃 커피를 두 손으로 감싸 쥐고 환하게 웃는다. 검은 단발머리에 동그란 안경, 베이지 니트 카디건. 유리창 너머로 햇살과 가게 간판이 스친다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "She sits by a café window cradling a warm takeaway coffee in both hands, beaming. A black bob, round glasses and a beige knit cardigan; sunlight and shop signs drift past the glass behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "カフェの窓際に座り、温かいテイクアウトコーヒーを両手で包み込んで明るく微笑む。黒のボブに丸眼鏡、ベージュのニットカーディガン。窓の向こうに日差しと店の看板が流れる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "커피", "안경", "단발머리", "AI Original · 룩북ON"],
+        en: ["café", "coffee", "glasses", "bob hair", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "コーヒー", "眼鏡", "ボブヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l487', w: 808, h: 864, cat: 'character', season: 'autumn',
+      colors: ['green', 'brown', 'beige', 'ivory'],
+      palette: ['#9B846C', '#4F4939', '#846752', '#F2E7D3'],
+      title: { ko: "스탠드 불빛 아래, 초록 니트와 노트", en: "Under the Study Lamp — Green Knit & Notebook", ja: "スタンドの灯りの下、緑のニットとノート" },
+      caption: {
+        ko: "책장이 빼곡한 서재의 책상에 앉아 스탠드 불빛 아래 노트에 펜을 움직인다. 긴 갈색 웨이브 머리에 안경, 짙은 초록 니트. 창밖은 낮이지만 실내는 은은한 황금빛. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a study lined with bookshelves, she writes in a notebook under the glow of a desk lamp. Long wavy brown hair, glasses and a deep green knit; day outside, a soft golden light within. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "本棚の並ぶ勉強部屋の机で、スタンドの灯りの下ノートにペンを走らせる。長い茶色のウェーブヘアに眼鏡、深い緑のニット。窓の外は昼なのに、室内はほのかな黄金色。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["책상", "노트", "독서", "초록니트", "AI Original · 룩북ON"],
+        en: ["desk", "notebook", "study", "green knit", "AI Original · LOOKBOOK ON"],
+        ja: ["机", "ノート", "勉強", "緑のニット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l488', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['beige', 'brown', 'grey', 'ivory'],
+      palette: ['#625753', '#A4A5A1', '#C7BFB0', '#6D787C'],
+      title: { ko: "비 오는 거리, 투명 우산과 트렌치코트", en: "Rainy Street — Clear Umbrella & Trench Coat", ja: "雨の街、透明傘とトレンチコート" },
+      caption: {
+        ko: "가느다란 빗줄기가 내리는 회색 거리, 투명 우산을 들고 젖은 아스팔트 위에 서 있다. 적갈색 웨이브 보브에 베이지 트렌치코트가 장마의 공기에 스며든다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a grey street under fine rain, she stands on wet asphalt holding a clear umbrella. Auburn wavy bob and a beige trench coat melt into the monsoon air. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "細かな雨の降る灰色の街、透明傘をさして濡れたアスファルトに立つ。赤茶のウェーブボブにベージュのトレンチコートが梅雨の空気に溶け込む。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["비", "우산", "트렌치코트", "장마", "AI Original · 룩북ON"],
+        en: ["rain", "umbrella", "trench coat", "monsoon", "AI Original · LOOKBOOK ON"],
+        ja: ["雨", "傘", "トレンチコート", "梅雨", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l489', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['ivory', 'navy', 'green', 'beige'],
+      palette: ['#63594B', '#CBC3AD', '#F8E5CF', '#88957B'],
+      title: { ko: "가로수 길, 스트라이프 티셔츠와 에코백", en: "Tree-Lined Street — Striped Tee & Tote Bag", ja: "並木道、ボーダーTシャツとエコバッグ" },
+      caption: {
+        ko: "초록 가로수가 이어진 햇살 좋은 거리를 걷는다. 갈색 머리를 높이 묶고 화이트·네이비 스트라이프 티셔츠에 에코백을 어깨에 멘 가벼운 나들이 차림. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "She walks a sunny street under a canopy of green trees, brown hair tied high, in a white-and-navy striped tee with a canvas tote on her shoulder — a light summer outing look. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "緑の並木が続く日差しのいい通りを歩く。茶色の髪を高く結び、白×ネイビーのボーダーTシャツにエコバッグを肩に掛けた軽やかなお出かけ姿。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["가로수길", "스트라이프", "에코백", "산책", "AI Original · 룩북ON"],
+        en: ["tree-lined street", "striped tee", "tote bag", "stroll", "AI Original · LOOKBOOK ON"],
+        ja: ["並木道", "ボーダー", "エコバッグ", "散歩", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l490', w: 808, h: 864, cat: 'character', season: 'autumn',
+      colors: ['ivory', 'green', 'beige', 'brown'],
+      palette: ['#6D5D44', '#B8B38B', '#A78B6A', '#EADDC2'],
+      title: { ko: "공원 벤치, 헤드폰으로 듣는 음악", en: "Park Bench, Music Through Headphones", ja: "公園のベンチ、ヘッドホンで聴く音楽" },
+      caption: {
+        ko: "나무 벤치에 기대어 눈을 감고 헤드폰으로 음악을 듣는다. 밝은 갈색 웨이브 머리에 크림색 맨투맨. 나뭇잎 그늘과 햇빛이 얼굴에 부드럽게 내려앉는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Leaning back on a wooden bench with eyes closed, she listens to music through headphones. Light brown waves, a cream sweatshirt, and leaf-dappled sunlight settling softly on her face. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "木のベンチにもたれ、目を閉じてヘッドホンで音楽を聴く。明るい茶色のウェーブヘアにクリーム色のスウェット。木漏れ日が顔にやさしく落ちる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["공원", "헤드폰", "음악", "벤치", "AI Original · 룩북ON"],
+        en: ["park", "headphones", "music", "bench", "AI Original · LOOKBOOK ON"],
+        ja: ["公園", "ヘッドホン", "音楽", "ベンチ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l491', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['blue', 'navy', 'ivory', 'grey'],
+      palette: ['#4F5255', '#B5B0A0', '#6C828B', '#DECEB9'],
+      title: { ko: "골목길 셀카, 데님 셔츠", en: "Alley Selfie — Denim Shirt", ja: "路地で自撮り、デニムシャツ" },
+      caption: {
+        ko: "짧은 흑발에 데님 셔츠를 걸치고 골목길에서 스마트폰을 높이 들어 셀카를 찍는다. 흰 반팔 티셔츠와 크로스백, 뒤로는 나무와 상점이 이어진 맑은 오후 거리. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A short-haired youth in a denim shirt holds a smartphone high to take a selfie in a side street. White tee and crossbody bag, with trees and shopfronts along a clear afternoon street. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "短い黒髪にデニムシャツを羽織り、路地でスマホを高く掲げて自撮りをする。白いTシャツにショルダーバッグ、背後には木々と店が続く晴れた午後の通り。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["셀카", "데님셔츠", "골목", "스마트폰", "AI Original · 룩북ON"],
+        en: ["selfie", "denim shirt", "alley", "smartphone", "AI Original · LOOKBOOK ON"],
+        ja: ["自撮り", "デニムシャツ", "路地", "スマホ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l492', w: 808, h: 864, cat: 'character', season: 'winter',
+      colors: ['navy', 'grey', 'ivory', 'beige'],
+      palette: ['#323238', '#9EA299', '#BABEB3', '#4C5354'],
+      title: { ko: "버스 정류장, 네이비 코트와 머플러", en: "Bus Stop — Navy Coat & Scarf", ja: "バス停、ネイビーコートとマフラー" },
+      caption: {
+        ko: "유리 쉼터가 있는 버스 정류장에 서서 버스를 기다린다. 짙은 네이비 코트에 두툼한 머플러, 갈색 머리를 낮게 묶고 어깨에는 가방. 도로 건너편으로 버스가 다가온다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Waiting at a glass-sheltered bus stop: a deep navy coat, a chunky scarf, brown hair tied low and a bag on her shoulder, while a bus rolls up across the road. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ガラス張りの待合所があるバス停でバスを待つ。濃いネイビーのコートに厚手のマフラー、茶色の髪を低く結び肩にバッグ。通りの向こうからバスが近づく。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["버스정류장", "코트", "머플러", "겨울", "AI Original · 룩북ON"],
+        en: ["bus stop", "coat", "scarf", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["バス停", "コート", "マフラー", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l493', w: 808, h: 864, cat: 'character', season: 'all',
+      colors: ['beige', 'ivory', 'brown', 'grey'],
+      palette: ['#B79D81', '#735C4A', '#D9B894', '#F6EBDA'],
+      title: { ko: "부엌에서, 체크 앞치마와 냄비", en: "In the Kitchen — Checked Apron & Pot", ja: "キッチンで、チェックのエプロンと鍋" },
+      caption: {
+        ko: "밝은 부엌의 가스레인지 앞에서 냄비를 나무주걱으로 젓는다. 갈색 단발머리에 베이지 체크 앞치마, 흰 블라우스. 냄비에서 김이 모락모락 피어오른다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "At the stove of a bright kitchen she stirs a pot with a wooden spoon — brown bob, beige checked apron over a white blouse, steam curling up from the pot. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "明るいキッチンのコンロの前で、鍋を木べらでかき混ぜる。茶色のボブにベージュのチェックエプロン、白いブラウス。鍋から湯気がほのかに立ちのぼる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["요리", "부엌", "앞치마", "냄비", "AI Original · 룩북ON"],
+        en: ["cooking", "kitchen", "apron", "pot", "AI Original · LOOKBOOK ON"],
+        ja: ["料理", "キッチン", "エプロン", "鍋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l494', w: 808, h: 864, cat: 'character', season: 'spring',
+      colors: ['pink', 'ivory', 'red', 'brown'],
+      palette: ['#DBBCAA', '#AB9279', '#EAD4BC', '#6C5749'],
+      title: { ko: "카페 디저트, 딸기 쇼트케이크", en: "Café Dessert — Strawberry Shortcake", ja: "カフェのデザート、いちごのショートケーキ" },
+      caption: {
+        ko: "빈티지한 카페 테이블에 딸기 쇼트케이크 한 조각과 커피를 놓고 포크를 든다. 새까만 긴 생머리에 앞머리, 분홍 가디건. 눈이 반짝이며 케이크를 바라본다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A slice of strawberry shortcake and a cup of coffee on a vintage café table; fork in hand, she gazes at the cake with sparkling eyes. Jet-black long hair with bangs and a pink cardigan. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヴィンテージなカフェのテーブルにいちごのショートケーキとコーヒーを置き、フォークを手に取る。真っ黒なロングヘアに前髪、ピンクのカーディガン。目を輝かせてケーキを見つめる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "케이크", "딸기", "디저트", "AI Original · 룩북ON"],
+        en: ["café", "cake", "strawberry", "dessert", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "ケーキ", "いちご", "デザート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l495', w: 808, h: 864, cat: 'character', season: 'all',
+      colors: ['navy', 'ivory', 'brown', 'grey'],
+      palette: ['#534742', '#CBB9A7', '#E9DBCA', '#B2967C'],
+      title: { ko: "창가 자리, 노트북과 안경", en: "Window Seat — Laptop & Glasses", ja: "窓際の席、ノートパソコンと眼鏡" },
+      caption: {
+        ko: "큰 창이 있는 카페 창가 자리에서 노트북을 두드린다. 갈색 단발머리에 동그란 안경, 네이비 니트 조끼와 흰 셔츠. 창밖으로 거리와 초록 식물이 보인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Working on a laptop at a window seat in a bright café: brown bob, round glasses, navy knit vest over a white shirt, with the street and greenery beyond the glass. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "大きな窓のあるカフェの窓際の席で、ノートパソコンのキーを打つ。茶色のボブに丸眼鏡、ネイビーのニットベストと白シャツ。窓の外に通りと緑の植物が見える。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노트북", "카페", "안경", "재택", "AI Original · 룩북ON"],
+        en: ["laptop", "café", "glasses", "workspace", "AI Original · LOOKBOOK ON"],
+        ja: ["ノートパソコン", "カフェ", "眼鏡", "作業", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l496', w: 808, h: 864, cat: 'character', season: 'spring',
+      colors: ['ivory', 'green', 'beige', 'brown'],
+      palette: ['#736D54', '#C6C58E', '#E6D8B6', '#879B6E'],
+      title: { ko: "공원 산책, 강아지 산책줄", en: "Park Walk with a Fluffy Dog", ja: "公園のお散歩、ふわふわの犬と" },
+      caption: {
+        ko: "공원 오솔길에서 강아지 산책줄을 잡고 걷는다. 짧은 연갈색 머리에 크림색 스웨터, 크로스백. 복슬복슬한 크림빛 강아지가 나란히 발걸음을 맞춘다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Walking a fluffy cream dog along a park path — short light-brown hair, a cream sweater and a crossbody bag. The little dog trots alongside her, step for step. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "公園の小道でふわふわの犬のリードを持って歩く。短い明るい茶色の髪にクリーム色のセーター、ショルダーバッグ。ふさふさのクリーム色の犬が並んで歩調を合わせる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["강아지", "산책", "공원", "스웨터", "AI Original · 룩북ON"],
+        en: ["dog", "walk", "park", "sweater", "AI Original · LOOKBOOK ON"],
+        ja: ["犬", "散歩", "公園", "セーター", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l497', w: 808, h: 864, cat: 'character', season: 'autumn',
+      colors: ['green', 'brown', 'red', 'beige'],
+      palette: ['#E5D5BD', '#62523B', '#C8BC9B', '#828466'],
+      title: { ko: "채소 가게, 장바구니 가득", en: "At the Greengrocer — Basket Full of Vegetables", ja: "八百屋で、野菜の入ったバスケット" },
+      caption: {
+        ko: "채소가 가득한 매대 앞에서 장바구니를 한 손에 들고 미소 짓는다. 갈색 머리를 옆으로 땋고 올리브색 재킷. 비닐봉지에는 초록 채소와 빨간 토마토가 넘친다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Smiling before a stall stacked with produce, basket in hand: brown hair braided to one side, an olive jacket, and a paper bag overflowing with greens and red tomatoes. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "野菜が並ぶ売り場の前で、買い物かごを片手に微笑む。茶色の髪を横に編み込み、オリーブ色のジャケット。紙袋には緑の野菜と赤いトマトがあふれている。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["채소", "장보기", "시장", "올리브", "AI Original · 룩북ON"],
+        en: ["vegetables", "groceries", "market", "olive", "AI Original · LOOKBOOK ON"],
+        ja: ["野菜", "買い物", "市場", "オリーブ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l498', w: 808, h: 864, cat: 'character', season: 'winter',
+      colors: ['beige', 'ivory', 'brown', 'green'],
+      palette: ['#D7BD9F', '#885F48', '#E8D0B2', '#A68B70'],
+      title: { ko: "소파에서, 양모 니트와 책 한 권", en: "On the Sofa — Wool Knit & a Book", ja: "ソファで、ウールニットと一冊の本" },
+      caption: {
+        ko: "창가 소파에 기대어 펼친 책을 내려다본다. 적갈색 웨이브 머리에 크림빛 양모 니트, 무릎에는 체크 담요. 옆 창가로 초록 식물과 부드러운 오후 빛이 든다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Leaning into a sofa by the window, she looks down at an open book. Auburn waves, a cream wool knit and a checked blanket over her knees, with a green plant and soft afternoon light at the window. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "窓辺のソファにもたれ、開いた本を見つめる。赤茶のウェーブヘアにクリーム色のウールニット、膝にはチェックの毛布。窓辺に緑の植物とやわらかな午後の光が差し込む。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["독서", "소파", "니트", "실내", "AI Original · 룩북ON"],
+        en: ["reading", "sofa", "knit", "indoors", "AI Original · LOOKBOOK ON"],
+        ja: ["読書", "ソファ", "ニット", "室内", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l499', w: 808, h: 864, cat: 'character', season: 'winter',
+      colors: ['beige', 'brown', 'ivory', 'grey'],
+      palette: ['#A7917D', '#D0B89F', '#765A47', '#E6D4BF'],
+      title: { ko: "터틀넥 니트, 머그컵을 쥐고", en: "Turtleneck Knit, Holding a Mug", ja: "タートルネックニット、マグカップを両手に" },
+      caption: {
+        ko: "창가에 서서 머그컵을 두 손으로 감싸 쥐고 밖을 바라본다. 갈색 머리를 낮게 묶고 부드러운 베이지 터틀넥 니트. 창밖 햇살이 어깨선을 비춘다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Standing by the window with a mug cupped in both hands, she looks outside. Brown hair in a low tie and a soft beige turtleneck, morning light resting along her shoulder. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "窓辺に立ち、マグカップを両手で包んで外を眺める。茶色の髪を低く結び、やわらかなベージュのタートルネック。窓の光が肩のラインを照らす。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["터틀넥", "머그컵", "창가", "겨울", "AI Original · 룩북ON"],
+        en: ["turtleneck", "mug", "window", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["タートルネック", "マグカップ", "窓辺", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l500', w: 808, h: 864, cat: 'character', season: 'autumn',
+      colors: ['brown', 'gold', 'red', 'beige'],
+      palette: ['#C6945A', '#6A3E29', '#DAB173', '#AF663C'],
+      title: { ko: "가을 공원, 손바닥의 단풍잎", en: "Autumn Park — Maple Leaf in Her Palm", ja: "秋の公園、手のひらの紅葉" },
+      caption: {
+        ko: "노란 은행잎과 붉은 단풍이 흩날리는 공원 길, 손바닥을 내밀어 떨어지는 단풍잎을 받는다. 갈색 웨이브 머리에 주황빛 머플러와 갈색 코트. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a park path scattered with golden ginkgo and red maple leaves, she holds out a palm to catch a falling leaf. Brown waves, an orange scarf and a brown coat. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "黄色い銀杏と赤い紅葉が舞う公園の道で、手のひらを差し出して落ちてくる葉を受け止める。茶色のウェーブヘアにオレンジのマフラー、茶色のコート。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["단풍", "가을", "머플러", "공원", "AI Original · 룩북ON"],
+        en: ["autumn leaves", "fall", "scarf", "park", "AI Original · LOOKBOOK ON"],
+        ja: ["紅葉", "秋", "マフラー", "公園", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l501', w: 808, h: 864, cat: 'character', season: 'spring',
+      colors: ['grey', 'ivory', 'green', 'navy'],
+      palette: ['#524D45', '#B8BB8D', '#D7CEAB', '#7D8B63'],
+      title: { ko: "아침 러닝, 집업 트레이닝복", en: "Morning Run — Zip-Up Training Jacket", ja: "朝のランニング、ジップアップのジャージ" },
+      caption: {
+        ko: "공원 산책로를 달리며 환하게 웃는다. 갈색 머리를 높이 묶고 회색·흰색 집업 트레이닝 재킷. 팔을 흔드는 리듬감 있는 자세, 뒤로 초록 나무가 흐른다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Jogging along a park path with a bright smile: brown hair in a high ponytail and a grey-and-white zip-up training jacket, arms pumping as green trees blur behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "公園の遊歩道を走りながら明るく笑う。茶色の髪を高く結び、グレーと白のジップアップジャージ。腕を振るリズミカルな姿勢、背後に緑の木々が流れる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["러닝", "운동", "트레이닝복", "아침", "AI Original · 룩북ON"],
+        en: ["running", "workout", "track jacket", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["ランニング", "運動", "ジャージ", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l502', w: 808, h: 864, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'red', 'ivory'],
+      palette: ['#6A4A35', '#AE9174', '#9C7558', '#C7AC8D'],
+      title: { ko: "도서관 서가, 빨간 책을 꺼내며", en: "Library Stacks — Pulling Out a Red Book", ja: "図書館の書架、赤い本を手に取る" },
+      caption: {
+        ko: "높은 서가 사이에 서서 한 손에 책을 안고 다른 손으로 빨간 양장본을 꺼낸다. 긴 갈색 웨이브 머리에 안경, 탄색 재킷. 책등의 색색이 배경을 채운다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Standing between tall library shelves, she tucks one book under her arm and reaches for a red hardcover. Long wavy brown hair, glasses and a tan jacket, with colourful spines filling the background. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "高い書架の間に立ち、片手に本を抱えて赤いハードカバーを引き出す。長い茶色のウェーブヘアに眼鏡、タンのジャケット。背表紙の色が背景を彩る。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도서관", "서가", "책", "안경", "AI Original · 룩북ON"],
+        en: ["library", "bookshelf", "book", "glasses", "AI Original · LOOKBOOK ON"],
+        ja: ["図書館", "書架", "本", "眼鏡", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l503', w: 808, h: 864, cat: 'character', season: 'all',
+      colors: ['grey', 'navy', 'beige', 'brown'],
+      palette: ['#BAB3A8', '#4F4945', '#A49A90', '#88857F'],
+      title: { ko: "전철 창가, 회색 후드", en: "Train Window — Grey Hoodie", ja: "電車の窓際、グレーのパーカー" },
+      caption: {
+        ko: "전철 창가 좌석에 앉아 바깥을 바라본다. 어깨까지 오는 검은 머리에 헐렁한 회색 후드, 무심한 듯 잔잔한 표정. 창밖으로 도시의 건물이 스쳐 지나간다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Seated by a train window looking out — shoulder-length black hair, a loose grey hoodie and a calm, quiet expression as the city slides past the glass. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "電車の窓際の席に座り、外を眺める。肩までの黒髪にルーズなグレーのパーカー、何気ない静かな表情。窓の外を街のビルが流れていく。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["전철", "창가", "후드", "이동", "AI Original · 룩북ON"],
+        en: ["train", "window", "hoodie", "commute", "AI Original · LOOKBOOK ON"],
+        ja: ["電車", "窓際", "パーカー", "移動", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l504', w: 808, h: 864, cat: 'character', season: 'spring',
+      colors: ['ivory', 'pink', 'gold', 'green'],
+      palette: ['#F1E2BD', '#E5D1B5', '#7B654F', '#BCAF92'],
+      title: { ko: "꽃집에서, 꽃다발을 안고", en: "At the Flower Shop — Holding a Bouquet", ja: "花屋で、ブーケを抱えて" },
+      caption: {
+        ko: "꽃으로 가득한 가게에서 크림빛 꽃다발을 가슴에 안고 눈을 감은 채 웃는다. 갈색 머리를 낮게 묶고 연한 노란 셔츠. 뒤로 꽃과 햇살이 부드럽게 번진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a shop brimming with flowers, she hugs a cream-wrapped bouquet to her chest and smiles with eyes closed. Brown hair in a low bun and a pale yellow blouse, flowers and sunlight soft behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "花であふれる店内で、クリーム色のブーケを胸に抱き目を閉じて微笑む。茶色の髪を低いお団子にまとめ、淡い黄色のシャツ。背後に花と日差しがやわらかく広がる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["꽃다발", "꽃집", "봄", "미소", "AI Original · 룩북ON"],
+        en: ["bouquet", "flower shop", "spring", "smile", "AI Original · LOOKBOOK ON"],
+        ja: ["ブーケ", "花屋", "春", "微笑み", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l505', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['red', 'green', 'beige', 'ivory'],
+      palette: ['#89644B', '#C5BB91', '#8B9169', '#EBD8B2'],
+      title: { ko: "공원 피크닉, 체크 블라우스", en: "Park Picnic — Gingham Blouse", ja: "公園のピクニック、チェックのブラウス" },
+      caption: {
+        ko: "체크 피크닉 매트에 엎드려 턱을 괴고 다리를 뒤로 들었다. 갈색 머리를 땋아 내리고 빨간 체크 블라우스. 바구니와 빵이 놓인 초록 공원의 맑은 오후. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Lying on a gingham picnic mat with chin in hand and feet kicked up behind her: brown braids, a red gingham blouse, a basket and bread on a sunny green lawn. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "チェックのピクニックシートにうつ伏せになり、頬杖をついて脚を後ろに上げる。茶色の髪を三つ編みにし、赤いチェックのブラウス。籠とパンが置かれた緑の公園の晴れた午後。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["피크닉", "체크", "공원", "바구니", "AI Original · 룩북ON"],
+        en: ["picnic", "gingham", "park", "basket", "AI Original · LOOKBOOK ON"],
+        ja: ["ピクニック", "チェック", "公園", "バスケット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l506', w: 804, h: 864, cat: 'character', season: 'spring',
+      colors: ['pink', 'brown', 'ivory', 'grey'],
+      palette: ['#72635C', '#EEDBD9', '#DFC7C4', '#A79E96'],
+      title: { ko: "벚꽃길, 손끝에 내려앉은 꽃잎", en: "Cherry Blossom Lane — Petal on Her Palm", ja: "桜並木、手のひらに舞い落ちた花びら" },
+      caption: {
+        ko: "벚꽃이 흩날리는 길에서 손바닥을 내밀어 꽃잎을 받는다. 갈색 단발머리에 연분홍 티셔츠. 담장 너머로 만개한 벚꽃과 파란 하늘이 가득하다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a lane of drifting cherry blossoms she holds out a palm to catch a petal. Brown bob, a soft pink tee, and blossoming sakura against a blue sky beyond the wall. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "桜が舞う道で手のひらを差し出し、花びらを受け止める。茶色のボブに淡いピンクのTシャツ。塀の向こうに満開の桜と青空が広がる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["벚꽃", "봄", "꽃잎", "일본", "AI Original · 룩북ON"],
+        en: ["cherry blossom", "spring", "petal", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["桜", "春", "花びら", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l507', w: 808, h: 864, cat: 'character', season: 'spring',
+      colors: ['green', 'navy', 'ivory', 'beige'],
+      palette: ['#5D564B', '#A1927C', '#BBB7A6', '#798C76'],
+      title: { ko: "건널목, 초록 전철이 지나간다", en: "Railway Crossing — Green Train Passing", ja: "踏切、緑の電車が通り過ぎる" },
+      caption: {
+        ko: "노란 검정 차단기가 내려진 건널목 앞에 서서 뒤돌아본다. 초록색 전철이 지나가고, 흰 블라우스에 네이비 스커트, 가죽 숄더백. 흐린 하늘 아래 전선이 교차한다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "She turns to look back at a railway crossing, barrier down in yellow and black, as a green local train passes. White blouse, navy skirt and a leather shoulder bag under a soft overcast sky. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "黄色と黒の遮断機が下りた踏切の前で振り返る。緑の電車が通り過ぎ、白いブラウスにネイビーのスカート、革のショルダーバッグ。曇り空の下に電線が交差する。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["건널목", "전철", "일본", "로컬", "AI Original · 룩북ON"],
+        en: ["railway crossing", "train", "japan", "local line", "AI Original · LOOKBOOK ON"],
+        ja: ["踏切", "電車", "日本", "ローカル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l508', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['grey', 'blue', 'ivory', 'beige'],
+      palette: ['#958E85', '#5B5353', '#ADAFAA', '#EAEBE5'],
+      title: { ko: "자판기 앞, 한밤의 한 잔", en: "By the Vending Machine — A Late Drink", ja: "自販機の前、夜の一本" },
+      caption: {
+        ko: "파란 하늘과 좁은 골목이 보이는 자판기 앞에 쪼그려 앉아 음료수 캔을 꺼내 든다. 검은 단발머리에 동그란 안경, 흰 티셔츠와 백팩. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Crouching before a vending machine on a narrow street, she pulls out a canned drink. Black bob, round glasses, white tee and a backpack. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "青空と細い路地の見える自販機の前でしゃがみ込み、缶飲料を取り出す。黒のボブに丸眼鏡、白いTシャツにリュック。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["자판기", "일본", "골목", "여름", "AI Original · 룩북ON"],
+        en: ["vending machine", "japan", "alley", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["自販機", "日本", "路地", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l509', w: 804, h: 864, cat: 'character', season: 'summer',
+      colors: ['ivory', 'blue', 'green', 'beige'],
+      palette: ['#5F5F54', '#8F917F', '#C8C3B5', '#F5EBD9'],
+      title: { ko: "바다 보이는 전철, 창가 자리", en: "Seaside Train — Window Seat", ja: "海の見える電車、窓際の席" },
+      caption: {
+        ko: "줄무늬 좌석의 로컬 전철 창가 자리에 앉아 턱을 괴고 바다를 바라본다. 갈색 머리를 낮게 묶고 흰 티셔츠. 창밖으로 푸른 바다와 해안선이 길게 이어진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a local train with striped seats, she rests her chin on one hand and watches the sea through the window. Brown hair tied low, white tee, and a blue coastline running alongside the tracks. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "縞柄の座席のローカル電車の窓際に座り、頬杖をついて海を眺める。茶色の髪を低く結び白いTシャツ。窓の外に青い海と海岸線が長く続く。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["전철", "바다", "창가", "여름", "AI Original · 룩북ON"],
+        en: ["train", "sea", "window", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["電車", "海", "窓際", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l510', w: 804, h: 864, cat: 'character', season: 'summer',
+      colors: ['green', 'blue', 'ivory', 'beige'],
+      palette: ['#797969', '#CBE2ED', '#C1D6DC', '#A5B391'],
+      title: { ko: "강변 길, 자전거 바구니", en: "Riverside Path — Bicycle Basket", ja: "川沿いの道、自転車のカゴ" },
+      caption: {
+        ko: "논과 강이 펼쳐진 시골길을 바구니 달린 자전거를 타고 달린다. 갈색 머리와 흰 티셔츠, 청바지. 맑은 하늘 아래 바람이 옷자락을 밀어낸다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Riding a basket-equipped bicycle down a country road between rice fields and a river. Brown hair, white tee and jeans as the wind catches her in bright sunshine. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "田んぼと川が広がる田舎道を、カゴ付きの自転車で走る。茶色の髪に白いTシャツ、ジーンズ。晴れた空の下、風が服の裾を押し流す。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["자전거", "강변", "시골", "여름", "AI Original · 룩북ON"],
+        en: ["bicycle", "riverside", "countryside", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["自転車", "川沿い", "田舎", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l511', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['green', 'brown', 'ivory', 'beige'],
+      palette: ['#5A4335', '#BAA689', '#9C785C', '#F7E4CD'],
+      title: { ko: "레트로 찻집, 멜론소다 플로트", en: "Retro Kissaten — Melon Soda Float", ja: "レトロな喫茶店、メロンソーダフロート" },
+      caption: {
+        ko: "나무 테이블에 놓인 멜론소다 플로트에 빨대를 꽂아 한 모금 마신다. 새까만 긴 생머리에 앞머리, 크림색 블라우스. 클래식한 찻집의 따뜻한 전구 조명. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Sipping through a straw from a melon soda float on a wooden table — long straight black hair with bangs, a cream blouse, and the warm bulbs of a retro kissaten around her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "木のテーブルに置かれたメロンソーダフロートにストローを挿して一口飲む。真っ黒なロングヘアに前髪、クリーム色のブラウス。クラシックな喫茶店の温かな電球の灯り。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["멜론소다", "찻집", "레트로", "일본", "AI Original · 룩북ON"],
+        en: ["melon soda", "kissaten", "retro", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["メロンソーダ", "喫茶店", "レトロ", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l512', w: 808, h: 864, cat: 'character', season: 'spring',
+      colors: ['red', 'ivory', 'brown', 'grey'],
+      palette: ['#6F483A', '#AE9E85', '#737160', '#D5C6AB'],
+      title: { ko: "붉은 도리이, 에마 앞에서", en: "Vermilion Torii — Before the Ema Plaques", ja: "朱の鳥居、絵馬の前で" },
+      caption: {
+        ko: "붉은 도리이가 이어지는 신사 참배길에서 두 손을 모으고 눈을 감는다. 갈색 머리를 땋아 내리고 흰 블라우스. 옆 벽면에는 소원을 적은 에마가 빼곡하다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Before rows of vermilion torii gates she presses her palms together and closes her eyes. Brown braid and white blouse, with wooden ema wish plaques lining the wall beside her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朱の鳥居が連なる参道で、両手を合わせて目を閉じる。茶色の髪を三つ編みにし白いブラウス。脇の壁には願いごとを書いた絵馬がびっしり並ぶ。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["신사", "도리이", "에마", "일본", "AI Original · 룩북ON"],
+        en: ["shrine", "torii", "ema", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["神社", "鳥居", "絵馬", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l513', w: 804, h: 864, cat: 'character', season: 'summer',
+      colors: ['ivory', 'red', 'brown', 'green'],
+      palette: ['#5F4E3E', '#B9AE99', '#7F7964', '#A8866B'],
+      title: { ko: "여름 유카타, 수박 한 조각", en: "Summer Yukata — A Slice of Watermelon", ja: "夏の浴衣、スイカをひとかけ" },
+      caption: {
+        ko: "오래된 다다미방 마루에 걸터앉아 수박 한 조각을 베어 문다. 머리를 높이 올린 흰색 유카타, 나무 격자창 너머로 정원이 보인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Sitting on the edge of an old tatami room, she bites into a slice of watermelon. Hair in a high bun, a white yukata, and a garden visible past the wooden lattice. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "古い畳の間の縁に腰掛け、スイカをひと口かじる。髪を高く結めた白い浴衣。木格子の向こうに庭が見える。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["유카타", "수박", "여름", "다다미", "AI Original · 룩북ON"],
+        en: ["yukata", "watermelon", "summer", "tatami", "AI Original · LOOKBOOK ON"],
+        ja: ["浴衣", "スイカ", "夏", "畳", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l514', w: 804, h: 864, cat: 'character', season: 'spring',
+      colors: ['navy', 'grey', 'ivory', 'beige'],
+      palette: ['#40454E', '#7E807A', '#9D9E94', '#AFA99F'],
+      title: { ko: "세일러복, 골목길 하굣길", en: "Sailor Uniform — Way Home Down the Alley", ja: "セーラー服、路地の下校道" },
+      caption: {
+        ko: "주택가 골목길을 가방을 들고 걷는다. 갈색 머리를 높이 묶고 네이비 세일러복, 흰 스카프. 푸른 하늘과 담장, 전신주가 이어지는 오후. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Walking home down a residential alley with a school bag: brown hair in a high ponytail, navy sailor uniform and white scarf under an afternoon sky. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "住宅街の路地を鞄を持って歩く。茶色の髪を高く結び、ネイビーのセーラー服に白いスカーフ。青空と塀、電柱が続く午後。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["세일러복", "하굣길", "골목", "일본", "AI Original · 룩북ON"],
+        en: ["sailor uniform", "school", "alley", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["セーラー服", "下校", "路地", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l515', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['blue', 'navy', 'ivory', 'red'],
+      palette: ['#49505A', '#5D6F80', '#9F9A91', '#7C7774'],
+      title: { ko: "편의점 앞, 아이스바를 들고", en: "In Front of the Konbini — Ice Bar in Hand", ja: "コンビニの前、アイスバーを手に" },
+      caption: {
+        ko: "해 질 무렵 편의점 앞에 서서 초코 아이스바를 들고 미소 짓는다. 검은 단발머리에 데님 재킷, 흰 티셔츠. 다른 손에는 비닐봉지가 들려 있다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Standing in front of a convenience store at dusk, she smiles with a chocolate ice bar in hand — black bob, denim jacket, white tee and a shopping bag in the other hand. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れのコンビニの前で、チョコアイスバーを手に微笑む。黒のボブにデニムジャケット、白いTシャツ。もう一方の手にはビニール袋。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["편의점", "아이스바", "일본", "여름밤", "AI Original · 룩북ON"],
+        en: ["convenience store", "ice bar", "japan", "summer night", "AI Original · LOOKBOOK ON"],
+        ja: ["コンビニ", "アイスバー", "日本", "夏の夜", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l516', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['green', 'ivory', 'blue', 'beige'],
+      palette: ['#BACDC9', '#757967', '#94A987', '#D3E1E6'],
+      title: { ko: "시골 버스 정류장, 투명 우산", en: "Country Bus Stop — Clear Umbrella", ja: "田舎のバス停、透明傘" },
+      caption: {
+        ko: "논밭이 펼쳐진 시골 버스 정류장에서 투명 우산을 들고 버스를 기다린다. 갈색 머리를 땋고 흰 블라우스에 남색 치마, 에코백. 멀리 안개 낀 산줄기가 겹겹이 보인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "At a country bus stop amid rice fields, she waits holding a clear umbrella. Brown braid, white blouse, navy skirt and a tote bag, with misty hills layered in the distance. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "田んぼの広がる田舎のバス停で、透明傘をさしてバスを待つ。茶色の三つ編みに白いブラウス、紺のスカート、エコバッグ。遠くに霞んだ山が重なる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["버스정류장", "시골", "우산", "일본", "AI Original · 룩북ON"],
+        en: ["bus stop", "countryside", "umbrella", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["バス停", "田舎", "傘", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l517', w: 804, h: 864, cat: 'character', season: 'summer',
+      colors: ['pink', 'red', 'navy', 'ivory'],
+      palette: ['#544A4C', '#C8A78C', '#B37D68', '#F3E5D1'],
+      title: { ko: "여름 축제, 카키고오리 한 컵", en: "Summer Festival — Cup of Shaved Ice", ja: "夏祭り、かき氷を一杯" },
+      caption: {
+        ko: "등불이 켜진 포장마차 사이에서 꽃무늬 분홍 유카타를 입고 카키고오리 한 컵을 들고 환하게 웃는다. 머리에는 꽃 장식, 뒤로 관중과 간판이 북적인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Among lantern-lit festival stalls, she beams holding a cup of shaved ice — a floral pink yukata and a flower hairpin, with crowds and signs bustling behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "提灯の灯る屋台の間で、花柄のピンクの浴衣をまとい、かき氷を手に明るく笑う。髪には花飾り、背後に人々と看板が賑わう。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["여름축제", "카키고오리", "유카타", "등불", "AI Original · 룩북ON"],
+        en: ["summer festival", "shaved ice", "yukata", "lanterns", "AI Original · LOOKBOOK ON"],
+        ja: ["夏祭り", "かき氷", "浴衣", "提灯", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l518', w: 804, h: 864, cat: 'character', season: 'winter',
+      colors: ['brown', 'ivory', 'red', 'beige'],
+      palette: ['#95664B', '#624334', '#F3E1C9', '#A78E73'],
+      title: { ko: "라멘집 카운터, 한 그릇", en: "Ramen Counter — One Bowl", ja: "ラーメン屋のカウンター、一杯の麺" },
+      caption: {
+        ko: "라멘집 카운터에 앉아 젓가락으로 면을 들어 올린다. 어깨까지 오는 검은 머리에 크림색 티셔츠. 빨간 라멘 그릇과 라멘 현수막, 나무 카운터가 아늑하다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "At a ramen counter she lifts noodles with chopsticks. Shoulder-length black hair, cream tee, a red bowl of ramen and a hanging ラーメン banner over a warm wooden counter. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ラーメン屋のカウンターに座り、箸で麺を持ち上げる。肩までの黒髪にクリーム色のTシャツ。赤いどんぶりとラーメンの暖簾、木のカウンターが心地よい。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["라멘", "카운터", "일본", "겨울", "AI Original · 룩북ON"],
+        en: ["ramen", "counter", "japan", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["ラーメン", "カウンター", "日本", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l519', w: 808, h: 864, cat: 'character', season: 'summer',
+      colors: ['blue', 'ivory', 'beige', 'grey'],
+      palette: ['#ABCDDF', '#7E827F', '#B6B3AB', '#EFECE5'],
+      title: { ko: "바닷가 도로, 바람에 날리는 머리", en: "Coastal Road — Hair in the Sea Breeze", ja: "海沿いの道、潮風になびく髪" },
+      caption: {
+        ko: "바다가 내려다보이는 해안 도로 난간 앞에서 바람에 긴 갈색 머리를 날리며 돌아본다. 흰 반소매 티셔츠, 푸른 바다와 흰 구름이 끝없이 펼쳐진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Before the guardrail of a coastal road overlooking the sea, she turns as the wind lifts her long brown hair. White short-sleeve tee, endless blue water and white clouds. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "海を見下ろす海岸沿いの道のガードレールの前で、潮風に長い茶色の髪をなびかせて振り返る。白い半袖Tシャツ、青い海と白い雲がどこまでも広がる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["바다", "해안도로", "바람", "여름", "AI Original · 룩북ON"],
+        en: ["sea", "coastal road", "breeze", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["海", "海岸道路", "風", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l520', w: 808, h: 864, cat: 'character', season: 'autumn',
+      colors: ['brown', 'beige', 'ivory', 'grey'],
+      palette: ['#564538', '#CEBCA4', '#A99984', '#8C735E'],
+      title: { ko: "헌책방, 책을 펼치고", en: "Old Bookshop — Leafing Through a Book", ja: "古書店、本を開いて" },
+      caption: {
+        ko: "낮은 천장의 헌책방 서가 앞에서 책 한 권을 펼쳐 들고 읽는다. 갈색 머리를 느슨히 묶고 안경, 베이지 가디건에 흰 셔츠. 어깨에는 천 에코백. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a low-ceilinged secondhand bookshop, she reads an open book before the shelves. Brown hair loosely tied, glasses, beige cardigan over a white shirt and a canvas tote. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "天井の低い古書店の棚の前で、本を開いて読む。茶色の髪をゆるくまとめ、眼鏡、ベージュのカーディガンに白シャツ。肩には布のエコバッグ。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["헌책방", "독서", "안경", "가디건", "AI Original · 룩북ON"],
+        en: ["bookshop", "reading", "glasses", "cardigan", "AI Original · LOOKBOOK ON"],
+        ja: ["古書店", "読書", "眼鏡", "カーディガン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l521', w: 804, h: 864, cat: 'character', season: 'summer',
+      colors: ['navy', 'ivory', 'red', 'green'],
+      palette: ['#4D4B4B', '#886151', '#7D8277', '#A58E78'],
+      title: { ko: "노렌 걸린 가게 앞, 꼬치 한 입", en: "Under the Noren — A Skewer at the Old Shop", ja: "暖簾のかかった店先、串をひと口" },
+      caption: {
+        ko: "남색 노렌이 걸린 오래된 가게 앞 빨간 벤치에 앉아 꼬치를 한 입 베어 문다. 머리를 양쪽으로 묶고 꽃무늬 블라우스, 청바지. 접시에는 꼬치가 더 담겨 있다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Sitting on a red bench before an old shop hung with indigo noren, she bites into a skewer. Hair in two buns, floral blouse and jeans, with more skewers on the plate beside her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "紺の暖簾が掛かる古い店先の赤いベンチに座り、串をひと口かじる。髪を二つのお団子にし、花柄のブラウスにジーンズ。皿には串がまだ並ぶ。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노렌", "꼬치", "가게", "일본", "AI Original · 룩북ON"],
+        en: ["noren", "skewer", "shopfront", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["暖簾", "串", "店先", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l522', w: 804, h: 868, cat: 'character', season: 'summer',
+      colors: ['ivory', 'beige', 'grey', 'brown'],
+      palette: ['#ADA698', '#5E5951', '#7B7C71', '#968B7C'],
+      title: { ko: "조용한 골목길, 크림 원피스", en: "Quiet Alley — Cream Dress", ja: "静かな路地、クリーム色のワンピース" },
+      caption: {
+        ko: "화분과 낡은 자전거가 놓인 조용한 주택가 골목길을 크림색 원피스 차림으로 걸어온다. 새까만 긴 생머리, 부드러운 봄볕이 어깨에 내려앉는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Walking down a quiet residential alley past potted plants and an old bicycle, she wears a cream dress. Long jet-black hair and a soft shaft of sunlight on her shoulders. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "植木鉢と古びた自転車が置かれた静かな住宅街の路地を、クリーム色のワンピース姿で歩いてくる。真っ黒なロングヘア、やわらかな日差しが肩に落ちる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["골목", "원피스", "산책", "일본", "AI Original · 룩북ON"],
+        en: ["alley", "dress", "stroll", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["路地", "ワンピース", "散歩", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l523', w: 808, h: 868, cat: 'character', season: 'summer',
+      colors: ['blue', 'green', 'ivory', 'grey'],
+      palette: ['#565B4F', '#627B67', '#99A197', '#BBBDB4'],
+      title: { ko: "수국 계단, 카메라를 들고", en: "Hydrangea Steps — Holding a Camera", ja: "紫陽花の階段、カメラを手に" },
+      caption: {
+        ko: "수국이 만개한 돌계단에서 필름 카메라를 두 손으로 들고 미소 짓는다. 갈색 머리에 꽃무늬 블라우스, 나뭇잎이 무성한 계단 위로 보랏빛 수국이 터졌다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On stone steps lined with blooming hydrangeas she holds a film camera in both hands and smiles. Brown hair, floral blouse, and violet-blue blooms spilling over leafy steps. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "紫陽花が満開の石段で、フィルムカメラを両手に持って微笑む。茶色の髪に花柄のブラウス、葉の茂る階段の上に青紫の紫陽花が咲きこぼれる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["수국", "카메라", "계단", "장마", "AI Original · 룩북ON"],
+        en: ["hydrangea", "camera", "steps", "rainy season", "AI Original · LOOKBOOK ON"],
+        ja: ["紫陽花", "カメラ", "階段", "梅雨", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l524', w: 808, h: 868, cat: 'character', season: 'autumn',
+      colors: ['gold', 'brown', 'beige', 'ivory'],
+      palette: ['#64584A', '#A58C69', '#BFA580', '#F6CF9A'],
+      title: { ko: "해 질 녘 강변, 노을빛", en: "Riverbank at Sunset — Golden Light", ja: "夕暮れの川辺、夕焼けの光" },
+      caption: {
+        ko: "해가 지는 강변 둑방길에 앉아 무릎을 세우고 노을을 바라본다. 갈색 단발머리에 흰 티셔츠, 청바지. 분홍빛 하늘과 물 위로 금빛이 길게 번진다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Sitting on the riverbank embankment with knees up, she watches the sunset. Brown bob, white tee and jeans, as a pink-lavender sky pours gold across the water. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れの川辺の土手に座り、膝を立てて夕焼けを眺める。茶色のボブに白いTシャツ、ジーンズ。ピンクがかった空と水面に金色の光が長く広がる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "강변", "해질녘", "여름", "AI Original · 룩북ON"],
+        en: ["sunset", "riverbank", "dusk", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["夕焼け", "川辺", "夕暮れ", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l525', w: 804, h: 868, cat: 'character', season: 'summer',
+      colors: ['ivory', 'brown', 'beige', 'green'],
+      palette: ['#483B31', '#BDB8A5', '#E3DDD0', '#818371'],
+      title: { ko: "처마 아래 풍령, 여름 오후", en: "Glass Wind Chime Under the Eaves", ja: "軒下の風鈴、夏の午後" },
+      caption: {
+        ko: "나무 처마 아래에 매달린 유리 풍령을 한 손으로 가볍게 든다. 짧은 갈색 단발머리에 흰 티셔츠, 처마 밖으로 맑은 여름 하늘이 보인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Under a wooden eave she gently holds up a glass wind chime. Short brown bob, white tee, and a clear summer sky opening beyond the roof. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "木の軒下に吊るされたガラスの風鈴を、片手でそっと持ち上げる。短い茶色のボブに白いTシャツ。軒の向こうに澄んだ夏の空が広がる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["풍령", "여름", "처마", "일본", "AI Original · 룩북ON"],
+        en: ["wind chime", "summer", "eaves", "japan", "AI Original · LOOKBOOK ON"],
+        ja: ["風鈴", "夏", "軒先", "日本", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l526', w: 852, h: 908, cat: 'hanbok', season: 'spring',
+      colors: ['pink', 'ivory', 'grey', 'brown'],
+      palette: ['#E9D5C6', '#827269', '#B2A796', '#D6B5A8'],
+      title: { ko: "돌담 아래 분홍 한복, 벚꽃", en: "Pink Hanbok by the Stone Wall, Cherry Blossoms", ja: "石垣の下、桃色の韓服と桜" },
+      caption: {
+        ko: "기와 돌담이 이어진 한옥 마을에서 분홍 저고리와 치마를 입고 두 손을 앞에 모은다. 갈색 머리를 단정히 넘기고 뒤로 벚꽃이 활짝 피었다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a hanok village beside a tiled stone wall, she stands with hands folded in a pink jeogori and skirt. Brown hair neatly swept back, cherry blossoms blooming behind. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "瓦の石垣が続く韓屋村で、桃色のチョゴリとチマをまとい両手を前に重ねる。茶色の髪をすっきりとまとめ、背後に桜が満開だ。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "분홍", "벚꽃", "한옥", "AI Original · 룩북ON"],
+        en: ["hanbok", "pink", "cherry blossom", "hanok", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "桃色", "桜", "韓屋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l527', w: 848, h: 908, cat: 'hanbok', season: 'autumn',
+      colors: ['blue', 'red', 'gold', 'brown'],
+      palette: ['#434854', '#7B554B', '#EDF2F1', '#BF916C'],
+      title: { ko: "쪽빛 금박 저고리, 가을 한옥", en: "Indigo Gold-Embroidered Jeogori — Autumn Hanok", ja: "藍の金箔チョゴリ、秋の韓屋" },
+      caption: {
+        ko: "단아하게 머리를 올리고 쪽빛 금박 저고리에 붉은 치마를 입었다. 가을 물든 한옥 누각 처마 아래 두 손을 모은 채 정면을 바라본다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Hair in an elegant updo, an indigo jeogori with gold embroidery over a red skirt. She faces forward, hands folded beneath the eaves of an autumn hanok pavilion. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "上品に髪を結い上げ、藍色の金箔チョゴリに赤いチマを合わせる。秋色の韓屋の楼閣の軒下で、両手を重ねて正面を見つめる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "금박", "쪽빛", "가을", "AI Original · 룩북ON"],
+        en: ["hanbok", "gold embroidery", "indigo", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "金箔", "藍色", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l528', w: 844, h: 908, cat: 'hanbok', season: 'spring',
+      colors: ['ivory', 'pink', 'grey', 'brown'],
+      palette: ['#6E5849', '#AE9C97', '#CFBFBA', '#E5ECEE'],
+      title: { ko: "흰 저고리 보랏빛 치마, 꽃바구니", en: "White Jeogori & Lavender Skirt, Flower Basket", ja: "白いチョゴリと藤色のチマ、花籠" },
+      caption: {
+        ko: "한옥 골목길에서 흰빛 단정한 저고리에 연보랏빛 치마를 입고 작은 꽃바구니를 두 손으로 들었다. 갈색 단발머리에 환한 미소. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a hanok alley she holds a little flower basket before her — a crisp white jeogori and a lavender skirt, brown bob and bright smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "韓屋の路地で、白い端正なチョゴリに藤色のチマを合わせ、小さな花籠を両手に持つ。茶色のボブに明るい笑顔。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "꽃바구니", "보랏빛", "한옥골목", "AI Original · 룩북ON"],
+        en: ["hanbok", "flower basket", "lavender", "hanok alley", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "花籠", "藤色", "韓屋の路地", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l529', w: 852, h: 908, cat: 'hanbok', season: 'winter',
+      colors: ['red', 'ivory', 'grey', 'brown'],
+      palette: ['#83504E', '#D5DADE', '#E7E8E9', '#9A8D87'],
+      title: { ko: "눈 내리는 한옥, 털 달린 붉은 한복", en: "Snowy Hanok — Fur-Trimmed Red Hanbok", ja: "雪の韓屋、毛皮縁の赤い韓服" },
+      caption: {
+        ko: "눈이 소복이 내린 한옥 마당에서 짙은 붉은 저고리에 흰 털장식을 하고 귀를 덮는 전통 모자와 장갑을 꼈다. 한 손을 들어 눈송이를 받는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a hanok courtyard under softly falling snow, she wears a deep red jeogori trimmed with white fur, a traditional winter hat and mittens, one hand raised to catch a snowflake. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪が静かに降る韓屋の中庭で、深い赤のチョゴリに白い毛皮の縁取り、耳を覆う伝統の帽子と手袋をつける。片手を上げて雪を受け止める。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "겨울", "눈", "털장식", "AI Original · 룩북ON"],
+        en: ["hanbok", "winter", "snow", "fur trim", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "冬", "雪", "毛皮の縁", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l530', w: 852, h: 904, cat: 'hanbok', season: 'spring',
+      colors: ['gold', 'green', 'ivory', 'beige'],
+      palette: ['#6F5F4F', '#DBD3B3', '#EEE8D2', '#919581'],
+      title: { ko: "노란 저고리 초록 치마, 부채", en: "Yellow Jeogori & Green Skirt with a Fan", ja: "黄色いチョゴリと緑のチマ、扇子" },
+      caption: {
+        ko: "한옥 마당에서 노란 저고리에 연두빛 치마를 입고 꽃그림 접부채를 펼쳐 들었다. 머리를 단정히 올리고 잔잔한 미소를 짓는다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a hanok courtyard, a yellow jeogori and pale green skirt, a folding fan painted with flowers held open. Hair neatly up and a quiet smile. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "韓屋の中庭で、黄色いチョゴリに若草色のチマを合わせ、花の描かれた扇子を開いて持つ。髪をきちんと結い上げ、静かな微笑み。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "부채", "노란저고리", "한옥", "AI Original · 룩북ON"],
+        en: ["hanbok", "folding fan", "yellow jeogori", "hanok", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "扇子", "黄色いチョゴリ", "韓屋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l531', w: 848, h: 904, cat: 'hanbok', season: 'spring',
+      colors: ['ivory', 'red', 'brown', 'grey'],
+      palette: ['#F7F0E4', '#F7F1E5', '#834F4E', '#F8F2E6'],
+      title: { ko: "고름을 매는 순간, 흰 저고리 붉은 치마", en: "Tying the Goreum — White Jeogori, Red Skirt", ja: "結び紐を結ぶ瞬間、白いチョゴリと赤いチマ" },
+      caption: {
+        ko: "담백한 미색 바탕 위에 갈색 머리를 땋아 붉은 댕기 리본을 달고, 흰 저고리의 고름을 두 손으로 얌전히 매고 있다. 붉은 치마와 선명한 색 대비. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Against a plain cream ground, a brown braid tied with a red ribbon and two hands carefully fastening the goreum of a white jeogori over a red skirt. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "淡いクリーム色の背景に、茶色の三つ編みへ赤いリボンを添え、白いチョゴリの結び紐を両手で丁寧に結んでいる。赤いチマと鮮やかな色の対比。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "고름", "붉은치마", "댕기", "AI Original · 룩북ON"],
+        en: ["hanbok", "goreum", "red skirt", "braid", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "結び紐", "赤いチマ", "組み紐", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l532', w: 844, h: 904, cat: 'hanbok', season: 'spring',
+      colors: ['pink', 'brown', 'beige', 'ivory'],
+      palette: ['#6F503C', '#AB876E', '#C7B398', '#E8D4BB'],
+      title: { ko: "한옥 마루, 차와 전통과자", en: "Hanok Maru — Tea & Traditional Sweets", ja: "韓屋の板の間、お茶と伝統菓子" },
+      caption: {
+        ko: "한옥 마루에 앉아 분홍 한복 차림으로 작은 탁자에 놓인 차와 전통과자를 마주한다. 창 밖으로 벚꽃이 핀 마당이 보이고, 머리는 단정히 묶었다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Seated on a hanok maru in a pink hanbok before a low table of tea and traditional sweets, with a cherry-blossom courtyard beyond the window and hair neatly tied. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "韓屋の板の間に座り、桃色の韓服姿で小さな机のお茶と伝統菓子に向き合う。窓の外に桜の咲く庭が見え、髪はきちんとまとめている。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "한옥", "전통과자", "차", "AI Original · 룩북ON"],
+        en: ["hanbok", "hanok", "traditional sweets", "tea", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "韓屋", "伝統菓子", "お茶", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l533', w: 852, h: 904, cat: 'hanbok', season: 'summer',
+      colors: ['navy', 'green', 'ivory', 'grey'],
+      palette: ['#373E51', '#B2B3A0', '#EAF4F7', '#898579'],
+      title: { ko: "연못가 푸른 한복, 돌난간에 기대어", en: "Blue Hanbok by the Lotus Pond, Leaning on the Stone Railing", ja: "池のほとり、青い韓服で石の欄干に寄りかかり" },
+      caption: {
+        ko: "연꽃이 핀 연못가 돌난간에 두 팔을 얹고 먼 곳을 바라본다. 짙은 쪽빛 저고리와 치마, 새까만 긴 생머리. 멀리 연못과 누각, 병풍처럼 이어진 산. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Leaning both arms on a stone railing beside a lotus pond, she gazes into the distance. Deep indigo jeogori and skirt, long black hair, a pavilion and layered mountains beyond. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "蓮の咲く池のほとりの石の欄干に両腕を預け、遠くを眺める。深い藍色のチョゴリとチマ、真っ黒なロングヘア。遠くに池と楼閣、重なる山並み。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "연못", "쪽빛", "여름", "AI Original · 룩북ON"],
+        en: ["hanbok", "lotus pond", "indigo", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "蓮池", "藍色", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l534', w: 852, h: 904, cat: 'hanbok', season: 'all',
+      colors: ['pink', 'ivory', 'gold', 'blue'],
+      palette: ['#F8F1E4', '#F9F3E7', '#BA968F', '#F0E7D6'],
+      title: { ko: "색동 저고리, 복주머니를 들고", en: "Saekdong Jeogori — Holding a Lucky Pouch", ja: "色取りのチョゴリ、福袋を手に" },
+      caption: {
+        ko: "담백한 배경 위에서 알록달록한 색동 소매 저고리에 분홍 치마를 입고 두 손으로 복주머니를 들어 보인다. 갈색 단발머리에 맑은 눈망울. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "On a plain cream ground she holds up a lucky pouch in both hands — a pastel saekdong-sleeved jeogori with a pink skirt, brown bob and clear bright eyes. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "淡い背景の前で、色鮮やかな色取り袖のチョゴリに桃色のチマを合わせ、福袋を両手に掲げて見せる。茶色のボブに澄んだ瞳。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "색동", "복주머니", "단발머리", "AI Original · 룩북ON"],
+        en: ["hanbok", "saekdong", "lucky pouch", "bob hair", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "色取り", "福袋", "ボブヘア", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l535', w: 848, h: 904, cat: 'hanbok', season: 'spring',
+      colors: ['navy', 'ivory', 'brown', 'grey'],
+      palette: ['#4E423E', '#907E6D', '#B6ADA1', '#EFF4F4'],
+      title: { ko: "안경과 흰 저고리, 꽃무늬 치마", en: "Glasses, White Jeogori & Floral Skirt", ja: "眼鏡と白いチョゴリ、花柄のチマ" },
+      caption: {
+        ko: "한옥 골목에서 짧은 머리에 동그란 안경, 깔끔한 흰 저고리에 남색 꽃무늬 치마를 입고 에코백을 멘 현대적인 한복 차림을 선보인다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "A modern hanbok look in a hanok alley: short hair, round glasses, a clean white jeogori and a navy floral skirt, with a canvas tote over her shoulder. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "韓屋の路地で、短い髪に丸眼鏡、すっきりした白いチョゴリに紺の花柄チマを合わせ、エコバッグを肩に掛けた現代的な韓服スタイル。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "현대한복", "안경", "꽃무늬", "AI Original · 룩북ON"],
+        en: ["hanbok", "modern hanbok", "glasses", "floral", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "現代韓服", "眼鏡", "花柄", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l536', w: 844, h: 904, cat: 'hanbok', season: 'spring',
+      colors: ['green', 'ivory', 'pink', 'brown'],
+      palette: ['#765B47', '#DDCFBA', '#9D9579', '#F3EBDE'],
+      title: { ko: "벚꽃 가지를 든 연두 한복", en: "Light Green Hanbok with a Cherry Blossom Branch", ja: "桜の枝を持つ若草色の韓服" },
+      caption: {
+        ko: "벚꽃이 핀 한옥 마당에서 연두빛 저고리에 크림색 치마를 입고 벚꽃 가지를 두 손으로 조심스레 들었다. 갈색 머리를 한쪽으로 땋아 내렸다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a hanok courtyard of cherry blossoms she holds a branch of blossoms carefully in both hands — a light green jeogori and cream skirt, brown hair braided to one side. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "桜の咲く韓屋の中庭で、若草色のチョゴリにクリーム色のチマを合わせ、桜の枝を両手でそっと持つ。茶色の髪を片側に三つ編みにしている。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "벚꽃", "연두빛", "한옥", "AI Original · 룩북ON"],
+        en: ["hanbok", "cherry blossom", "light green", "hanok", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "桜", "若草色", "韓屋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l537', w: 852, h: 904, cat: 'hanbok', season: 'autumn',
+      colors: ['gold', 'brown', 'red', 'ivory'],
+      palette: ['#5B414A', '#B29E8A', '#906A6F', '#D8C9B8'],
+      title: { ko: "보랏빛 금박 한복, 궁궐 앞에서", en: "Purple Gold-Embroidered Hanbok Before the Palace", ja: "紫の金箔韓服、宮殿の前で" },
+      caption: {
+        ko: "궁궐 전각 앞에서 보랏빛 금박 저고리에 황금빛 치마를 입고 머리에 금빛 장식을 꽂았다. 두 손을 단정히 모으고 품위 있게 정면을 응시한다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Before a palace hall she stands in a purple gold-embroidered jeogori and golden skirt, a gold ornament in her updo, hands folded with quiet poise. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "宮殿の殿閣の前で、紫の金箔チョゴリに金色のチマを合わせ、髪に金の飾りを挿す。両手を上品に重ね、正面を見つめる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "궁궐", "금박", "보랏빛", "AI Original · 룩북ON"],
+        en: ["hanbok", "palace", "gold embroidery", "purple", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "宮殿", "金箔", "紫", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l538', w: 852, h: 908, cat: 'hanbok', season: 'spring',
+      colors: ['red', 'ivory', 'green', 'brown'],
+      palette: ['#866458', '#5E3C35', '#EEF2F3', '#545C4F'],
+      title: { ko: "처마 끝을 올려다보며, 흰 저고리 붉은 치마", en: "Looking Up at the Palace Eaves — White Jeogori, Red Skirt", ja: "軒先を見上げて、白いチョゴリと赤いチマ" },
+      caption: {
+        ko: "궁궐 처마 아래에서 긴 생머리를 늘어뜨리고 흰 저고리에 붉은 치마를 입은 채 고개를 들어 처마 끝을 바라본다. 단청의 초록과 붉은빛이 대비된다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Beneath palace eaves, long black hair loose, she looks up in a white jeogori and red skirt — the reds and greens of the dancheong beams framing her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "宮殿の軒下で、長い黒髪をなびかせ白いチョゴリに赤いチマを合わせ、顔を上げて軒先を見上げる。丹青の緑と赤が対照をなす。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "궁궐", "처마", "단청", "AI Original · 룩북ON"],
+        en: ["hanbok", "palace", "eaves", "dancheong", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "宮殿", "軒先", "丹青", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l539', w: 848, h: 908, cat: 'hanbok', season: 'all',
+      colors: ['navy', 'green', 'pink', 'gold'],
+      palette: ['#1C2A41', '#756260', '#2C3441', '#463E3F'],
+      title: { ko: "밤 한옥, 등불을 든 민트빛 한복", en: "Night Hanok — Mint Hanbok with a Lantern", ja: "夜の韓屋、灯籠を持つミント色の韓服" },
+      caption: {
+        ko: "어둑한 밤 한옥 마당에서 민트빛 저고리에 살구빛 치마를 입고 손끝에 등불을 매달아 들었다. 뒤편 전각의 창에 은은한 불빛이 비친다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a hanok courtyard at night she holds a small lantern — a mint jeogori and apricot skirt, with lamp light glowing from the windows of the hall behind. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜の韓屋の中庭で、ミント色のチョゴリに杏色のチマをまとい、手先に小さな灯籠を提げる。背後の殿閣の窓に淡い灯りがにじむ。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "밤", "등불", "한옥", "AI Original · 룩북ON"],
+        en: ["hanbok", "night", "lantern", "hanok", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "夜", "灯籠", "韓屋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l540', w: 844, h: 908, cat: 'hanbok', season: 'autumn',
+      colors: ['pink', 'brown', 'beige', 'ivory'],
+      palette: ['#67503F', '#E9CEB8', '#CEB19F', '#8D7C6A'],
+      title: { ko: "한옥 처마 아래, 아이스티 한 잔", en: "Under the Hanok Eaves — A Glass of Iced Tea", ja: "韓屋の軒下、アイスティーを一杯" },
+      caption: {
+        ko: "가을 볕 드는 한옥 처마 아래 테이블에 앉아 분홍 한복 차림으로 아이스티 잔을 들고 미소 짓는다. 단풍 든 나무와 고즈넉한 마당이 배경이다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "At a table under the eaves of a sunlit autumn hanok, she smiles holding a glass of iced tea in a pink hanbok, maples and a quiet courtyard behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋の日差しが差す韓屋の軒下のテーブルに座り、桃色の韓服姿でアイスティーのグラスを手に微笑む。紅葉の木と静かな庭が背景だ。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "한옥카페", "아이스티", "가을", "AI Original · 룩북ON"],
+        en: ["hanbok", "hanok café", "iced tea", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "韓屋カフェ", "アイスティー", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l541', w: 852, h: 908, cat: 'hanbok', season: 'winter',
+      colors: ['green', 'brown', 'beige', 'ivory'],
+      palette: ['#5B493A', '#82725B', '#D3BEA2', '#A99479'],
+      title: { ko: "병풍 앞, 짙은 초록 저고리", en: "Before the Folding Screen — Deep Green Jeogori", ja: "屏風の前、深緑のチョゴリ" },
+      caption: {
+        ko: "병풍이 둘러선 한옥 방 안에서 짙은 초록 저고리에 갈색 치마를 입고 단정히 앉아 있다. 머리에는 작은 댕기를 들이고 두 손을 무릎 위에 가지런히 모았다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Seated neatly inside a hanok room before a folding screen: deep green jeogori, brown skirt, a small hair ribbon and hands resting together on her lap. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "屏風に囲まれた韓屋の部屋で、深緑のチョゴリに茶色のチマを合わせてきちんと座る。髪には小さな組み紐、両手を膝の上にそろえる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "병풍", "초록저고리", "실내", "AI Original · 룩북ON"],
+        en: ["hanbok", "folding screen", "green jeogori", "indoors", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "屏風", "緑のチョゴリ", "室内", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l542', w: 852, h: 908, cat: 'hanbok', season: 'spring',
+      colors: ['blue', 'ivory', 'pink', 'green'],
+      palette: ['#7A685D', '#DCECF4', '#D4D3CC', '#C9A6A1'],
+      title: { ko: "꽃 핀 정원, 하늘빛 한복", en: "In the Flowering Garden — Sky-Blue Hanbok", ja: "花咲く庭、空色の韓服" },
+      caption: {
+        ko: "진분홍 꽃이 만발한 정원에서 하늘빛 저고리에 흰 치마를 입고 두 손을 앞에 모은다. 갈색 머리를 땋아 내리고 노란 한옥 담장이 뒤를 받친다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a garden of vivid pink blooms she folds her hands in a sky-blue jeogori and white skirt. Brown braids fall forward, a yellow hanok wall behind her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "鮮やかな桃色の花が咲く庭で、空色のチョゴリに白いチマを合わせ両手を前に重ねる。茶色の髪を三つ編みにし、黄色い韓屋の塀が背後に控える。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "정원", "하늘빛", "봄", "AI Original · 룩북ON"],
+        en: ["hanbok", "garden", "sky blue", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "庭", "空色", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l543', w: 848, h: 908, cat: 'hanbok', season: 'autumn',
+      colors: ['black', 'ivory', 'brown', 'grey'],
+      palette: ['#3F322B', '#DCCDBD', '#876650', '#635347'],
+      title: { ko: "꽃무늬 흰 저고리와 검은 치마, 대문 앞", en: "Floral White Jeogori & Black Skirt at the Gate", ja: "花柄の白いチョゴリと黒いチマ、門の前で" },
+      caption: {
+        ko: "한옥 대문 앞에 서서 꽃무늬 흰 저고리에 검은 치마를 입고 짧은 머리를 단정히 빗었다. 두 손을 앞에 모으고 차분히 카메라를 바라본다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "Standing before a hanok gate in a floral white jeogori and black skirt, short hair neatly combed, hands folded as she meets the camera calmly. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "韓屋の門の前に立ち、花柄の白いチョゴリに黒いチマを合わせ、短い髪をきちんと整える。両手を前に重ね、落ち着いてカメラを見つめる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "대문", "꽃무늬", "검은치마", "AI Original · 룩북ON"],
+        en: ["hanbok", "gate", "floral", "black skirt", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "門", "花柄", "黒いチマ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l544', w: 844, h: 908, cat: 'hanbok', season: 'autumn',
+      colors: ['gold', 'brown', 'ivory', 'beige'],
+      palette: ['#D8B379', '#7A553B', '#C78F52', '#EDD4AB'],
+      title: { ko: "가을 단풍, 아이보리 저고리와 노란 치마", en: "Autumn Maples — Ivory Jeogori & Yellow Skirt", ja: "秋の紅葉、アイボリーのチョゴリと黄色いチマ" },
+      caption: {
+        ko: "가을 단풍이 물든 한옥 마당에서 아이보리 저고리에 노란 치마를 입고 두 손을 앞에 모아 미소 짓는다. 갈색 머리를 단정히 넘겼다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In a hanok courtyard ablaze with autumn maple, she smiles with hands folded — ivory jeogori and yellow skirt, brown hair neatly swept back. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "紅葉に染まる韓屋の中庭で、アイボリーのチョゴリに黄色いチマを合わせ、両手を前に重ねて微笑む。茶色の髪をすっきりとまとめた。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "단풍", "노란치마", "가을", "AI Original · 룩북ON"],
+        en: ["hanbok", "autumn foliage", "yellow skirt", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "紅葉", "黄色いチマ", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l545', w: 852, h: 908, cat: 'hanbok', season: 'autumn',
+      colors: ['pink', 'ivory', 'brown', 'grey'],
+      palette: ['#77684F', '#EFDCC2', '#D9C4AE', '#A09573'],
+      title: { ko: "연보랏빛 저고리, 가을 한옥 마당", en: "Lavender Jeogori — Autumn Hanok Courtyard", ja: "藤色のチョゴリ、秋の韓屋の中庭" },
+      caption: {
+        ko: "가을 한옥 마당에서 연보랏빛 저고리에 크림빛 치마를 입고 머리에 꽃 장식을 꽂았다. 두 손을 앞에 모은 채 밝게 웃으며 정면을 바라본다. 룩북ON의 AI 오리지널 일러스트 (AI Original · 룩북ON).",
+        en: "In an autumn hanok courtyard she smiles brightly in a lavender jeogori and cream skirt, a flower ornament in her updo and hands folded before her. An AI-original illustration by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋の韓屋の中庭で、藤色のチョゴリにクリーム色のチマをまとい、髪に花飾りを挿す。両手を前に重ね、明るく笑いながら正面を見つめる。 ルックブックONのAIオリジナルイラスト（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한복", "연보랏빛", "가을", "꽃장식", "AI Original · 룩북ON"],
+        en: ["hanbok", "lavender", "autumn", "flower pin", "AI Original · LOOKBOOK ON"],
+        ja: ["韓服", "藤色", "秋", "花飾り", "AI Original · ルックブックON"]
       }
     },
   ].map(function (l, i) {
