@@ -1,4 +1,5 @@
-/* 룩북ON v37 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+/* 룩북ON v38 — AI 오리지널 + Unsplash 인물·패션 화보 룩북 매거진 (전체 · AI 오리지널 · 인물·패션 화보 3탭)
+   v38: 2026-12-31 04:30 런던 거리 패션모델 10초 실사 영상 표지 — 풀스크린 영상 인트로(#coverIntro · assets/video/london_cover_loop.mp4 720×1280 무음·faststart + london_cover_poster.webp) · 세션당 1회 표시(sessionStorage lookbookon.cover.v38) · 화보 보러 가기·클릭·Escape 로 즉시 진입 · 상단 🎬 버튼으로 언제든 다시 보기 · prefers-reduced-motion 에서는 포스터 정지 이미지 · 데이터/장수(19,920장)・기존 기능 100% 유지 · 껍데기 ?v=38
    v37: 2026-12-31 02:45 Unsplash 화보 42회 호출 +922장 → 인물·패션 화보 18,787장(전체 19,920장) · AI 오리지널 1133장 유지 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=37
    v36: 2026-12-31 01:45 Unsplash 화보 42회 호출 +549장 → 인물·패션 화보 17,865장(전체 18,998장) · AI 오리지널 1133장 유지 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=36
    v35: 2026-12-31 00:45 Unsplash 화보 42회 호출 +727장 → 인물·패션 화보 17,316장(전체 18,449장) · AI 오리지널 1133장 유지 · 랜덤 열기·표지(v17) 유지 · 껍데기 ?v=35
@@ -1294,6 +1295,7 @@
     $$('[data-i18n-title]').forEach(function (n) {
       var v = t(n.dataset.i18nTitle); n.title = v; n.setAttribute('aria-label', v);
     });
+    $$('[data-i18n-aria]').forEach(function (n) { n.setAttribute('aria-label', t(n.dataset.i18nAria)); });
     $$('.lang button').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === S.lang); });
     applyTheme();
     renderChips();
@@ -1496,12 +1498,97 @@
     }
   }
 
+  /* ---------- v38: 런던 거리 패션모델 10초 실사 영상 표지 인트로 ----------
+     · 세션당 1회: 첫 방문에 풀스크린 영상 표지를 보여 주고, 입장하면 sessionStorage 'lookbookon.cover.v38' = '1'.
+       같은 세션에서 뒤로가기·재방문 시에는 다시 뜨지 않아 불편을 최소화한다.
+     · 상단 🎬 버튼(#coverBtn)으로 언제든 영상 표지를 다시 열 수 있다.
+     · 화보 보러 가기 버튼 · 표지 클릭 · Escape 로 즉시 진입(영상 정지 + 페이드아웃).
+     · prefers-reduced-motion: reduce 에서는 영상을 재생하지 않고 포스터 정지 이미지만 보여 준다. */
+  var COVER_SS = 'lookbookon.cover.v38';
+  var COVER = { open: false, reduced: false };
+
+  function coverSeen() {
+    try { return sessionStorage.getItem(COVER_SS) === '1'; } catch (e) { return false; }
+  }
+  function markCoverSeen() {
+    try { sessionStorage.setItem(COVER_SS, '1'); } catch (e) {}
+  }
+  function playCoverVideo() {
+    var v = document.getElementById('coverVideo');
+    if (COVER.reduced || !v) return;
+    try {
+      v.muted = true;
+      var pr = v.play();
+      if (pr && pr.catch) pr.catch(function () {});
+    } catch (e) {}
+  }
+  function openCover(fromReplay) {
+    var ov = document.getElementById('coverIntro');
+    var v = document.getElementById('coverVideo');
+    if (!ov) return;
+    COVER.open = true;
+    document.documentElement.classList.add('cover-open');
+    ov.hidden = false;
+    ov.classList.remove('ci-out');
+    document.body.classList.add('lock');
+    try { window.scrollTo(0, 0); } catch (e) {}
+    if (v) {
+      try { v.currentTime = 0; } catch (e) {}
+      if (COVER.reduced) { try { v.pause(); } catch (e) {} } else playCoverVideo();
+    }
+    if (!fromReplay) markCoverSeen();
+  }
+  function closeCover() {
+    var ov = document.getElementById('coverIntro');
+    var v = document.getElementById('coverVideo');
+    if (!ov || !COVER.open) return;
+    COVER.open = false;
+    markCoverSeen();
+    ov.classList.add('ci-out');
+    if (v) { try { v.pause(); } catch (e) {} }
+    document.body.classList.remove('lock');
+    setTimeout(function () {
+      if (COVER.open) return;
+      ov.hidden = true;
+      ov.classList.remove('ci-out');
+    }, 520);
+  }
+  function initCover() {
+    var ov = document.getElementById('coverIntro');
+    var v = document.getElementById('coverVideo');
+    if (!ov) return;
+    COVER.reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    ov.classList.toggle('ci-reduced', COVER.reduced);
+    if (COVER.reduced && v) {
+      try { v.removeAttribute('autoplay'); v.pause(); } catch (e) {}
+    }
+    var enter = document.getElementById('coverEnter');
+    var skip = document.getElementById('coverSkip');
+    var replay = document.getElementById('coverBtn');
+    if (enter) enter.addEventListener('click', function (e) { e.stopPropagation(); closeCover(); });
+    if (skip) skip.addEventListener('click', function (e) { e.stopPropagation(); closeCover(); });
+    ov.addEventListener('click', function () { closeCover(); });
+    if (replay) replay.addEventListener('click', function (e) { e.stopPropagation(); openCover(true); });
+    document.addEventListener('keydown', function (e) {
+      if (COVER.open && e.key === 'Escape') { e.preventDefault(); closeCover(); }
+    });
+    if (coverSeen()) {
+      COVER.open = false;
+      ov.hidden = true;
+      if (v) { try { v.pause(); } catch (e) {} }
+      return;
+    }
+    openCover(false);
+    // 자동재생이 막힌 브라우저에서도 첫 터치에 다시 재생을 시도한다
+    ov.addEventListener('touchstart', function () { if (COVER.open) playCoverVideo(); }, { passive: true });
+  }
+
   function registerSW() {
     if (!('serviceWorker' in navigator)) return;
     if (!(location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) return;
     function go() {
       // 버전을 붙여 등록하고 updateViaCache:'none' + update() 로 구버전 SW를 즉시 교체한다 (v17)
-      navigator.serviceWorker.register('./sw.js?v=37', { updateViaCache: 'none' })
+      navigator.serviceWorker.register('./sw.js?v=38', { updateViaCache: 'none' })
         .then(function (r) { return r.update(); })
         .catch(function () {});
     }
@@ -1515,6 +1602,7 @@
     updateModeUI();
     wire();
     hookUnsplash();
+    initCover();
     applyLang();
     setupObserver();
     if (UNSPLASH && UNSPLASH.load) UNSPLASH.load();

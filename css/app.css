@@ -422,3 +422,46 @@ a{color:inherit}
   .hero-cta{display:inline-flex;align-items:center;gap:8px;margin-top:8px;height:44px;padding:0 20px;border-radius:999px;background:var(--tx);color:var(--bg);font-size:13.5px;font-weight:600}
   .hero-cta::after{content:'→';font-size:14px;line-height:1}
 }
+
+/* ============ v38 — 런던 거리 패션모델 10초 실사 영상 표지 인트로 ============ */
+.cover-intro{position:fixed;inset:0;z-index:200;overflow:hidden;background:#0b0a09;color:#fff;
+  display:flex;flex-direction:column;justify-content:flex-start;
+  padding:calc(18px + env(safe-area-inset-top)) 20px calc(22px + env(safe-area-inset-bottom));
+  transition:opacity .5s ease;cursor:pointer;-webkit-user-select:none;user-select:none}
+html.cover-seen:not(.cover-open) .cover-intro{display:none !important}
+.cover-intro.ci-out{opacity:0;pointer-events:none}
+.ci-video,.ci-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;background:#0b0a09}
+.ci-poster{display:none}
+.ci-reduced .ci-video{display:none}
+.ci-reduced .ci-poster{display:block}
+.ci-shade{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(8,7,6,.58) 0%,rgba(8,7,6,.1) 20%,rgba(8,7,6,0) 40%),
+             linear-gradient(0deg,rgba(8,7,6,.92) 0%,rgba(8,7,6,.66) 25%,rgba(8,7,6,.16) 50%,rgba(8,7,6,0) 66%)}
+.ci-top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ci-issue{font-size:10.5px;font-weight:700;letter-spacing:.22em;color:rgba(255,255,255,.9);text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.ci-badge{font-family:var(--serif);font-style:italic;font-size:13px;letter-spacing:.08em;color:#E9C98C;border:1px solid rgba(233,201,140,.6);border-radius:999px;padding:3px 11px;background:rgba(12,11,10,.3);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ci-body{position:relative;z-index:2;display:flex;flex-direction:column;gap:8px;max-width:560px;margin-top:auto;padding-top:36vh}
+.ci-kicker{margin:0;font-size:10.5px;font-weight:700;letter-spacing:.28em;color:#E9C98C;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.ci-title{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(40px,12.2vw,92px);line-height:.9;letter-spacing:-.018em;color:#fff;display:flex;align-items:baseline;gap:.12em;max-width:100%;text-shadow:0 2px 26px rgba(0,0,0,.4)}
+.ci-title i{font-style:italic;font-weight:500;color:#E9C98C}
+.ci-sub{margin:6px 0 0;font-family:var(--serif);font-size:clamp(19px,5.4vw,27px);font-weight:600;letter-spacing:-.01em;color:#fff;word-break:keep-all;text-shadow:0 1px 16px rgba(0,0,0,.45)}
+.ci-line{margin:4px 0 0;font-size:13px;line-height:1.7;color:rgba(255,255,255,.86);word-break:keep-all;max-width:34em;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.ci-actions{display:flex;align-items:center;gap:14px;margin-top:14px;flex-wrap:wrap}
+.ci-cta{display:inline-flex;align-items:center;gap:9px;height:50px;padding:0 24px;border:0;border-radius:999px;background:#fff;color:#16140f;font-size:14.5px;font-weight:700;letter-spacing:-.01em;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s ease,background .2s ease}
+.ci-cta:hover{background:#E9C98C}
+.ci-cta:active{transform:scale(.97)}
+.ci-cta b{font-size:16px;line-height:1}
+.ci-skip{border:0;background:none;color:rgba(255,255,255,.8);font-size:12.5px;font-weight:600;letter-spacing:.02em;text-decoration:underline;text-underline-offset:4px;padding:8px 4px;cursor:pointer}
+.ci-foot{position:relative;z-index:2;margin:16px 0 0;font-size:11px;letter-spacing:.08em;color:rgba(255,255,255,.65)}
+@media (min-width:900px){
+  .cover-intro{padding:34px 54px 30px}
+  .ci-body{max-width:640px;padding-top:0;padding-bottom:5vh}
+  .ci-line{font-size:14.5px}
+}
+@keyframes ciRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.cover-intro:not(.ci-out) .ci-kicker,.cover-intro:not(.ci-out) .ci-title,.cover-intro:not(.ci-out) .ci-sub,.cover-intro:not(.ci-out) .ci-line,.cover-intro:not(.ci-out) .ci-actions,.cover-intro:not(.ci-out) .ci-foot{animation:ciRise .8s cubic-bezier(.2,.7,.2,1) both}
+.cover-intro:not(.ci-out) .ci-title{animation-delay:.08s}
+.cover-intro:not(.ci-out) .ci-sub{animation-delay:.16s}
+.cover-intro:not(.ci-out) .ci-line{animation-delay:.24s}
+.cover-intro:not(.ci-out) .ci-actions{animation-delay:.32s}
+.cover-intro:not(.ci-out) .ci-foot{animation-delay:.4s}

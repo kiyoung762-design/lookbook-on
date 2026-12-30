@@ -1,4 +1,4 @@
-# 룩북ON (LOOKBOOK ON) v37 — 실루엣 · 컬러 · 무드 레퍼런스
+# 룩북ON (LOOKBOOK ON) v38 — 실루엣 · 컬러 · 무드 레퍼런스
 
 **인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 1133장 + Unsplash 인물·패션 화보 18,787장(합계 19,920장)을
 핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
@@ -194,6 +194,12 @@
 > · 카테고리: 패션 +197(7,656) · 스트릿 +249(3,672) · 인물 +232(3,772) · 뷰티 +110(2,154) · 무드 +134(1,533) · 무드 태그 미니멀 1,782 · 아우터·겨울 4,584 · 리조트·여름 4,326
 > · 쿼리 커서: 비완료 98개 = page 10 × 47개(`korean woman fashion` ~ `korean woman makeup closeup`) · page 11 × 51개(`editorial fashion model` ~ `soft light aesthetic`) · done 9개 → 다음 회차는 page 10 나머지 47개부터. `sw.js` 캐시 `lookbookon-shell-v37`, 자산 `?v=37`.
 
+> v38(2026-12-31 04:30): **런던 거리 패션모델 10초 실사 영상 표지 인트로** — 기영님 "룩북온도 영상표지 패션모델이 런던거리를 걷고 있는". 첫 화면에 풀스크린 영상 표지(`#coverIntro`)를 연다.
+> · 영상: `assets/video/london_cover_loop.mp4` — 720×1280 · H.264 Main L3.1 · 30fps · yuv420p · 무음(`-an`) · `+faststart` · 정확히 10.000초 · 2.94MB (CRF 21 preset slow) + 포스터 `assets/video/london_cover_poster.webp` (720×1280 · 50KB, 첫 프레임 t=0)
+> · 장면: 베이지 트렌치코트·블랙 미니멀 룩의 한국인 여성 모델이 크림색 석조 거리(메이페어/리젠트풍)를 카메라 쪽으로 걸어옴 · 뒤편 흐릿한 빨간 2층 버스 · 젖은 보도에 오후 황금빛 · 35mm 얕은 심도 · 화면 텍스트·워터마크·브랜드 로고 0건
+> · `<video muted loop playsinline autoplay preload="auto" poster>` + `LOOKBOOK ON · 룩북ON` 타이틀 · 에디토리얼 한 줄 카피(KO/EN/JA) · `화보 보러 가기` 버튼 · 표지 클릭·`Escape` 로 즉시 진입 · 세션당 1회(`sessionStorage lookbookon.cover.v38`) · 상단 🎬 버튼으로 언제든 다시 보기 · `prefers-reduced-motion: reduce` 에서는 포스터 정지 이미지
+> · `sw.js` 캐시 `lookbookon-shell-v38`, 자산 `?v=38`. 영상은 프리캐시 0 · SW가 `assets/video/*` 를 가로채지 않아 브라우저가 Range 스트리밍. 데이터·샤드·19,920장(인물·패션 화보 18,787 + AI 오리지널 1,133) 수치와 기존 필터·검색·상세·보드·슬라이드쇼 기능은 그대로.
+
 ## 3대 분류 (상단 탭)
 
 | 탭 | 내용 | 개수 | 출처 표기 |
@@ -273,8 +279,9 @@ js/app.js             3탭 · 필터(카테고리/무드/시즌/컬러) · 메�
 data/unsplash_*.json  Unsplash 화보 메타데이터 샤드 + meta 인덱스 (이미지 미포함)
 scripts/fetch_unsplash.py  Unsplash 수집·병합·브랜드 필터·스타일 태그 스크립트 (환경변수 UNSPLASH_ACCESS_KEY)
 assets/looks/         AI 오리지널 원본 webp 1133장 (l01~l1133) · t/ 썸네일(가로 560)
+assets/video/         v38 런던 거리 영상 표지 — london_cover_loop.mp4 (10초 · 2.94MB) · london_cover_poster.webp (720×1280)
 icons/                PWA·파비콘 아이콘 8종
-manifest.json · sw.js sw.js v37: lookbookon-shell-v37 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · 외부 CDN 직접 로드 · 옛 캐시(v1~v36) 삭제 + 자동 새로고침)
+manifest.json · sw.js sw.js v38: lookbookon-shell-v38 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · assets/video 는 가로채지 않음 · 외부 CDN 직접 로드 · 옛 캐시(v1~v37) 삭제 + 자동 새로고침)
 tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷
 ```
 
