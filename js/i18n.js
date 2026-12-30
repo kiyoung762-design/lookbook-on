@@ -2,7 +2,7 @@
 window.LB_I18N = {
   ko: {
     htmlTitle: '룩북ON — 실루엣 · 컬러 · 무드 레퍼런스 | AI 오리지널 · 인물·패션 화보',
-    metaDesc: '실루엣 · 컬러 · 무드 레퍼런스 무드보드. AI 오리지널 화보 1093장과 Unsplash 인물·패션·스트릿 화보 12,210장을 핀터레스트처럼 흐르는 벽돌 피드로 감상하는 룩북 매거진.',
+    metaDesc: '실루엣 · 컬러 · 무드 레퍼런스 무드보드. AI 오리지널 화보 1133장과 Unsplash 인물·패션·스트릿 화보 12,210장을 핀터레스트처럼 흐르는 벽돌 피드로 감상하는 룩북 매거진.',
     issue: 'ISSUE 03 · 실루엣 · 컬러 · 무드',
     tagline: '실루엣 · 컬러 · 무드 레퍼런스 — AI 오리지널과 인물·패션 화보를 흐르는 핀 위에.',
     searchPh: '제목 · 작가 · 무드 · 컬러 검색',
@@ -64,7 +64,7 @@ window.LB_I18N = {
     prev: '이전 화보', next: '다음 화보', close: '닫기',
     pause: '일시정지', play: '재생',
     licenseLabel: '라이선스',
-    footerNote: 'AI 오리지널 1093장은 모두 새로 만든 오리지널입니다(기영님 제공 Gemini AI Original 129장 · 룩북ON AI 오리지널 964장 포함). 인물·패션 화보는 Unsplash 공식 API와 각 작가의 사진(Photo by … on Unsplash)을 Unsplash CDN에서 직접 불러옵니다.',
+    footerNote: 'AI 오리지널 1133장은 모두 새로 만든 오리지널입니다(기영님 제공 Gemini AI Original 129장 · 룩북ON AI 오리지널 1004장 포함). 인물·패션 화보는 Unsplash 공식 API와 각 작가의 사진(Photo by … on Unsplash)을 Unsplash CDN에서 직접 불러옵니다.',
     footerCopy: '다온소프트 · 룩북ON',
     themeToDark: '다크 모드로 보기', themeToLight: '라이트 모드로 보기',
     savedBoardsLabel: '저장된 보드',
@@ -72,7 +72,7 @@ window.LB_I18N = {
   },
   en: {
     htmlTitle: 'LOOKBOOK ON — Silhouette · Color · Mood Reference | AI Originals · Fashion Editorials',
-    metaDesc: 'A fashion reference moodboard: 1093 AI-original editorials and 12,210 Unsplash portrait, fashion and street photos, flowing like pins on a lookbook magazine.',
+    metaDesc: 'A fashion reference moodboard: 1133 AI-original editorials and 12,210 Unsplash portrait, fashion and street photos, flowing like pins on a lookbook magazine.',
     issue: 'ISSUE 03 · COLOR · MOOD',
     tagline: 'Silhouette, color and mood references — AI originals and fashion editorials, flowing like pins.',
     searchPh: 'Search title, photographer, mood, color',
@@ -134,7 +134,7 @@ window.LB_I18N = {
     prev: 'Previous', next: 'Next', close: 'Close',
     pause: 'Pause', play: 'Play',
     licenseLabel: 'License',
-    footerNote: 'The 1093 AI originals are created from scratch (including 129 Gemini AI Originals shared by the owner and 964 LOOKBOOK ON AI originals). Fashion editorials come from the official Unsplash API — Photo by each photographer on Unsplash, hotlinked from the Unsplash CDN.',
+    footerNote: 'The 1133 AI originals are created from scratch (including 129 Gemini AI Originals shared by the owner and 1004 LOOKBOOK ON AI originals). Fashion editorials come from the official Unsplash API — Photo by each photographer on Unsplash, hotlinked from the Unsplash CDN.',
     footerCopy: 'DAONSOFT · LOOKBOOK ON',
     themeToDark: 'Switch to dark mode', themeToLight: 'Switch to light mode',
     savedBoardsLabel: 'Saved to',
@@ -142,7 +142,7 @@ window.LB_I18N = {
   },
   ja: {
     htmlTitle: 'ルックブックON — シルエット・カラー・ムード リファレンス | AIオリジナル・人物ファッション写真',
-    metaDesc: 'シルエット・カラー・ムードのリファレンスムードボード。AIオリジナル1093枚と、Unsplashの人物・ファッション・ストリート写真12,210枚をピンのように流れるフィードで楽しむルックブック。',
+    metaDesc: 'シルエット・カラー・ムードのリファレンスムードボード。AIオリジナル1133枚と、Unsplashの人物・ファッション・ストリート写真12,210枚をピンのように流れるフィードで楽しむルックブック。',
     issue: 'ISSUE 03 · シルエット · カラー',
     tagline: 'シルエット・カラー・ムードのリファレンス — AIオリジナルと人物・ファッション写真をピンのように。',
     searchPh: 'タイトル・撮影者・ムード・カラーを検索',
@@ -204,7 +204,7 @@ window.LB_I18N = {
     prev: '前の写真', next: '次の写真', close: '閉じる',
     pause: '一時停止', play: '再生',
     licenseLabel: 'ライセンス',
-    footerNote: 'AIオリジナル1093枚はすべて新しく生み出したオリジナルです（オーナー提供のGemini AI Original 129枚・LOOKBOOK ONのAIオリジナル964枚を含む）。人物・ファッション写真はUnsplash公式APIと各撮影者の写真（Photo by … on Unsplash）をUnsplash CDNから直接配信しています。',
+    footerNote: 'AIオリジナル1133枚はすべて新しく生み出したオリジナルです（オーナー提供のGemini AI Original 129枚・LOOKBOOK ONのAIオリジナル1004枚を含む）。人物・ファッション写真はUnsplash公式APIと各撮影者の写真（Photo by … on Unsplash）をUnsplash CDNから直接配信しています。',
     footerCopy: 'ダオンソフト · ルックブックON',
     themeToDark: 'ダークモードに切り替え', themeToLight: 'ライトモードに切り替え',
     savedBoardsLabel: '保存済みボード',

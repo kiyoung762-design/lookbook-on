@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (1093장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (1133장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -17503,6 +17503,646 @@ window.LOOKBOOK = {
         ko: ["흑백", "스튜디오", "화이트셔츠", "포트레이트", "AI Original · 룩북ON"],
         en: ["monochrome", "studio", "white shirt", "portrait", "AI Original · LOOKBOOK ON"],
         ja: ["モノクロ", "スタジオ", "白シャツ", "ポートレート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1094', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#79624F", "#392F23", "#9E7B62", "#A59281"],
+      title: { ko: "돌 아치 앞, 카멜 코트와 아이보리 스카프", en: "Stone Arches — Camel Coat & Ivory Scarf", ja: "石のアーチ、キャメルコートとアイボリースカーフ" },
+      caption: {
+        ko: "고풍스러운 돌 아치 회랑 앞에서, 카멜 울 코트에 아이보리 실크 스카프를 매고 브라운 웨이브를 바람에 살짝 흘리며 서 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing before a weathered stone arcade, she wears a camel wool coat with an ivory silk scarf, brown waves lightly tousled by the breeze. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "古い石のアーチの回廊の前で、キャメルのウールコートにアイボリーのシルクスカーフを合わせ、ブラウンのウェーブを風に少しなびかせて立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["돌아치", "카멜코트", "스카프", "가을", "AI Original · 룩북ON"],
+        en: ["stone arch", "camel coat", "scarf", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["石のアーチ", "キャメルコート", "スカーフ", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1095', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["navy", "black", "brown"],
+      palette: ["#030506", "#191D1C", "#AC8166", "#3C3127"],
+      title: { ko: "다크 스튜디오, 블랙 벨벳 오프숄더", en: "Dark Studio — Black Velvet Off-Shoulder", ja: "暗いスタジオ、黒のベルベットオフショルダー" },
+      caption: {
+        ko: "어두운 스튜디오 조명 아래, 블랙 벨벳 오프숄더 드레스와 골드 이어링으로 시선을 정면에 고정한 우아한 포트레이트. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Under moody studio light, a black velvet off-shoulder dress and gold earrings frame a poised, direct gaze in an elegant portrait. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "暗いスタジオの照明の下、黒のベルベットのオフショルダードレスとゴールドのイヤリングで、まっすぐな視線の優雅なポートレート。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["벨벳드레스", "오프숄더", "스튜디오", "골드이어링", "AI Original · 룩북ON"],
+        en: ["velvet dress", "off-shoulder", "studio", "gold earrings", "AI Original · LOOKBOOK ON"],
+        ja: ["ベルベットドレス", "オフショルダー", "スタジオ", "ゴールドイヤリング", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1096', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#75604B", "#978975", "#C0B5A3", "#E7E1D5"],
+      title: { ko: "햇살 드는 창가, 크림 수트", en: "Sunlit Window — Cream Suit", ja: "陽射しの窓辺、クリームスーツ" },
+      caption: {
+        ko: "햇살이 드는 흰 벽 창가에 서서, 오버사이즈 크림 블레이저와 팬츠 수트를 입고 두 손을 주머니에 넣은 단아한 룩. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing by a sunlit white wall, she wears an oversized cream blazer and matching trousers, hands tucked in her pockets. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "陽射しの差す白い壁の窓辺に立ち、オーバーサイズのクリームのブレザーとパンツのスーツに、両手をポケットに入れた端正なルック。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["크림수트", "블레이저", "수트", "창가", "AI Original · 룩북ON"],
+        en: ["cream suit", "blazer", "tailored", "window light", "AI Original · LOOKBOOK ON"],
+        ja: ["クリームスーツ", "ブレザー", "スーツ", "窓辺", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1097', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "red", "beige"],
+      palette: ["#A39380", "#461719", "#64342F", "#BFAA92"],
+      title: { ko: "붉은 안뜰, 버건디 트렌치코트", en: "Red Courtyard — Burgundy Trench Coat", ja: "赤い中庭、バーガンディトレンチコート" },
+      caption: {
+        ko: "유럽풍 벽돌 안뜰을 배경으로, 버건디 트렌치코트에 실크 스카프를 매고 두 손을 주머니에 넣은 당당한 가을 룩. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Against a European brick courtyard, she wears a burgundy trench coat with a silk scarf, hands in her pockets for a confident autumn look. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヨーロッパ風のレンガの中庭を背に、バーガンディのトレンチコートにシルクスカーフを合わせ、両手をポケットに入れた堂々とした秋のルック。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["버건디", "트렌치코트", "안뜰", "실크스카프", "AI Original · 룩북ON"],
+        en: ["burgundy", "trench coat", "courtyard", "silk scarf", "AI Original · LOOKBOOK ON"],
+        ja: ["バーガンディ", "トレンチコート", "中庭", "シルクスカーフ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1098', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "brown", "beige"],
+      palette: ["#171E18", "#7A5A42", "#56503F", "#C29777"],
+      title: { ko: "에메랄드 새틴, 골드 이어링", en: "Emerald Satin & Gold Earrings", ja: "エメラルドのサテン、ゴールドイヤリング" },
+      caption: {
+        ko: "따뜻한 브라운 배경 앞에서, 에메랄드 그린 새틴 홀터 드레스와 큼직한 골드 이어링으로 고급스러운 여름 저녁 룩을 완성했다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Against a warm brown backdrop, an emerald green satin halter dress and bold gold earrings make a luxe summer evening look. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "温かなブラウンの背景の前で、エメラルドグリーンのサテンのホルタードレスと大ぶりのゴールドイヤリングが、上質な夏の夜のルックを演出する。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["에메랄드", "새틴드레스", "홀터", "골드이어링", "AI Original · 룩북ON"],
+        en: ["emerald", "satin dress", "halter", "gold earrings", "AI Original · LOOKBOOK ON"],
+        ja: ["エメラルド", "サテンドレス", "ホルター", "ゴールドイヤリング", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1099', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["grey", "brown", "beige"],
+      palette: ["#75756F", "#5D5348", "#C9CAC4", "#A9A69E"],
+      title: { ko: "크림 터틀넥, 청키 니트", en: "Cream Turtleneck Chunky Knit", ja: "クリームのタートルネック、チャンキーニット" },
+      caption: {
+        ko: "햇살이 들어오는 창가에서, 굵직한 크림 청키 니트 터틀넥에 손등을 살며시 대고 부드러운 표정으로 카메라를 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In soft window light, she rests a hand near her cheek in a chunky cream turtleneck knit, looking at the camera with a gentle expression. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "陽射しの入る窓辺で、厚手のクリームのチャンキーニットのタートルネックに手をそっと添え、穏やかな表情でカメラを見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["청키니트", "터틀넥", "크림니트", "겨울", "AI Original · 룩북ON"],
+        en: ["chunky knit", "turtleneck", "cream knit", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["チャンキーニット", "タートルネック", "クリームニット", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1100', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "grey", "brown"],
+      palette: ["#393A38", "#14181D", "#6F6D65", "#9A8879"],
+      title: { ko: "콘크리트 기둥, 네이비 원피스", en: "Concrete Column — Navy Dress", ja: "コンクリートの柱、ネイビーワンピース" },
+      caption: {
+        ko: "회색 콘크리트 기둥 앞에 차분히 서서, 네이비 민소매 랩 원피스의 흐르는 실루엣을 보여 준다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing calmly before a grey concrete column, she models a sleeveless navy wrap dress with a clean, fluid silhouette. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灰色のコンクリートの柱の前に静かに立ち、ノースリーブのネイビーのラップワンピースの流れるシルエットを見せる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["네이비원피스", "랩원피스", "콘크리트", "미니멀", "AI Original · 룩북ON"],
+        en: ["navy dress", "wrap dress", "concrete", "minimal", "AI Original · LOOKBOOK ON"],
+        ja: ["ネイビーワンピース", "ラップワンピース", "コンクリート", "ミニマル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1101', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#AE9385", "#8F7868", "#7A5A4A", "#CBB2A0"],
+      title: { ko: "석조 난간, 블러시 핑크 드레스", en: "Stone Balustrade — Blush Pink Dress", ja: "石の手すり、ブラッシュピンクのドレス" },
+      caption: {
+        ko: "고전적인 석조 난간에 기대어 앉아, 바람에 가볍게 흩날리는 블러시 핑크 시폰 드레스와 자연스러운 미소를 보여 준다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated on a classic stone balustrade, she wears a blush pink chiffon dress drifting in the breeze with an easy smile. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "古風な石の手すりに腰掛け、風に軽く揺れるブラッシュピンクのシフォンドレスと自然な微笑みを見せる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["핑크드레스", "시폰드레스", "석조난간", "봄", "AI Original · 룩북ON"],
+        en: ["pink dress", "chiffon dress", "stone balustrade", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["ピンクドレス", "シフォンドレス", "石の手すり", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1102', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black"],
+      palette: ["#1D1209", "#4B2D18", "#5E432E", "#8A715E"],
+      title: { ko: "우드 패널 서재, 하운드투스 블레이저", en: "Wood-Paneled Study — Houndstooth Blazer", ja: "ウッドパネルの書斎、ハウンドトゥースブレザー" },
+      caption: {
+        ko: "짙은 원목 패널 서재에 앉아, 브라운 하운드투스 블레이저 안에 크림 셔츠를 받쳐 입고 차분한 눈빛을 보낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated in a dark wood-paneled study, she layers a brown houndstooth blazer over a cream shirt with a composed gaze. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "濃い無垢材パネルの書斎に座り、ブラウンのハウンドトゥースのブレザーにクリームのシャツを重ね、落ち着いた眼差しを向ける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["하운드투스", "블레이저", "서재", "가을", "AI Original · 룩북ON"],
+        en: ["houndstooth", "blazer", "study", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["ハウンドトゥース", "ブレザー", "書斎", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1103', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#373226", "#A9A59A", "#817D70", "#635D50"],
+      title: { ko: "콘크리트 벽, 올리브 트렌치코트", en: "Concrete Wall — Olive Trench Coat", ja: "コンクリート壁、オリーブトレンチコート" },
+      caption: {
+        ko: "거친 콘크리트 벽에 기대어, 올리브 그린 트렌치코트를 허리띠로 묶고 두 손을 주머니에 넣은 도회적인 룩. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning against a raw concrete wall, she belts an olive green trench coat with her hands in the pockets for an urban look. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "荒いコンクリートの壁に寄りかかり、オリーブグリーンのトレンチコートをベルトで結び、両手をポケットに入れた都会的なルック。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["올리브", "트렌치코트", "콘크리트벽", "스트릿", "AI Original · 룩북ON"],
+        en: ["olive", "trench coat", "concrete wall", "street", "AI Original · LOOKBOOK ON"],
+        ja: ["オリーブ", "トレンチコート", "コンクリート壁", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1104', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "brown", "green"],
+      palette: ["#31371D", "#C1B5A0", "#57653A", "#A79A78"],
+      title: { ko: "초록 정원 벤치, 크림 민소매 원피스", en: "Garden Bench — Cream Sleeveless Dress", ja: "緑の庭のベンチ、クリームのノースリーブワンピース" },
+      caption: {
+        ko: "초록 잎이 우거진 정원 벤치에 앉아, 크림색 민소매 린넨 원피스 자락을 정리하며 환하게 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a garden bench amid lush greenery, she smiles brightly in a cream sleeveless linen dress, hands resting on her lap. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "緑の葉が茂る庭のベンチに座り、クリーム色のノースリーブのリネンワンピースの裾を整えながら明るく微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["정원", "민소매원피스", "린넨원피스", "크림", "AI Original · 룩북ON"],
+        en: ["garden", "sleeveless dress", "linen dress", "cream", "AI Original · LOOKBOOK ON"],
+        ja: ["庭", "ノースリーブワンピース", "リネンワンピース", "クリーム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1105', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "beige", "navy", "grey"],
+      palette: ["#423A28", "#C2B3A5", "#AB9B88", "#937C6B"],
+      title: { ko: "가로수 길, 베이지 트렌치코트", en: "Tree-Lined Street — Beige Trench Coat", ja: "並木道、ベージュのトレンチコート" },
+      caption: {
+        ko: "가로수가 늘어선 주택가 길에서, 베이지 트렌치코트를 허리띠로 묶고 머리칼을 만지며 부드럽게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "On a tree-lined residential street, she ties a beige trench coat at the waist and touches her hair with a soft smile. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "並木の続く住宅街の道で、ベージュのトレンチコートをベルトで結び、髪に手を添えて優しく微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["트렌치코트", "가로수길", "베이지", "스트릿", "AI Original · 룩북ON"],
+        en: ["trench coat", "tree-lined street", "beige", "street", "AI Original · LOOKBOOK ON"],
+        ja: ["トレンチコート", "並木道", "ベージュ", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1106', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "beige", "grey", "pink"],
+      palette: ["#8E8272", "#D2CEC5", "#B7AB9C", "#574639"],
+      title: { ko: "창가 자리, 크림 니트 스웨터", en: "Window Seat — Cream Knit Sweater", ja: "窓辺の席、クリームのニットセーター" },
+      caption: {
+        ko: "밝은 창가에 앉아, 보송한 크림 니트 스웨터에 긴 흑발을 자연스럽게 늘어뜨리고 손끝으로 머리를 정리한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting in a bright window seat, she wears a soft cream knit sweater with long dark hair falling naturally as she adjusts it. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "明るい窓辺の席に座り、ふわふわのクリームのニットセーターに長い黒髪を自然に下ろし、髪に指を添える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["크림니트", "스웨터", "창가", "겨울", "AI Original · 룩북ON"],
+        en: ["cream knit", "sweater", "window seat", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["クリームニット", "セーター", "窓辺", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1107', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#B4A18C", "#CCB8A8", "#7E5D4D", "#DED2C6"],
+      title: { ko: "패브릭 배경, 핑크 쉬폰 드레스", en: "Fabric Backdrop — Pink Chiffon Dress", ja: "布の背景、ピンクのシフォンドレス" },
+      caption: {
+        ko: "크림색 패브릭을 늘어뜨린 스튜디오에서, 블러시 핑크 브이넥 쉬폰 드레스를 입고 두 손을 가지런히 모은 청순한 모습. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In a studio with draped cream fabric, she wears a blush pink V-neck chiffon dress with her hands folded neatly. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "クリーム色の布を垂らしたスタジオで、ブラッシュピンクのVネックのシフォンドレスを着て、両手をきれいに揃えた清楚な姿。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["핑크드레스", "쉬폰", "스튜디오", "청순", "AI Original · 룩북ON"],
+        en: ["pink dress", "chiffon", "studio", "innocent", "AI Original · LOOKBOOK ON"],
+        ja: ["ピンクドレス", "シフォン", "スタジオ", "清楚", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1108', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["brown", "beige", "black", "grey", "pink"],
+      palette: ["#423525", "#867865", "#A7A599", "#CAC8BD"],
+      title: { ko: "원목 책상, 세이지 그린 블레이저", en: "Wooden Desk — Sage Green Blazer", ja: "木の机、セージグリーンのブレザー" },
+      caption: {
+        ko: "빛이 드는 창가의 원목 책상에 앉아, 세이지 그린 블레이저 안에 화이트 톱을 받쳐 입고 턱을 괸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated at a wooden desk by the window, she wears a sage green blazer over a white top, resting her chin on her hand. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "陽射しの入る窓辺の木の机に座り、セージグリーンのブレザーに白のトップスを合わせ、頬杖をつく。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["세이지그린", "블레이저", "원목책상", "오피스", "AI Original · 룩북ON"],
+        en: ["sage green", "blazer", "wooden desk", "office", "AI Original · LOOKBOOK ON"],
+        ja: ["セージグリーン", "ブレザー", "木の机", "オフィス", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1109', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["brown", "black", "beige", "ivory"],
+      palette: ["#847A6E", "#483F34", "#C9BFB4", "#E5E5E4"],
+      title: { ko: "바다 산책로, 화이트 린넨 셔츠", en: "Seaside Boardwalk — White Linen Shirt", ja: "海の遊歩道、白いリネンシャツ" },
+      caption: {
+        ko: "바다가 보이는 나무 산책로에서, 화이트 린넨 셔츠를 여유롭게 입고 바람에 머리칼을 날리며 뒤돌아선다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "On a wooden boardwalk overlooking the sea, she wears a relaxed white linen shirt, turning back as the breeze lifts her hair. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "海の見える木の遊歩道で、白いリネンシャツをゆるりと着こなし、風に髪をなびかせて振り返る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["린넨셔츠", "화이트셔츠", "바다", "여름", "AI Original · 룩북ON"],
+        en: ["linen shirt", "white shirt", "sea", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["リネンシャツ", "白シャツ", "海", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1110', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#1A130C", "#4E3929", "#745F4C", "#A38E7A"],
+      title: { ko: "창가 독서, 하운드투스 재킷", en: "Reading by the Window — Houndstooth Jacket", ja: "窓辺の読書、ハウンドトゥースジャケット" },
+      caption: {
+        ko: "짙은 나무 창가에 앉아 펼쳐 든 책을 바라보며, 브라운 하운드투스 재킷과 화이트 셔츠로 차분한 가을 분위기를 낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated by a dark wooden window reading an open book, she wears a brown houndstooth jacket over a white shirt for a quiet autumn mood. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "濃い木の窓辺に座り開いた本を眺めながら、ブラウンのハウンドトゥースジャケットと白シャツで静かな秋の雰囲気をまとう。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["하운드투스", "재킷", "독서", "창가", "AI Original · 룩북ON"],
+        en: ["houndstooth", "jacket", "reading", "window", "AI Original · LOOKBOOK ON"],
+        ja: ["ハウンドトゥース", "ジャケット", "読書", "窓辺", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1111', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["brown", "beige", "navy", "grey"],
+      palette: ["#463727", "#B9937F", "#9B7161", "#7B654F"],
+      title: { ko: "석조 난간, 핑크 블라우스", en: "Stone Balustrade — Pink Blouse", ja: "石の手すり、ピンクのブラウス" },
+      caption: {
+        ko: "석조 난간 옆에 옆모습으로 서서, 핑크 블라우스의 부드러운 실루엣과 묶어 올린 흑발을 자연스럽게 보여 준다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing in profile beside a stone balustrade, she shows the soft drape of a pink blouse and her dark hair tied back. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "石の手すりの横に横向きで立ち、ピンクのブラウスの柔らかなシルエットときれいにまとめた黒髪を自然に見せる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["핑크블라우스", "석조난간", "봄", "옆모습", "AI Original · 룩북ON"],
+        en: ["pink blouse", "stone balustrade", "spring", "profile", "AI Original · LOOKBOOK ON"],
+        ja: ["ピンクブラウス", "石の手すり", "春", "横顔", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1112', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["black", "green", "brown"],
+      palette: ["#35351F", "#54662C", "#7A6C4C", "#B9B19B"],
+      title: { ko: "가을 정원길, 라이트 그레이 코트", en: "Autumn Garden Path — Light Grey Coat", ja: "秋の庭の小道、ライトグレーのコート" },
+      caption: {
+        ko: "초록과 가을빛이 섞인 정원길에 서서, 라이트 그레이 오버코트 안에 니트를 받쳐 입고 고개를 살짝 돌린다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a garden path touched by early autumn colour, she wears a light grey overcoat over a knit and turns her head slightly. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "緑と秋の気配が混じる庭の小道に立ち、ライトグレーのオーバーコートにニットを重ねて、そっと顔を向ける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["라이트그레이", "코트", "정원길", "가을", "AI Original · 룩북ON"],
+        en: ["light grey", "coat", "garden path", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["ライトグレー", "コート", "庭の小道", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1113', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#C0B5A7", "#523F2F", "#A08F7B", "#DAD2C6"],
+      title: { ko: "들꽃 한 송이, 크림 블라우스", en: "White Wildflower — Cream Blouse", ja: "野の花一輪、クリームのブラウス" },
+      caption: {
+        ko: "패브릭 커튼 앞에서 작은 흰 들꽃 한 송이를 볼에 대고, 크림색 리본 블라우스를 입은 사랑스러운 표정. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Before a fabric curtain, she holds a small white wildflower to her cheek in a cream ribbon blouse with a sweet expression. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "布のカーテンの前で小さな白い野花を頬に添え、クリーム色のリボンブラウスを着た愛らしい表情。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["들꽃", "블라우스", "크림", "뷰티", "AI Original · 룩북ON"],
+        en: ["wildflower", "blouse", "cream", "beauty", "AI Original · LOOKBOOK ON"],
+        ja: ["野花", "ブラウス", "クリーム", "ビューティー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1114', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "grey", "pink"],
+      palette: ["#A69368", "#705D3F", "#D4D4C5", "#AFA983"],
+      title: { ko: "카페 창가, 옐로 니트", en: "Café Window — Yellow Knit", ja: "カフェの窓辺、イエローニット" },
+      caption: {
+        ko: "화분이 놓인 카페 창가에 앉아, 포근한 옐로 니트 스웨터 차림으로 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting at a café window lined with plants, she beams in a cosy yellow knit sweater. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "植木鉢の並ぶカフェの窓辺に座り、暖かなイエローのニットセーター姿で明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "옐로니트", "스웨터", "웃음", "AI Original · 룩북ON"],
+        en: ["café", "yellow knit", "sweater", "smile", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "イエローニット", "セーター", "笑顔", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1115', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ["black", "brown", "green"],
+      palette: ["#29301A", "#9A8F76", "#B1A990", "#4E5C33"],
+      title: { ko: "초록 산책길, 베이지 트렌치코트", en: "Green Walkway — Beige Trench Coat", ja: "緑の散歩道、ベージュのトレンチコート" },
+      caption: {
+        ko: "초록 나무가 그늘을 드리운 산책길에 서서, 베이지 트렌치코트 안에 화이트 티셔츠를 받쳐 입고 정면을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a leafy shaded walkway, she wears a beige trench coat over a white tee and looks straight ahead. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "緑の木が木陰を落とす散歩道に立ち、ベージュのトレンチコートに白のTシャツを合わせて正面を見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["트렌치코트", "산책길", "베이지", "초록", "AI Original · 룩북ON"],
+        en: ["trench coat", "walkway", "beige", "green", "AI Original · LOOKBOOK ON"],
+        ja: ["トレンチコート", "散歩道", "ベージュ", "緑", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1116', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "green", "brown"],
+      palette: ["#29321B", "#465B2E", "#918D69", "#BBB29A"],
+      title: { ko: "나무 벤치, 화이트 린넨 원피스", en: "Wooden Bench — White Linen Dress", ja: "木のベンチ、白いリネンワンピース" },
+      caption: {
+        ko: "정원의 나무 벤치에 앉아, 화이트 린넨 민소매 원피스를 입고 두 손을 무릎 위에 가지런히 올린다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a garden bench, she wears a white sleeveless linen dress with her hands folded neatly in her lap. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "庭の木のベンチに座り、白いノースリーブのリネンワンピースを着て、両手を膝の上にきれいに揃える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["린넨원피스", "화이트원피스", "벤치", "여름", "AI Original · 룩북ON"],
+        en: ["linen dress", "white dress", "bench", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["リネンワンピース", "白ワンピース", "ベンチ", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1117', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["black", "brown", "grey"],
+      palette: ["#2D2F20", "#7E7563", "#455249", "#A69784"],
+      title: { ko: "담쟁이 돌담, 블루 가디건", en: "Ivy Stone Wall — Blue Cardigan", ja: "蔦の石壁、ブルーカーディガン" },
+      caption: {
+        ko: "담쟁이 덩굴이 감긴 오래된 돌담 앞에서, 블루 가디건 안에 화이트 캐미솔을 받쳐 입고 옆을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Before an old stone wall wrapped in ivy, she wears a blue cardigan over a white camisole, glancing aside. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "蔦の絡まる古い石壁の前で、ブルーのカーディガンに白のキャミソールを合わせ、横に視線を向ける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["담쟁이", "돌담", "블루가디건", "가을", "AI Original · 룩북ON"],
+        en: ["ivy", "stone wall", "blue cardigan", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["蔦", "石壁", "ブルーカーディガン", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1118', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "beige", "grey", "navy"],
+      palette: ["#8B7F72", "#483D31", "#9F958A", "#C0B3A8"],
+      title: { ko: "돌담 골목, 베이지 코트", en: "Stone Alley — Beige Coat", ja: "石畳の路地、ベージュのコート" },
+      caption: {
+        ko: "유럽풍 돌담 건물이 이어지는 골목을 걸으며, 베이지 코트 차림으로 환하게 웃고 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking an alley between old stone buildings, she smiles brightly in a beige coat. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヨーロッパ風の石の建物が続く路地を歩き、ベージュのコート姿で明るく微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["돌담골목", "베이지코트", "스트릿", "웃음", "AI Original · 룩북ON"],
+        en: ["stone alley", "beige coat", "street", "smile", "AI Original · LOOKBOOK ON"],
+        ja: ["石畳の路地", "ベージュのコート", "ストリート", "笑顔", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1119', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["grey", "beige", "brown", "ivory"],
+      palette: ["#908A7D", "#C2AFA8", "#6D4D42", "#D9CEC8"],
+      title: { ko: "창가 햇살, 핑크 셔츠", en: "Window Light — Pink Shirt", ja: "窓辺の陽射し、ピンクのシャツ" },
+      caption: {
+        ko: "밝은 창가에 서서, 핑크 린넨 셔츠 소매를 걷어 올리고 눈부신 햇살 속에 활짝 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing by a bright window, she rolls the sleeves of a pink linen shirt and laughs in the sunlight. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "明るい窓辺に立ち、ピンクのリネンシャツの袖をまくって、眩しい陽射しの中で明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["핑크셔츠", "린넨셔츠", "창가", "봄", "AI Original · 룩북ON"],
+        en: ["pink shirt", "linen shirt", "window", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["ピンクシャツ", "リネンシャツ", "窓辺", "春", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1120', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#382918", "#979076", "#B5B092", "#806953"],
+      title: { ko: "나무 툇마루, 세이지 원피스", en: "Wooden Veranda — Sage Wrap Dress", ja: "木の縁側、セージのワンピース" },
+      caption: {
+        ko: "전통 한옥 처마가 보이는 나무 툇마루에 서서, 세이지 그린 랩 원피스를 입고 양손을 가지런히 모은다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a wooden veranda beneath traditional eaves, she wears a sage green wrap dress with her hands folded neatly. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "伝統的な軒の見える木の縁側に立ち、セージグリーンのラップワンピースを着て両手をきれいに揃える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["툇마루", "세이지원피스", "랩원피스", "전통", "AI Original · 룩북ON"],
+        en: ["veranda", "sage dress", "wrap dress", "traditional", "AI Original · LOOKBOOK ON"],
+        ja: ["縁側", "セージワンピース", "ラップワンピース", "伝統", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1121', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "black", "beige"],
+      palette: ["#291A0C", "#856D55", "#493320", "#B4A496"],
+      title: { ko: "원목 창가, 베이지 니트와 책", en: "Wooden Window — Beige Knit & Book", ja: "木の窓辺、ベージュニットと本" },
+      caption: {
+        ko: "원목 창가에 앉아 펼친 책을 고이 들고, 화이트 칼라가 보이는 베이지 니트 스웨터 차림으로 창밖을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated by a wooden window holding an open book, she wears a beige knit sweater over a white collar, gazing outside. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "木の窓辺に座って開いた本を大切に持ち、白い襟の見えるベージュのニットセーター姿で窓の外を眺める。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["베이지니트", "독서", "원목창가", "겨울", "AI Original · 룩북ON"],
+        en: ["beige knit", "reading", "wooden window", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["ベージュニット", "読書", "木の窓辺", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1122', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "beige", "brown"],
+      palette: ["#3E3C28", "#CBCBCD", "#BAAFA3", "#AB8368"],
+      title: { ko: "호숫가, 화이트 코튼 원피스", en: "Lakeside — White Cotton Dress", ja: "湖畔、白いコットンワンピース" },
+      caption: {
+        ko: "호수와 갈대가 보이는 나무 데크에 앉아, 화이트 코튼 캐미솔 원피스를 입고 뒤돌아 카메라를 본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a wooden deck beside a lake and reeds, she wears a white cotton camisole dress and looks back toward the camera. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "湖と葦の見える木のデッキに座り、白いコットンのキャミソールワンピースを着て振り返りカメラを見る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호숫가", "화이트원피스", "코튼원피스", "여름", "AI Original · 룩북ON"],
+        en: ["lakeside", "white dress", "cotton dress", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["湖畔", "白ワンピース", "コットンワンピース", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1123', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "grey", "pink"],
+      palette: ["#9E9180", "#D2CFCA", "#C2BAB0", "#715E4D"],
+      title: { ko: "화이트 벽, 화이트 셔츠", en: "White Wall — White Shirt", ja: "白い壁、白いシャツ" },
+      caption: {
+        ko: "소박한 화이트 벽에 기대어, 반쯤 풀어헤친 화이트 셔츠와 낮게 묶은 머리로 담백한 표정을 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning against a plain white wall, she wears a loosely unbuttoned white shirt with her hair tied low and a calm expression. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "素朴な白い壁に寄りかかり、ボタンを半分開けた白いシャツと低く結んだ髪で、淡々とした表情を見せる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["화이트셔츠", "화이트벽", "미니멀", "포트레이트", "AI Original · 룩북ON"],
+        en: ["white shirt", "white wall", "minimal", "portrait", "AI Original · LOOKBOOK ON"],
+        ja: ["白シャツ", "白い壁", "ミニマル", "ポートレート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1124', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["black", "brown", "green"],
+      palette: ["#242715", "#999474", "#4E5D35", "#7E6F50"],
+      title: { ko: "온실 정원, 크림 레이스 블라우스", en: "Greenhouse Garden — Cream Lace Blouse", ja: "温室の庭、クリームのレースブラウス" },
+      caption: {
+        ko: "식물이 가득한 온실 정원에 앉아, 크림 레이스 블라우스와 긴 흑발의 청순한 분위기를 보여 준다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated in a plant-filled greenhouse garden, she wears a cream lace blouse with long dark hair for a pure, gentle mood. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "植物であふれる温室の庭に座り、クリームのレースブラウスと長い黒髪の清楚な雰囲気を見せる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["온실", "레이스블라우스", "크림", "정원", "AI Original · 룩북ON"],
+        en: ["greenhouse", "lace blouse", "cream", "garden", "AI Original · LOOKBOOK ON"],
+        ja: ["温室", "レースブラウス", "クリーム", "庭", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1125', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ["brown", "beige", "black", "grey", "green"],
+      palette: ["#2B261D", "#B7BEC6", "#92989C", "#786D5E"],
+      title: { ko: "일본 골목, 라이트 블루 가디건", en: "Japanese Alley — Light Blue Cardigan", ja: "日本の路地、ライトブルーのカーディガン" },
+      caption: {
+        ko: "일본 전통 가옥이 이어지는 골목에 서서, 라이트 블루 가디건 안에 화이트 톱을 받쳐 입고 정면을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing in an alley lined with traditional Japanese houses, she wears a light blue cardigan over a white top and faces the camera. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "日本の伝統的な家屋が続く路地に立ち、ライトブルーのカーディガンに白のトップスを合わせて正面を見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["일본골목", "가디건", "라이트블루", "스트릿", "AI Original · 룩북ON"],
+        en: ["japanese alley", "cardigan", "light blue", "street", "AI Original · LOOKBOOK ON"],
+        ja: ["日本の路地", "カーディガン", "ライトブルー", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1126', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ["beige", "brown", "green", "pink"],
+      palette: ["#B8A595", "#4F4831", "#7D7A52", "#D2C5BD"],
+      title: { ko: "버들 강가, 핑크 트렌치코트", en: "Willow Riverside — Pink Trench Coat", ja: "柳の川辺、ピンクのトレンチコート" },
+      caption: {
+        ko: "버드나무가 늘어선 강가 길을 걷다, 핑크 트렌치코트 차림으로 환하게 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking a riverside path lined with willows, she smiles brightly in a pink trench coat. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "柳の並ぶ川辺の道を歩き、ピンクのトレンチコート姿で明るく微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["핑크트렌치", "강가", "버들", "스트릿", "AI Original · 룩북ON"],
+        en: ["pink trench coat", "riverside", "willow", "street", "AI Original · LOOKBOOK ON"],
+        ja: ["ピンクトレンチコート", "川辺", "柳", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1127', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "ivory", "grey"],
+      palette: ["#AD8D69", "#92854D", "#5F522F", "#EEEEED"],
+      title: { ko: "들꽃 밭, 화이트 캐미솔 원피스", en: "Wildflower Field — White Camisole Dress", ja: "野の花畑、白いキャミソールワンピース" },
+      caption: {
+        ko: "들꽃이 핀 초원에 서서, 화이트 아이렛 캐미솔 원피스를 입고 긴 흑발을 한쪽으로 늘어뜨린다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing in a meadow of wildflowers, she wears a white eyelet camisole dress with long dark hair swept to one side. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "野の花咲く草原に立ち、白いアイレットのキャミソールワンピースを着て、長い黒髪を片側に流す。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["들꽃밭", "캐미솔원피스", "화이트원피스", "여름", "AI Original · 룩북ON"],
+        en: ["wildflower field", "camisole dress", "white dress", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["野の花畑", "キャミソールワンピース", "白ワンピース", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1128', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black"],
+      palette: ["#403526", "#DACDA0", "#6C6251", "#BAAA8E"],
+      title: { ko: "커피 한 잔, 옐로 니트", en: "Coffee Cup — Yellow Knit", ja: "コーヒーカップ、イエローニット" },
+      caption: {
+        ko: "카페 나무 벤치에 앉아 따뜻한 커피잔을 두 손으로 감싸고, 옐로 니트 차림으로 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a café bench cradling a warm coffee cup in both hands, she beams in a yellow knit. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "カフェの木のベンチに座って温かなコーヒーカップを両手で包み、イエローニット姿で明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["커피", "옐로니트", "카페", "웃음", "AI Original · 룩북ON"],
+        en: ["coffee", "yellow knit", "café", "smile", "AI Original · LOOKBOOK ON"],
+        ja: ["コーヒー", "イエローニット", "カフェ", "笑顔", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1129', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "grey", "ivory"],
+      palette: ["#B3A093", "#574C3D", "#7C766A", "#FCFCFA"],
+      title: { ko: "도심 스카이라인, 베이지 코트", en: "City Skyline — Beige Coat", ja: "街のスカイライン、ベージュのコート" },
+      caption: {
+        ko: "도심 건물이 보이는 육교 난간에 기대어, 베이지 롱코트 차림으로 뒤돌아 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on a footbridge railing with the city skyline behind, she turns back with a smile in a beige long coat. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "街のビルの見える歩道橋の手すりに寄りかかり、ベージュのロングコート姿で振り返り微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스카이라인", "베이지코트", "육교", "스트릿", "AI Original · 룩북ON"],
+        en: ["skyline", "beige coat", "footbridge", "street", "AI Original · LOOKBOOK ON"],
+        ja: ["スカイライン", "ベージュのコート", "歩道橋", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1130', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "black", "green"],
+      palette: ["#5B4E3C", "#2A2115", "#75735B", "#B0A795"],
+      title: { ko: "저택 툇마루, 플로럴 원피스", en: "Traditional Veranda — Floral Dress", ja: "古民家の縁側、フローラルワンピース" },
+      caption: {
+        ko: "전통 가옥의 나무 툇마루에 앉아, 플로럴 민소매 원피스 위에 크림 가디건을 걸치고 차분히 카메라를 본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated on the wooden veranda of a traditional house, she layers a cream cardigan over a floral sleeveless dress, looking calmly at the camera. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "伝統的な古民家の木の縁側に座り、フローラルのノースリーブワンピースにクリームのカーディガンを羽織って静かにカメラを見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["툇마루", "플로럴원피스", "가디건", "여름", "AI Original · 룩북ON"],
+        en: ["veranda", "floral dress", "cardigan", "summer", "AI Original · LOOKBOOK ON"],
+        ja: ["縁側", "フローラルワンピース", "カーディガン", "夏", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1131', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "grey", "beige"],
+      palette: ["#2A1F14", "#635544", "#7E7E70", "#BDBBAF"],
+      title: { ko: "도자기 공방, 세이지 셔츠", en: "Pottery Studio — Sage Shirt", ja: "陶芸工房、セージのシャツ" },
+      caption: {
+        ko: "그릇이 놓인 창가 공방에 앉아, 세이지 그린 셔츠 안에 화이트 톱을 받쳐 입고 잔잔한 눈빛으로 카메라를 본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated in a pottery studio by the window, she wears a sage green shirt over a white top with a serene gaze. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "器の並ぶ窓辺の工房に座り、セージグリーンのシャツに白のトップスを合わせて、穏やかな眼差しでカメラを見る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도자기공방", "세이지셔츠", "창가", "미니멀", "AI Original · 룩북ON"],
+        en: ["pottery studio", "sage shirt", "window", "minimal", "AI Original · LOOKBOOK ON"],
+        ja: ["陶芸工房", "セージのシャツ", "窓辺", "ミニマル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1132', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ["black", "brown", "beige"],
+      palette: ["#222715", "#4F4F34", "#686A45", "#D1C7C6"],
+      title: { ko: "공원 산책, 라벤더 가디건", en: "Park Walk — Lavender Cardigan", ja: "公園の散歩、ラベンダーカーディガン" },
+      caption: {
+        ko: "큰 나무가 서 있는 공원 길에 서서, 라벤더 가디건 안에 화이트 톱을 받쳐 입고 고개를 살짝 돌린다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a park path beneath large trees, she wears a lavender cardigan over a white top, turning her head slightly. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "大きな木の立つ公園の道に立ち、ラベンダーのカーディガンに白のトップスを合わせて、そっと顔を向ける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["공원", "라벤더", "가디건", "스트릿", "AI Original · 룩북ON"],
+        en: ["park", "lavender", "cardigan", "street", "AI Original · LOOKBOOK ON"],
+        ja: ["公園", "ラベンダー", "カーディガン", "ストリート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1133', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#CECECB", "#6D5F54", "#9E9D98", "#EEF0F2"],
+      title: { ko: "호수 난간, 베이지 블레이저", en: "Lakeside Railing — Beige Blazer", ja: "湖の手すり、ベージュのブレザー" },
+      caption: {
+        ko: "호수가 내려다보이는 돌 난간에 기대어, 베이지 블레이저와 화이트 셔츠를 입고 두 손을 가지런히 모은다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on a stone railing overlooking a lake, she wears a beige blazer with a white shirt, hands folded neatly. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "湖を見下ろす石の手すりに寄りかかり、ベージュのブレザーに白いシャツを合わせ、両手をきれいに揃える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호수", "베이지블레이저", "셔츠", "봄", "AI Original · 룩북ON"],
+        en: ["lakeside", "beige blazer", "shirt", "spring", "AI Original · LOOKBOOK ON"],
+        ja: ["湖", "ベージュのブレザー", "シャツ", "春", "AI Original · ルックブックON"]
       }
     },
   ].map(function (l, i) {
