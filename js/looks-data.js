@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (1023장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (1093장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -16383,6 +16383,1126 @@ window.LOOKBOOK = {
         ko: ["풀사이드", "데이베드", "비키니", "코코넛", "AI Original · 룩북ON"],
         en: ["poolside", "daybed", "bikini", "coconut", "AI Original · LOOKBOOK ON"],
         ja: ["プールサイド", "デイベッド", "ビキニ", "ココナッツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1024', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "ivory", "beige"],
+      palette: ["#79664F", "#DCDADC", "#988D7B", "#C9BEB5"],
+      title: { ko: "해변의 그린 비키니, 화이트 셔츠", en: "Beach Shore — Green Bikini & White Shirt", ja: "浜辺のグリーンビキニと白シャツ" },
+      caption: {
+        ko: "야자수가 늘어선 백사장을 맨발로 걸으며, 그린 컬러 비키니 위에 흰 셔츠를 여유롭게 걸치고 머리를 묶어 올렸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking barefoot on a palm-lined white sand beach, she wears a green bikini with a loose white shirt over it, hair tied up. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヤシの並ぶ白い砂浜を裸足で歩く。グリーンのビキニに白いシャツをゆるく羽織り、髪をまとめ上げている。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해변", "비키니", "그린", "화이트셔츠", "AI Original · 룩북ON"],
+        en: ["beach", "bikini", "green", "white shirt", "AI Original · LOOKBOOK ON"],
+        ja: ["ビーチ", "ビキニ", "グリーン", "白シャツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1025', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#533A25", "#E8D7C1", "#BDAB92", "#6D6651"],
+      title: { ko: "인피니티 풀 노을, 블랙 비키니", en: "Infinity Pool Dusk — Black Bikini", ja: "インフィニティプールの夕暮れ、黒のビキニ" },
+      caption: {
+        ko: "바다와 맞닿은 인피니티 풀 가장자리에 앉아, 블랙 비키니 차림으로 노을이 번지는 수평선을 등지고 앉아 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on the edge of an infinity pool that meets the sea, she wears a black bikini against the glow of the dusk horizon. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "海とつながるインフィニティプールの縁に座り、黒のビキニ姿で夕焼けの水平線を背にする。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["인피니티풀", "노을", "블랙비키니", "바다", "AI Original · 룩북ON"],
+        en: ["infinity pool", "dusk", "black bikini", "sea", "AI Original · LOOKBOOK ON"],
+        ja: ["インフィニティプール", "夕焼け", "黒ビキニ", "海", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1026', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "brown", "beige"],
+      palette: ["#3C381F", "#9E8A6B", "#5B603A", "#AFB0A1"],
+      title: { ko: "풀사이드 선베드, 그린 비키니", en: "Poolside Sunbed — Green Bikini", ja: "プールサイドのサンベッド、グリーンのビキニ" },
+      caption: {
+        ko: "야자수가 그늘을 드리운 풀사이드 선베드에 기대어, 그린 비키니 차림으로 머리 위에 선글라스를 올리고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Reclining on a poolside sunbed under palm shade, she smiles in a green bikini with sunglasses pushed up on her head. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヤシの木陰のプールサイドのサンベッドに寄りかかり、グリーンのビキニ姿でサングラスを頭に上げて微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["풀사이드", "선베드", "그린비키니", "선글라스", "AI Original · 룩북ON"],
+        en: ["poolside", "sunbed", "green bikini", "sunglasses", "AI Original · LOOKBOOK ON"],
+        ja: ["プールサイド", "サンベッド", "グリーンビキニ", "サングラス", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1027', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["ivory", "beige", "brown"],
+      palette: ["#D7CDBF", "#D3B99E", "#8F7860", "#DEDEDD"],
+      title: { ko: "황금빛 해변, 화이트 비키니와 랩", en: "Golden Beach — White Bikini & Wrap", ja: "黄金色の浜辺、白のビキニとラップ" },
+      caption: {
+        ko: "노을이 물든 해변을 맨발로 걸으며, 화이트 비키니 위에 시어 랩을 둘러 바람에 살랑이는 모습이다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Strolling barefoot on a beach at golden hour, she wears a white bikini with a sheer wrap fluttering in the breeze. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けに染まる浜辺を裸足で歩く。白いビキニにシアーのラップを巻き、風にたなびかせている。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해변", "화이트비키니", "랩", "노을", "AI Original · 룩북ON"],
+        en: ["beach", "white bikini", "wrap", "golden hour", "AI Original · LOOKBOOK ON"],
+        ja: ["ビーチ", "白ビキニ", "ラップ", "夕焼け", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1028', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "grey", "navy", "green"],
+      palette: ["#9E9484", "#433629", "#887E6F", "#5D5B51"],
+      title: { ko: "붉은 벽돌 골목, 데님 재킷", en: "Brick Alley — Denim Jacket", ja: "赤レンガの路地、デニムジャケット" },
+      caption: {
+        ko: "붉은 벽돌과 자갈이 이어지는 골목을 걸으며, 데님 재킷에 베이지 팬츠, 화이트 토트백을 메고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking a cobbled alley between red brick buildings, she wears a denim jacket with beige trousers and a white tote bag. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "赤レンガと石畳の続く路地を歩く。デニムジャケットにベージュのパンツ、白いトートバッグを合わせて微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["골목", "벽돌", "데님재킷", "토트백", "AI Original · 룩북ON"],
+        en: ["alley", "brick", "denim jacket", "tote bag", "AI Original · LOOKBOOK ON"],
+        ja: ["路地", "レンガ", "デニムジャケット", "トートバッグ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1029', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "ivory", "brown"],
+      palette: ["#9C9B99", "#CFD6DC", "#756459", "#D4C0B1"],
+      title: { ko: "항구 카페 테라스, 화이트 셔츠", en: "Harbor Café Terrace — White Shirt", ja: "港のカフェテラス、白いシャツ" },
+      caption: {
+        ko: "항구가 내려다보이는 테라스에 기대어, 힘을 뺀 화이트 셔츠 차림으로 아이스커피 옆에서 잠시 쉬어 간다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on a terrace railing overlooking the harbor, she wears a relaxed white shirt beside an iced coffee. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "港を見下ろすテラスに寄りかかり、ゆったりした白いシャツ姿でアイスコーヒーのそばでひと休みする。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["항구", "테라스", "화이트셔츠", "아이스커피", "AI Original · 룩북ON"],
+        en: ["harbor", "terrace", "white shirt", "iced coffee", "AI Original · LOOKBOOK ON"],
+        ja: ["港", "テラス", "白シャツ", "アイスコーヒー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1030', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black"],
+      palette: ["#0D0804", "#936538", "#473215", "#754822"],
+      title: { ko: "전구 카페, 베이지 니트 원피스", en: "Café Lights — Beige Knit Dress", ja: "電球のカフェ、ベージュのニットワンピース" },
+      caption: {
+        ko: "따뜻한 전구가 가득한 카페 안에서, 슬리브리스 베이지 니트 원피스를 입고 천천히 시선을 들어 위를 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Inside a café filled with warm string lights, she wears a sleeveless beige knit dress and looks slowly upward. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "暖かな電球の灯るカフェで、スリーブレスのベージュのニットワンピースを着てゆっくりと目を上げる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "전구", "베이지", "니트원피스", "AI Original · 룩북ON"],
+        en: ["cafe", "string lights", "beige", "knit dress", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "電球", "ベージュ", "ニットワンピース", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1031', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "black", "beige"],
+      palette: ["#938377", "#302728", "#484343", "#B9B4AE"],
+      title: { ko: "겨울밤 아이스링크, 크림 니트", en: "Winter Ice Rink — Cream Cable Knit", ja: "冬の夜のアイスリンク、クリームのケーブルニット" },
+      caption: {
+        ko: "불빛이 반짝이는 야외 아이스링크 난간에 기대어, 크림 케이블 니트에 버건디 스커트, 베이지 비니와 스노우부츠 차림이다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on the rail of a glowing outdoor ice rink at night, she wears a cream cable knit, burgundy skirt, beige beanie and snow boots. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灯りのまたたく屋外アイスリンクの手すりに寄りかかり、クリーム色のケーブルニットにバーガンディのスカート、ベージュのニット帽とスノーブーツを合わせる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["아이스링크", "겨울밤", "케이블니트", "비니", "AI Original · 룩북ON"],
+        en: ["ice rink", "winter night", "cable knit", "beanie", "AI Original · LOOKBOOK ON"],
+        ja: ["アイスリンク", "冬の夜", "ケーブルニット", "ニット帽", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1032', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["black", "brown", "grey"],
+      palette: ["#211E1A", "#67534B", "#787A8A", "#523426"],
+      title: { ko: "캠프파이어, 베이지 후디와 담요", en: "Campfire — Beige Hoodie & Blanket", ja: "キャンプファイヤー、ベージュのパーカーと毛布" },
+      caption: {
+        ko: "호숫가 캠핑장 모닥불 옆 캠프 의자에 앉아, 베이지 후디에 체크 담요를 덮고 따뜻한 머그컵을 두 손으로 감싼다. 뒤로 텐트가 보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting in a camp chair by a lakeside campfire, she wears a beige hoodie under a plaid blanket and cradles a warm mug, a tent behind her. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "湖沿いのキャンプ場の焚き火のそば、キャンプチェアに座り、ベージュのパーカーにチェックの毛布を掛けて温かなマグカップを両手で包む。後ろにテントが見える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["캠핑", "모닥불", "후디", "담요", "AI Original · 룩북ON"],
+        en: ["campfire", "camping", "hoodie", "blanket", "AI Original · LOOKBOOK ON"],
+        ja: ["キャンプ", "焚き火", "パーカー", "毛布", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1033', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["green", "brown", "beige"],
+      palette: ["#45512C", "#737154", "#969374", "#C8C5AF"],
+      title: { ko: "대나무 숲, 연록빛 기모노와 우산", en: "Bamboo Grove — Pale Green Kimono & Parasol", ja: "竹林、薄緑の着物と和傘" },
+      caption: {
+        ko: "곧게 뻗은 대나무 숲길을 걸으며, 연록빛 기모노 차림에 전통 종이우산을 어깨에 기대어 들고 뒤돌아본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking a path through a tall bamboo grove, she wears a pale green kimono and rests a paper parasol on her shoulder, glancing back. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "まっすぐ伸びる竹林の小道を歩き、薄緑の着物姿に和傘を肩に担ぐように持って振り返る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["대나무숲", "기모노", "우산", "정원", "AI Original · 룩북ON"],
+        en: ["bamboo grove", "kimono", "parasol", "garden", "AI Original · LOOKBOOK ON"],
+        ja: ["竹林", "着物", "和傘", "庭", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1034', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["beige", "grey", "ivory"],
+      palette: ["#CCCED5", "#625B57", "#A0A1A5", "#EBE9E7"],
+      title: { ko: "설원 스키 슬로프, 화이트 재킷", en: "Snowy Ski Slope — White Jacket", ja: "雪のスキーゲレンデ、白いジャケット" },
+      caption: {
+        ko: "눈 덮인 소나무 숲 완만한 슬로프에 서서, 화이트 스키 재킷에 핑크 팬츠, 고글 헬멧과 스키 폴을 들고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a gentle slope lined with snow-laden pines, she smiles in a white ski jacket, pink pants, goggles helmet and ski poles. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪をかぶった松林の緩やかなゲレンデに立ち、白いスキージャケットにピンクのパンツ、ゴーグル付きヘルメットとストックを持って微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스키", "설원", "스키복", "겨울", "AI Original · 룩북ON"],
+        en: ["ski", "snow slope", "ski wear", "winter", "AI Original · LOOKBOOK ON"],
+        ja: ["スキー", "雪原", "スキーウェア", "冬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1035', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["navy", "ivory", "black"],
+      palette: ["#060D19", "#2D4259", "#14253A", "#E2E2E1"],
+      title: { ko: "네이비 스튜디오, 화이트 블레이저", en: "Navy Studio — White Blazer", ja: "ネイビーのスタジオ、白いブレザー" },
+      caption: {
+        ko: "짙은 네이비 스튜디오 배경 앞에서, 각 잡힌 오버사이즈 화이트 블레이저와 레드 립으로 강렬한 시선을 보낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Against a deep navy studio backdrop, she fixes a strong gaze in a sharp oversized white blazer and red lips. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "濃いネイビーのスタジオ背景の前で、構えの効いたオーバーサイズの白いブレザーと赤いリップで鋭い視線を向ける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "블레이저", "화이트", "레드립", "AI Original · 룩북ON"],
+        en: ["studio", "blazer", "white", "red lips", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "ブレザー", "白", "赤リップ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1036', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "blue", "pink"],
+      palette: ["#B58E7B", "#4B3830", "#AAB0CB", "#CCAEA4"],
+      title: { ko: "라벤더 배경 클로즈업, 화이트 탱크", en: "Lavender Close-up — White Tank", ja: "ラベンダー背景のクローズアップ、白いタンク" },
+      caption: {
+        ko: "연보라빛 배경 앞에서 화이트 탱크톱 차림으로 정면을 바라보는 클로즈업. 촉촉한 피부와 자연스러운 표정이 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A close-up against a soft lavender backdrop, she faces the camera in a white tank top, dewy skin and a natural expression. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "薄紫の背景の前で白いタンクトップ姿で正面を見つめるクローズアップ。瑞々しい肌と自然な表情が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["클로즈업", "탱크톱", "라벤더", "포트레이트", "AI Original · 룩북ON"],
+        en: ["close-up", "tank top", "lavender", "portrait", "AI Original · LOOKBOOK ON"],
+        ja: ["クローズアップ", "タンクトップ", "ラベンダー", "ポートレート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1037', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["brown", "black", "grey"],
+      palette: ["#523D2F", "#926C54", "#272321", "#B79273"],
+      title: { ko: "겨울 포장마차, 카멜 코트", en: "Winter Street Stall — Camel Coat", ja: "冬の屋台、キャメルのコート" },
+      caption: {
+        ko: "불빛 환한 겨울밤 포장마차 앞에서, 카멜 코트에 두꺼운 니트 머플러를 두르고 꼬치를 들고 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "At a brightly lit winter night food stall, she laughs in a camel coat and chunky knit scarf while holding a skewer. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灯りの明るい冬の夜の屋台の前で、キャメルのコートに厚手のニットマフラーを巻き、串を持って明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["포장마차", "겨울밤", "카멜코트", "머플러", "AI Original · 룩북ON"],
+        en: ["street stall", "winter night", "camel coat", "scarf", "AI Original · LOOKBOOK ON"],
+        ja: ["屋台", "冬の夜", "キャメルコート", "マフラー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1038', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "ivory", "red", "beige"],
+      palette: ["#86766F", "#ECDCCE", "#644E4C", "#CBB7AA"],
+      title: { ko: "해변 모래 위, 라일락 세트업", en: "Beach Sand — Lilac Loungewear Set", ja: "浜辺の砂の上、ライラックのセットアップ" },
+      caption: {
+        ko: "노을이 번지는 해변 모래 위에 앉아, 라일락빛 긴팔 상하 세트업 차림으로 무릎을 세우고 포근하게 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on the sand at a glowing beach, she smiles warmly in a lilac long-sleeve top and leggings set, knees drawn up. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けの浜辺の砂の上に座り、ライラック色の長袖トップスとレギンスのセットアップ姿で膝を立てて温かな笑顔を見せる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해변", "라일락", "세트업", "노을", "AI Original · 룩북ON"],
+        en: ["beach", "lilac", "loungewear set", "dusk", "AI Original · LOOKBOOK ON"],
+        ja: ["浜辺", "ライラック", "セットアップ", "夕焼け", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1039', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#8C7C6A", "#ADA194", "#C0BBB3", "#6D5A46"],
+      title: { ko: "대리석 아치 홀, 아이보리 수트", en: "Marble Arch Hall — Ivory Suit", ja: "大理石のアーチホール、アイボリーのスーツ" },
+      caption: {
+        ko: "조각상이 늘어선 대리석 아치 복도에 서서, 아이보리 팬츠 수트에 화이트 탑을 입고 서류 가방을 손에 들었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing in a marble arched colonnade lined with statues, she wears an ivory pantsuit with a white top and holds a small bag. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "彫像の並ぶ大理石のアーチ回廊に立ち、アイボリーのパンツスーツに白いトップスを合わせ、小さなバッグを手に持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["대리석", "아치", "수트", "아이보리", "AI Original · 룩북ON"],
+        en: ["marble", "arches", "suit", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["大理石", "アーチ", "スーツ", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1040', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["black", "grey", "beige"],
+      palette: ["#3E382F", "#8F887C", "#A7A194", "#5E5C54"],
+      title: { ko: "그라피티 골목, 버킷햇과 스케이트보드", en: "Graffiti Alley — Bucket Hat & Skateboard", ja: "グラフィティの路地、バケットハットとスケートボード" },
+      caption: {
+        ko: "그라피티가 가득한 붉은 벽돌 골목 벽에 기대어, 그레이 후디에 올리브 팬츠, 버킷햇 차림으로 스케이트보드를 옆에 세워 두고 서 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning against a graffiti-covered brick wall in an alley, she wears a grey hoodie, olive pants and a bucket hat, a skateboard set beside her. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "グラフィティに覆われた赤レンガの路地の壁に寄りかかり、グレーのパーカーにオリーブのパンツ、バケットハット姿でスケートボードを立てて立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["그라피티", "골목", "스케이트보드", "버킷햇", "AI Original · 룩북ON"],
+        en: ["graffiti", "alley", "skateboard", "bucket hat", "AI Original · LOOKBOOK ON"],
+        ja: ["グラフィティ", "路地", "スケートボード", "バケットハット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1041', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["black", "brown", "ivory"],
+      palette: ["#162118", "#7A6D45", "#D2D8DE", "#33341E"],
+      title: { ko: "오렌지 과수원, 데님 멜빵", en: "Orange Orchard — Denim Overalls", ja: "オレンジ農園、デニムのオーバーオール" },
+      caption: {
+        ko: "탐스러운 오렌지가 주렁주렁 열린 과수원에서, 크림 니트 위에 데님 멜빵을 입고 바구니 가득 오렌지를 담아 들고 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In an orchard heavy with ripe oranges, she laughs in denim overalls over a cream knit, holding a basket full of oranges. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "たわわに実ったオレンジの農園で、クリーム色のニットにデニムのオーバーオールを合わせ、バスケットいっぱいにオレンジを入れて笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["과수원", "오렌지", "멜빵", "가을", "AI Original · 룩북ON"],
+        en: ["orchard", "oranges", "overalls", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["農園", "オレンジ", "オーバーオール", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1042', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "grey"],
+      palette: ["#C8AC8C", "#906944", "#B39778", "#B39778"],
+      title: { ko: "베이지 스튜디오, 머스터드 블라우스", en: "Beige Studio — Mustard Blouse", ja: "ベージュのスタジオ、マスタードのブラウス" },
+      caption: {
+        ko: "단정한 베이지 스튜디오 벽 앞을 지나며, 머스터드 컬러 블라우스에 화이트 와이드 팬츠 차림으로 걸음을 옮긴다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking past a clean beige studio wall, she wears a mustard blouse with white wide-leg trousers in mid-stride. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "すっきりしたベージュのスタジオの壁の前を歩き、マスタード色のブラウスに白いワイドパンツを合わせる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "머스터드", "블라우스", "와이드팬츠", "AI Original · 룩북ON"],
+        en: ["studio", "mustard", "blouse", "wide-leg pants", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "マスタード", "ブラウス", "ワイドパンツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1043', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "black", "grey"],
+      palette: ["#23160E", "#6F4E39", "#43281A", "#A08874"],
+      title: { ko: "돌벽난로 오두막, 크림 니트", en: "Stone Fireplace Cabin — Cream Knit", ja: "石の暖炉の小屋、クリームのニット" },
+      caption: {
+        ko: "장작이 타오르는 돌벽난로 앞 무스탕 러그에 앉아, 크림 케이블 니트에 레드 타탄 담요를 두르고 머그컵을 들었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a sheepskin rug before a crackling stone fireplace, she wears a cream cable knit and red tartan blanket, holding a mug. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "薪の燃える石の暖炉の前、ムートンの敷物に座り、クリーム色のケーブルニットに赤いタータンの毛布を掛けてマグカップを持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["벽난로", "오두막", "케이블니트", "타탄", "AI Original · 룩북ON"],
+        en: ["fireplace", "cabin", "cable knit", "tartan", "AI Original · LOOKBOOK ON"],
+        ja: ["暖炉", "小屋", "ケーブルニット", "タータン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1044', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#8D6F53", "#473822", "#C3A792", "#EDE5DB"],
+      title: { ko: "리조트 풀사이드, 화이트 비키니와 챙모자", en: "Resort Poolside — White Bikini & Sun Hat", ja: "リゾートのプールサイド、白いビキニとつば広帽" },
+      caption: {
+        ko: "리조트 수영장 옆 흰 선베드에 앉아, 화이트 비키니 위에 셔츠를 걸치고 손에 음료를 든 채 밀짚모자를 옆에 두었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a white lounger by a resort pool, she wears a white bikini with a shirt over it, a drink in hand and a straw hat beside her. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "リゾートのプール脇の白いサンベッドに座り、白いビキニにシャツを羽織って飲み物を手にし、麦わら帽子を脇に置く。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["풀사이드", "화이트비키니", "리조트", "음료", "AI Original · 룩북ON"],
+        en: ["poolside", "white bikini", "resort", "drink", "AI Original · LOOKBOOK ON"],
+        ja: ["プールサイド", "白ビキニ", "リゾート", "ドリンク", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1045', w: 864, h: 1152, cat: 'hanbok', season: 'spring',
+      colors: ["brown", "grey", "black", "green"],
+      palette: ["#655B50", "#3B2B20", "#787168", "#AB9D8D"],
+      title: { ko: "한옥 골목, 크림 가디건과 카메라", en: "Hanok Alley — Cream Cardigan & Camera", ja: "韓屋の路地、クリームのカーディガンとカメラ" },
+      caption: {
+        ko: "기와지붕이 이어지는 한옥 골목을 걸으며, 크림 가디건에 네이비 롱 데님 스커트 차림으로 카메라를 두 손에 들고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking a hanok alley lined with tiled roofs, she smiles in a cream cardigan and long navy denim skirt, holding a camera in both hands. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "瓦屋根の続く韓屋の路地を歩き、クリーム色のカーディガンにネイビーのロングデニムスカート姿でカメラを両手に持って微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한옥", "골목", "가디건", "카메라", "AI Original · 룩북ON"],
+        en: ["hanok", "alley", "cardigan", "camera", "AI Original · LOOKBOOK ON"],
+        ja: ["韓屋", "路地", "カーディガン", "カメラ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1046', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "grey", "beige"],
+      palette: ["#2E2D2E", "#7B6452", "#898478", "#D4CEC6"],
+      title: { ko: "화이트 갤러리, 블랙 터틀넥", en: "White Gallery — Black Turtleneck", ja: "白いギャラリー、黒のタートルネック" },
+      caption: {
+        ko: "큰 추상화가 걸린 화이트 갤러리 벽 앞에 서서, 블랙 터틀넥에 차콜 와이드 팬츠 차림으로 작품 쪽으로 고개를 돌린다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing before a large abstract canvas in a white gallery, she wears a black turtleneck and charcoal wide trousers, turning toward the artwork. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "大きな抽象画の掛かる白いギャラリーの壁の前に立ち、黒のタートルネックにチャコールのワイドパンツ姿で作品の方へ顔を向ける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["갤러리", "추상화", "터틀넥", "블랙", "AI Original · 룩북ON"],
+        en: ["gallery", "abstract art", "turtleneck", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["ギャラリー", "抽象画", "タートルネック", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1047', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "red"],
+      palette: ["#0A0805", "#331D12", "#5E3922", "#B07B56"],
+      title: { ko: "빈티지 바, 블랙 슬립 드레스", en: "Vintage Bar — Black Slip Dress", ja: "ヴィンテージバー、黒のスリップドレス" },
+      caption: {
+        ko: "따뜻한 조명의 빈티지 바 카운터에 기대어, 블랙 새틴 슬립 드레스를 입고 와인잔 옆에서 미소 짓는다. 뒤로 병 진열장이 가득하다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on the counter of a warmly lit vintage bar, she smiles in a black satin slip dress beside a glass of wine, shelves of bottles behind her. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "暖かな照明のヴィンテージバーのカウンターに寄りかかり、黒のサテンのスリップドレス姿でワイングラスのそばで微笑む。後ろにボトルの棚が並ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["바", "슬립드레스", "빈티지", "와인", "AI Original · 룩북ON"],
+        en: ["bar", "slip dress", "vintage", "wine", "AI Original · LOOKBOOK ON"],
+        ja: ["バー", "スリップドレス", "ヴィンテージ", "ワイン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1048', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#C4BBB0", "#745645", "#94867A", "#E2DACE"],
+      title: { ko: "파도치는 해변, 테라코타 비키니", en: "Surf Shore — Terracotta Bikini", ja: "波打つ浜辺、テラコッタのビキニ" },
+      caption: {
+        ko: "파도가 밀려오는 얕은 물가를 맨발로 걸으며, 테라코타 컬러 비키니 차림에 밀짚 토트백을 들고 머리를 쓸어 넘긴다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking barefoot where the waves wash in, she wears a terracotta bikini, carries a straw tote and brushes her hair aside. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "波が打ち寄せる浅瀬を裸足で歩き、テラコッタ色のビキニ姿に麦わらのトートバッグを持ち、髪をかき上げる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해변", "테라코타", "비키니", "파도", "AI Original · 룩북ON"],
+        en: ["beach", "terracotta", "bikini", "waves", "AI Original · LOOKBOOK ON"],
+        ja: ["浜辺", "テラコッタ", "ビキニ", "波", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1049', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "black", "grey", "ivory"],
+      palette: ["#C0C0BE", "#483C33", "#92877B", "#D2D8DE"],
+      title: { ko: "서핑보드와 블랙 래시가드", en: "Surfboard & Black Rash Guard", ja: "サーフボードと黒のラッシュガード" },
+      caption: {
+        ko: "서핑보드를 옆에 끼고 해변가로 걸어 나오며, 블랙 긴팔 래시가드와 숏 팬츠 차림으로 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking up the shore with a surfboard tucked under her arm, she laughs in a black long-sleeve rash guard and shorts. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "サーフボードを脇に抱えて浜辺を歩き、黒の長袖ラッシュガードとショートパンツ姿で明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서핑", "래시가드", "해변", "보드", "AI Original · 룩북ON"],
+        en: ["surfing", "rash guard", "beach", "board", "AI Original · LOOKBOOK ON"],
+        ja: ["サーフィン", "ラッシュガード", "浜辺", "ボード", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1050', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "grey", "black"],
+      palette: ["#A27E57", "#432C1C", "#66553D", "#8D623E"],
+      title: { ko: "승마장, 화이트 셔츠와 승마 부츠", en: "Equestrian Ranch — White Shirt & Riding Boots", ja: "乗馬場、白いシャツと乗馬ブーツ" },
+      caption: {
+        ko: "말의 고삐를 잡고 승마장 마구간 앞에 서서, 화이트 셔츠를 베이지 승마 바지에 넣고 긴 승마 부츠와 헬멧을 갖춰 입었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Holding a horse by the reins outside a paddock, she wears a white shirt tucked into beige riding breeches with tall boots and a helmet. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "馬の手綱を握って乗馬場の厩の前に立ち、白いシャツをベージュの乗馬パンツに入れ、長い乗馬ブーツとヘルメットを身につける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["승마", "말", "승마부츠", "화이트셔츠", "AI Original · 룩북ON"],
+        en: ["equestrian", "horse", "riding boots", "white shirt", "AI Original · LOOKBOOK ON"],
+        ja: ["乗馬", "馬", "乗馬ブーツ", "白シャツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1051', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "gold", "beige"],
+      palette: ["#594025", "#B6935A", "#D1AE75", "#7C643E"],
+      title: { ko: "은행나무 가로수길, 카멜 코트", en: "Ginkgo Avenue — Camel Coat", ja: "イチョウ並木、キャメルのコート" },
+      caption: {
+        ko: "노란 은행잎이 흩날리는 가로수길을 걸으며, 카멜 롱코트에 크림 머플러를 두르고 작은 숄더백을 멨다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking beneath a shower of yellow ginkgo leaves, she wears a camel long coat with a cream scarf and a small shoulder bag. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "黄色いイチョウの葉が舞う並木道を歩き、キャメルのロングコートにクリーム色のマフラーを巻き、小さなショルダーバッグを掛ける。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["은행나무", "가로수길", "카멜코트", "가을", "AI Original · 룩북ON"],
+        en: ["ginkgo", "avenue", "camel coat", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["イチョウ", "並木道", "キャメルコート", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1052', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#372415", "#A28A74", "#654E3C", "#C2B2A2"],
+      title: { ko: "동네 빵집, 스트라이프 앞치마", en: "Neighborhood Bakery — Striped Apron", ja: "町のパン屋、ストライプのエプロン" },
+      caption: {
+        ko: "갓 구운 빵이 가득한 빵집 카운터에서, 화이트 셔츠에 스트라이프 앞치마를 두르고 크루아상이 담긴 쟁반을 들고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "At the counter of a bakery full of fresh loaves, she smiles in a white shirt and striped apron, holding a tray of croissants. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "焼きたてのパンが並ぶパン屋のカウンターで、白いシャツにストライプのエプロンを着け、クロワッサンの乗ったトレーを持って微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["빵집", "크루아상", "앞치마", "베이커리", "AI Original · 룩북ON"],
+        en: ["bakery", "croissant", "apron", "bakery counter", "AI Original · LOOKBOOK ON"],
+        ja: ["パン屋", "クロワッサン", "エプロン", "ベーカリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1053', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "black", "green"],
+      palette: ["#AD9680", "#41391F", "#636C59", "#A37559"],
+      title: { ko: "리조트 수영장, 세이지 비키니", en: "Resort Pool — Sage Bikini", ja: "リゾートのプール、セージのビキニ" },
+      caption: {
+        ko: "야자수가 둘러싼 리조트 수영장 가장자리에 앉아, 세이지 컬러 비키니 위에 흰 셔츠를 걸치고 손에 음료를 들었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting at the edge of a palm-fringed resort pool, she wears a sage bikini with an open white shirt and holds a drink. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヤシに囲まれたリゾートのプールの縁に座り、セージ色のビキニに白いシャツを羽織って飲み物を手にする。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["리조트", "수영장", "세이지", "비키니", "AI Original · 룩북ON"],
+        en: ["resort", "pool", "sage", "bikini", "AI Original · LOOKBOOK ON"],
+        ja: ["リゾート", "プール", "セージ", "ビキニ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1054', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["brown", "black", "grey"],
+      palette: ["#655042", "#8E725F", "#2E2722", "#573B2A"],
+      title: { ko: "겨울 거리, 비니와 카멜 코트", en: "Winter Street — Beanie & Camel Coat", ja: "冬の街、ニット帽とキャメルのコート" },
+      caption: {
+        ko: "반짝이는 상점 불빛이 이어지는 겨울 거리에서, 카멜 코트에 크림 비니와 머플러, 니트 장갑을 끼고 따뜻한 컵을 두 손으로 쥐었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "On a winter street lined with glowing shop windows, she wears a camel coat, cream beanie, scarf and knit gloves, cupping a warm drink. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灯りのともる店先の続く冬の街で、キャメルのコートにクリーム色のニット帽とマフラー、ニット手袋を身につけ、温かなカップを両手で包む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["겨울거리", "비니", "카멜코트", "머플러", "AI Original · 룩북ON"],
+        en: ["winter street", "beanie", "camel coat", "scarf", "AI Original · LOOKBOOK ON"],
+        ja: ["冬の街", "ニット帽", "キャメルコート", "マフラー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1055', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "grey", "brown"],
+      palette: ["#111111", "#7A7A78", "#A8978C", "#564E4B"],
+      title: { ko: "그레이 스튜디오, 블랙 셔츠", en: "Grey Studio — Black Shirt", ja: "グレーのスタジオ、黒いシャツ" },
+      caption: {
+        ko: "회색 스튜디오 배경 앞에서, 윤기 흐르는 블랙 셔츠 차림으로 팔짱을 끼고 단호한 표정으로 정면을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Against a grey studio backdrop, she faces forward with a composed gaze, arms crossed, in a glossy black shirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "グレーのスタジオ背景の前で、光沢のある黒いシャツ姿で腕を組み、凛とした表情で正面を見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "블랙셔츠", "팔짱", "포트레이트", "AI Original · 룩북ON"],
+        en: ["studio", "black shirt", "crossed arms", "portrait", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "黒シャツ", "腕組み", "ポートレート", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1056', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "ivory", "beige"],
+      palette: ["#A58E78", "#6A553E", "#EBE9E5", "#C7BAA8"],
+      title: { ko: "강변 아침 러닝, 민트 탱크", en: "Riverside Morning Run — Mint Tank", ja: "川辺の朝ラン、ミントのタンク" },
+      caption: {
+        ko: "해 뜨는 강변 산책로를 달리며, 민트빛 탱크톱에 블랙 숏팬츠 차림으로 허리에 재킷을 묶고 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Running along a riverside path at sunrise, she smiles in a mint tank top and black shorts with a jacket tied around her waist. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "日の出の川辺の遊歩道を走り、ミント色のタンクトップに黒のショートパンツ姿で、腰にジャケットを巻いて明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["러닝", "강변", "민트", "탱크톱", "AI Original · 룩북ON"],
+        en: ["running", "riverside", "mint", "tank top", "AI Original · LOOKBOOK ON"],
+        ja: ["ランニング", "川辺", "ミント", "タンクトップ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1057', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "grey", "black"],
+      palette: ["#8D7B61", "#413423", "#635744", "#AC9B82"],
+      title: { ko: "가을 캠퍼스 계단, 니트 베스트", en: "Autumn Campus Steps — Knit Vest", ja: "秋のキャンパスの階段、ニットベスト" },
+      caption: {
+        ko: "단풍이 든 고딕 양식 캠퍼스 돌계단을 내려오며, 블루 셔츠 위에 크림 니트 베스트를 입고 책과 토트백을 들었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Coming down stone steps at an autumn campus, she wears a cream knit vest over a blue shirt, carrying books and a tote bag. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "紅葉のゴシック調キャンパスの石段を下り、青いシャツの上にクリーム色のニットベストを合わせ、本とトートバッグを持つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["캠퍼스", "계단", "니트베스트", "가을", "AI Original · 룩북ON"],
+        en: ["campus", "steps", "knit vest", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["キャンパス", "階段", "ニットベスト", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1058', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["beige", "black", "brown"],
+      palette: ["#BAC7D3", "#483E34", "#6D6956", "#A9AEB8"],
+      title: { ko: "단풍 산행, 세이지 재킷", en: "Autumn Ridge Hike — Sage Jacket", ja: "紅葉の山歩き、セージのジャケット" },
+      caption: {
+        ko: "단풍과 바위가 어우러진 능선에 서서, 캡모자에 세이지 재킷, 등산 스틱을 들고 도심이 내려다보이는 전망을 배경으로 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a ridge of autumn foliage and rock, she smiles in a cap and sage jacket, hiking pole in hand, the city spread below. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "紅葉と岩の混じる稜線に立ち、キャップにセージのジャケット、トレッキングポールを持ち、眼下に街を見下ろす眺めを背に笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["등산", "단풍", "능선", "재킷", "AI Original · 룩북ON"],
+        en: ["hiking", "autumn foliage", "ridge", "jacket", "AI Original · LOOKBOOK ON"],
+        ja: ["ハイキング", "紅葉", "稜線", "ジャケット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1059', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#BDB4A4", "#60402A", "#E2E4E5", "#907C69"],
+      title: { ko: "비치 파라솔, 블랙 비키니", en: "Beach Parasol — Black Bikini", ja: "ビーチパラソル、黒のビキニ" },
+      caption: {
+        ko: "해변 파라솔 아래 나무 선베드에 앉아, 블랙 비키니 위에 흰 셔츠를 걸치고 밀짚모자를 무릎에 올려 두었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a wooden lounger under a beach parasol, she wears a black bikini with a white shirt, a straw hat resting on her knee. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "浜辺のパラソルの下、木のサンベッドに座り、黒のビキニに白いシャツを羽織り、麦わら帽子を膝に置く。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해변", "파라솔", "블랙비키니", "선베드", "AI Original · 룩북ON"],
+        en: ["beach", "parasol", "black bikini", "sunbed", "AI Original · LOOKBOOK ON"],
+        ja: ["浜辺", "パラソル", "黒ビキニ", "サンベッド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1060', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "black", "grey"],
+      palette: ["#250F0C", "#AF8A6B", "#866044", "#684C38"],
+      title: { ko: "샹들리에 홀, 버건디 벨벳 드레스", en: "Chandelier Hall — Burgundy Velvet Dress", ja: "シャンデリアのホール、バーガンディのベルベットドレス" },
+      caption: {
+        ko: "샹들리에가 빛나는 고풍스러운 홀에서, 버건디 벨벳 원피스 드레스를 입고 클러치를 두 손에 쥔 채 단정히 서 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In a classic hall lit by chandeliers, she stands poised in a burgundy velvet dress, holding a clutch in both hands. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "シャンデリアの輝く趣あるホールで、バーガンディのベルベットのワンピースドレスを着て、クラッチを両手に持ちきちんと立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["홀", "샹들리에", "벨벳드레스", "버건디", "AI Original · 룩북ON"],
+        en: ["hall", "chandelier", "velvet dress", "burgundy", "AI Original · LOOKBOOK ON"],
+        ja: ["ホール", "シャンデリア", "ベルベットドレス", "バーガンディ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1061', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["navy", "blue", "beige"],
+      palette: ["#204A62", "#101C26", "#136992", "#B2BBBE"],
+      title: { ko: "아쿠아리움 터널, 크림 니트", en: "Aquarium Tunnel — Cream Knit", ja: "水族館のトンネル、クリームのニット" },
+      caption: {
+        ko: "푸른 물빛이 감도는 아쿠아리움 수족관 터널에서, 크림 케이블 니트를 입고 유리벽에 손을 대고 물고기 떼를 올려다본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In a blue-lit aquarium tunnel, she wears a cream cable knit, touches the glass and looks up at the school of fish. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "青い光の差す水族館のトンネルで、クリーム色のケーブルニットを着てガラスに手を添え、魚の群れを見上げる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["아쿠아리움", "수족관", "니트", "터널", "AI Original · 룩북ON"],
+        en: ["aquarium", "tunnel", "knit", "fish", "AI Original · LOOKBOOK ON"],
+        ja: ["水族館", "トンネル", "ニット", "魚", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1062', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black", "gold"],
+      palette: ["#7E5232", "#4B3421", "#AC8454", "#CAA679"],
+      title: { ko: "가을 숲길, 브라운 스웨이드 재킷", en: "Autumn Forest Trail — Brown Suede Jacket", ja: "秋の森の小道、ブラウンのスエードジャケット" },
+      caption: {
+        ko: "단풍이 물든 숲길을 걸으며, 브라운 스웨이드 재킷에 데님 팬츠, 앵클부츠 차림으로 어깨에 가방을 걸고 뒤돌아 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking an autumn forest trail, she glances back with a smile in a brown suede jacket, jeans and ankle boots, a bag on her shoulder. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "紅葉の森の小道を歩き、ブラウンのスエードジャケットにデニムパンツ、アンクルブーツ姿で肩にバッグを掛けて振り返り笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["숲길", "스웨이드재킷", "가을", "데님", "AI Original · 룩북ON"],
+        en: ["forest trail", "suede jacket", "autumn", "denim", "AI Original · LOOKBOOK ON"],
+        ja: ["森の小道", "スエードジャケット", "秋", "デニム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1063', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "black", "beige", "grey"],
+      palette: ["#A99B8D", "#3A3832", "#C8BCAE", "#73716A"],
+      title: { ko: "도심 횡단보도, 블랙 레더 재킷", en: "City Crosswalk — Black Leather Jacket", ja: "街の横断歩道、黒のレザージャケット" },
+      caption: {
+        ko: "빌딩이 늘어선 도심 횡단보도 위에 서서, 블랙 레더 재킷에 화이트 티, 블랙 진, 화이트 스니커즈 차림으로 정면을 본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a city crosswalk framed by high-rises, she faces the camera in a black leather jacket, white tee, black jeans and white sneakers. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "高層ビルの並ぶ街の横断歩道に立ち、黒のレザージャケットに白Tシャツ、黒のデニム、白いスニーカー姿で正面を見る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도심", "횡단보도", "레더재킷", "블랙", "AI Original · 룩북ON"],
+        en: ["city", "crosswalk", "leather jacket", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["街", "横断歩道", "レザージャケット", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1064', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["black", "red", "navy", "brown", "grey"],
+      palette: ["#121214", "#463634", "#695151", "#A48987"],
+      title: { ko: "네온 골목, 블랙 레더 재킷", en: "Neon Alley — Black Leather Jacket", ja: "ネオンの路地、黒のレザージャケット" },
+      caption: {
+        ko: "비에 젖은 네온 골목을 걸으며, 블랙 레더 재킷에 화이트 티를 입고 젖은 머리로 어깨너머를 돌아본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking a rain-slicked neon alley, she glances over her shoulder in a black leather jacket and white tee, hair damp from the rain. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨に濡れたネオンの路地を歩き、黒のレザージャケットに白Tシャツ姿で、濡れた髪のまま肩越しに振り返る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["네온", "골목", "레더재킷", "밤", "AI Original · 룩북ON"],
+        en: ["neon", "alley", "leather jacket", "night", "AI Original · LOOKBOOK ON"],
+        ja: ["ネオン", "路地", "レザージャケット", "夜", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1065', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["black", "brown"],
+      palette: ["#060C09", "#48341F", "#625138", "#301B0C"],
+      title: { ko: "빈티지 서점, 에메랄드 블라우스", en: "Vintage Bookshop — Emerald Blouse", ja: "ヴィンテージ書店、エメラルドのブラウス" },
+      caption: {
+        ko: "오래된 책과 LP가 가득한 빈티지 서점 카운터에서, 에메랄드빛 새틴 블라우스를 입고 책장을 넘기며 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "At the counter of a vintage bookshop filled with old books and records, she turns pages with a smile in an emerald satin blouse. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "古い本とレコードが並ぶヴィンテージ書店のカウンターで、エメラルド色のサテンブラウスを着てページをめくりながら微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서점", "빈티지", "에메랄드", "블라우스", "AI Original · 룩북ON"],
+        en: ["bookshop", "vintage", "emerald", "blouse", "AI Original · LOOKBOOK ON"],
+        ja: ["書店", "ヴィンテージ", "エメラルド", "ブラウス", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1066', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["brown", "black", "grey", "beige"],
+      palette: ["#3A2C1A", "#98866D", "#5F553C", "#BAAD98"],
+      title: { ko: "플라워 숍, 베이지 린넨 앞치마", en: "Flower Shop — Beige Linen Apron", ja: "花屋、ベージュのリネンエプロン" },
+      caption: {
+        ko: "창가에 빛이 드는 꽃집에서, 베이지 린넨 앞치마를 두르고 핑크빛 장미와 작약을 물통에 가지런히 꽂고 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In a sunlit flower shop, she arranges pink roses and peonies into buckets in a beige linen apron. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "窓から光の差す花屋で、ベージュのリネンエプロンを着け、ピンクのバラと芍薬をバケツに丁寧に生けている。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["꽃집", "장미", "린넨앞치마", "플라워", "AI Original · 룩북ON"],
+        en: ["flower shop", "roses", "linen apron", "florist", "AI Original · LOOKBOOK ON"],
+        ja: ["花屋", "バラ", "リネンエプロン", "フローリスト", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1067', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["black", "ivory", "beige", "grey"],
+      palette: ["#354545", "#E2D8D0", "#C0BDBA", "#616F6E"],
+      title: { ko: "설산 스키, 틸 재킷과 고글", en: "Alpine Ski — Teal Jacket & Goggles", ja: "雪山のスキー、ティールのジャケットとゴーグル" },
+      caption: {
+        ko: "눈 덮인 산등성이와 소나무를 배경으로, 틸 컬러 스키 재킷에 고글 헬멧을 쓰고 스키 폴을 든 채 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "With snow-covered peaks and pines behind her, she laughs in a teal ski jacket, goggle helmet and ski poles. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪に覆われた山並みと松を背に、ティール色のスキージャケットにゴーグル付きヘルメット、ストックを持って明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스키", "설산", "틸", "고글", "AI Original · 룩북ON"],
+        en: ["ski", "snow mountain", "teal", "goggles", "AI Original · LOOKBOOK ON"],
+        ja: ["スキー", "雪山", "ティール", "ゴーグル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1068', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "grey", "beige"],
+      palette: ["#997F68", "#745E4B", "#4F3928", "#B6A18C"],
+      title: { ko: "도예 공방, 흙빛 앞치마", en: "Pottery Studio — Clay-Toned Apron", ja: "陶芸工房、土色のエプロン" },
+      caption: {
+        ko: "빛이 부드러운 도예 공방에서, 흙빛 린넨 앞치마를 입고 갓 빚은 찻잔을 두 손으로 조심스레 들어 살핀다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In a softly lit pottery studio, she wears a clay-toned linen apron and carefully lifts a freshly thrown cup in both hands. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "柔らかな光の陶芸工房で、土色のリネンエプロンを着け、挽きたての湯呑みを両手でそっと持ち上げて眺める。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도예", "공방", "앞치마", "찻잔", "AI Original · 룩북ON"],
+        en: ["pottery", "studio", "apron", "ceramic cup", "AI Original · LOOKBOOK ON"],
+        ja: ["陶芸", "工房", "エプロン", "湯呑み", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1069', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#1A110B", "#7C5F4B", "#A68B75", "#39271A"],
+      title: { ko: "서재, 크림 니트와 안경", en: "Library Study — Cream Knit & Glasses", ja: "書斎、クリームのニットと眼鏡" },
+      caption: {
+        ko: "벽면 가득 책이 꽂힌 서재 책상에 앉아, 크림 케이블 니트에 둥근 안경을 쓰고 펼친 책을 들고 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated at a desk in a wood-panelled library, she laughs in a cream cable knit and round glasses, an open book in hand. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "壁一面に本の並ぶ書斎の机に座り、クリーム色のケーブルニットに丸眼鏡をかけて、開いた本を持ち明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서재", "책", "니트", "안경", "AI Original · 룩북ON"],
+        en: ["library", "books", "knit", "glasses", "AI Original · LOOKBOOK ON"],
+        ja: ["書斎", "本", "ニット", "眼鏡", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1070', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "ivory", "grey", "black"],
+      palette: ["#A58F74", "#38311E", "#916C51", "#FBF8F2"],
+      title: { ko: "옥상 정원, 플로럴 원피스", en: "Rooftop Garden — Floral Dress", ja: "屋上庭園、フローラルのワンピース" },
+      caption: {
+        ko: "도심이 내려다보이는 옥상 정원 난간에 기대어, 플로럴 패턴의 슬립 원피스를 입고 노을빛을 등지고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on the rail of a rooftop garden overlooking the city, she smiles in a floral slip dress against the sunset. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "街を見下ろす屋上庭園の手すりに寄りかかり、フローラル柄のスリップワンピース姿で夕焼けを背に微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["옥상정원", "플로럴", "원피스", "노을", "AI Original · 룩북ON"],
+        en: ["rooftop garden", "floral", "dress", "sunset", "AI Original · LOOKBOOK ON"],
+        ja: ["屋上庭園", "フローラル", "ワンピース", "夕焼け", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1071', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#75553C", "#221C15", "#AEA49B", "#857C71"],
+      title: { ko: "비 오는 날 카페 창가, 크림 터틀넥", en: "Rainy Café Window — Cream Turtleneck", ja: "雨の日のカフェの窓辺、クリームのタートルネック" },
+      caption: {
+        ko: "비에 젖은 거리가 내려다보이는 카페 창가에 앉아, 크림 터틀넥 니트 차림으로 따뜻한 컵을 두 손으로 감싸고 창밖을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated by a café window overlooking a rain-wet street, she cradles a warm cup in a cream turtleneck knit and gazes outside. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨に濡れた通りを見下ろすカフェの窓辺に座り、クリーム色のタートルネックニット姿で温かなカップを両手で包み、窓の外を眺める。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "창가", "비", "터틀넥", "AI Original · 룩북ON"],
+        en: ["cafe", "window", "rain", "turtleneck", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "窓辺", "雨", "タートルネック", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1072', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "grey"],
+      palette: ["#C1AD96", "#604230", "#A0876C", "#CEC2B3"],
+      title: { ko: "베이지 스튜디오, 화이트 캐미솔", en: "Beige Studio — White Camisole", ja: "ベージュのスタジオ、白いキャミソール" },
+      caption: {
+        ko: "부드러운 베이지 배경 앞에서, 화이트 새틴 캐미솔 차림으로 곱슬머리를 자연스럽게 늘어뜨리고 정면을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Against a soft beige backdrop, she looks forward in a white satin camisole, natural curls framing her face. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "柔らかなベージュの背景の前で、白いサテンのキャミソール姿で自然なカールを垂らし、正面を見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "캐미솔", "화이트", "곱슬머리", "AI Original · 룩북ON"],
+        en: ["studio", "camisole", "white", "curls", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "キャミソール", "白", "カール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1073', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#7E6B50", "#514026", "#BDB4AB", "#B4977E"],
+      title: { ko: "트로피컬 리조트 풀, 화이트 비키니", en: "Tropical Resort Pool — White Bikini", ja: "トロピカルリゾートのプール、白いビキニ" },
+      caption: {
+        ko: "야자수가 우거진 리조트 수영장 옆 선베드에 기대어, 화이트 비키니 위에 흰 셔츠를 걸치고 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Reclining on a sunbed by a tropical resort pool, she laughs in a white bikini with an open white shirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヤシの茂るリゾートのプール脇のサンベッドに寄りかかり、白いビキニに白いシャツを羽織って明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["리조트", "풀", "화이트비키니", "야자수", "AI Original · 룩북ON"],
+        en: ["resort", "pool", "white bikini", "palm", "AI Original · LOOKBOOK ON"],
+        ja: ["リゾート", "プール", "白ビキニ", "ヤシ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1074', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#684938", "#C3C5BF", "#E2DBD3", "#ECEEEF"],
+      title: { ko: "요트 갑판, 블랙 비키니", en: "Yacht Deck — Black Bikini", ja: "ヨットのデッキ、黒のビキニ" },
+      caption: {
+        ko: "푸른 바다 위 요트 갑판 난간에 기대어, 블랙 비키니 차림으로 바람에 머리를 날리며 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on the rail of a yacht deck over the blue sea, she smiles in a black bikini as the wind blows her hair. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "青い海の上のヨットのデッキの手すりに寄りかかり、黒のビキニ姿で風に髪をなびかせて微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["요트", "갑판", "블랙비키니", "바다", "AI Original · 룩북ON"],
+        en: ["yacht", "deck", "black bikini", "sea", "AI Original · LOOKBOOK ON"],
+        ja: ["ヨット", "デッキ", "黒ビキニ", "海", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1075', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "navy", "grey"],
+      palette: ["#493A25", "#A09E89", "#CCC5B5", "#8D714E"],
+      title: { ko: "팜 리조트 풀, 올리브 비키니", en: "Palm Resort Pool — Olive Bikini", ja: "ヤシのリゾートプール、オリーブのビキニ" },
+      caption: {
+        ko: "야자수가 드리운 리조트 수영장 가장자리에 팔을 걸치고, 올리브 컬러 비키니에 시어 랩을 두르고 물속에 발을 담근다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Resting her arms on the edge of a palm-shaded resort pool, she wears an olive bikini with a sheer wrap, feet in the water. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ヤシの陰のリゾートプールの縁に腕を掛け、オリーブ色のビキニにシアーのラップを巻き、水に足を浸す。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["리조트", "수영장", "올리브", "비키니", "AI Original · 룩북ON"],
+        en: ["resort", "pool", "olive", "bikini", "AI Original · LOOKBOOK ON"],
+        ja: ["リゾート", "プール", "オリーブ", "ビキニ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1076', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "blue", "ivory"],
+      palette: ["#6F4C35", "#A9B7B1", "#6A8F9A", "#E5DCD1"],
+      title: { ko: "해안 풀 테라스, 테라코타 비키니", en: "Coastal Pool Terrace — Terracotta Bikini", ja: "海沿いのプールテラス、テラコッタのビキニ" },
+      caption: {
+        ko: "바다가 바로 보이는 수영장 테라스에 앉아, 테라코타 비키니에 밀짚모자를 쓰고 손에 칵테일을 들었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a pool terrace overlooking the sea, she wears a terracotta bikini and straw hat, a cocktail in her hand. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "海がすぐ目の前に広がるプールテラスに座り、テラコッタのビキニに麦わら帽子をかぶり、カクテルを手にする。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["테라스", "수영장", "테라코타", "칵테일", "AI Original · 룩북ON"],
+        en: ["terrace", "pool", "terracotta", "cocktail", "AI Original · LOOKBOOK ON"],
+        ja: ["テラス", "プール", "テラコッタ", "カクテル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1077', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "gold"],
+      palette: ["#0D0604", "#3E1C10", "#703C25", "#B77A55"],
+      title: { ko: "재즈 라운지, 버건디 슬립 드레스", en: "Jazz Lounge — Burgundy Slip Dress", ja: "ジャズラウンジ、バーガンディのスリップドレス" },
+      caption: {
+        ko: "첼로 연주가 흐르는 어두운 재즈 라운지 테이블에 앉아, 버건디 새틴 슬립 드레스를 입고 와인잔을 들고 있다. 옆 테이블엔 촛불이 놓여 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Seated at a table in a dim jazz lounge with a cellist playing, she wears a burgundy satin slip dress and holds a wine glass, a candle on the table. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "チェロの音が流れる暗めのジャズラウンジのテーブルに座り、バーガンディのサテンのスリップドレスを着てワイングラスを持つ。隣のテーブルにキャンドルが灯る。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["재즈", "라운지", "슬립드레스", "와인", "AI Original · 룩북ON"],
+        en: ["jazz", "lounge", "slip dress", "wine", "AI Original · LOOKBOOK ON"],
+        ja: ["ジャズ", "ラウンジ", "スリップドレス", "ワイン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1078', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "gold", "black"],
+      palette: ["#3F2C1A", "#AF8F5C", "#88643C", "#6A5532"],
+      title: { ko: "은행나무 길, 러스트 스카프", en: "Ginkgo Path — Rust Scarf", ja: "イチョウの道、ラスト色のマフラー" },
+      caption: {
+        ko: "노란 은행잎이 흩날리는 길을 걸으며, 베이지 니트 가디건에 러스트빛 머플러를 두르고 따뜻한 컵을 두 손으로 쥐었다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking a path strewn with yellow ginkgo leaves, she wears a beige knit cardigan and rust scarf, cradling a warm cup. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "黄色いイチョウの葉が散る道を歩き、ベージュのニットカーディガンにラスト色のマフラーを巻き、温かなカップを両手で包む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["은행나무", "가디건", "스카프", "커피", "AI Original · 룩북ON"],
+        en: ["ginkgo", "cardigan", "scarf", "coffee", "AI Original · LOOKBOOK ON"],
+        ja: ["イチョウ", "カーディガン", "マフラー", "コーヒー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1079', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "grey", "pink"],
+      palette: ["#928775", "#D2CCC4", "#C4B8A9", "#5C4F41"],
+      title: { ko: "화이트 갤러리, 블랙 슬리브리스 드레스", en: "White Gallery — Black Sleeveless Dress", ja: "白いギャラリー、黒のスリーブレスドレス" },
+      caption: {
+        ko: "추상화가 걸린 화이트 갤러리 벽 앞에 서서, 블랙 슬리브리스 미디 드레스를 입고 작은 클러치를 들고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing before an abstract painting in a white gallery, she smiles in a black sleeveless midi dress with a small clutch. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "抽象画の掛かる白いギャラリーの壁の前に立ち、黒のスリーブレスミディドレスを着て小さなクラッチを持ち、微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["갤러리", "드레스", "블랙", "추상화", "AI Original · 룩북ON"],
+        en: ["gallery", "dress", "black", "abstract", "AI Original · LOOKBOOK ON"],
+        ja: ["ギャラリー", "ドレス", "黒", "抽象画", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1080', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "grey", "black", "beige"],
+      palette: ["#907F6E", "#2E291F", "#B3A18F", "#7A5B3F"],
+      title: { ko: "레코드숍, 데님 재킷과 헤드폰", en: "Record Shop — Denim Jacket & Headphones", ja: "レコードショップ、デニムジャケットとヘッドホン" },
+      caption: {
+        ko: "LP가 가득한 레코드숍에서, 데님 재킷 차림에 목에 헤드폰을 걸고 진열 박스를 넘기며 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In a record shop walled with LPs, she smiles in a denim jacket with headphones around her neck, flipping through a bin. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "LPの並ぶレコードショップで、デニムジャケット姿にヘッドホンを首に掛け、ワゴンをめくりながら明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["레코드숍", "LP", "데님재킷", "헤드폰", "AI Original · 룩북ON"],
+        en: ["record shop", "vinyl", "denim jacket", "headphones", "AI Original · LOOKBOOK ON"],
+        ja: ["レコードショップ", "LP", "デニムジャケット", "ヘッドホン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1081', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#2A170B", "#8B7360", "#6B4A34", "#B4ADA4"],
+      title: { ko: "통나무집 창가, 눈 내린 숲", en: "Log Cabin Window — Snowy Forest", ja: "丸太小屋の窓辺、雪の森" },
+      caption: {
+        ko: "눈이 쌓인 숲이 보이는 통나무집 창가에 앉아, 크림 케이블 니트 차림으로 따뜻한 컵을 두 손으로 감싸고 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting by the window of a log cabin overlooking a snowy forest, she wears a cream cable knit and cups a warm drink in both hands. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の積もった森が見える丸太小屋の窓辺に座り、クリーム色のケーブルニット姿で温かなカップを両手で包む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["통나무집", "창가", "눈", "케이블니트", "AI Original · 룩북ON"],
+        en: ["log cabin", "window", "snow", "cable knit", "AI Original · LOOKBOOK ON"],
+        ja: ["丸太小屋", "窓辺", "雪", "ケーブルニット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1082', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "beige"],
+      palette: ["#333638", "#131313", "#64574C", "#C1977A"],
+      title: { ko: "도심 야경 테라스, 블랙 슬립 드레스", en: "Night Skyline Terrace — Black Slip Dress", ja: "夜景のテラス、黒のスリップドレス" },
+      caption: {
+        ko: "불빛이 번지는 도심 야경을 등지고 유리 난간에 기대어, 블랙 새틴 슬립 드레스를 입고 고요한 표정으로 서 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "With the glowing city skyline behind her, she leans on a glass railing in a black satin slip dress with a calm expression. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "灯りの広がる街の夜景を背にガラスの手すりに寄りかかり、黒のサテンのスリップドレス姿で静かな表情を浮かべる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["야경", "테라스", "슬립드레스", "도심", "AI Original · 룩북ON"],
+        en: ["night view", "terrace", "slip dress", "city", "AI Original · LOOKBOOK ON"],
+        ja: ["夜景", "テラス", "スリップドレス", "街", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1083', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "black"],
+      palette: ["#B1A299", "#453723", "#6E573E", "#D4B9A2"],
+      title: { ko: "해안 절벽 산책, 화이트 원피스", en: "Coastal Cliff Walk — White Dress", ja: "海沿いの崖の散歩、白いワンピース" },
+      caption: {
+        ko: "노을이 번지는 바다가 내려다보이는 해안 절벽 길을 걸으며, 흰 민소매 원피스 차림으로 뒤돌아 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Walking a coastal cliff path above a glowing sea, she turns back with a bright smile in a white sleeveless dress. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けの海を見下ろす海沿いの崖の道を歩き、白いノースリーブワンピース姿で振り返って明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해안", "절벽", "화이트원피스", "노을", "AI Original · 룩북ON"],
+        en: ["coast", "cliff", "white dress", "sunset", "AI Original · LOOKBOOK ON"],
+        ja: ["海岸", "崖", "白ワンピース", "夕焼け", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1084', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#5A4C35", "#BEAE9B", "#DDD5C9", "#A9846A"],
+      title: { ko: "열대 정원 풀가, 피치 비키니", en: "Tropical Garden Pool — Peach Bikini", ja: "熱帯の庭のプールサイド、ピーチのビキニ" },
+      caption: {
+        ko: "열대 정원이 내려다보이는 리조트 수영장 가장자리에 앉아, 피치 컬러 비키니 위에 흰 셔츠를 걸치고 발을 물에 담근다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting at the edge of a resort pool above a tropical garden, she wears a peach bikini with a white shirt, feet in the water. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "熱帯の庭を見下ろすリゾートのプールの縁に座り、ピーチ色のビキニに白いシャツを羽織り、足を水に浸す。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["리조트", "풀", "피치", "비키니", "AI Original · 룩북ON"],
+        en: ["resort", "pool", "peach", "bikini", "AI Original · LOOKBOOK ON"],
+        ja: ["リゾート", "プール", "ピーチ", "ビキニ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1085', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["brown", "beige", "green", "grey"],
+      palette: ["#BFB09A", "#504E3A", "#81805B", "#A58E61"],
+      title: { ko: "강변 피크닉, 블루 니트 베스트", en: "Riverside Picnic — Blue Knit Vest", ja: "川辺のピクニック、ブルーのニットベスト" },
+      caption: {
+        ko: "강변 잔디밭 돗자리에 앉아, 화이트 티 위에 블루 니트 베스트와 데님 스커트를 입고 바구니에서 음료를 꺼낸다. 옆에 자전거가 서 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Sitting on a riverside picnic blanket, she wears a blue knit vest over a white tee with a denim skirt, reaching into a basket, a bicycle beside her. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "川辺の芝生のピクニックシートに座り、白Tシャツにブルーのニットベストとデニムスカートを合わせ、バスケットから飲み物を取り出す。傍らに自転車が立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["피크닉", "강변", "니트베스트", "자전거", "AI Original · 룩북ON"],
+        en: ["picnic", "riverside", "knit vest", "bicycle", "AI Original · LOOKBOOK ON"],
+        ja: ["ピクニック", "川辺", "ニットベスト", "自転車", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1086', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "gold", "black"],
+      palette: ["#8A714A", "#3A2D1B", "#554B30", "#B2935E"],
+      title: { ko: "포도밭 테라스, 올리브 원피스", en: "Vineyard Terrace — Olive Dress", ja: "ぶどう畑のテラス、オリーブのワンピース" },
+      caption: {
+        ko: "굽이치는 포도밭 언덕이 보이는 테라스 난간에 기대어, 올리브 컬러 원피스를 입고 와인잔을 들고 미소 짓는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on a terrace wall above rolling vineyard hills, she smiles in an olive dress with a wine glass in hand. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "なだらかなぶどう畑の丘を見下ろすテラスの手すりに寄りかかり、オリーブ色のワンピース姿でワイングラスを持って微笑む。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["포도밭", "테라스", "올리브", "와인", "AI Original · 룩북ON"],
+        en: ["vineyard", "terrace", "olive", "wine", "AI Original · LOOKBOOK ON"],
+        ja: ["ぶどう畑", "テラス", "オリーブ", "ワイン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1087', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["green", "brown", "beige"],
+      palette: ["#7A844B", "#A1A16F", "#6B5E43", "#C0BFA7"],
+      title: { ko: "골프 코스, 화이트 폴로", en: "Golf Course — White Polo", ja: "ゴルフコース、白いポロシャツ" },
+      caption: {
+        ko: "넓은 페어웨이를 배경으로, 화이트 폴로 셔츠에 플리츠 스커트, 바이저를 쓰고 골프채를 어깨에 걸친 채 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "On a lush fairway, she laughs in a white polo shirt, pleated skirt and visor, a golf club resting on her shoulder. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "広いフェアウェイを背に、白いポロシャツにプリーツスカート、バイザーを着け、クラブを肩に掛けて明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["골프", "페어웨이", "폴로셔츠", "바이저", "AI Original · 룩북ON"],
+        en: ["golf", "fairway", "polo shirt", "visor", "AI Original · LOOKBOOK ON"],
+        ja: ["ゴルフ", "フェアウェイ", "ポロシャツ", "バイザー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1088', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "beige"],
+      palette: ["#090B07", "#361F0E", "#5C4634", "#BEB3A7"],
+      title: { ko: "그랜드 피아노, 블랙 슬립 드레스", en: "Grand Piano — Black Slip Dress", ja: "グランドピアノ、黒のスリップドレス" },
+      caption: {
+        ko: "아치 창으로 빛이 드는 홀의 그랜드 피아노에 기대어, 블랙 슬립 드레스를 입고 단정하게 서 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Leaning on a grand piano in a hall lit by an arched window, she stands poised in a black slip dress. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "アーチ窓から光の差すホールのグランドピアノに寄りかかり、黒のスリップドレスを着てきちんと立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["피아노", "홀", "슬립드레스", "블랙", "AI Original · 룩북ON"],
+        en: ["grand piano", "hall", "slip dress", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["グランドピアノ", "ホール", "スリップドレス", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1089', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black"],
+      palette: ["#1D130C", "#5C422F", "#7D614C", "#442C1C"],
+      title: { ko: "서재 사다리, 그린 가디건", en: "Library Ladder — Green Cardigan", ja: "書斎の梯子、グリーンのカーディガン" },
+      caption: {
+        ko: "높은 책장에 기댄 나무 사다리에 올라가, 그린 가디건에 플리츠 미디 스커트를 입고 책을 펼쳐 들고 내려다본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing on a wooden ladder against tall bookshelves, she looks down with an open book, in a green cardigan and pleated midi skirt. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "高い書棚に掛けた木の梯子に乗り、グリーンのカーディガンにプリーツのミディスカート姿で本を開いて見下ろす。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서재", "사다리", "책장", "가디건", "AI Original · 룩북ON"],
+        en: ["library", "ladder", "bookshelf", "cardigan", "AI Original · LOOKBOOK ON"],
+        ja: ["書斎", "梯子", "本棚", "カーディガン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1090', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["grey", "brown", "blue"],
+      palette: ["#776E68", "#46392F", "#A58A72", "#A4BACB"],
+      title: { ko: "공항 터미널, 카멜 롱코트", en: "Airport Terminal — Camel Long Coat", ja: "空港ターミナル、キャメルのロングコート" },
+      caption: {
+        ko: "비행기가 보이는 공항 터미널 창가를 지나며, 카멜 롱코트에 화이트 셔츠, 블랙 팬츠 차림으로 캐리어를 끌고 있다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Passing the windows of an airport terminal with planes outside, she pulls a suitcase in a camel long coat, white shirt and black pants. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "飛行機の見える空港ターミナルの窓際を歩き、キャメルのロングコートに白いシャツ、黒のパンツ姿でキャリーケースを引く。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["공항", "터미널", "롱코트", "여행", "AI Original · 룩북ON"],
+        en: ["airport", "terminal", "long coat", "travel", "AI Original · LOOKBOOK ON"],
+        ja: ["空港", "ターミナル", "ロングコート", "旅行", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1091', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "grey", "beige"],
+      palette: ["#23272D", "#73726F", "#90999A", "#BDC4C7"],
+      title: { ko: "유리창 오피스, 네이비 수트", en: "Glass Tower Office — Navy Suit", ja: "ガラス張りのオフィス、ネイビーのスーツ" },
+      caption: {
+        ko: "도심 빌딩이 내려다보이는 고층 오피스 창가에 서서, 네이비 수트 차림으로 태블릿을 들고 창밖을 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "Standing by a high-rise office window above the city towers, she wears a navy suit and holds a tablet, looking out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "街のビルを見下ろす高層オフィスの窓際に立ち、ネイビーのスーツ姿でタブレットを持ち、窓の外を眺める。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["오피스", "수트", "네이비", "태블릿", "AI Original · 룩북ON"],
+        en: ["office", "suit", "navy", "tablet", "AI Original · LOOKBOOK ON"],
+        ja: ["オフィス", "スーツ", "ネイビー", "タブレット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1092', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ["black", "brown", "navy", "grey", "beige"],
+      palette: ["#34352D", "#7E5F48", "#937A65", "#B4A190"],
+      title: { ko: "꽃시장, 핑크 숏컷과 꽃다발", en: "Flower Market — Pink Bob & Bouquet", ja: "花市場、ピンクのショートヘアと花束" },
+      caption: {
+        ko: "꽃이 가득한 야외 꽃시장에서, 핑크빛 숏컷에 데님 재킷을 입고 커다란 꽃다발을 안고 환하게 웃는다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "At an outdoor flower market full of blooms, she laughs in a denim jacket with a pink bob haircut, hugging a large bouquet. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "花に溢れる屋外の花市場で、ピンクのショートヘアにデニムジャケット姿で、大きな花束を抱えて明るく笑う。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["꽃시장", "꽃다발", "숏컷", "데님재킷", "AI Original · 룩북ON"],
+        en: ["flower market", "bouquet", "bob haircut", "denim jacket", "AI Original · LOOKBOOK ON"],
+        ja: ["花市場", "花束", "ショートヘア", "デニムジャケット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1093', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "beige", "navy", "pink"],
+      palette: ["#252525", "#0E0E0E", "#3D3E3D", "#CCCCCB"],
+      title: { ko: "흑백 스튜디오, 화이트 셔츠", en: "Monochrome Studio — White Shirt", ja: "モノクロのスタジオ、白いシャツ" },
+      caption: {
+        ko: "어두운 배경의 흑백 스튜디오에서, 화이트 셔츠를 블랙 팬츠에 넣고 양손을 주머니에 넣은 채 카메라를 정면으로 바라본다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "In a black-and-white studio portrait against a dark backdrop, she faces the camera with hands in her pockets, in a white shirt and black trousers. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "暗い背景のモノクロスタジオで、白いシャツを黒いパンツに入れ、両手をポケットに入れて正面からカメラを見つめる。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["흑백", "스튜디오", "화이트셔츠", "포트레이트", "AI Original · 룩북ON"],
+        en: ["monochrome", "studio", "white shirt", "portrait", "AI Original · LOOKBOOK ON"],
+        ja: ["モノクロ", "スタジオ", "白シャツ", "ポートレート", "AI Original · ルックブックON"]
       }
     },
   ].map(function (l, i) {
