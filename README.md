@@ -1,6 +1,6 @@
-# 룩북ON (LOOKBOOK ON) v38 — 실루엣 · 컬러 · 무드 레퍼런스
+# 룩북ON (LOOKBOOK ON) v39 — 실루엣 · 컬러 · 무드 레퍼런스
 
-**인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 1133장 + Unsplash 인물·패션 화보 18,787장(합계 19,920장)을
+**인물 · 일러스트 · 패션 화보 레퍼런스 무드보드** — AI 오리지널 1133장 + Unsplash 인물·패션 화보 19,004장(합계 20,137장)을
 핀터레스트처럼 흐르는 벽돌(메이슨리) 피드로 감상하는 웹앱입니다. (다온소프트)
 
 - 라이브: https://kiyoung762-design.github.io/lookbook-on/
@@ -200,13 +200,19 @@
 > · `<video muted loop playsinline autoplay preload="auto" poster>` + `LOOKBOOK ON · 룩북ON` 타이틀 · 에디토리얼 한 줄 카피(KO/EN/JA) · `화보 보러 가기` 버튼 · 표지 클릭·`Escape` 로 즉시 진입 · 세션당 1회(`sessionStorage lookbookon.cover.v38`) · 상단 🎬 버튼으로 언제든 다시 보기 · `prefers-reduced-motion: reduce` 에서는 포스터 정지 이미지
 > · `sw.js` 캐시 `lookbookon-shell-v38`, 자산 `?v=38`. 영상은 프리캐시 0 · SW가 `assets/video/*` 를 가로채지 않아 브라우저가 Range 스트리밍. 데이터·샤드·19,920장(인물·패션 화보 18,787 + AI 오리지널 1,133) 수치와 기존 필터·검색·상세·보드·슬라이드쇼 기능은 그대로.
 
+> v39(2026-12-31 05:52): **Unsplash 정기 수집(매시간) — 23회 호출 +217장 · 🎉 20,000장 돌파!** — `인물·패션 화보` 18,787 → **19,004장**, `AI 오리지널` 1133장 그대로, 전체 19,920 → **20,137장**.
+> · 중복 473 제외 · 명품 브랜드 0 제외(누적 164) · 유료(plus) 0 · API 23회(시작 시 잔여 27 → 5/50 안전선 중단) · 샤드 001~096(094는 187→200장 · 095 신규 200장 · 096은 4장)
+> · 이번 23회: 한국 여성 p10 23개(`korean woman fashion` ~ `korean woman autumn outfit`). 고수율 `korean denim outfit woman` 19 · `korean woman jeans outfit` 19 · `k-fashion lookbook` 18 · `korean blazer outfit` 18 · `korean spring dress woman` 16 · `korean dress lookbook` 15 · `korean woman skirt outfit` 13 · `korean summer fashion woman` 12 · `korean woman trench coat` 9 · `korean woman sweater outfit` 11, 저수율 `korean woman fashion` 0건 · `korean outfit woman` 0건 · `korean chic style` 0건 · `korean woman daily outfit` 1건 · `korean woman outfit idea` 2건 · `korean autumn fashion woman` 5건
+> · 카테고리: 패션 +217(7,873) · 스트릿 +0(3,672) · 인물 +0(3,772) · 뷰티 +0(2,154) · 무드 +0(1,533) · 무드 태그 미니멀 1,799 · 아우터·겨울 4,691 · 리조트·여름 4,389
+> · 쿼리 커서: 비완료 98개 = page 10 × 24개(`korean woman winter jacket` ~ `korean woman makeup closeup`) · page 11 × 74개(`editorial fashion model` ~ `korean woman autumn outfit`) · done 9개 → 다음 회차는 page 10 나머지 24개부터. `sw.js` 캐시 `lookbookon-shell-v39`, 자산 `?v=39`. v38 런던 거리 영상 표지·`assets/video/*` 바이패스는 그대로 유지.
+
 ## 3대 분류 (상단 탭)
 
 | 탭 | 내용 | 개수 | 출처 표기 |
 |---|---|---|---|
-| **전체** | 두 세계를 섞은 믹스 피드 — 열 때마다 새 랜덤 순서(AI 오리지널 1133 + 인물·패션 화보 18,787 한 통으로 Fisher–Yates 셔플) · 맨 위 「오늘의 표지」 랜덤 커버 | 19,920 | 카드 하단 캡션 줄 |
+| **전체** | 두 세계를 섞은 믹스 피드 — 열 때마다 새 랜덤 순서(AI 오리지널 1133 + 인물·패션 화보 19,004 한 통으로 Fisher–Yates 셔플) · 맨 위 「오늘의 표지」 랜덤 커버 | 20,137 | 카드 하단 캡션 줄 |
 | **✨ AI 오리지널** | 룩북ON AI 오리지널 1004장(자체 41 + 유래 963 — 실사 50 · 일러스트 150 · 남성 일러스트 10 · 남자 일러스트 10 · 그리드 일러스트 20 · 단발머리 캐릭터 일러스트 23 · 여성 연필 스케치 12 · 웹툰 흑백 선화 20 · 수채화 캐릭터 일러스트 10 · 패션·한복·스트릿·아트·건축 화보 10 · 상황별 20 · 일본 감성 20 · 한국 한복 20 · 훈남 실사 260 · 화보 톤 실사 여성 328) + 기영님 제공 Gemini AI Original 129장(채팅 57 포함) | 1133 | `✨ AI Original · 룩북ON` / `✦ Gemini AI Original` |
-| **📸 인물·패션 화보** | Unsplash 공식 API 고화질 인물·패션·스트릿 화보 | 18,787 | 카드 `📷 {작가} · Unsplash` · 상세 `Photo by {작가} on Unsplash` (작가 프로필 링크 + Unsplash 링크, utm) |
+| **📸 인물·패션 화보** | Unsplash 공식 API 고화질 인물·패션·스트릿 화보 | 19,004 | 카드 `📷 {작가} · Unsplash` · 상세 `Photo by {작가} on Unsplash` (작가 프로필 링크 + Unsplash 링크, utm) |
 
 ### 보조 필터 (탭 아래 칩 — 실제 남은 항목만)
 
@@ -224,10 +230,10 @@
 - **출처 표기**: 상세 모달에 `Photo by {user.name} on Unsplash` 문구 + 작가 프로필 링크 + Unsplash 링크가 **모두** `utm_source=lookbook_on&utm_medium=referral`, `target="_blank"`, `rel="noopener noreferrer"`로 들어갑니다. 피드 카드 하단에도 `📷 {작가} · Unsplash` 캡션 줄이 항상 보입니다. `links.download_location`은 키 없이 호출하면 401이므로 정적 사이트에서 호출하지 않습니다(상세의 "↗ Unsplash 원본 보기" 외부 링크로 대체).
 - **유료 제외**: `plus === true` / `premium === true` / URL에 `plus.unsplash.com`이 있는 사진은 전량 제외.
 - **명품 브랜드 제외 필터**: 제목·설명·슬러그에 브랜드명(샤넬·구찌·루이비통·에르메스·프라다·디올·발렌시아가·버버리·펜디·셀린느·생로랑·롤렉스·까르띠에·나이키·아디다스 등)이 보이면 수집/병합 시 제외합니다. 지금까지 총 164장을 걸러냈고, UI에는 특정 브랜드명 대신 `미니멀` · `아우터·겨울` · `리조트·여름` 같은 일반 무드 표현만 씁니다.
-- **분포 (18,787장)**: 패션 7,656 · 스트릿 3,672 · 인물 3,772 · 뷰티 2,154 · 무드 1,533.
-  무드 태그(중복 허용): 미니멀 1,782 · 아우터·겨울 4,584 · 리조트·여름 4,326.
+- **분포 (19,004장)**: 패션 7,873 · 스트릿 3,672 · 인물 3,772 · 뷰티 2,154 · 무드 1,533.
+  무드 태그(중복 허용): 미니멀 1,799 · 아우터·겨울 4,691 · 리조트·여름 4,389.
 - **한국 여성 · 서울 스트릿 · K-패션 전용 쿼리 51개**(`KOREAN_QUERIES`, `--preset korean`): 2026-12-27 10시 1차 45회 호출 **+687장**(중복 505 제외) + 12시 2차 45회 호출 **+650장**(중복 595 제외) + 14시 3차 45회 호출 **+525장**(중복 765 제외 · 소진된 8개 쿼리를 `korean woman daily outfit` · `korean woman long coat` · `seoul street fashion woman` · `seoul night street style` · `korean woman cafe portrait` · `korean woman coffee shop` · `korean woman closeup portrait` · `korean woman glowing skin`로 교체 + `korean woman winter jacket` · `korean woman ootd` · `east asian woman fashion` · `korean woman makeup closeup` 추가) + 15시 리셋 후 12회 호출 **+184장**(중복 176 제외). 누적 Unsplash 2,521 → **4,567장**(한국 여성 화보 1차~3차 누적 +2,046장 — 2,000장 목표 달성 · +46).
-- **데이터 구조**: `data/unsplash_meta.json`(인덱스: 총수·샤드 목록·카테고리 분포·쿼리 커서) + `data/unsplash_001.json` ~ `data/unsplash_094.json`(200장 단위 샤드 · 094는 187장). 프론트엔드는 `js/unsplash.js`가 메타 → 샤드를 병렬 로드합니다. 이미지 핫링크 실패 시 상세용(regular)으로 한 번 자동 재시도합니다.
+- **데이터 구조**: `data/unsplash_meta.json`(인덱스: 총수·샤드 목록·카테고리 분포·쿼리 커서) + `data/unsplash_001.json` ~ `data/unsplash_096.json`(200장 단위 샤드 · 096은 4장). 프론트엔드는 `js/unsplash.js`가 메타 → 샤드를 병렬 로드합니다. 이미지 핫링크 실패 시 상세용(regular)으로 한 번 자동 재시도합니다.
 
 ### 수집 스크립트 — 매일 새벽 자동 누적용
 
@@ -281,7 +287,7 @@ scripts/fetch_unsplash.py  Unsplash 수집·병합·브랜드 필터·스타일 
 assets/looks/         AI 오리지널 원본 webp 1133장 (l01~l1133) · t/ 썸네일(가로 560)
 assets/video/         v38 런던 거리 영상 표지 — london_cover_loop.mp4 (10초 · 2.94MB) · london_cover_poster.webp (720×1280)
 icons/                PWA·파비콘 아이콘 8종
-manifest.json · sw.js sw.js v38: lookbookon-shell-v38 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · assets/video 는 가로채지 않음 · 외부 CDN 직접 로드 · 옛 캐시(v1~v37) 삭제 + 자동 새로고침)
+manifest.json · sw.js sw.js v39: lookbookon-shell-v39 (앱 껍데기 15개만 프리캐시 · HTML/JS/CSS/JSON 네트워크 우선 · assets/looks 캐시 우선 · assets/video 는 가로채지 않음 · 외부 CDN 직접 로드 · 옛 캐시(v1~v38) 삭제 + 자동 새로고침)
 tools/verify.py       Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720) + 스크린샷
 ```
 
@@ -300,8 +306,8 @@ LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/
 LD_LIBRARY_PATH=$PWD/.sysroot/root/usr/lib/x86_64-linux-gnu python3 lookbook-on/tools/verify.py https://kiyoung762-design.github.io/lookbook-on/
 ```
 
-검증 항목에는 3대 분류 탭(전체 19,920 · AI 오리지널 1133 · 인물·패션 화보 18,787) · AI Original 표기 통일(`AI Original · 산이` 0건 · 배포 파일에 「산이」/「Sani」 0건 · 룩북ON 1004 + Gemini 129 = 1133) · 삭제한 외부 컬렉션 잔존 텍스트 0건(화면·코드·저장소) ·
-Unsplash 18,787장 무한 스크롤 · 명품 브랜드명 0건 · 두 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
+검증 항목에는 3대 분류 탭(전체 20,137 · AI 오리지널 1133 · 인물·패션 화보 19,004) · AI Original 표기 통일(`AI Original · 산이` 0건 · 배포 파일에 「산이」/「Sani」 0건 · 룩북ON 1004 + Gemini 129 = 1133) · 삭제한 외부 컬렉션 잔존 텍스트 0건(화면·코드·저장소) ·
+Unsplash 19,004장 무한 스크롤 · 명품 브랜드명 0건 · 두 분류 각각의 카드/상세 출처 텍스트와 외부 링크(href·`utm_source=lookbook_on`·`rel="noopener noreferrer"`) ·
 팔레트 HEX 원클릭 복사 · 내 보드 저장 · 슬라이드쇼 · KO/EN/JA · 모바일 ISSUE 줄 말줄임 0 · 모바일/데스크톱 콘솔·페이지 에러 0 · 오버플로 0 · 저장소 전체 API 키 문자열 0건이 포함됩니다.
 
 검증 스크린샷: `downloads/lookbook_v5_check_m.png` · `downloads/lookbook_v5_unsplash_m.png` · `downloads/lookbook_v5_ai_m.png` · `downloads/lookbook_v5_d.png` · 산이 배치 `downloads/lookbook_sani_m.png` · `downloads/lookbook_sani_ai_d.png` · 이번 배치 `downloads/lookbook_mail1229_live_m.png` · `downloads/lookbook_mail1229_live_d.png` · 이전 배치 `downloads/lookbook_ai20_1229_m.png` · `downloads/lookbook_ai20_1229_d.png` · `downloads/lookbook_mail55_m.png`
