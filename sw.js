@@ -1,24 +1,24 @@
-/* 룩북ON v30 서비스 워커 — 앱 껍데기(HTML·CSS·JS·아이콘)만 즉시 프리캐시한다. (v30: 2026-12-30 18:45 Unsplash 정기 수집 +854장 → 인물·패션 화보 13,786장 · AI 오리지널 1133장 합계 14,919장 · 랜덤 열기·오늘의 표지(v17) 유지 · 껍데기 ?v=30)
+/* 룩북ON v31 서비스 워커 — 앱 껍데기(HTML·CSS·JS·아이콘)만 즉시 프리캐시한다. (v31: 2026-12-30 19:45 Unsplash 정기 수집 +483장 → 인물·패션 화보 14,269장 · AI 오리지널 1133장 합계 15,402장 · 랜덤 열기·오늘의 표지(v17) 유지 · 껍데기 ?v=31)
    v4까지는 install 단계에서 이미지 226장(약 27MB)을 addAll로 통째로 받아, 모바일에서 설치가 오래 걸리거나 실패해
    구버전 SW(v3)에 머물렀다. 그 상태에서 새 index.html만 내려오면 옛 SW가 ignoreSearch 캐시 매칭으로 옛 app.js를
    돌려줘 화면이 하얗게 깨졌다(사진이 안 나옴).
    v5부터는(그대로 유지):
      · install  — 핵심 앱 껍데기만(약 0.3MB) 받고 바로 skipWaiting(). 파일 하나가 실패해도 설치는 막지 않는다.
-     · activate — lookbookon-shell-v30 외 모든 구버전 캐시(v1~v29) 삭제 + clients.claim()
+     · activate — lookbookon-shell-v31 외 모든 구버전 캐시(v1~v30) 삭제 + clients.claim()
                   + 구버전 캐시가 있던 기기는 새 껍데기로 한 번 새로고침(깨진 화면에서 스스로 복구).
      · fetch    — HTML(navigate) · .js · .css · .json → 무조건 네트워크 우선(실패 시 캐시). ignoreSearch 사용 안 함!
                   assets/looks/* → 캐시 우선(없으면 네트워크에서 받아 캐시 저장)
                   외부 CDN(images.unsplash.com · fonts.googleapis.com 등) → SW가 손대지 않고 브라우저 직접 로드.
    저장한 보드(핀)는 이 기기의 localStorage에만 남는다. */
-const CACHE = 'lookbookon-shell-v30';
+const CACHE = 'lookbookon-shell-v31';
 const FILES = [
   './',
   './index.html',
-  './css/app.css?v=30',
-  './js/i18n.js?v=30',
-  './js/looks-data.js?v=30',
-  './js/unsplash.js?v=30',
-  './js/app.js?v=30',
+  './css/app.css?v=31',
+  './js/i18n.js?v=31',
+  './js/looks-data.js?v=31',
+  './js/unsplash.js?v=31',
+  './js/app.js?v=31',
   './manifest.json',
   './icons/favicon-32.png',
   './icons/favicon.png',
@@ -49,7 +49,7 @@ self.addEventListener('activate', (e) => {
     const oldShell = keys.filter((k) => k.indexOf('lookbookon-') === 0 && k !== CACHE);
     await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
-    // 옛 캐시(v1~v29)가 남아 있던 기기는 낡은 JS로 깨진 화면일 수 있으므로 새 껍데기로 한 번 새로고침
+    // 옛 캐시(v1~v30)가 남아 있던 기기는 낡은 JS로 깨진 화면일 수 있으므로 새 껍데기로 한 번 새로고침
     if (oldShell.length) {
       const cls = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
       cls.forEach((c) => { try { c.navigate(c.url); } catch (err) {} });
