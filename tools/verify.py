@@ -1,7 +1,7 @@
 """룩북ON v41 — 로컬 서버 + Playwright 전 기능 검증 (모바일 390×844 · 데스크톱 1280×720).
 v41(2027-01-01 06:53) 매일 새벽 AI 오리지널 20장 추가 — l1408~l1427:
   · 캐릭터 일러스트 10장(l1408~l1417 · character) + 화보 10장(l1418~l1427 : fashion 2 · hanbok 2 · street 2 · art 2 · arch 2) · 원본 PNG(864×1152 · 832×1248 · 1024×1024 · 1152×864) → webp q84 원본 + 썸네일 560px(q80)
-  · 카테고리: character 10 · fashion 2 · hanbok 2 · street 2 · art 2 · arch 2 · 시즌 spring 4 · summer 4 · autumn 4 · winter 2 · all 6 · 4색 HEX 팔레트 20개 전부 고유(k-means) · 컬러 태그 4개 · 3개 언어 제목·캡션·태그 5개(✨ AI Original · 룩북ON)
+  · 카테고리: character 10 · fashion 2 · hanbok 2 · street 2 · art 2 · arch 2 · 시즌 spring 4 · summer 5 · autumn 4 · winter 3 · all 4 · 4색 HEX 팔레트 20개 전부 고유(k-means) · 컬러 태그 4개 · 3개 언어 제목·캡션·태그 5개(✨ AI Original · 룩북ON)
   · AI 오리지널 1407 → 1427장(✨ 룩북ON 1298 = 자체 41 + 유래 1257 · ✦ Gemini 129) · 전체 20,411 → 20,431장(인물·패션 화보 19,004장 그대로) · sw.js v41(lookbookon-shell-v41) · 자산 ?v=41 · v3 폰에서 v41 자동 복구 시뮬레이션 · v38 런던 영상 표지·assets/video/* 바이패스 유지
 v40(2026-12-31 17:04) 산이 메일 28통 274장 자동 수집·최적화 추가 — l1134~l1407:
   · `[산이] 화보 톤 실사 여성 사진` 339~615번(274장 — 608~610번 3장은 사용량 소진으로 보류 · 28통) · 원본 864×1152 PNG → 고화질 WebP 적응 품질(q88 우선 · 장당 ≤180KB · 평균 140.6KB · q74~88) + 썸네일 560px(q76) · 원본 39.45MB + 썸네일 12.27MB
