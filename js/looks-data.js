@@ -1,4 +1,4 @@
-/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (1427장 · 6개 카테고리 · 다양한 비율)
+/* 룩북ON — AI 오리지널 화보·캐릭터 일러스트 데이터 (1625장 · 6개 카테고리 · 다양한 비율)
    100% AI로 새로 만든 오리지널 에디토리얼 화보. 외부 사진·저작물 없음. */
 window.LOOKBOOK = {
   categories: ['character', 'fashion', 'hanbok', 'street', 'art', 'arch'],
@@ -22847,6 +22847,3174 @@ window.LOOKBOOK = {
         ko: ["건축", "계단", "천창", "미니멀", "AI Original · 룩북ON"],
         en: ["architecture", "staircase", "skylight", "minimal", "AI Original · LOOKBOOK ON"],
         ja: ["建築", "階段", "天窓", "ミニマル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1428', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "ivory", "beige"],
+      palette: ["#7B6B62", "#46362E", "#DBDFE2", "#99908C"],
+      title: { ko: "루프탑 카페 테라스, 크림 니트 가디건", en: "Rooftop Cafe Terrace — Cream Knit Cardigan", ja: "ルーフトップカフェのテラス、クリームのニットカーディガン" },
+      caption: {
+        ko: "루프탑 카페 테라스, 크림 니트 가디건을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Rooftop Cafe Terrace — Cream Knit Cardigan. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ルーフトップカフェのテラス、クリームのニットカーディガンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["루프탑", "카페", "테라스", "크림", "AI Original · 룩북ON"],
+        en: ["rooftop", "cafe", "terrace", "cream", "AI Original · LOOKBOOK ON"],
+        ja: ["ルーフトップ", "カフェ", "テラス", "クリーム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1429', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["beige", "brown", "grey", "pink"],
+      palette: ["#94938F", "#C3C3C0", "#ACA79F", "#4E4741"],
+      title: { ko: "해질녘 해변 산책, 블랙 롱슬리브와 서프보드", en: "Dusk Beach Walk — Black Long Sleeve & Surfboard", ja: "夕暮れのビーチ散歩、黒のロングスリーブとサーフボード" },
+      caption: {
+        ko: "해질녘 해변 산책, 블랙 롱슬리브와 서프보드에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Dusk Beach Walk — Black Long Sleeve & Surfboard. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れのビーチ散歩、黒のロングスリーブとサーフボードで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해질녘", "해변", "산책", "블랙", "AI Original · 룩북ON"],
+        en: ["dusk", "beach", "walk", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["夕暮れ", "ビーチ", "散歩", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1430', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown"],
+      palette: ["#12100F", "#59453C", "#432E25", "#846B5E"],
+      title: { ko: "네온 야시장 거리 밤, 블랙 레더 재킷", en: "Neon Night Market Street — Black Leather Jacket", ja: "ネオンの夜市の通り、黒のレザージャケット" },
+      caption: {
+        ko: "네온 야시장 거리 밤, 블랙 레더 재킷의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Neon Night Market Street — Black Leather Jacket. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ネオンの夜市の通り、黒のレザージャケットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["네온", "야시장", "거리", "밤", "AI Original · 룩북ON"],
+        en: ["neon", "night market", "street", "night", "AI Original · LOOKBOOK ON"],
+        ja: ["ネオン", "夜市", "通り", "夜", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1431', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#301F10", "#8C7359", "#574430", "#A59B83"],
+      title: { ko: "헌책방 서가, 민트 니트 가디건", en: "Secondhand Bookshop Shelves — Mint Knit Cardigan", ja: "古書店の書棚、ミントのニットカーディガン" },
+      caption: {
+        ko: "헌책방 서가, 민트 니트 가디건을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Secondhand Bookshop Shelves — Mint Knit Cardigan. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "古書店の書棚、ミントのニットカーディガンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["헌책방", "서가", "민트", "니트", "AI Original · 룩북ON"],
+        en: ["used bookshop", "shelves", "mint", "knit", "AI Original · LOOKBOOK ON"],
+        ja: ["古本屋", "書架", "ミント", "ニット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1432', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "red", "grey"],
+      palette: ["#554231", "#7C6954", "#A17159", "#AF9586"],
+      title: { ko: "라벤더 밭, 화이트 원피스와 밀짚모자", en: "Lavender Field — White Dress & Straw Hat", ja: "ラベンダー畑、白いワンピースと麦わら帽子" },
+      caption: {
+        ko: "라벤더 밭, 화이트 원피스와 밀짚모자에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Lavender Field — White Dress & Straw Hat. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ラベンダー畑、白いワンピースと麦わら帽子で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["라벤더", "밭", "화이트", "원피스와", "AI Original · 룩북ON"],
+        en: ["lavender", "field", "white", "dress &", "AI Original · LOOKBOOK ON"],
+        ja: ["ラベンダー", "畑", "白", "ワンピースと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1433', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#7B6742", "#483D21", "#B5B7AF", "#AE966F"],
+      title: { ko: "레몬 나무 테라스, 옐로 플로럴 원피스", en: "Lemon Tree Terrace — Yellow Floral Dress", ja: "レモンの木のテラス、黄色い花柄ワンピース" },
+      caption: {
+        ko: "레몬 나무 테라스, 옐로 플로럴 원피스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Lemon Tree Terrace — Yellow Floral Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "レモンの木のテラス、黄色い花柄ワンピースの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["레몬", "나무", "테라스", "옐로", "AI Original · 룩북ON"],
+        en: ["lemon", "tree", "terrace", "yellow", "AI Original · LOOKBOOK ON"],
+        ja: ["レモン", "木", "テラス", "イエロー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1434', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey", "pink"],
+      palette: ["#A2866F", "#6D4732", "#BAA48F", "#E5CEB3"],
+      title: { ko: "노을 해변, 테라코타 비키니", en: "Sunset Beach — Terracotta Bikini", ja: "夕焼けのビーチ、テラコッタのビキニ" },
+      caption: {
+        ko: "노을 해변, 테라코타 비키니를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Sunset Beach — Terracotta Bikini. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けのビーチ、テラコッタのビキニを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "해변", "테라코타", "비키니", "AI Original · 룩북ON"],
+        en: ["sunset", "beach", "terracotta", "bikini", "AI Original · LOOKBOOK ON"],
+        ja: ["夕暮れ", "ビーチ", "テラコッタ", "ビキニ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1435', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["beige", "brown", "grey"],
+      palette: ["#ABA39A", "#4E4336", "#807668", "#C2BFBA"],
+      title: { ko: "파스텔 타운하우스 골목, 베이지 트렌치코트", en: "Pastel Townhouse Street — Beige Trench Coat", ja: "パステルカラーのタウンハウスの路地、ベージュのトレンチコート" },
+      caption: {
+        ko: "파스텔 타운하우스 골목, 베이지 트렌치코트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Pastel Townhouse Street — Beige Trench Coat. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "パステルカラーのタウンハウスの路地、ベージュのトレンチコートで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["파스텔", "타운하우스", "골목", "베이지", "AI Original · 룩북ON"],
+        en: ["pastel", "townhouse", "alley", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["パステル", "タウンハウス", "路地", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1436', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["blue", "black", "grey"],
+      palette: ["#89A5C9", "#41393D", "#534E57", "#534E57"],
+      title: { ko: "눈 내린 제방 산책로, 그레이 울 코트", en: "Snowy Embankment Promenade — Grey Wool Coat", ja: "雪の降る堤防の遊歩道、グレーのウールコート" },
+      caption: {
+        ko: "눈 내린 제방 산책로, 그레이 울 코트의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Snowy Embankment Promenade — Grey Wool Coat. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の降る堤防の遊歩道、グレーのウールコートの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["눈", "제방", "산책로", "그레이", "AI Original · 룩북ON"],
+        en: ["snow", "embankment", "promenade", "grey", "AI Original · LOOKBOOK ON"],
+        ja: ["雪", "堤防", "遊歩道", "グレー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1437', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown"],
+      palette: ["#C3A78E", "#805C46", "#805C46", "#805C46"],
+      title: { ko: "베이지 스튜디오 클로즈업, 립 니트 탱크", en: "Beige Studio Close-up — Ribbed Knit Tank", ja: "ベージュのスタジオのクローズアップ、リブニットのタンク" },
+      caption: {
+        ko: "베이지 스튜디오 클로즈업, 립 니트 탱크를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Beige Studio Close-up — Ribbed Knit Tank. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ベージュのスタジオのクローズアップ、リブニットのタンクを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["베이지", "스튜디오", "클로즈업", "립", "AI Original · 룩북ON"],
+        en: ["beige", "studio", "close-up", "ribbed", "AI Original · LOOKBOOK ON"],
+        ja: ["ベージュ", "スタジオ", "クローズアップ", "リブ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1438', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "beige"],
+      palette: ["#070B09", "#3F3025", "#D8A78D", "#956F56"],
+      title: { ko: "뉴욕 루프탑 야경, 블랙 새틴 슬립 드레스", en: "New York Rooftop Night View — Black Satin Slip Dress", ja: "ニューヨークの屋上からの夜景、黒のサテンスリップドレス" },
+      caption: {
+        ko: "뉴욕 루프탑 야경, 블랙 새틴 슬립 드레스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in New York Rooftop Night View — Black Satin Slip Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ニューヨークの屋上からの夜景、黒のサテンスリップドレスで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["뉴욕", "루프탑", "야경", "블랙", "AI Original · 룩북ON"],
+        en: ["new york", "rooftop", "night view", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["ニューヨーク", "ルーフトップ", "夜景", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1439', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "grey", "black"],
+      palette: ["#A19587", "#493423", "#6E6051", "#BDB9B1"],
+      title: { ko: "카페 창가, 크림 케이블 니트", en: "Cafe Window Seat — Cream Cable Knit", ja: "カフェの窓辺、クリームのケーブルニット" },
+      caption: {
+        ko: "카페 창가, 크림 케이블 니트의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Cafe Window Seat — Cream Cable Knit. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "カフェの窓辺、クリームのケーブルニットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "창가", "크림", "케이블", "AI Original · 룩북ON"],
+        en: ["cafe", "window", "cream", "cable", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "窓辺", "クリーム", "ケーブル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1440', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "brown", "blue"],
+      palette: ["#373A20", "#8A6845", "#8CB3AC", "#89886D"],
+      title: { ko: "열대 리조트 풀사이드, 올리브 그린 비키니", en: "Tropical Resort Poolside — Olive Green Bikini", ja: "トロピカルリゾートのプールサイド、オリーブグリーンのビキニ" },
+      caption: {
+        ko: "열대 리조트 풀사이드, 올리브 그린 비키니를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Tropical Resort Poolside — Olive Green Bikini. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "トロピカルリゾートのプールサイド、オリーブグリーンのビキニを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["열대", "리조트", "풀사이드", "올리브", "AI Original · 룩북ON"],
+        en: ["tropical", "resort", "poolside", "olive", "AI Original · LOOKBOOK ON"],
+        ja: ["熱帯", "リゾート", "プールサイド", "オリーブ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1441', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#ACA193", "#614D3E", "#A57F68", "#EEE8DF"],
+      title: { ko: "도심 인피니티 풀, 핑크 비키니", en: "City Infinity Pool — Pink Bikini", ja: "都会のインフィニティプール、ピンクのビキニ" },
+      caption: {
+        ko: "도심 인피니티 풀, 핑크 비키니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in City Infinity Pool — Pink Bikini. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "都会のインフィニティプール、ピンクのビキニで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도심", "인피니티", "풀", "핑크", "AI Original · 룩북ON"],
+        en: ["downtown", "infinity", "pool", "pink", "AI Original · LOOKBOOK ON"],
+        ja: ["都心", "インフィニティ", "プール", "ピンク", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1442', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "black", "grey", "beige"],
+      palette: ["#938773", "#363322", "#7A6D58", "#B7A487"],
+      title: { ko: "호이안 노란 골목, 화이트 아오자이와 자전거", en: "Hoi An Yellow Alley — White Ao Dai & Bicycle", ja: "ホイアンの黄色い路地、白いアオザイと自転車" },
+      caption: {
+        ko: "호이안 노란 골목, 화이트 아오자이와 자전거의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Hoi An Yellow Alley — White Ao Dai & Bicycle. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ホイアンの黄色い路地、白いアオザイと自転車の雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호이안", "노란", "골목", "화이트", "AI Original · 룩북ON"],
+        en: ["hoi an", "yellow", "alley", "white", "AI Original · LOOKBOOK ON"],
+        ja: ["ホイアン", "黄色", "路地", "白", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1443', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "navy", "pink"],
+      palette: ["#854A34", "#483127", "#896A5B", "#EFCCAC"],
+      title: { ko: "자이푸르 궁전 발코니, 컬러 프린트 쿠르타", en: "Jaipur Palace Balcony — Color-Print Kurta", ja: "ジャイプルの宮殿のバルコニー、カラープリントのクルタ" },
+      caption: {
+        ko: "자이푸르 궁전 발코니, 컬러 프린트 쿠르타를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Jaipur Palace Balcony — Color-Print Kurta. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ジャイプルの宮殿のバルコニー、カラープリントのクルタを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["자이푸르", "궁전", "발코니", "컬러", "AI Original · 룩북ON"],
+        en: ["jaipur", "palace", "balcony", "colorful", "AI Original · LOOKBOOK ON"],
+        ja: ["ジャイプル", "宮殿", "バルコニー", "カラフル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1444', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "pink", "grey"],
+      palette: ["#CAC1BF", "#8C5F4A", "#9D8D85", "#BAA194"],
+      title: { ko: "해질녘 해변, 화이트 비키니와 서프보드", en: "Dusk Beach — White Bikini & Surfboard", ja: "夕暮れのビーチ、白いビキニとサーフボード" },
+      caption: {
+        ko: "해질녘 해변, 화이트 비키니와 서프보드에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Dusk Beach — White Bikini & Surfboard. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れのビーチ、白いビキニとサーフボードで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해질녘", "해변", "화이트", "비키니와", "AI Original · 룩북ON"],
+        en: ["dusk", "beach", "white", "bikini &", "AI Original · LOOKBOOK ON"],
+        ja: ["夕暮れ", "ビーチ", "白", "ビキニと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1445', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#493222", "#BAAC9E", "#DEDBD5", "#9E7A67"],
+      title: { ko: "이스탄불 발코니, 플로럴 레이스 원피스", en: "Istanbul Balcony — Floral Lace Dress", ja: "イスタンブールのバルコニー、花柄レースのワンピース" },
+      caption: {
+        ko: "이스탄불 발코니, 플로럴 레이스 원피스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Istanbul Balcony — Floral Lace Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "イスタンブールのバルコニー、花柄レースのワンピースの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["이스탄불", "발코니", "플로럴", "레이스", "AI Original · 룩북ON"],
+        en: ["istanbul", "balcony", "floral", "lace", "AI Original · LOOKBOOK ON"],
+        ja: ["イスタンブール", "バルコニー", "花柄", "レース", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1446', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#3A2A18", "#715A40", "#887355", "#BA9571"],
+      title: { ko: "마구간 승마, 화이트 셔츠와 승마모", en: "Stable Riding — White Shirt & Riding Helmet", ja: "馬小屋での乗馬、白いシャツと乗馬ヘルメット" },
+      caption: {
+        ko: "마구간 승마, 화이트 셔츠와 승마모를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Stable Riding — White Shirt & Riding Helmet. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "馬小屋での乗馬、白いシャツと乗馬ヘルメットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["마구간", "승마", "화이트", "셔츠와", "AI Original · 룩북ON"],
+        en: ["stable", "horseback riding", "white", "shirt &", "AI Original · LOOKBOOK ON"],
+        ja: ["馬小屋", "乗馬", "白", "シャツと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1447', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "gold", "navy"],
+      palette: ["#1D3028", "#091512", "#BF8361", "#3B4033"],
+      title: { ko: "딥그린 스튜디오, 블랙 원숄더 드레스", en: "Deep Green Studio — Black One-Shoulder Dress", ja: "ディープグリーンのスタジオ、黒のワンショルダードレス" },
+      caption: {
+        ko: "딥그린 스튜디오, 블랙 원숄더 드레스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Deep Green Studio — Black One-Shoulder Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ディープグリーンのスタジオ、黒のワンショルダードレスで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["딥그린", "스튜디오", "블랙", "원숄더", "AI Original · 룩북ON"],
+        en: ["deep green", "studio", "black", "one-shoulder", "AI Original · LOOKBOOK ON"],
+        ja: ["ディープグリーン", "スタジオ", "黒", "ワンショルダー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1448', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "brown", "green"],
+      palette: ["#2B3224", "#998B6C", "#8A6745", "#3C5A41"],
+      title: { ko: "열대 리조트 풀사이드, 에메랄드 원피스 수영복", en: "Tropical Resort Poolside — Emerald One-Piece Swimsuit", ja: "トロピカルリゾートのプールサイド、エメラルドのワンピース水着" },
+      caption: {
+        ko: "열대 리조트 풀사이드, 에메랄드 원피스 수영복의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Tropical Resort Poolside — Emerald One-Piece Swimsuit. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "トロピカルリゾートのプールサイド、エメラルドのワンピース水着の雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["열대", "리조트", "풀사이드", "에메랄드", "AI Original · 룩북ON"],
+        en: ["tropical", "resort", "poolside", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["熱帯", "リゾート", "プールサイド", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1449', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey", "black", "green"],
+      palette: ["#A38A70", "#332C1B", "#535640", "#C4B5A6"],
+      title: { ko: "프로방스 부티크 호텔 풀 라운지, 블랙 원피스 수영복과 밀짚모자", en: "Provence Boutique Hotel Pool Lounge — Black One-Piece & Straw Hat", ja: "プロヴァンスのブティックホテルのプールラウンジ、黒のワンピース水着と麦わら帽子" },
+      caption: {
+        ko: "프로방스 부티크 호텔 풀 라운지, 블랙 원피스 수영복과 밀짚모자를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Provence Boutique Hotel Pool Lounge — Black One-Piece & Straw Hat. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "プロヴァンスのブティックホテルのプールラウンジ、黒のワンピース水着と麦わら帽子を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["프로방스", "부티크", "호텔", "풀", "AI Original · 룩북ON"],
+        en: ["provence", "boutique", "hotel", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["プロヴァンス", "ブティック", "ホテル", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1450', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#875946", "#CBBEB2", "#EBE2D7", "#B1998B"],
+      title: { ko: "노을 해변, 코랄 비키니와 화이트 린넨 셔츠", en: "Sunset Beach — Coral Bikini & White Linen Shirt", ja: "夕焼けのビーチ、コーラルのビキニと白いリネンシャツ" },
+      caption: {
+        ko: "노을 해변, 코랄 비키니와 화이트 린넨 셔츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Sunset Beach — Coral Bikini & White Linen Shirt. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けのビーチ、コーラルのビキニと白いリネンシャツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "해변", "코랄", "비키니와", "AI Original · 룩북ON"],
+        en: ["sunset", "beach", "coral", "bikini &", "AI Original · LOOKBOOK ON"],
+        ja: ["夕暮れ", "ビーチ", "コーラル", "ビキニと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1451', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "black", "pink"],
+      palette: ["#8C6D5B", "#725747", "#422E1F", "#E9D1B7"],
+      title: { ko: "해변 비치클럽 노을, 브라운 비키니와 크림 사롱", en: "Beach Club Sunset — Brown Bikini & Cream Sarong", ja: "ビーチクラブの夕暮れ、ブラウンのビキニとクリームのサロン" },
+      caption: {
+        ko: "해변 비치클럽 노을, 브라운 비키니와 크림 사롱의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Beach Club Sunset — Brown Bikini & Cream Sarong. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ビーチクラブの夕暮れ、ブラウンのビキニとクリームのサロンの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해변", "비치클럽", "노을", "브라운", "AI Original · 룩북ON"],
+        en: ["beach", "beach club", "sunset", "brown", "AI Original · LOOKBOOK ON"],
+        ja: ["ビーチ", "ビーチクラブ", "夕暮れ", "ブラウン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1452', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown"],
+      palette: ["#131212", "#504039", "#3A2C24", "#796159"],
+      title: { ko: "서울 골목 네온 야경, 블랙 레더 재킷", en: "Seoul Alley Neon Night — Black Leather Jacket", ja: "ソウルの路地のネオン夜景、黒のレザージャケット" },
+      caption: {
+        ko: "서울 골목 네온 야경, 블랙 레더 재킷을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Seoul Alley Neon Night — Black Leather Jacket. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ソウルの路地のネオン夜景、黒のレザージャケットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울", "골목", "네온", "야경", "AI Original · 룩북ON"],
+        en: ["seoul", "alley", "neon", "night view", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウル", "路地", "ネオン", "夜景", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1453', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "blue", "red", "grey"],
+      palette: ["#341617", "#7385A2", "#654D47", "#71717E"],
+      title: { ko: "도심 루프탑 블루아워, 버건디 새틴 슬립 드레스", en: "City Rooftop Blue Hour — Burgundy Satin Slip Dress", ja: "都会の屋上のブルーアワー、バーガンディのサテンスリップドレス" },
+      caption: {
+        ko: "도심 루프탑 블루아워, 버건디 새틴 슬립 드레스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in City Rooftop Blue Hour — Burgundy Satin Slip Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "都会の屋上のブルーアワー、バーガンディのサテンスリップドレスで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도심", "루프탑", "블루아워", "버건디", "AI Original · 룩북ON"],
+        en: ["downtown", "rooftop", "blue hour", "burgundy", "AI Original · LOOKBOOK ON"],
+        ja: ["都心", "ルーフトップ", "ブルーアワー", "バーガンディ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1454', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#271C13", "#C3BBB2", "#A29386", "#7E624D"],
+      title: { ko: "카페 창가 아침, 오트밀 캐시미어 니트", en: "Cafe Window Morning — Oatmeal Cashmere Knit", ja: "朝のカフェの窓辺、オートミールのカシミアニット" },
+      caption: {
+        ko: "카페 창가 아침, 오트밀 캐시미어 니트의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Cafe Window Morning — Oatmeal Cashmere Knit. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のカフェの窓辺、オートミールのカシミアニットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카페", "창가", "아침", "오트밀", "AI Original · 룩북ON"],
+        en: ["cafe", "window", "morning", "oatmeal", "AI Original · LOOKBOOK ON"],
+        ja: ["カフェ", "窓辺", "朝", "オートミール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1455', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#281A0E", "#896647", "#654528", "#AC8C6E"],
+      title: { ko: "오래된 서점, 베이지 트렌치코트", en: "Old Bookshop — Beige Trench Coat", ja: "古い書店、ベージュのトレンチコート" },
+      caption: {
+        ko: "오래된 서점, 베이지 트렌치코트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Old Bookshop — Beige Trench Coat. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "古い書店、ベージュのトレンチコートを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서점", "베이지", "트렌치코트", "패션", "AI Original · 룩북ON"],
+        en: ["bookstore", "beige", "trench coat", "fashion", "AI Original · LOOKBOOK ON"],
+        ja: ["書店", "ベージュ", "トレンチコート", "ファッション", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1456', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "ivory", "black", "grey"],
+      palette: ["#675C3C", "#3A2A1F", "#A4A06A", "#DCDACE"],
+      title: { ko: "영국 승마장, 네이비 라이딩 재킷과 승마모", en: "English Riding Ground — Navy Riding Jacket & Helmet", ja: "イギリスの乗馬場、ネイビーのライディングジャケットと乗馬帽" },
+      caption: {
+        ko: "영국 승마장, 네이비 라이딩 재킷과 승마모에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in English Riding Ground — Navy Riding Jacket & Helmet. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "イギリスの乗馬場、ネイビーのライディングジャケットと乗馬帽で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["영국", "승마장", "네이비", "라이딩", "AI Original · 룩북ON"],
+        en: ["england", "equestrian yard", "navy", "riding", "AI Original · LOOKBOOK ON"],
+        ja: ["イギリス", "乗馬場", "ネイビー", "ライディング", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1457', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["beige", "black", "grey", "ivory"],
+      palette: ["#C2BBBD", "#494542", "#7F7878", "#E6E3E5"],
+      title: { ko: "새벽 해변 서핑, 웻슈트와 서핑보드", en: "Dawn Beach Surfing — Wetsuit & Surfboard", ja: "夜明けのビーチでサーフィン、ウェットスーツとサーフボード" },
+      caption: {
+        ko: "새벽 해변 서핑, 웻슈트와 서핑보드의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Dawn Beach Surfing — Wetsuit & Surfboard. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜明けのビーチでサーフィン、ウェットスーツとサーフボードの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["새벽", "해변", "서핑", "웻슈트와", "AI Original · 룩북ON"],
+        en: ["dawn", "beach", "surfing", "wetsuit &", "AI Original · LOOKBOOK ON"],
+        ja: ["夜明け", "ビーチ", "サーフィン", "ウェットスーツと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1458', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#96826F", "#543529", "#8C6B50", "#AAA094"],
+      title: { ko: "눈 내리는 유럽 골목, 캐멀 코트와 빨간 머플러", en: "Snowy European Alley — Camel Coat & Red Muffler", ja: "雪の降るヨーロッパの路地、キャメルのコートと赤いマフラー" },
+      caption: {
+        ko: "눈 내리는 유럽 골목, 캐멀 코트와 빨간 머플러를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Snowy European Alley — Camel Coat & Red Muffler. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の降るヨーロッパの路地、キャメルのコートと赤いマフラーを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["눈", "유럽", "골목", "캐멀", "AI Original · 룩북ON"],
+        en: ["snow", "europe", "alley", "camel", "AI Original · LOOKBOOK ON"],
+        ja: ["雪", "ヨーロッパ", "路地", "キャメル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1459', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["grey", "brown", "ivory", "beige"],
+      palette: ["#93887D", "#6F5344", "#E8E1D5", "#A99E92"],
+      title: { ko: "스튜디오 뷰티 에디토리얼, 아이보리 블레이저", en: "Studio Beauty Editorial — Ivory Blazer", ja: "スタジオのビューティーエディトリアル、アイボリーのブレザー" },
+      caption: {
+        ko: "스튜디오 뷰티 에디토리얼, 아이보리 블레이저에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Studio Beauty Editorial — Ivory Blazer. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "スタジオのビューティーエディトリアル、アイボリーのブレザーで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "뷰티", "에디토리얼", "아이보리", "AI Original · 룩북ON"],
+        en: ["studio", "beauty", "editorial", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "ビューティー", "ポートレート", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1460', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#BBAC9D", "#5F5143", "#D6D3D1", "#D6D3D1"],
+      title: { ko: "미니멀 갤러리, 블랙 슬리브리스 드레스", en: "Minimal Gallery — Black Sleeveless Dress", ja: "ミニマルなギャラリー、黒のスリーブレスドレス" },
+      caption: {
+        ko: "미니멀 갤러리, 블랙 슬리브리스 드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Minimal Gallery — Black Sleeveless Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ミニマルなギャラリー、黒のスリーブレスドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["미니멀", "갤러리", "블랙", "슬리브리스", "AI Original · 룩북ON"],
+        en: ["minimal", "gallery", "black", "sleeveless", "AI Original · LOOKBOOK ON"],
+        ja: ["ミニマル", "ギャラリー", "黒", "スリーブレス", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1461', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "grey", "gold"],
+      palette: ["#8D6943", "#533C24", "#9A8065", "#BF9668"],
+      title: { ko: "가을 공원, 트렌치코트와 커피", en: "Autumn Park — Trench Coat & Coffee", ja: "秋の公園、トレンチコートとコーヒー" },
+      caption: {
+        ko: "가을 공원, 트렌치코트와 커피를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Autumn Park — Trench Coat & Coffee. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋の公園、トレンチコートとコーヒーを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["가을", "공원", "트렌치코트와", "커피", "AI Original · 룩북ON"],
+        en: ["autumn", "park", "trench coat &", "coffee", "AI Original · LOOKBOOK ON"],
+        ja: ["秋", "公園", "トレンチコートと", "コーヒー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1462', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["grey", "black", "beige"],
+      palette: ["#8A847C", "#71706C", "#2D322F", "#AEA093"],
+      title: { ko: "이스탄불 트램 정류장, 데님 재킷과 필름카메라", en: "Istanbul Tram Stop — Denim Jacket & Film Camera", ja: "イスタンブールのトラム停留所、デニムジャケットとフィルムカメラ" },
+      caption: {
+        ko: "이스탄불 트램 정류장, 데님 재킷과 필름카메라에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Istanbul Tram Stop — Denim Jacket & Film Camera. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "イスタンブールのトラム停留所、デニムジャケットとフィルムカメラで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["이스탄불", "트램", "정류장", "데님", "AI Original · 룩북ON"],
+        en: ["istanbul", "tram", "stop", "denim", "AI Original · LOOKBOOK ON"],
+        ja: ["イスタンブール", "路面電車", "停留所", "デニム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1463', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "grey", "brown", "ivory"],
+      palette: ["#1A1C1D", "#8A8780", "#665A3F", "#DCDFE2"],
+      title: { ko: "해안 절벽, 차콜 울 코트", en: "Coastal Cliff — Charcoal Wool Coat", ja: "海岸の崖、チャコールのウールコート" },
+      caption: {
+        ko: "해안 절벽, 차콜 울 코트의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Coastal Cliff — Charcoal Wool Coat. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "海岸の崖、チャコールのウールコートの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해안", "절벽", "차콜", "울", "AI Original · 룩북ON"],
+        en: ["coast", "cliff", "charcoal", "wool", "AI Original · LOOKBOOK ON"],
+        ja: ["海岸", "崖", "チャコール", "ウール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1464', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["grey", "black", "beige", "brown"],
+      palette: ["#5C5656", "#312E2E", "#F7E2C9", "#927767"],
+      title: { ko: "LA 루프탑 노을, 데님 재킷과 크롭탑", en: "LA Rooftop Sunset — Denim Jacket & Crop Top", ja: "LAの屋上の夕暮れ、デニムジャケットとクロップトップ" },
+      caption: {
+        ko: "LA 루프탑 노을, 데님 재킷과 크롭탑을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in LA Rooftop Sunset — Denim Jacket & Crop Top. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "LAの屋上の夕暮れ、デニムジャケットとクロップトップを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["LA", "루프탑", "노을", "데님", "AI Original · 룩북ON"],
+        en: ["LA", "rooftop", "sunset", "denim", "AI Original · LOOKBOOK ON"],
+        ja: ["LA", "ルーフトップ", "夕暮れ", "デニム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1465', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#342518", "#C2AF9D", "#9E8973", "#564937"],
+      title: { ko: "한옥 마당, 크림 실크 원피스", en: "Hanok Courtyard — Cream Silk Dress", ja: "韓屋の中庭、クリームのシルクワンピース" },
+      caption: {
+        ko: "한옥 마당, 크림 실크 원피스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Hanok Courtyard — Cream Silk Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "韓屋の中庭、クリームのシルクワンピースで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["한옥", "마당", "크림", "실크", "AI Original · 룩북ON"],
+        en: ["hanok", "yard", "cream", "silk", "AI Original · LOOKBOOK ON"],
+        ja: ["韓屋", "中庭", "クリーム", "シルク", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1466', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "grey", "ivory"],
+      palette: ["#574F44", "#A29080", "#6E6D64", "#E7E4DA"],
+      title: { ko: "강변 새벽 스트레칭, 세이지 애슬레저", en: "Riverside Dawn Stretching — Sage Athleisure", ja: "夜明けの川辺でストレッチ、セージのアスレジャー" },
+      caption: {
+        ko: "강변 새벽 스트레칭, 세이지 애슬레저의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Riverside Dawn Stretching — Sage Athleisure. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜明けの川辺でストレッチ、セージのアスレジャーの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["강변", "새벽", "스트레칭", "세이지", "AI Original · 룩북ON"],
+        en: ["riverside", "dawn", "stretching", "sage", "AI Original · LOOKBOOK ON"],
+        ja: ["川沿い", "夜明け", "ストレッチ", "セージ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1467', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "grey", "pink"],
+      palette: ["#644C35", "#BBAB9C", "#887864", "#D3CDC5"],
+      title: { ko: "로프트 스튜디오, 크림 셔츠", en: "Loft Studio — Cream Shirt", ja: "ロフトスタジオ、クリームのシャツ" },
+      caption: {
+        ko: "로프트 스튜디오, 크림 셔츠를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Loft Studio — Cream Shirt. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ロフトスタジオ、クリームのシャツを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["로프트", "스튜디오", "크림", "셔츠", "AI Original · 룩북ON"],
+        en: ["loft", "studio", "cream", "shirt", "AI Original · LOOKBOOK ON"],
+        ja: ["ロフト", "スタジオ", "クリーム", "シャツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1468', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "blue", "beige", "ivory"],
+      palette: ["#7A5139", "#5F91A0", "#95ADAC", "#EAE0D6"],
+      title: { ko: "미코노스 절벽 인피니티 풀 리조트, 러스트 오렌지 비키니", en: "Mykonos Cliff Infinity Pool Resort — Rust Orange Bikini", ja: "ミコノスの崖のインフィニティプールリゾート、ラストオレンジのビキニ" },
+      caption: {
+        ko: "미코노스 절벽 인피니티 풀 리조트, 러스트 오렌지 비키니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Mykonos Cliff Infinity Pool Resort — Rust Orange Bikini. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ミコノスの崖のインフィニティプールリゾート、ラストオレンジのビキニで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["미코노스", "절벽", "인피니티", "풀", "AI Original · 룩북ON"],
+        en: ["mykonos", "cliff", "infinity", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["ミコノス", "崖", "インフィニティ", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1469', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#D7C3B3", "#916E57", "#B19787", "#EDDED1"],
+      title: { ko: "노을 해변, 세이지그린 비키니와 화이트 사롱", en: "Sunset Beach — Sage Green Bikini & White Sarong", ja: "夕焼けのビーチ、セージグリーンのビキニと白いサロン" },
+      caption: {
+        ko: "노을 해변, 세이지그린 비키니와 화이트 사롱의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Sunset Beach — Sage Green Bikini & White Sarong. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けのビーチ、セージグリーンのビキニと白いサロンの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "해변", "세이지그린", "비키니와", "AI Original · 룩북ON"],
+        en: ["sunset", "beach", "sage green", "bikini &", "AI Original · LOOKBOOK ON"],
+        ja: ["夕暮れ", "ビーチ", "セージグリーン", "ビキニと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1470', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "blue", "beige"],
+      palette: ["#5C4F43", "#6A8384", "#99A59F", "#A48C7E"],
+      title: { ko: "몰디브 오버워터 빌라 풀 데크, 크림 원피스 수영복과 린넨 셔츠", en: "Maldives Overwater Villa Pool Deck — Cream One-Piece & Linen Shirt", ja: "モルディブの水上ヴィラのプールデッキ、クリームのワンピース水着とリネンシャツ" },
+      caption: {
+        ko: "몰디브 오버워터 빌라 풀 데크, 크림 원피스 수영복과 린넨 셔츠를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Maldives Overwater Villa Pool Deck — Cream One-Piece & Linen Shirt. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "モルディブの水上ヴィラのプールデッキ、クリームのワンピース水着とリネンシャツを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["몰디브", "오버워터", "빌라", "풀", "AI Original · 룩북ON"],
+        en: ["maldives", "overwater", "villa", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["モルディブ", "水上", "ヴィラ", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1471', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "grey", "black", "beige"],
+      palette: ["#36281E", "#946149", "#B59D94", "#817E86"],
+      title: { ko: "해변 클럽 노을 데이베드, 라일락 비키니와 크로셰 커버업", en: "Beach Club Sunset Daybed — Lilac Bikini & Crochet Cover-up", ja: "ビーチクラブの夕暮れのデイベッド、ライラックのビキニとクロシェのカバーアップ" },
+      caption: {
+        ko: "해변 클럽 노을 데이베드, 라일락 비키니와 크로셰 커버업에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Beach Club Sunset Daybed — Lilac Bikini & Crochet Cover-up. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ビーチクラブの夕暮れのデイベッド、ライラックのビキニとクロシェのカバーアップで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["해변", "클럽", "노을", "데이베드", "AI Original · 룩북ON"],
+        en: ["beach", "club", "sunset", "daybed", "AI Original · LOOKBOOK ON"],
+        ja: ["ビーチ", "クラブ", "夕暮れ", "デイベッド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1472', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "red", "brown"],
+      palette: ["#0E0E0E", "#352A26", "#524440", "#8B7066"],
+      title: { ko: "서울 밤거리 네온, 블랙 새틴 슬립 드레스에 레더 트렌치", en: "Seoul Night Street Neon — Black Satin Slip Dress with Leather Trench", ja: "ソウルの夜の街のネオン、黒のサテンスリップドレスにレザートレンチ" },
+      caption: {
+        ko: "서울 밤거리 네온, 블랙 새틴 슬립 드레스에 레더 트렌치의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Seoul Night Street Neon — Black Satin Slip Dress with Leather Trench. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ソウルの夜の街のネオン、黒のサテンスリップドレスにレザートレンチの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울", "밤거리", "네온", "블랙", "AI Original · 룩북ON"],
+        en: ["seoul", "night street", "neon", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウル", "夜の街", "ネオン", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1473', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["navy", "black", "beige"],
+      palette: ["#4A4F5A", "#161B16", "#302E2F", "#C29C80"],
+      title: { ko: "상하이 루프탑 야경, 에메랄드 새틴 슬립 드레스", en: "Shanghai Rooftop Night View — Emerald Satin Slip Dress", ja: "上海の屋上からの夜景、エメラルドのサテンスリップドレス" },
+      caption: {
+        ko: "상하이 루프탑 야경, 에메랄드 새틴 슬립 드레스를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Shanghai Rooftop Night View — Emerald Satin Slip Dress. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "上海の屋上からの夜景、エメラルドのサテンスリップドレスを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["상하이", "루프탑", "야경", "에메랄드", "AI Original · 룩북ON"],
+        en: ["shanghai", "rooftop", "night view", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["上海", "ルーフトップ", "夜景", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1474', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black"],
+      palette: ["#26180C", "#5A3D25", "#86694F", "#C1B6A7"],
+      title: { ko: "빈 전통 카페 아침, 크림 케이블 니트", en: "Vienna Traditional Cafe Morning — Cream Cable Knit", ja: "朝のウィーンの伝統カフェ、クリームのケーブルニット" },
+      caption: {
+        ko: "빈 전통 카페 아침, 크림 케이블 니트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Vienna Traditional Cafe Morning — Cream Cable Knit. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のウィーンの伝統カフェ、クリームのケーブルニットで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["빈", "전통", "카페", "아침", "AI Original · 룩북ON"],
+        en: ["vienna", "traditional", "cafe", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["ウィーン", "伝統", "カフェ", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1475', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "beige"],
+      palette: ["#22150C", "#8C6E54", "#B59F88", "#654830"],
+      title: { ko: "리스본 헌책방 창가, 베이지 린넨 셔츠", en: "Lisbon Bookshop Window — Beige Linen Shirt", ja: "リスボンの古書店の窓辺、ベージュのリネンシャツ" },
+      caption: {
+        ko: "리스본 헌책방 창가, 베이지 린넨 셔츠의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Lisbon Bookshop Window — Beige Linen Shirt. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "リスボンの古書店の窓辺、ベージュのリネンシャツの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["리스본", "헌책방", "창가", "베이지", "AI Original · 룩북ON"],
+        en: ["lisbon", "used bookshop", "window", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["リスボン", "古本屋", "窓辺", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1476', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["green", "brown", "black", "ivory"],
+      palette: ["#596135", "#8D8F69", "#3F3D2A", "#EFF0F1"],
+      title: { ko: "안개 낀 아일랜드 목초지 승마, 트위드 재킷과 승마 헬멧", en: "Misty Irish Pasture Riding — Tweed Jacket & Riding Helmet", ja: "霧のアイルランドの牧草地で乗馬、ツイードジャケットと乗馬ヘルメット" },
+      caption: {
+        ko: "안개 낀 아일랜드 목초지 승마, 트위드 재킷과 승마 헬멧을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Misty Irish Pasture Riding — Tweed Jacket & Riding Helmet. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "霧のアイルランドの牧草地で乗馬、ツイードジャケットと乗馬ヘルメットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["안개", "낀", "아일랜드", "목초지", "AI Original · 룩북ON"],
+        en: ["mist", "misty", "ireland", "pasture", "AI Original · LOOKBOOK ON"],
+        ja: ["霧", "霧の", "アイルランド", "牧草地", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1477', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "brown", "ivory"],
+      palette: ["#161817", "#7E6C59", "#E2E1E1", "#595342"],
+      title: { ko: "새벽 해변 캠핑카 옆, 블랙 웻슈트와 서핑보드", en: "Dawn Beach by the Camper Van — Black Wetsuit & Surfboard", ja: "夜明けのビーチのキャンピングカーの横、黒のウェットスーツとサーフボード" },
+      caption: {
+        ko: "새벽 해변 캠핑카 옆, 블랙 웻슈트와 서핑보드에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Dawn Beach by the Camper Van — Black Wetsuit & Surfboard. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜明けのビーチのキャンピングカーの横、黒のウェットスーツとサーフボードで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["새벽", "해변", "캠핑카", "블랙", "AI Original · 룩북ON"],
+        en: ["dawn", "beach", "camper van", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["夜明け", "ビーチ", "キャンピングカー", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1478', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["beige", "grey", "ivory"],
+      palette: ["#B8B1B3", "#655B5C", "#85838C", "#D8DCE8"],
+      title: { ko: "눈 내리는 모스크바 공원길, 크림 패딩과 니트 비니", en: "Snowy Moscow Park Path — Cream Puffer & Knit Beanie", ja: "雪のモスクワの公園の道、クリームのダウンとニットビーニー" },
+      caption: {
+        ko: "눈 내리는 모스크바 공원길, 크림 패딩과 니트 비니의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Snowy Moscow Park Path — Cream Puffer & Knit Beanie. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪のモスクワの公園の道、クリームのダウンとニットビーニーの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["눈", "모스크바", "공원길", "크림", "AI Original · 룩북ON"],
+        en: ["snow", "moscow", "park path", "cream", "AI Original · LOOKBOOK ON"],
+        ja: ["雪", "モスクワ", "公園の道", "クリーム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1479', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["red", "brown", "black", "gold"],
+      palette: ["#65212A", "#431014", "#B58045", "#CB9956"],
+      title: { ko: "스튜디오 에디토리얼 버건디 배경, 머스터드 블레이저", en: "Burgundy Studio Editorial — Mustard Blazer", ja: "バーガンディ背景のスタジオエディトリアル、マスタードのブレザー" },
+      caption: {
+        ko: "스튜디오 에디토리얼 버건디 배경, 머스터드 블레이저를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Burgundy Studio Editorial — Mustard Blazer. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バーガンディ背景のスタジオエディトリアル、マスタードのブレザーを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "에디토리얼", "버건디", "머스터드", "AI Original · 룩북ON"],
+        en: ["studio", "editorial", "burgundy", "mustard", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "ポートレート", "バーガンディ", "マスタード", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1480', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "grey", "navy"],
+      palette: ["#B3AEA7", "#A2998F", "#4A3A2C", "#7D6F5F"],
+      title: { ko: "프라하 구시가지 아침, 카멜 코트와 빈티지 필름 톤", en: "Prague Old Town Morning — Camel Coat, Vintage Film Tone", ja: "朝のプラハ旧市街、キャメルのコートとヴィンテージフィルム調" },
+      caption: {
+        ko: "프라하 구시가지 아침, 카멜 코트와 빈티지 필름 톤에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Prague Old Town Morning — Camel Coat, Vintage Film Tone. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のプラハ旧市街、キャメルのコートとヴィンテージフィルム調で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["프라하", "구시가지", "아침", "카멜", "AI Original · 룩북ON"],
+        en: ["prague", "old town", "morning", "camel", "AI Original · LOOKBOOK ON"],
+        ja: ["プラハ", "旧市街", "朝", "キャメル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1481', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown"],
+      palette: ["#0C0C09", "#303224", "#5B482B", "#8D6A45"],
+      title: { ko: "클래식 아트 갤러리, 블랙 미디 드레스", en: "Classic Gallery — Black Midi Dress", ja: "クラシックなギャラリー、黒のミディドレス" },
+      caption: {
+        ko: "클래식 아트 갤러리, 블랙 미디 드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Classic Gallery — Black Midi Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "クラシックなギャラリー、黒のミディドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["클래식", "아트", "갤러리", "블랙", "AI Original · 룩북ON"],
+        en: ["classic", "art", "gallery", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["クラシック", "アート", "ギャラリー", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1482', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#897159", "#322B23", "#5F5140", "#A38867"],
+      title: { ko: "암스테르담 가을 운하, 베이지 트렌치 코트와 니트 비니, 자전거", en: "Amsterdam Autumn Canal — Beige Trench Coat, Knit Beanie & Bicycle", ja: "秋のアムステルダムの運河、ベージュのトレンチコートとニットビーニー、自転車" },
+      caption: {
+        ko: "암스테르담 가을 운하, 베이지 트렌치 코트와 니트 비니, 자전거를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Amsterdam Autumn Canal — Beige Trench Coat, Knit Beanie & Bicycle. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋のアムステルダムの運河、ベージュのトレンチコートとニットビーニー、自転車を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["암스테르담", "가을", "운하", "베이지", "AI Original · 룩북ON"],
+        en: ["amsterdam", "autumn", "canal", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["アムステルダム", "秋", "運河", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1483', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "grey", "brown"],
+      palette: ["#181814", "#736861", "#574B42", "#A38B7B"],
+      title: { ko: "치앙마이 야시장, 데님 재킷과 망고 찹쌀밥", en: "Chiang Mai Night Market — Denim Jacket & Mango Sticky Rice", ja: "チェンマイの夜市、デニムジャケットとマンゴーもち米" },
+      caption: {
+        ko: "치앙마이 야시장, 데님 재킷과 망고 찹쌀밥에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Chiang Mai Night Market — Denim Jacket & Mango Sticky Rice. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "チェンマイの夜市、デニムジャケットとマンゴーもち米で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["치앙마이", "야시장", "데님", "재킷과", "AI Original · 룩북ON"],
+        en: ["chiang mai", "night market", "denim", "jacket &", "AI Original · LOOKBOOK ON"],
+        ja: ["チェンマイ", "夜市", "デニム", "ジャケットと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1484', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#41361D", "#715636", "#CAB793", "#9A854E"],
+      title: { ko: "멘도사 포도밭 골든아워, 화이트 코튼 원피스와 밀짚모자", en: "Mendoza Vineyard Golden Hour — White Cotton Dress & Straw Hat", ja: "メンドーサのぶどう畑のゴールデンアワー、白いコットンワンピースと麦わら帽子" },
+      caption: {
+        ko: "멘도사 포도밭 골든아워, 화이트 코튼 원피스와 밀짚모자의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Mendoza Vineyard Golden Hour — White Cotton Dress & Straw Hat. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "メンドーサのぶどう畑のゴールデンアワー、白いコットンワンピースと麦わら帽子の雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["멘도사", "포도밭", "골든아워", "화이트", "AI Original · 룩북ON"],
+        en: ["mendoza", "vineyard", "golden hour", "white", "AI Original · LOOKBOOK ON"],
+        ja: ["メンドーサ", "ブドウ畑", "ゴールデンアワー", "白", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1485', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#3F2B20", "#7D6C64", "#93969D", "#E4E9F0"],
+      title: { ko: "알프스 샬레 발코니 아침, 크림 케이블 니트와 머그컵", en: "Alps Chalet Balcony Morning — Cream Cable Knit & Mug", ja: "朝のアルプスのシャレーのバルコニー、クリームのケーブルニットとマグカップ" },
+      caption: {
+        ko: "알프스 샬레 발코니 아침, 크림 케이블 니트와 머그컵을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Alps Chalet Balcony Morning — Cream Cable Knit & Mug. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のアルプスのシャレーのバルコニー、クリームのケーブルニットとマグカップを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["알프스", "샬레", "발코니", "아침", "AI Original · 룩북ON"],
+        en: ["alps", "chalet", "balcony", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["アルプス", "シャレー", "バルコニー", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1486', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "beige", "ivory"],
+      palette: ["#312E1E", "#7B6D5C", "#9E9286", "#F5E9DE"],
+      title: { ko: "호숫가 캐빈 선착장 백야, 화이트 슬립 드레스와 린넨 담요", en: "Lakeside Cabin Dock in the Midnight Sun — White Slip Dress & Linen Blanket", ja: "白夜の湖のキャビンの船着き場、白いスリップドレスとリネンのブランケット" },
+      caption: {
+        ko: "호숫가 캐빈 선착장 백야, 화이트 슬립 드레스와 린넨 담요에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Lakeside Cabin Dock in the Midnight Sun — White Slip Dress & Linen Blanket. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "白夜の湖のキャビンの船着き場、白いスリップドレスとリネンのブランケットで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호숫가", "캐빈", "선착장", "백야", "AI Original · 룩북ON"],
+        en: ["lakeside", "cabin", "dock", "midnight sun", "AI Original · LOOKBOOK ON"],
+        ja: ["湖畔", "キャビン", "桟橋", "白夜", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1487', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["blue", "black", "brown"],
+      palette: ["#76A6D4", "#2D292A", "#515E6D", "#7B665F"],
+      title: { ko: "뭄바이 루프탑 블루아워, 아이보리 실크 쿠르타", en: "Mumbai Rooftop Blue Hour — Ivory Silk Kurta", ja: "ムンバイの屋上のブルーアワー、アイボリーのシルクのクルタ" },
+      caption: {
+        ko: "뭄바이 루프탑 블루아워, 아이보리 실크 쿠르타의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Mumbai Rooftop Blue Hour — Ivory Silk Kurta. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ムンバイの屋上のブルーアワー、アイボリーのシルクのクルタの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["뭄바이", "루프탑", "블루아워", "아이보리", "AI Original · 룩북ON"],
+        en: ["mumbai", "rooftop", "blue hour", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["ムンバイ", "ルーフトップ", "ブルーアワー", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1488', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "navy", "green"],
+      palette: ["#453B24", "#996444", "#AAAC9A", "#5F6243"],
+      title: { ko: "열대 리조트 풀사이드 수영복 화보, 화이트 비키니", en: "Tropical Resort Poolside Swim Editorial — White Bikini", ja: "トロピカルリゾートのプールサイドの水着ルック、白いビキニ" },
+      caption: {
+        ko: "열대 리조트 풀사이드 수영복 화보, 화이트 비키니를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Tropical Resort Poolside Swim Editorial — White Bikini. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "トロピカルリゾートのプールサイドの水着ルック、白いビキニを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["열대", "리조트", "풀사이드", "수영복", "AI Original · 룩북ON"],
+        en: ["tropical", "resort", "poolside", "swimsuit", "AI Original · LOOKBOOK ON"],
+        ja: ["熱帯", "リゾート", "プールサイド", "水着", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1489', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#856756", "#C9C0B8", "#9C928C", "#E2E0DC"],
+      title: { ko: "노을 해변 수영복 화보, 테라코타 비키니와 린넨 셔츠", en: "Sunset Beach Swim Editorial — Terracotta Bikini & Linen Shirt", ja: "夕焼けのビーチの水着ルック、テラコッタのビキニとリネンシャツ" },
+      caption: {
+        ko: "노을 해변 수영복 화보, 테라코타 비키니와 린넨 셔츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Sunset Beach Swim Editorial — Terracotta Bikini & Linen Shirt. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けのビーチの水着ルック、テラコッタのビキニとリネンシャツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "해변", "수영복", "테라코타", "AI Original · 룩북ON"],
+        en: ["sunset", "beach", "swimsuit", "terracotta", "AI Original · LOOKBOOK ON"],
+        ja: ["夕暮れ", "ビーチ", "水着", "テラコッタ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1490', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory", "blue"],
+      palette: ["#615143", "#AAB2B2", "#DCE5EC", "#5D8A92"],
+      title: { ko: "지중해 절벽 인피니티 풀 리조트 수영복 화보, 네이비 원피스 수영복", en: "Mediterranean Cliff Infinity Pool Swim Editorial — Navy One-Piece", ja: "地中海の崖のインフィニティプールリゾートの水着ルック、ネイビーのワンピース水着" },
+      caption: {
+        ko: "지중해 절벽 인피니티 풀 리조트 수영복 화보, 네이비 원피스 수영복의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Mediterranean Cliff Infinity Pool Swim Editorial — Navy One-Piece. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "地中海の崖のインフィニティプールリゾートの水着ルック、ネイビーのワンピース水着の雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["지중해", "절벽", "인피니티", "풀", "AI Original · 룩북ON"],
+        en: ["mediterranean", "cliff", "infinity", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["地中海", "崖", "インフィニティ", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1491', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "red", "black", "grey"],
+      palette: ["#A36C4A", "#4B3822", "#BCBFB7", "#A49780"],
+      title: { ko: "호텔 풀 라운지 수영복 화보, 올리브 비키니와 밀짚모자", en: "Hotel Pool Lounge Swim Editorial — Olive Bikini & Straw Hat", ja: "ホテルのプールラウンジの水着ルック、オリーブのビキニと麦わら帽子" },
+      caption: {
+        ko: "호텔 풀 라운지 수영복 화보, 올리브 비키니와 밀짚모자를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Hotel Pool Lounge Swim Editorial — Olive Bikini & Straw Hat. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ホテルのプールラウンジの水着ルック、オリーブのビキニと麦わら帽子を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호텔", "풀", "라운지", "수영복", "AI Original · 룩북ON"],
+        en: ["hotel", "pool", "lounge", "swimsuit", "AI Original · LOOKBOOK ON"],
+        ja: ["ホテル", "プール", "ラウンジ", "水着", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1492', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "black"],
+      palette: ["#44301D", "#B4A28F", "#CBC2B7", "#6D5D46"],
+      title: { ko: "서울 카페 창가, 크림 니트", en: "Seoul Cafe Window — Cream Knit", ja: "ソウルのカフェの窓辺、クリームのニット" },
+      caption: {
+        ko: "서울 카페 창가, 크림 니트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Seoul Cafe Window — Cream Knit. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ソウルのカフェの窓辺、クリームのニットで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울", "카페", "창가", "크림", "AI Original · 룩북ON"],
+        en: ["seoul", "cafe", "window", "cream", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウル", "カフェ", "窓辺", "クリーム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1493', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "black"],
+      palette: ["#6E5C4F", "#50433B", "#2E2822", "#8A6F5C"],
+      title: { ko: "피렌체 골목 노을, 에메랄드 실크 드레스", en: "Florence Alley Sunset — Emerald Silk Dress", ja: "夕暮れのフィレンツェの路地、エメラルドのシルクドレス" },
+      caption: {
+        ko: "피렌체 골목 노을, 에메랄드 실크 드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Florence Alley Sunset — Emerald Silk Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れのフィレンツェの路地、エメラルドのシルクドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["피렌체", "골목", "노을", "에메랄드", "AI Original · 룩북ON"],
+        en: ["florence", "alley", "sunset", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["フィレンツェ", "路地", "夕暮れ", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1494', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "black", "grey"],
+      palette: ["#1D1512", "#3D3732", "#4F4F50", "#7C7574"],
+      title: { ko: "교토 비 온 뒤 골목, 베이지 트렌치코트", en: "Kyoto Alley After Rain — Beige Trench Coat", ja: "雨上がりの京都の路地、ベージュのトレンチコート" },
+      caption: {
+        ko: "교토 비 온 뒤 골목, 베이지 트렌치코트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Kyoto Alley After Rain — Beige Trench Coat. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨上がりの京都の路地、ベージュのトレンチコートを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["교토", "비", "온", "뒤", "AI Original · 룩북ON"],
+        en: ["kyoto", "rain", "fallen", "after", "AI Original · LOOKBOOK ON"],
+        ja: ["京都", "雨", "降った", "後", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1495', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["black", "brown", "beige", "grey"],
+      palette: ["#3B392B", "#726358", "#A5B0C1", "#868282"],
+      title: { ko: "오슬로 눈 덮인 거리, 포레스트 그린 코트", en: "Oslo Snow-Covered Street — Forest Green Coat", ja: "雪に覆われたオスロの通り、フォレストグリーンのコート" },
+      caption: {
+        ko: "오슬로 눈 덮인 거리, 포레스트 그린 코트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Oslo Snow-Covered Street — Forest Green Coat. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪に覆われたオスロの通り、フォレストグリーンのコートで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["오슬로", "눈", "덮인", "거리", "AI Original · 룩북ON"],
+        en: ["oslo", "snow", "covered", "street", "AI Original · LOOKBOOK ON"],
+        ja: ["オスロ", "雪", "積もる", "通り", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1496', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "black", "ivory"],
+      palette: ["#A07C6C", "#1D262A", "#755547", "#E0DCDA"],
+      title: { ko: "자이푸르 루프탑 노을, 딥틸 쿠르타", en: "Jaipur Rooftop Sunset — Deep Teal Kurta", ja: "ジャイプルの屋上の夕暮れ、ディープティールのクルタ" },
+      caption: {
+        ko: "자이푸르 루프탑 노을, 딥틸 쿠르타의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Jaipur Rooftop Sunset — Deep Teal Kurta. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ジャイプルの屋上の夕暮れ、ディープティールのクルタの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["자이푸르", "루프탑", "노을", "딥틸", "AI Original · 룩북ON"],
+        en: ["jaipur", "rooftop", "sunset", "deep teal", "AI Original · LOOKBOOK ON"],
+        ja: ["ジャイプル", "ルーフトップ", "夕暮れ", "ディープティール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1497', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black"],
+      palette: ["#20170E", "#4F321C", "#664D37", "#C1ADA0"],
+      title: { ko: "서점, 오트밀 스웨터와 안경", en: "Bookshop — Oatmeal Sweater & Glasses", ja: "書店、オートミールのセーターと眼鏡" },
+      caption: {
+        ko: "서점, 오트밀 스웨터와 안경을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Bookshop — Oatmeal Sweater & Glasses. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "書店、オートミールのセーターと眼鏡を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서점", "오트밀", "스웨터와", "안경", "AI Original · 룩북ON"],
+        en: ["bookstore", "oatmeal", "sweater &", "glasses", "AI Original · LOOKBOOK ON"],
+        ja: ["書店", "オートミール", "セーターと", "眼鏡", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1498', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "beige", "brown"],
+      palette: ["#151313", "#A7A39F", "#5A4D47", "#5A4D47"],
+      title: { ko: "스튜디오 에디토리얼, 블랙 터틀넥", en: "Studio Editorial — Black Turtleneck", ja: "スタジオエディトリアル、黒のタートルネック" },
+      caption: {
+        ko: "스튜디오 에디토리얼, 블랙 터틀넥에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Studio Editorial — Black Turtleneck. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "スタジオエディトリアル、黒のタートルネックで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "에디토리얼", "블랙", "터틀넥", "AI Original · 룩북ON"],
+        en: ["studio", "editorial", "black", "turtleneck", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "ポートレート", "黒", "タートルネック", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1499', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["navy", "brown", "beige"],
+      palette: ["#0D131B", "#4E443A", "#AD836B", "#D8AE95"],
+      title: { ko: "방콕 루프탑 야경, 샴페인 새틴 슬립드레스", en: "Bangkok Rooftop Night View — Champagne Satin Slip Dress", ja: "バンコクの屋上からの夜景、シャンパンのサテンスリップドレス" },
+      caption: {
+        ko: "방콕 루프탑 야경, 샴페인 새틴 슬립드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Bangkok Rooftop Night View — Champagne Satin Slip Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バンコクの屋上からの夜景、シャンパンのサテンスリップドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["방콕", "루프탑", "야경", "샴페인", "AI Original · 룩북ON"],
+        en: ["bangkok", "rooftop", "night view", "champagne", "AI Original · LOOKBOOK ON"],
+        ja: ["バンコク", "ルーフトップ", "夜景", "シャンパン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1500', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#3E2313", "#937A53", "#B3986B", "#5D4C34"],
+      title: { ko: "안달루시아 올리브 밭 승마, 블랙 라이딩 재킷", en: "Andalusia Olive Grove Riding — Black Riding Jacket", ja: "アンダルシアのオリーブ畑で乗馬、黒のライディングジャケット" },
+      caption: {
+        ko: "안달루시아 올리브 밭 승마, 블랙 라이딩 재킷을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Andalusia Olive Grove Riding — Black Riding Jacket. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "アンダルシアのオリーブ畑で乗馬、黒のライディングジャケットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["안달루시아", "올리브", "밭", "승마", "AI Original · 룩북ON"],
+        en: ["andalusia", "olive", "field", "horseback riding", "AI Original · LOOKBOOK ON"],
+        ja: ["アンダルシア", "オリーブ", "畑", "乗馬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1501', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#ADA298", "#5D4C43", "#C7C3BE", "#F5F2EC"],
+      title: { ko: "캘리포니아 해변 서핑, 웻슈트", en: "California Beach Surfing — Wetsuit", ja: "カリフォルニアのビーチでサーフィン、ウェットスーツ" },
+      caption: {
+        ko: "캘리포니아 해변 서핑, 웻슈트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in California Beach Surfing — Wetsuit. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "カリフォルニアのビーチでサーフィン、ウェットスーツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["캘리포니아", "해변", "서핑", "웻슈트", "AI Original · 룩북ON"],
+        en: ["california", "beach", "surfing", "wetsuit", "AI Original · LOOKBOOK ON"],
+        ja: ["カリフォルニア", "ビーチ", "サーフィン", "ウェットスーツ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1502', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "grey", "ivory", "beige"],
+      palette: ["#ADA191", "#4A5348", "#DED9D3", "#C2B8AB"],
+      title: { ko: "현대 아트 갤러리, 에메랄드 실크 블라우스", en: "Contemporary Gallery — Emerald Silk Blouse", ja: "現代アートのギャラリー、エメラルドのシルクブラウス" },
+      caption: {
+        ko: "현대 아트 갤러리, 에메랄드 실크 블라우스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Contemporary Gallery — Emerald Silk Blouse. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "現代アートのギャラリー、エメラルドのシルクブラウスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["현대", "아트", "갤러리", "에메랄드", "AI Original · 룩북ON"],
+        en: ["contemporary", "art", "gallery", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["現代", "アート", "ギャラリー", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1503', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "navy"],
+      palette: ["#101114", "#50443E", "#3A2D2A", "#796256"],
+      title: { ko: "상하이 밤거리, 블랙 레더 재킷", en: "Shanghai Night Street — Black Leather Jacket", ja: "上海の夜の街、黒のレザージャケット" },
+      caption: {
+        ko: "상하이 밤거리, 블랙 레더 재킷을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Shanghai Night Street — Black Leather Jacket. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "上海の夜の街、黒のレザージャケットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["상하이", "밤거리", "블랙", "레더", "AI Original · 룩북ON"],
+        en: ["shanghai", "night street", "black", "leather", "AI Original · LOOKBOOK ON"],
+        ja: ["上海", "夜の街", "黒", "レザー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1504', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "black", "grey"],
+      palette: ["#2F281D", "#95896D", "#57553B", "#79634A"],
+      title: { ko: "부에노스아이레스 카페 테라스 아침, 화이트 린넨 셔츠", en: "Buenos Aires Cafe Terrace Morning — White Linen Shirt", ja: "朝のブエノスアイレスのカフェテラス、白いリネンシャツ" },
+      caption: {
+        ko: "부에노스아이레스 카페 테라스 아침, 화이트 린넨 셔츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Buenos Aires Cafe Terrace Morning — White Linen Shirt. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のブエノスアイレスのカフェテラス、白いリネンシャツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["부에노스아이레스", "카페", "테라스", "아침", "AI Original · 룩북ON"],
+        en: ["buenos aires", "cafe", "terrace", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["ブエノスアイレス", "カフェ", "テラス", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1505', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["grey", "black", "blue", "beige"],
+      palette: ["#656C6B", "#1F252D", "#748C8F", "#9FA6A1"],
+      title: { ko: "바이에른 알프스 호수, 네이비 하이킹 재킷", en: "Bavarian Alps Lake — Navy Hiking Jacket", ja: "バイエルンアルプスの湖、ネイビーのハイキングジャケット" },
+      caption: {
+        ko: "바이에른 알프스 호수, 네이비 하이킹 재킷의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Bavarian Alps Lake — Navy Hiking Jacket. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バイエルンアルプスの湖、ネイビーのハイキングジャケットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["바이에른", "알프스", "호수", "네이비", "AI Original · 룩북ON"],
+        en: ["bavarian", "alps", "lake", "navy", "AI Original · LOOKBOOK ON"],
+        ja: ["バイエルン", "アルプス", "湖", "ネイビー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1506', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "green"],
+      palette: ["#513C29", "#C8B7A4", "#B1A18C", "#726C54"],
+      title: { ko: "마라케시 리아드 중정, 아이보리 카프탄", en: "Marrakech Riad Courtyard — Ivory Kaftan", ja: "マラケシュのリアドの中庭、アイボリーのカフタン" },
+      caption: {
+        ko: "마라케시 리아드 중정, 아이보리 카프탄을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Marrakech Riad Courtyard — Ivory Kaftan. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "マラケシュのリアドの中庭、アイボリーのカフタンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["마라케시", "리아드", "중정", "아이보리", "AI Original · 룩북ON"],
+        en: ["marrakech", "riad", "courtyard", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["マラケシュ", "リアド", "中庭", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1507', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "grey", "blue"],
+      palette: ["#2F1313", "#837C81", "#8BA2BE", "#6B4A3D"],
+      title: { ko: "이스탄불 루프탑 노을, 버건디 니트", en: "Istanbul Rooftop Sunset — Burgundy Knit", ja: "イスタンブールの屋上の夕暮れ、バーガンディのニット" },
+      caption: {
+        ko: "이스탄불 루프탑 노을, 버건디 니트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Istanbul Rooftop Sunset — Burgundy Knit. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "イスタンブールの屋上の夕暮れ、バーガンディのニットで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["이스탄불", "루프탑", "노을", "버건디", "AI Original · 룩북ON"],
+        en: ["istanbul", "rooftop", "sunset", "burgundy", "AI Original · LOOKBOOK ON"],
+        ja: ["イスタンブール", "ルーフトップ", "夕暮れ", "バーガンディ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1508', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#352517", "#715741", "#93826E", "#CAB8A3"],
+      title: { ko: "창가 카페 테이블, 베이지 트렌치코트", en: "Windowside Cafe Table — Beige Trench Coat", ja: "窓辺のカフェのテーブル、ベージュのトレンチコート" },
+      caption: {
+        ko: "창가 카페 테이블, 베이지 트렌치코트의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Windowside Cafe Table — Beige Trench Coat. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "窓辺のカフェのテーブル、ベージュのトレンチコートの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["창가", "카페", "테이블", "베이지", "AI Original · 룩북ON"],
+        en: ["window", "cafe", "table", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["窓辺", "カフェ", "テーブル", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1509', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#20150F", "#A7A3A7", "#7E7572", "#5C493E"],
+      title: { ko: "교토 전통 거리 저녁, 화이트 린넨 블라우스", en: "Kyoto Traditional Street at Dusk — White Linen Blouse", ja: "夕方の京都の伝統的な通り、白いリネンブラウス" },
+      caption: {
+        ko: "교토 전통 거리 저녁, 화이트 린넨 블라우스를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Kyoto Traditional Street at Dusk — White Linen Blouse. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕方の京都の伝統的な通り、白いリネンブラウスを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["교토", "전통", "거리", "저녁", "AI Original · 룩북ON"],
+        en: ["kyoto", "traditional", "street", "evening", "AI Original · LOOKBOOK ON"],
+        ja: ["京都", "伝統", "通り", "夕方", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1510', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "black", "gold"],
+      palette: ["#83563C", "#473721", "#B7815D", "#BF9E7C"],
+      title: { ko: "리조트 풀사이드, 테라코타 비키니", en: "Resort Poolside — Terracotta Bikini", ja: "リゾートのプールサイド、テラコッタのビキニ" },
+      caption: {
+        ko: "리조트 풀사이드, 테라코타 비키니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Resort Poolside — Terracotta Bikini. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "リゾートのプールサイド、テラコッタのビキニで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["리조트", "풀사이드", "테라코타", "비키니", "AI Original · 룩북ON"],
+        en: ["resort", "poolside", "terracotta", "bikini", "AI Original · LOOKBOOK ON"],
+        ja: ["リゾート", "プールサイド", "テラコッタ", "ビキニ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1511', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey", "pink"],
+      palette: ["#9E8676", "#EBCDBE", "#734E38", "#D2B7A7"],
+      title: { ko: "산 배경 해변, 올리브 비키니와 화이트 사롱", en: "Beach with Mountain Backdrop — Olive Bikini & White Sarong", ja: "山を背景にしたビーチ、オリーブのビキニと白いサロン" },
+      caption: {
+        ko: "산 배경 해변, 올리브 비키니와 화이트 사롱의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Beach with Mountain Backdrop — Olive Bikini & White Sarong. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "山を背景にしたビーチ、オリーブのビキニと白いサロンの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["산", "해변", "올리브", "비키니와", "AI Original · 룩북ON"],
+        en: ["mountain", "beach", "olive", "bikini &", "AI Original · LOOKBOOK ON"],
+        ja: ["山", "ビーチ", "オリーブ", "ビキニと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1512', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "navy", "grey"],
+      palette: ["#14171D", "#5A4C46", "#37302F", "#8F7665"],
+      title: { ko: "상하이 야경, 블랙 새틴 슬립 드레스", en: "Shanghai Night View — Black Satin Slip Dress", ja: "上海の夜景、黒のサテンスリップドレス" },
+      caption: {
+        ko: "상하이 야경, 블랙 새틴 슬립 드레스를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Shanghai Night View — Black Satin Slip Dress. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "上海の夜景、黒のサテンスリップドレスを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["상하이", "야경", "블랙", "새틴", "AI Original · 룩북ON"],
+        en: ["shanghai", "night view", "black", "satin", "AI Original · LOOKBOOK ON"],
+        ja: ["上海", "夜景", "黒", "サテン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1513', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "beige", "brown"],
+      palette: ["#25231A", "#B4ADA5", "#958777", "#4B4943"],
+      title: { ko: "파리 카페 테라스, 스트라이프 티와 스카프", en: "Paris Cafe Terrace — Striped Tee & Scarf", ja: "パリのカフェテラス、ストライプのTシャツとスカーフ" },
+      caption: {
+        ko: "파리 카페 테라스, 스트라이프 티와 스카프에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Paris Cafe Terrace — Striped Tee & Scarf. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "パリのカフェテラス、ストライプのTシャツとスカーフで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["파리", "카페", "테라스", "스트라이프", "AI Original · 룩북ON"],
+        en: ["paris", "cafe", "terrace", "stripes", "AI Original · LOOKBOOK ON"],
+        ja: ["パリ", "カフェ", "テラス", "ボーダー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1514', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige"],
+      palette: ["#914E31", "#5E2E19", "#CCB7A4", "#B89981"],
+      title: { ko: "테라코타 스튜디오, 크림 블레이저", en: "Terracotta Studio — Cream Blazer", ja: "テラコッタのスタジオ、クリームのブレザー" },
+      caption: {
+        ko: "테라코타 스튜디오, 크림 블레이저의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Terracotta Studio — Cream Blazer. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "テラコッタのスタジオ、クリームのブレザーの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["테라코타", "스튜디오", "크림", "블레이저", "AI Original · 룩북ON"],
+        en: ["terracotta", "studio", "cream", "blazer", "AI Original · LOOKBOOK ON"],
+        ja: ["テラコッタ", "スタジオ", "クリーム", "ブレザー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1515', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "ivory", "red", "gold"],
+      palette: ["#9B6E3F", "#5C4027", "#B08A5E", "#EAE5DF"],
+      title: { ko: "루프탑 노을, 머스터드 쿠르타", en: "Rooftop Sunset — Mustard Kurta", ja: "屋上の夕暮れ、マスタードのクルタ" },
+      caption: {
+        ko: "루프탑 노을, 머스터드 쿠르타를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Rooftop Sunset — Mustard Kurta. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "屋上の夕暮れ、マスタードのクルタを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["루프탑", "노을", "머스터드", "쿠르타", "AI Original · 룩북ON"],
+        en: ["rooftop", "sunset", "mustard", "kurta", "AI Original · LOOKBOOK ON"],
+        ja: ["ルーフトップ", "夕暮れ", "マスタード", "クルタ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1516', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["brown", "black"],
+      palette: ["#544134", "#3C2A1B", "#926D53", "#7C583E"],
+      title: { ko: "눈 내리는 저녁 거리, 캐멀 코트와 크림 스카프", en: "Snowy Evening Street — Camel Coat & Cream Scarf", ja: "雪の降る夕方の街、キャメルのコートとクリームのスカーフ" },
+      caption: {
+        ko: "눈 내리는 저녁 거리, 캐멀 코트와 크림 스카프에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Snowy Evening Street — Camel Coat & Cream Scarf. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の降る夕方の街、キャメルのコートとクリームのスカーフで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["눈", "저녁", "거리", "캐멀", "AI Original · 룩북ON"],
+        en: ["snow", "evening", "street", "camel", "AI Original · LOOKBOOK ON"],
+        ja: ["雪", "夕方", "通り", "キャメル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1517', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#C7BFBB", "#8C5941", "#9A8C84", "#E5DCD6"],
+      title: { ko: "새벽 해변, 화이트 비키니와 서프보드", en: "Dawn Beach — White Bikini & Surfboard", ja: "夜明けのビーチ、白いビキニとサーフボード" },
+      caption: {
+        ko: "새벽 해변, 화이트 비키니와 서프보드의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Dawn Beach — White Bikini & Surfboard. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜明けのビーチ、白いビキニとサーフボードの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["새벽", "해변", "화이트", "비키니와", "AI Original · 룩북ON"],
+        en: ["dawn", "beach", "white", "bikini &", "AI Original · LOOKBOOK ON"],
+        ja: ["夜明け", "ビーチ", "白", "ビキニと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1518', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey", "ivory"],
+      palette: ["#5D4F44", "#C9BEB5", "#7A8282", "#EAE1D9"],
+      title: { ko: "도심 루프탑 풀, 라이트블루 비키니", en: "City Rooftop Pool — Light Blue Bikini", ja: "都会の屋上プール、ライトブルーのビキニ" },
+      caption: {
+        ko: "도심 루프탑 풀, 라이트블루 비키니를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in City Rooftop Pool — Light Blue Bikini. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "都会の屋上プール、ライトブルーのビキニを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도심", "루프탑", "풀", "라이트블루", "AI Original · 룩북ON"],
+        en: ["downtown", "rooftop", "pool", "light blue", "AI Original · LOOKBOOK ON"],
+        ja: ["都心", "ルーフトップ", "プール", "ライトブルー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1519', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "beige", "grey"],
+      palette: ["#41382F", "#A99F92", "#C5C0BA", "#767164"],
+      title: { ko: "비 오는 파스텔 골목, 베이지 트렌치코트와 우산", en: "Rainy Pastel Alley — Beige Trench Coat & Umbrella", ja: "雨のパステルカラーの路地、ベージュのトレンチコートと傘" },
+      caption: {
+        ko: "비 오는 파스텔 골목, 베이지 트렌치코트와 우산에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Rainy Pastel Alley — Beige Trench Coat & Umbrella. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨のパステルカラーの路地、ベージュのトレンチコートと傘で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["비", "파스텔", "골목", "베이지", "AI Original · 룩북ON"],
+        en: ["rain", "pastel", "alley", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["雨", "パステル", "路地", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1520', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#4F4024", "#686843", "#BDB8A7", "#9F916C"],
+      title: { ko: "아말피 레몬 테라스, 플로럴 원피스와 밀짚모자", en: "Amalfi Lemon Terrace — Floral Dress & Straw Hat", ja: "アマルフィのレモンのテラス、花柄ワンピースと麦わら帽子" },
+      caption: {
+        ko: "아말피 레몬 테라스, 플로럴 원피스와 밀짚모자의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Amalfi Lemon Terrace — Floral Dress & Straw Hat. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "アマルフィのレモンのテラス、花柄ワンピースと麦わら帽子の雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["아말피", "레몬", "테라스", "플로럴", "AI Original · 룩북ON"],
+        en: ["amalfi", "lemon", "terrace", "floral", "AI Original · LOOKBOOK ON"],
+        ja: ["アマルフィ", "レモン", "テラス", "花柄", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1521', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "beige", "black", "grey", "green"],
+      palette: ["#422E1E", "#9F9484", "#BCB9B0", "#666154"],
+      title: { ko: "골목 카페 창가, 오트밀 케이블 니트", en: "Alley Cafe Window — Oatmeal Cable Knit", ja: "路地のカフェの窓辺、オートミールのケーブルニット" },
+      caption: {
+        ko: "골목 카페 창가, 오트밀 케이블 니트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Alley Cafe Window — Oatmeal Cable Knit. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "路地のカフェの窓辺、オートミールのケーブルニットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["골목", "카페", "창가", "오트밀", "AI Original · 룩북ON"],
+        en: ["alley", "cafe", "window", "oatmeal", "AI Original · LOOKBOOK ON"],
+        ja: ["路地", "カフェ", "窓辺", "オートミール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1522', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "ivory", "black", "grey"],
+      palette: ["#786048", "#41291A", "#8F7960", "#F6F5F2"],
+      title: { ko: "목장 승마장, 화이트 셔츠와 승마 부츠", en: "Ranch Riding Ground — White Shirt & Riding Boots", ja: "牧場の乗馬場、白いシャツと乗馬ブーツ" },
+      caption: {
+        ko: "목장 승마장, 화이트 셔츠와 승마 부츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Ranch Riding Ground — White Shirt & Riding Boots. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "牧場の乗馬場、白いシャツと乗馬ブーツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["목장", "승마장", "화이트", "셔츠와", "AI Original · 룩북ON"],
+        en: ["ranch", "equestrian yard", "white", "shirt &", "AI Original · LOOKBOOK ON"],
+        ja: ["牧場", "乗馬場", "白", "シャツと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1523', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "black", "grey"],
+      palette: ["#392819", "#AC9889", "#8E6A56", "#6C5E4F"],
+      title: { ko: "이스탄불 발코니, 베이지 플로럴 원피스", en: "Istanbul Balcony — Beige Floral Dress", ja: "イスタンブールのバルコニー、ベージュの花柄ワンピース" },
+      caption: {
+        ko: "이스탄불 발코니, 베이지 플로럴 원피스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Istanbul Balcony — Beige Floral Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "イスタンブールのバルコニー、ベージュの花柄ワンピースの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["이스탄불", "발코니", "베이지", "플로럴", "AI Original · 룩북ON"],
+        en: ["istanbul", "balcony", "beige", "floral", "AI Original · LOOKBOOK ON"],
+        ja: ["イスタンブール", "バルコニー", "ベージュ", "花柄", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1524', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["black", "brown", "grey"],
+      palette: ["#373325", "#6A604A", "#AE9E88", "#887F6D"],
+      title: { ko: "호이안 골목, 화이트 롱 원피스와 자전거", en: "Hoi An Alley — White Long Dress & Bicycle", ja: "ホイアンの路地、白いロングワンピースと自転車" },
+      caption: {
+        ko: "호이안 골목, 화이트 롱 원피스와 자전거를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Hoi An Alley — White Long Dress & Bicycle. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ホイアンの路地、白いロングワンピースと自転車を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호이안", "골목", "화이트", "롱", "AI Original · 룩북ON"],
+        en: ["hoi an", "alley", "white", "long", "AI Original · LOOKBOOK ON"],
+        ja: ["ホイアン", "路地", "白", "ロング", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1525', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "navy", "gold"],
+      palette: ["#223A31", "#08110E", "#B47B5B", "#B47B5B"],
+      title: { ko: "그린 스튜디오, 블랙 비대칭 드레스", en: "Green Studio — Black Asymmetric Dress", ja: "グリーンのスタジオ、黒のアシンメトリードレス" },
+      caption: {
+        ko: "그린 스튜디오, 블랙 비대칭 드레스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Green Studio — Black Asymmetric Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "グリーンのスタジオ、黒のアシンメトリードレスで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["그린", "스튜디오", "블랙", "비대칭", "AI Original · 룩북ON"],
+        en: ["green", "studio", "black", "asymmetric", "AI Original · LOOKBOOK ON"],
+        ja: ["グリーン", "スタジオ", "黒", "アシンメトリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1526', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "grey", "brown"],
+      palette: ["#0C1012", "#8C8D8A", "#252323", "#7A675A"],
+      title: { ko: "그레이 스튜디오, 블랙 터틀넥과 골드 네크리스", en: "Grey Studio — Black Turtleneck & Gold Necklace", ja: "グレーのスタジオ、黒のタートルネックとゴールドのネックレス" },
+      caption: {
+        ko: "그레이 스튜디오, 블랙 터틀넥과 골드 네크리스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Grey Studio — Black Turtleneck & Gold Necklace. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "グレーのスタジオ、黒のタートルネックとゴールドのネックレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["그레이", "스튜디오", "블랙", "터틀넥과", "AI Original · 룩북ON"],
+        en: ["grey", "studio", "black", "turtleneck &", "AI Original · LOOKBOOK ON"],
+        ja: ["グレー", "スタジオ", "黒", "タートルネックと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1527', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#392110", "#998167", "#A2A999", "#674830"],
+      title: { ko: "서점 통로, 민트 가디건과 흰 티", en: "Bookshop Aisle — Mint Cardigan & White Tee", ja: "書店の通路、ミントのカーディガンと白いTシャツ" },
+      caption: {
+        ko: "서점 통로, 민트 가디건과 흰 티를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Bookshop Aisle — Mint Cardigan & White Tee. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "書店の通路、ミントのカーディガンと白いTシャツを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서점", "통로", "민트", "가디건과", "AI Original · 룩북ON"],
+        en: ["bookstore", "aisle", "mint", "cardigan &", "AI Original · LOOKBOOK ON"],
+        ja: ["書店", "通路", "ミント", "カーディガンと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1528', w: 864, h: 1152, cat: 'fashion', season: 'spring',
+      colors: ["black", "brown", "grey"],
+      palette: ["#2A2716", "#9C8B75", "#5E4831", "#73624A"],
+      title: { ko: "서울 꽃집, 크림 니트 가디건", en: "Seoul Flower Shop — Cream Knit Cardigan", ja: "ソウルの花屋、クリームのニットカーディガン" },
+      caption: {
+        ko: "서울 꽃집, 크림 니트 가디건에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Seoul Flower Shop — Cream Knit Cardigan. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ソウルの花屋、クリームのニットカーディガンで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울", "꽃집", "크림", "니트", "AI Original · 룩북ON"],
+        en: ["seoul", "flower shop", "cream", "knit", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウル", "花屋", "クリーム", "ニット", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1529', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown"],
+      palette: ["#1A1B1B", "#8B6C57", "#8B6C57", "#8B6C57"],
+      title: { ko: "도쿄 루프탑 야경, 블랙 터틀넥", en: "Tokyo Rooftop Night View — Black Turtleneck", ja: "東京の屋上からの夜景、黒のタートルネック" },
+      caption: {
+        ko: "도쿄 루프탑 야경, 블랙 터틀넥의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Tokyo Rooftop Night View — Black Turtleneck. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "東京の屋上からの夜景、黒のタートルネックの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도쿄", "루프탑", "야경", "블랙", "AI Original · 룩북ON"],
+        en: ["tokyo", "rooftop", "night view", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["東京", "ルーフトップ", "夜景", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1530', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#7F6B56", "#4B3A29", "#B5AA9E", "#8D897F"],
+      title: { ko: "파리 카페 테라스, 캐멀 블레이저", en: "Paris Cafe Terrace — Camel Blazer", ja: "パリのカフェテラス、キャメルのブレザー" },
+      caption: {
+        ko: "파리 카페 테라스, 캐멀 블레이저를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Paris Cafe Terrace — Camel Blazer. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "パリのカフェテラス、キャメルのブレザーを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["파리", "카페", "테라스", "캐멀", "AI Original · 룩북ON"],
+        en: ["paris", "cafe", "terrace", "camel", "AI Original · LOOKBOOK ON"],
+        ja: ["パリ", "カフェ", "テラス", "キャメル", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1531', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "green"],
+      palette: ["#413521", "#ADAD9C", "#8A8967", "#4F5A3A"],
+      title: { ko: "발리 리조트 인피니티 풀, 테라코타 비키니", en: "Bali Resort Infinity Pool — Terracotta Bikini", ja: "バリのリゾートのインフィニティプール、テラコッタのビキニ" },
+      caption: {
+        ko: "발리 리조트 인피니티 풀, 테라코타 비키니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Bali Resort Infinity Pool — Terracotta Bikini. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バリのリゾートのインフィニティプール、テラコッタのビキニで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["발리", "리조트", "인피니티", "풀", "AI Original · 룩북ON"],
+        en: ["bali", "resort", "infinity", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["バリ", "リゾート", "インフィニティ", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1532', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "ivory", "beige"],
+      palette: ["#8C6653", "#E4D0C6", "#BCA396", "#BCA396"],
+      title: { ko: "바이런베이 해변 노을, 화이트 비키니", en: "Byron Bay Beach Sunset — White Bikini", ja: "バイロンベイのビーチの夕焼け、白いビキニ" },
+      caption: {
+        ko: "바이런베이 해변 노을, 화이트 비키니의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Byron Bay Beach Sunset — White Bikini. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バイロンベイのビーチの夕焼け、白いビキニの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["바이런베이", "해변", "노을", "화이트", "AI Original · 룩북ON"],
+        en: ["byron bay", "beach", "sunset", "white", "AI Original · LOOKBOOK ON"],
+        ja: ["バイロンベイ", "ビーチ", "夕暮れ", "白", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1533', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#B8BBB8", "#45332A", "#A97B62", "#F1EAE2"],
+      title: { ko: "산토리니 풀사이드, 블랙 원피스 수영복", en: "Santorini Poolside — Black One-Piece Swimsuit", ja: "サントリーニのプールサイド、黒のワンピース水着" },
+      caption: {
+        ko: "산토리니 풀사이드, 블랙 원피스 수영복을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Santorini Poolside — Black One-Piece Swimsuit. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "サントリーニのプールサイド、黒のワンピース水着を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["산토리니", "풀사이드", "블랙", "원피스", "AI Original · 룩북ON"],
+        en: ["santorini", "poolside", "black", "one-piece", "AI Original · LOOKBOOK ON"],
+        ja: ["サントリーニ", "プールサイド", "黒", "ワンピース", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1534', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#866852", "#CAC1B5", "#A59686", "#E2DFD7"],
+      title: { ko: "말리부 해변 골든아워, 샌드 비키니", en: "Malibu Beach Golden Hour — Sand Bikini", ja: "マリブのビーチのゴールデンアワー、サンドのビキニ" },
+      caption: {
+        ko: "말리부 해변 골든아워, 샌드 비키니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Malibu Beach Golden Hour — Sand Bikini. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "マリブのビーチのゴールデンアワー、サンドのビキニで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["말리부", "해변", "골든아워", "샌드", "AI Original · 룩북ON"],
+        en: ["malibu", "beach", "golden hour", "sand", "AI Original · LOOKBOOK ON"],
+        ja: ["マリブ", "ビーチ", "ゴールデンアワー", "サンド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1535', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#2A2119", "#A48867", "#8C7152", "#534B37"],
+      title: { ko: "코츠월드 승마장, 네이비 승마 재킷", en: "Cotswolds Riding Ground — Navy Riding Jacket", ja: "コッツウォルズの乗馬場、ネイビーの乗馬ジャケット" },
+      caption: {
+        ko: "코츠월드 승마장, 네이비 승마 재킷의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Cotswolds Riding Ground — Navy Riding Jacket. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "コッツウォルズの乗馬場、ネイビーの乗馬ジャケットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["코츠월드", "승마장", "네이비", "승마", "AI Original · 룩북ON"],
+        en: ["cotswolds", "equestrian yard", "navy", "horseback riding", "AI Original · LOOKBOOK ON"],
+        ja: ["コッツウォルズ", "乗馬場", "ネイビー", "乗馬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1536', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "grey"],
+      palette: ["#C7A88A", "#4D3929", "#A0A9A9", "#A5937D"],
+      title: { ko: "노스쇼어 서핑, 래시가드", en: "North Shore Surfing — Rash Guard", ja: "ノースショアでサーフィン、ラッシュガード" },
+      caption: {
+        ko: "노스쇼어 서핑, 래시가드를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in North Shore Surfing — Rash Guard. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ノースショアでサーフィン、ラッシュガードを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노스쇼어", "서핑", "래시가드", "패션", "AI Original · 룩북ON"],
+        en: ["north shore", "surfing", "rash guard", "fashion", "AI Original · LOOKBOOK ON"],
+        ja: ["ノースショア", "サーフィン", "ラッシュガード", "ファッション", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1537', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "navy", "grey"],
+      palette: ["#4A3926", "#A28A70", "#64503A", "#81674D"],
+      title: { ko: "모스크바 눈길, 화이트 패딩", en: "Moscow Snowy Road — White Puffer", ja: "雪道のモスクワ、白いダウン" },
+      caption: {
+        ko: "모스크바 눈길, 화이트 패딩에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Moscow Snowy Road — White Puffer. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪道のモスクワ、白いダウンで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["모스크바", "눈길", "화이트", "패딩", "AI Original · 룩북ON"],
+        en: ["moscow", "snowy road", "white", "puffer", "AI Original · LOOKBOOK ON"],
+        ja: ["モスクワ", "雪道", "白", "ダウン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1538', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["red", "brown", "ivory"],
+      palette: ["#601E26", "#3E1115", "#E1D9CE", "#9F7961"],
+      title: { ko: "스튜디오 버건디 배경, 아이보리 실크 블레이저", en: "Burgundy Studio — Ivory Silk Blazer", ja: "バーガンディのスタジオ、アイボリーのシルクブレザー" },
+      caption: {
+        ko: "스튜디오 버건디 배경, 아이보리 실크 블레이저의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Burgundy Studio — Ivory Silk Blazer. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バーガンディのスタジオ、アイボリーのシルクブレザーの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "버건디", "아이보리", "실크", "AI Original · 룩북ON"],
+        en: ["studio", "burgundy", "ivory", "silk", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "バーガンディ", "アイボリー", "シルク", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1539', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["red", "black", "brown"],
+      palette: ["#503C36", "#151312", "#785A50", "#3B2720"],
+      title: { ko: "상하이 밤거리, 블랙 레더 트렌치코트", en: "Shanghai Night Street — Black Leather Trench Coat", ja: "上海の夜の街、黒のレザートレンチコート" },
+      caption: {
+        ko: "상하이 밤거리, 블랙 레더 트렌치코트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Shanghai Night Street — Black Leather Trench Coat. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "上海の夜の街、黒のレザートレンチコートを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["상하이", "밤거리", "블랙", "레더", "AI Original · 룩북ON"],
+        en: ["shanghai", "night street", "black", "leather", "AI Original · LOOKBOOK ON"],
+        ja: ["上海", "夜の街", "黒", "レザー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1540', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["black", "brown", "red"],
+      palette: ["#1B241A", "#563A28", "#6B5947", "#9C6B54"],
+      title: { ko: "로마 루프탑 노을, 에메랄드 새틴 드레스", en: "Rome Rooftop Sunset — Emerald Satin Dress", ja: "ローマの屋上の夕暮れ、エメラルドのサテンドレス" },
+      caption: {
+        ko: "로마 루프탑 노을, 에메랄드 새틴 드레스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Rome Rooftop Sunset — Emerald Satin Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ローマの屋上の夕暮れ、エメラルドのサテンドレスで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["로마", "루프탑", "노을", "에메랄드", "AI Original · 룩북ON"],
+        en: ["rome", "rooftop", "sunset", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["ローマ", "ルーフトップ", "夕暮れ", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1541', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#1C140E", "#594334", "#B1A9A1", "#7B7671"],
+      title: { ko: "몬트리올 비 오는 카페, 차콜 니트", en: "Montreal Rainy Cafe — Charcoal Knit", ja: "雨のモントリオールのカフェ、チャコールのニット" },
+      caption: {
+        ko: "몬트리올 비 오는 카페, 차콜 니트의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Montreal Rainy Cafe — Charcoal Knit. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨のモントリオールのカフェ、チャコールのニットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["몬트리올", "비", "카페", "차콜", "AI Original · 룩북ON"],
+        en: ["montreal", "rain", "cafe", "charcoal", "AI Original · LOOKBOOK ON"],
+        ja: ["モントリオール", "雨", "カフェ", "チャコール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1542', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#BEA17F", "#604727", "#F2EFEA", "#8D7657"],
+      title: { ko: "토스카나 밀밭 골든아워, 화이트 린넨 원피스", en: "Tuscany Wheat Field Golden Hour — White Linen Dress", ja: "トスカーナの小麦畑のゴールデンアワー、白いリネンワンピース" },
+      caption: {
+        ko: "토스카나 밀밭 골든아워, 화이트 린넨 원피스를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Tuscany Wheat Field Golden Hour — White Linen Dress. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "トスカーナの小麦畑のゴールデンアワー、白いリネンワンピースを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["토스카나", "밀밭", "골든아워", "화이트", "AI Original · 룩북ON"],
+        en: ["tuscany", "wheat field", "golden hour", "white", "AI Original · LOOKBOOK ON"],
+        ja: ["トスカーナ", "小麦畑", "ゴールデンアワー", "白", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1543', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#352F24", "#C2B5A9", "#76624E", "#9B8D7C"],
+      title: { ko: "암스테르담 운하 다리, 그레이 울 코트", en: "Amsterdam Canal Bridge — Grey Wool Coat", ja: "アムステルダムの運河の橋、グレーのウールコート" },
+      caption: {
+        ko: "암스테르담 운하 다리, 그레이 울 코트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Amsterdam Canal Bridge — Grey Wool Coat. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "アムステルダムの運河の橋、グレーのウールコートで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["암스테르담", "운하", "다리", "그레이", "AI Original · 룩북ON"],
+        en: ["amsterdam", "canal", "bridge", "grey", "AI Original · LOOKBOOK ON"],
+        ja: ["アムステルダム", "運河", "橋", "グレー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1544', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "grey"],
+      palette: ["#393523", "#948376", "#AE998B", "#7D6E60"],
+      title: { ko: "방콕 탈랏노이 골목, 핑크 미디 원피스", en: "Bangkok Talat Noi Alley — Pink Midi Dress", ja: "バンコクのタラートノイの路地、ピンクのミディワンピース" },
+      caption: {
+        ko: "방콕 탈랏노이 골목, 핑크 미디 원피스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Bangkok Talat Noi Alley — Pink Midi Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バンコクのタラートノイの路地、ピンクのミディワンピースの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["방콕", "탈랏노이", "골목", "핑크", "AI Original · 룩북ON"],
+        en: ["bangkok", "talat noi", "alley", "pink", "AI Original · LOOKBOOK ON"],
+        ja: ["バンコク", "タラートノイ", "路地", "ピンク", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1545', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["grey", "beige", "brown"],
+      palette: ["#7D726C", "#D3BCA6", "#664434", "#A17B66"],
+      title: { ko: "과나후아토 골목, 러스트 린넨 셔츠", en: "Guanajuato Alley — Rust Linen Shirt", ja: "グアナファトの路地、ラストのリネンシャツ" },
+      caption: {
+        ko: "과나후아토 골목, 러스트 린넨 셔츠를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Guanajuato Alley — Rust Linen Shirt. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "グアナファトの路地、ラストのリネンシャツを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["과나후아토", "골목", "러스트", "린넨", "AI Original · 룩북ON"],
+        en: ["guanajuato", "alley", "rust", "linen", "AI Original · LOOKBOOK ON"],
+        ja: ["グアナファト", "路地", "ラスト", "リネン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1546', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "beige"],
+      palette: ["#94653E", "#402717", "#744A2D", "#CAA275"],
+      title: { ko: "스튜디오 오커 배경, 골드 실크 원숄더", en: "Ochre Studio — Gold Silk One-Shoulder", ja: "オーカーのスタジオ、ゴールドのシルクのワンショルダー" },
+      caption: {
+        ko: "스튜디오 오커 배경, 골드 실크 원숄더에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Ochre Studio — Gold Silk One-Shoulder. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "オーカーのスタジオ、ゴールドのシルクのワンショルダーで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "오커", "골드", "실크", "AI Original · 룩북ON"],
+        en: ["studio", "ochre", "gold", "silk", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "オーカー", "ゴールド", "シルク", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1547', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "black", "navy", "grey"],
+      palette: ["#18140F", "#4A3A24", "#665338", "#B5967B"],
+      title: { ko: "아테네 플라카 밤골목, 아이보리 실크 블라우스", en: "Athens Plaka Night Alley — Ivory Silk Blouse", ja: "アテネのプラカの夜の路地、アイボリーのシルクブラウス" },
+      caption: {
+        ko: "아테네 플라카 밤골목, 아이보리 실크 블라우스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Athens Plaka Night Alley — Ivory Silk Blouse. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "アテネのプラカの夜の路地、アイボリーのシルクブラウスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["아테네", "플라카", "밤골목", "아이보리", "AI Original · 룩북ON"],
+        en: ["athens", "plaka", "night alley", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["アテネ", "プラカ", "夜の路地", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1548', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "green", "black", "grey"],
+      palette: ["#3F301A", "#4D5A34", "#97A78B", "#8D6040"],
+      title: { ko: "열대 리조트 풀사이드 수영복 화보, 크림 비키니와 테라코타 사롱", en: "Tropical Resort Poolside Swim Editorial — Cream Bikini & Terracotta Sarong", ja: "トロピカルリゾートのプールサイドの水着ルック、クリームのビキニとテラコッタのサロン" },
+      caption: {
+        ko: "열대 리조트 풀사이드 수영복 화보, 크림 비키니와 테라코타 사롱을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Tropical Resort Poolside Swim Editorial — Cream Bikini & Terracotta Sarong. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "トロピカルリゾートのプールサイドの水着ルック、クリームのビキニとテラコッタのサロンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["열대", "리조트", "풀사이드", "수영복", "AI Original · 룩북ON"],
+        en: ["tropical", "resort", "poolside", "swimsuit", "AI Original · LOOKBOOK ON"],
+        ja: ["熱帯", "リゾート", "プールサイド", "水着", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1549', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#B49E8C", "#896855", "#C9B9AB", "#EEE0CF"],
+      title: { ko: "노을 해변 수영복 화보, 올리브 비키니와 화이트 린넨 셔츠", en: "Sunset Beach Swim Editorial — Olive Bikini & White Linen Shirt", ja: "夕焼けのビーチの水着ルック、オリーブのビキニと白いリネンシャツ" },
+      caption: {
+        ko: "노을 해변 수영복 화보, 올리브 비키니와 화이트 린넨 셔츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Sunset Beach Swim Editorial — Olive Bikini & White Linen Shirt. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕焼けのビーチの水着ルック、オリーブのビキニと白いリネンシャツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["노을", "해변", "수영복", "올리브", "AI Original · 룩북ON"],
+        en: ["sunset", "beach", "swimsuit", "olive", "AI Original · LOOKBOOK ON"],
+        ja: ["夕暮れ", "ビーチ", "水着", "オリーブ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1550', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "blue", "ivory"],
+      palette: ["#745E54", "#B6D1DE", "#E0E8ED", "#E4D5C5"],
+      title: { ko: "호텔 루프탑 인피니티 풀 수영복 화보, 더스티로즈 원피스 수영복", en: "Hotel Rooftop Infinity Pool Swim Editorial — Dusty Rose One-Piece", ja: "ホテルの屋上のインフィニティプールの水着ルック、ダスティローズのワンピース水着" },
+      caption: {
+        ko: "호텔 루프탑 인피니티 풀 수영복 화보, 더스티로즈 원피스 수영복의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Hotel Rooftop Infinity Pool Swim Editorial — Dusty Rose One-Piece. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ホテルの屋上のインフィニティプールの水着ルック、ダスティローズのワンピース水着の雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호텔", "루프탑", "인피니티", "풀", "AI Original · 룩북ON"],
+        en: ["hotel", "rooftop", "infinity", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["ホテル", "ルーフトップ", "インフィニティ", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1551', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#462F1D", "#977C5F", "#7E553C", "#BFAC97"],
+      title: { ko: "비치클럽 노을 수영복 화보, 블랙 비키니와 크로셰 커버업", en: "Beach Club Sunset Swim Editorial — Black Bikini & Crochet Cover-up", ja: "ビーチクラブの夕暮れの水着ルック、黒のビキニとクロシェのカバーアップ" },
+      caption: {
+        ko: "비치클럽 노을 수영복 화보, 블랙 비키니와 크로셰 커버업을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Beach Club Sunset Swim Editorial — Black Bikini & Crochet Cover-up. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ビーチクラブの夕暮れの水着ルック、黒のビキニとクロシェのカバーアップを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["비치클럽", "노을", "수영복", "블랙", "AI Original · 룩북ON"],
+        en: ["beach club", "sunset", "swimsuit", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["ビーチクラブ", "夕暮れ", "水着", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1552', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["red", "black", "brown", "navy", "grey"],
+      palette: ["#5E4A45", "#1B1A1C", "#382D2B", "#876B66"],
+      title: { ko: "서울 네온 야시장 골목 밤, 블랙 레더 재킷", en: "Seoul Neon Night Market Alley — Black Leather Jacket", ja: "ソウルのネオンの夜市の路地、黒のレザージャケット" },
+      caption: {
+        ko: "서울 네온 야시장 골목 밤, 블랙 레더 재킷에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Seoul Neon Night Market Alley — Black Leather Jacket. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ソウルのネオンの夜市の路地、黒のレザージャケットで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울", "네온", "야시장", "골목", "AI Original · 룩북ON"],
+        en: ["seoul", "neon", "night market", "alley", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウル", "ネオン", "夜市", "路地", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1553', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["blue", "black", "brown"],
+      palette: ["#45688E", "#171E1D", "#31312D", "#BD8664"],
+      title: { ko: "도심 루프탑 블루아워, 에메랄드 새틴 슬립드레스", en: "City Rooftop Blue Hour — Emerald Satin Slip Dress", ja: "都会の屋上のブルーアワー、エメラルドのサテンスリップドレス" },
+      caption: {
+        ko: "도심 루프탑 블루아워, 에메랄드 새틴 슬립드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of City Rooftop Blue Hour — Emerald Satin Slip Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "都会の屋上のブルーアワー、エメラルドのサテンスリップドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도심", "루프탑", "블루아워", "에메랄드", "AI Original · 룩북ON"],
+        en: ["downtown", "rooftop", "blue hour", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["都心", "ルーフトップ", "ブルーアワー", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1554', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black"],
+      palette: ["#24150C", "#62432C", "#7E634C", "#C2B7AD"],
+      title: { ko: "로마 카페 창가 아침, 캐멀 캐시미어 니트", en: "Rome Cafe Window Morning — Camel Cashmere Knit", ja: "朝のローマのカフェの窓辺、キャメルのカシミアニット" },
+      caption: {
+        ko: "로마 카페 창가 아침, 캐멀 캐시미어 니트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Rome Cafe Window Morning — Camel Cashmere Knit. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のローマのカフェの窓辺、キャメルのカシミアニットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["로마", "카페", "창가", "아침", "AI Original · 룩북ON"],
+        en: ["rome", "cafe", "window", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["ローマ", "カフェ", "窓辺", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1555', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["navy", "brown", "black", "grey"],
+      palette: ["#141921", "#805C3D", "#A67E5A", "#563923"],
+      title: { ko: "도쿄 오래된 서점, 네이비 니트와 안경", en: "Tokyo Old Bookshop — Navy Knit & Glasses", ja: "東京の古い書店、ネイビーのニットと眼鏡" },
+      caption: {
+        ko: "도쿄 오래된 서점, 네이비 니트와 안경에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Tokyo Old Bookshop — Navy Knit & Glasses. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "東京の古い書店、ネイビーのニットと眼鏡で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도쿄", "서점", "네이비", "니트와", "AI Original · 룩북ON"],
+        en: ["tokyo", "bookstore", "navy", "knit &", "AI Original · LOOKBOOK ON"],
+        ja: ["東京", "書店", "ネイビー", "ニットと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1556', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "grey", "black"],
+      palette: ["#9A7D57", "#291F17", "#825D3D", "#574F39"],
+      title: { ko: "영국 시골 승마장, 네이비 트위드 라이딩 재킷", en: "English Countryside Riding Ground — Navy Tweed Riding Jacket", ja: "イギリスの田園の乗馬場、ネイビーのツイードのライディングジャケット" },
+      caption: {
+        ko: "영국 시골 승마장, 네이비 트위드 라이딩 재킷의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of English Countryside Riding Ground — Navy Tweed Riding Jacket. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "イギリスの田園の乗馬場、ネイビーのツイードのライディングジャケットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["영국", "시골", "승마장", "네이비", "AI Original · 룩북ON"],
+        en: ["england", "countryside", "equestrian yard", "navy", "AI Original · LOOKBOOK ON"],
+        ja: ["イギリス", "田園", "乗馬場", "ネイビー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1557', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["beige", "black", "grey"],
+      palette: ["#C1BEB9", "#343030", "#81847E", "#A49A90"],
+      title: { ko: "새벽 해변 서핑, 웻슈트와 서핑보드", en: "Dawn Beach Surfing — Wetsuit & Surfboard", ja: "夜明けのビーチでサーフィン、ウェットスーツとサーフボード" },
+      caption: {
+        ko: "새벽 해변 서핑, 웻슈트와 서핑보드를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Dawn Beach Surfing — Wetsuit & Surfboard. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜明けのビーチでサーフィン、ウェットスーツとサーフボードを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["새벽", "해변", "서핑", "웻슈트와", "AI Original · 룩북ON"],
+        en: ["dawn", "beach", "surfing", "wetsuit &", "AI Original · LOOKBOOK ON"],
+        ja: ["夜明け", "ビーチ", "サーフィン", "ウェットスーツと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1558', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["brown", "grey", "beige", "red"],
+      palette: ["#450D13", "#917E7B", "#B6BDD1", "#76564C"],
+      title: { ko: "눈 내리는 베르겐 거리, 레드 울 코트와 니트 비니", en: "Snowy Bergen Street — Red Wool Coat & Knit Beanie", ja: "雪の降るベルゲンの街、赤いウールコートとニットビーニー" },
+      caption: {
+        ko: "눈 내리는 베르겐 거리, 레드 울 코트와 니트 비니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Snowy Bergen Street — Red Wool Coat & Knit Beanie. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の降るベルゲンの街、赤いウールコートとニットビーニーで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["눈", "베르겐", "거리", "레드", "AI Original · 룩북ON"],
+        en: ["snow", "bergen", "street", "red", "AI Original · LOOKBOOK ON"],
+        ja: ["雪", "ベルゲン", "通り", "レッド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1559', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "black", "red", "gold"],
+      palette: ["#3F2B1D", "#D1B89C", "#A4774C", "#C09A6F"],
+      title: { ko: "스튜디오 뷰티 화보, 머스터드 실크 블라우스", en: "Studio Beauty Editorial — Mustard Silk Blouse", ja: "スタジオのビューティールック、マスタードのシルクブラウス" },
+      caption: {
+        ko: "스튜디오 뷰티 화보, 머스터드 실크 블라우스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Studio Beauty Editorial — Mustard Silk Blouse. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "スタジオのビューティールック、マスタードのシルクブラウスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "뷰티", "머스터드", "실크", "AI Original · 룩북ON"],
+        en: ["studio", "beauty", "mustard", "silk", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "ビューティー", "マスタード", "シルク", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1560', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#A09381", "#5E503F", "#B1AA9E", "#D7D2CC"],
+      title: { ko: "하노이 현대 갤러리, 세이지 린넨 원피스", en: "Hanoi Contemporary Gallery — Sage Linen Dress", ja: "ハノイの現代ギャラリー、セージのリネンワンピース" },
+      caption: {
+        ko: "하노이 현대 갤러리, 세이지 린넨 원피스를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Hanoi Contemporary Gallery — Sage Linen Dress. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ハノイの現代ギャラリー、セージのリネンワンピースを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["하노이", "현대", "갤러리", "세이지", "AI Original · 룩북ON"],
+        en: ["hanoi", "contemporary", "gallery", "sage", "AI Original · LOOKBOOK ON"],
+        ja: ["ハノイ", "現代", "ギャラリー", "セージ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1561', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["red", "brown", "black", "grey"],
+      palette: ["#4E2214", "#B18E6C", "#A1764A", "#8E5427"],
+      title: { ko: "가을 공원 산책, 러스트 코트와 플레이드 스카프", en: "Autumn Park Walk — Rust Coat & Plaid Scarf", ja: "秋の公園の散歩、ラストのコートとチェックのスカーフ" },
+      caption: {
+        ko: "가을 공원 산책, 러스트 코트와 플레이드 스카프에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Autumn Park Walk — Rust Coat & Plaid Scarf. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋の公園の散歩、ラストのコートとチェックのスカーフで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["가을", "공원", "산책", "러스트", "AI Original · 룩북ON"],
+        en: ["autumn", "park", "walk", "rust", "AI Original · LOOKBOOK ON"],
+        ja: ["秋", "公園", "散歩", "ラスト", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1562', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ["beige", "black", "brown"],
+      palette: ["#978C80", "#4A4337", "#B6AB9D", "#857364"],
+      title: { ko: "암스테르담 운하 꽃시장 아침, 데님 재킷과 화이트 원피스", en: "Amsterdam Canal Flower Market Morning — Denim Jacket & White Dress", ja: "朝のアムステルダムの運河の花市場、デニムジャケットと白いワンピース" },
+      caption: {
+        ko: "암스테르담 운하 꽃시장 아침, 데님 재킷과 화이트 원피스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Amsterdam Canal Flower Market Morning — Denim Jacket & White Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のアムステルダムの運河の花市場、デニムジャケットと白いワンピースの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["암스테르담", "운하", "꽃시장", "아침", "AI Original · 룩북ON"],
+        en: ["amsterdam", "canal", "flower market", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["アムステルダム", "運河", "花市場", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1563', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "black", "grey"],
+      palette: ["#34271A", "#9F8871", "#6A533E", "#BDAC9C"],
+      title: { ko: "햇살 드는 도예 공방, 린넨 셔츠와 앞치마", en: "Sunlit Pottery Workshop — Linen Shirt & Apron", ja: "日差しの入る陶芸工房、リネンシャツとエプロン" },
+      caption: {
+        ko: "햇살 드는 도예 공방, 린넨 셔츠와 앞치마를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Sunlit Pottery Workshop — Linen Shirt & Apron. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "日差しの入る陶芸工房、リネンシャツとエプロンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["햇살", "드는", "도예", "공방", "AI Original · 룩북ON"],
+        en: ["sunlight", "streaming", "pottery", "workshop", "AI Original · LOOKBOOK ON"],
+        ja: ["日差し", "差す", "陶芸", "工房", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1564', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["beige", "brown", "grey"],
+      palette: ["#BCA284", "#524238", "#CCB69D", "#736C64"],
+      title: { ko: "상파울루 그래피티 골목 낮, 버터옐로 원피스", en: "Sao Paulo Graffiti Alley by Day — Butter Yellow Dress", ja: "昼のサンパウロのグラフィティの路地、バターローのワンピース" },
+      caption: {
+        ko: "상파울루 그래피티 골목 낮, 버터옐로 원피스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Sao Paulo Graffiti Alley by Day — Butter Yellow Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "昼のサンパウロのグラフィティの路地、バターローのワンピースで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["상파울루", "그래피티", "골목", "낮", "AI Original · 룩북ON"],
+        en: ["sao paulo", "graffiti", "alley", "daytime", "AI Original · LOOKBOOK ON"],
+        ja: ["サンパウロ", "グラフィティ", "路地", "昼", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1565', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "green", "brown"],
+      palette: ["#262917", "#78815C", "#635F41", "#455431"],
+      title: { ko: "뭔나르 차밭 아침, 아이보리 핸드룸 사리", en: "Munnar Tea Plantation Morning — Ivory Handloom Sari", ja: "朝のムンナルの茶畑、アイボリーのハンドルームサリー" },
+      caption: {
+        ko: "뭔나르 차밭 아침, 아이보리 핸드룸 사리의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Munnar Tea Plantation Morning — Ivory Handloom Sari. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のムンナルの茶畑、アイボリーのハンドルームサリーの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["뭔나르", "차밭", "아침", "아이보리", "AI Original · 룩북ON"],
+        en: ["munnar", "tea plantation", "morning", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["ムンナル", "茶畑", "朝", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1566', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "grey", "ivory"],
+      palette: ["#131818", "#524E43", "#6E706D", "#DAD4CB"],
+      title: { ko: "콘크리트 갤러리 중정, 차콜 핀스트라이프 블레이저", en: "Concrete Gallery Courtyard — Charcoal Pinstripe Blazer", ja: "コンクリートのギャラリーの中庭、チャコールのピンストライプブレザー" },
+      caption: {
+        ko: "콘크리트 갤러리 중정, 차콜 핀스트라이프 블레이저를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Concrete Gallery Courtyard — Charcoal Pinstripe Blazer. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "コンクリートのギャラリーの中庭、チャコールのピンストライプブレザーを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["콘크리트", "갤러리", "중정", "차콜", "AI Original · 룩북ON"],
+        en: ["concrete", "gallery", "courtyard", "charcoal", "AI Original · LOOKBOOK ON"],
+        ja: ["コンクリート", "ギャラリー", "中庭", "チャコール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1567', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#16120D", "#7B604E", "#60493A", "#A78164"],
+      title: { ko: "치앙마이 야시장 밤, 플라워 미디 드레스와 랜턴", en: "Chiang Mai Night Market at Night — Floral Midi Dress & Lantern", ja: "夜のチェンマイの夜市、花柄のミディワンピースとランタン" },
+      caption: {
+        ko: "치앙마이 야시장 밤, 플라워 미디 드레스와 랜턴에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Chiang Mai Night Market at Night — Floral Midi Dress & Lantern. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜のチェンマイの夜市、花柄のミディワンピースとランタンで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["치앙마이", "야시장", "밤", "플라워", "AI Original · 룩북ON"],
+        en: ["chiang mai", "night market", "night", "flower", "AI Original · LOOKBOOK ON"],
+        ja: ["チェンマイ", "夜市", "夜", "フラワー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1568', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey", "red"],
+      palette: ["#60472C", "#B49D83", "#CDBAA4", "#AC7757"],
+      title: { ko: "팜스프링스 미드센추리 리조트 풀사이드, 세이지 그린 비키니", en: "Palm Springs Midcentury Resort Poolside — Sage Green Bikini", ja: "パームスプリングスの中世リゾートのプールサイド、セージグリーンのビキニ" },
+      caption: {
+        ko: "팜스프링스 미드센추리 리조트 풀사이드, 세이지 그린 비키니의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Palm Springs Midcentury Resort Poolside — Sage Green Bikini. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "パームスプリングスの中世リゾートのプールサイド、セージグリーンのビキニの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["팜스프링스", "미드센추리", "리조트", "풀사이드", "AI Original · 룩북ON"],
+        en: ["palm springs", "midcentury", "resort", "poolside", "AI Original · LOOKBOOK ON"],
+        ja: ["パームスプリングス", "ミッドセンチュリー", "リゾート", "プールサイド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1569', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "ivory"],
+      palette: ["#7A5A43", "#F1D8BA", "#B99B81", "#D6BCA2"],
+      title: { ko: "브라질 북동부 노을 해변, 아이보리 크로셰 비키니와 시어 사롱", en: "Northeast Brazil Sunset Beach — Ivory Crochet Bikini & Sheer Sarong", ja: "ブラジル北東部の夕焼けのビーチ、アイボリーのクロシェのビキニとシアーのサロン" },
+      caption: {
+        ko: "브라질 북동부 노을 해변, 아이보리 크로셰 비키니와 시어 사롱을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Northeast Brazil Sunset Beach — Ivory Crochet Bikini & Sheer Sarong. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ブラジル北東部の夕焼けのビーチ、アイボリーのクロシェのビキニとシアーのサロンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["브라질", "북동부", "노을", "해변", "AI Original · 룩북ON"],
+        en: ["brazil", "northeast", "sunset", "beach", "AI Original · LOOKBOOK ON"],
+        ja: ["ブラジル", "北東部", "夕暮れ", "ビーチ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1570', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "black", "pink", "red"],
+      palette: ["#412F24", "#BBC7D0", "#9F7359", "#BDA696"],
+      title: { ko: "코트다쥐르 비치클럽, 블랙 비키니와 화이트 린넨 셔츠", en: "Cote d Azur Beach Club — Black Bikini & White Linen Shirt", ja: "コートダジュールのビーチクラブ、黒のビキニと白いリネンシャツ" },
+      caption: {
+        ko: "코트다쥐르 비치클럽, 블랙 비키니와 화이트 린넨 셔츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Cote d Azur Beach Club — Black Bikini & White Linen Shirt. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "コートダジュールのビーチクラブ、黒のビキニと白いリネンシャツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["코트다쥐르", "비치클럽", "블랙", "비키니와", "AI Original · 룩북ON"],
+        en: ["côte d'azur", "beach club", "black", "bikini &", "AI Original · LOOKBOOK ON"],
+        ja: ["コート・ダジュール", "ビーチクラブ", "黒", "ビキニと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1571', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "grey", "ivory", "blue"],
+      palette: ["#5D4835", "#797F78", "#C5D3DF", "#8AA6B0"],
+      title: { ko: "타오르미나 절벽 인피니티 풀, 올리브 그린 비키니", en: "Taormina Cliff Infinity Pool — Olive Green Bikini", ja: "タオルミーナの崖のインフィニティプール、オリーブグリーンのビキニ" },
+      caption: {
+        ko: "타오르미나 절벽 인피니티 풀, 올리브 그린 비키니의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Taormina Cliff Infinity Pool — Olive Green Bikini. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "タオルミーナの崖のインフィニティプール、オリーブグリーンのビキニの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["타오르미나", "절벽", "인피니티", "풀", "AI Original · 룩북ON"],
+        en: ["taormina", "cliff", "infinity", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["タオルミーナ", "崖", "インフィニティ", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1572', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "black", "green"],
+      palette: ["#ABA498", "#43331F", "#C6C2BA", "#706856"],
+      title: { ko: "서울 한남동 카페 창가 비 오는 오후, 크림 케이블 니트", en: "Seoul Hannam-dong Cafe Window on a Rainy Afternoon — Cream Cable Knit", ja: "雨の午後のソウル漢南洞のカフェの窓辺、クリームのケーブルニット" },
+      caption: {
+        ko: "서울 한남동 카페 창가 비 오는 오후, 크림 케이블 니트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Seoul Hannam-dong Cafe Window on a Rainy Afternoon — Cream Cable Knit. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨の午後のソウル漢南洞のカフェの窓辺、クリームのケーブルニットを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울", "한남동", "카페", "창가", "AI Original · 룩북ON"],
+        en: ["seoul", "hannam-dong", "cafe", "window", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウル", "漢南洞", "カフェ", "窓辺", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1573', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "navy", "grey"],
+      palette: ["#121310", "#6A5549", "#312F2D", "#A78C7E"],
+      title: { ko: "도쿄 시부야 밤 골목 네온, 블랙 새틴 슬립과 차콜 블레이저", en: "Tokyo Shibuya Night Alley Neon — Black Satin Slip & Charcoal Blazer", ja: "東京渋谷の夜の路地のネオン、黒のサテンスリップとチャコールのブレザー" },
+      caption: {
+        ko: "도쿄 시부야 밤 골목 네온, 블랙 새틴 슬립과 차콜 블레이저에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Tokyo Shibuya Night Alley Neon — Black Satin Slip & Charcoal Blazer. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "東京渋谷の夜の路地のネオン、黒のサテンスリップとチャコールのブレザーで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도쿄", "시부야", "밤", "골목", "AI Original · 룩북ON"],
+        en: ["tokyo", "shibuya", "night", "alley", "AI Original · LOOKBOOK ON"],
+        ja: ["東京", "渋谷", "夜", "路地", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1574', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "red"],
+      palette: ["#3E3E45", "#1A2028", "#685A55", "#65151B"],
+      title: { ko: "충칭 루프탑 야경, 레드 실크 슬립 드레스", en: "Chongqing Rooftop Night View — Red Silk Slip Dress", ja: "重慶の屋上からの夜景、赤いシルクのスリップドレス" },
+      caption: {
+        ko: "충칭 루프탑 야경, 레드 실크 슬립 드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Chongqing Rooftop Night View — Red Silk Slip Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "重慶の屋上からの夜景、赤いシルクのスリップドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["충칭", "루프탑", "야경", "레드", "AI Original · 룩북ON"],
+        en: ["chongqing", "rooftop", "night view", "red", "AI Original · LOOKBOOK ON"],
+        ja: ["重慶", "ルーフトップ", "夜景", "レッド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1575', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#7C6037", "#49351E", "#AE9072", "#8C7550"],
+      title: { ko: "런던 리치먼드 공원 가을 산책, 트렌치코트와 타탄 스카프", en: "London Richmond Park Autumn Walk — Trench Coat & Tartan Scarf", ja: "秋のロンドン・リッチモンド公園の散歩、トレンチコートとタータンスカーフ" },
+      caption: {
+        ko: "런던 리치먼드 공원 가을 산책, 트렌치코트와 타탄 스카프를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in London Richmond Park Autumn Walk — Trench Coat & Tartan Scarf. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋のロンドン・リッチモンド公園の散歩、トレンチコートとタータンスカーフを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["런던", "리치먼드", "공원", "가을", "AI Original · 룩북ON"],
+        en: ["london", "richmond", "park", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["ロンドン", "リッチモンド", "公園", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1576', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "beige", "brown"],
+      palette: ["#1C1C1A", "#BDAF9D", "#998B7B", "#454440"],
+      title: { ko: "파리 아파트 발코니 아침, 블랙 캐시미어 터틀넥", en: "Paris Apartment Balcony Morning — Black Cashmere Turtleneck", ja: "朝のパリのアパートのバルコニー、黒のカシミアタートルネック" },
+      caption: {
+        ko: "파리 아파트 발코니 아침, 블랙 캐시미어 터틀넥에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Paris Apartment Balcony Morning — Black Cashmere Turtleneck. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のパリのアパートのバルコニー、黒のカシミアタートルネックで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["파리", "아파트", "발코니", "아침", "AI Original · 룩북ON"],
+        en: ["paris", "apartment", "balcony", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["パリ", "アパート", "バルコニー", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1577', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "black", "ivory"],
+      palette: ["#71684B", "#302C1D", "#5C503B", "#D8DDE2"],
+      title: { ko: "스코틀랜드 하이랜드 안개 낀 성터, 캐멀 트렌치코트", en: "Scottish Highlands Misty Castle Ruins — Camel Trench Coat", ja: "霧のスコットランドハイランドの城跡、キャメルのトレンチコート" },
+      caption: {
+        ko: "스코틀랜드 하이랜드 안개 낀 성터, 캐멀 트렌치코트의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Scottish Highlands Misty Castle Ruins — Camel Trench Coat. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "霧のスコットランドハイランドの城跡、キャメルのトレンチコートの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스코틀랜드", "하이랜드", "안개", "낀", "AI Original · 룩북ON"],
+        en: ["scotland", "highlands", "mist", "misty", "AI Original · LOOKBOOK ON"],
+        ja: ["スコットランド", "ハイランド", "霧", "霧の", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1578', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "grey", "navy"],
+      palette: ["#605A4E", "#938060", "#42382D", "#B09D75"],
+      title: { ko: "베르겐 비 온 뒤 컬러 하우스 골목, 옐로 레인코트", en: "Bergen After-Rain Colorful Houses Alley — Yellow Raincoat", ja: "雨上がりのベルゲンのカラフルな家並みの路地、黄色いレインコート" },
+      caption: {
+        ko: "베르겐 비 온 뒤 컬러 하우스 골목, 옐로 레인코트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Bergen After-Rain Colorful Houses Alley — Yellow Raincoat. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨上がりのベルゲンのカラフルな家並みの路地、黄色いレインコートを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["베르겐", "비", "온", "뒤", "AI Original · 룩북ON"],
+        en: ["bergen", "rain", "fallen", "after", "AI Original · LOOKBOOK ON"],
+        ja: ["ベルゲン", "雨", "降った", "後", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1579', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#C9BCAD", "#3F2F1F", "#967E66", "#E6E2DC"],
+      title: { ko: "에리세이라 새벽 해변 서핑, 웻슈트와 서프보드", en: "Ericeira Dawn Beach Surfing — Wetsuit & Surfboard", ja: "夜明けのエリセイラのビーチでサーフィン、ウェットスーツとサーフボード" },
+      caption: {
+        ko: "에리세이라 새벽 해변 서핑, 웻슈트와 서프보드에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Ericeira Dawn Beach Surfing — Wetsuit & Surfboard. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜明けのエリセイラのビーチでサーフィン、ウェットスーツとサーフボードで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["에리세이라", "새벽", "해변", "서핑", "AI Original · 룩북ON"],
+        en: ["ericeira", "dawn", "beach", "surfing", "AI Original · LOOKBOOK ON"],
+        ja: ["エリセイラ", "夜明け", "ビーチ", "サーフィン", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1580', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["red", "black", "brown"],
+      palette: ["#76625C", "#161C1A", "#554138", "#987A6D"],
+      title: { ko: "오데사 오페라 하우스 광장 황혼, 에메랄드 벨벳 드레스", en: "Odessa Opera House Square at Twilight — Emerald Velvet Dress", ja: "夕暮れのオデーサのオペラハウス広場、エメラルドのベルベットドレス" },
+      caption: {
+        ko: "오데사 오페라 하우스 광장 황혼, 에메랄드 벨벳 드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Odessa Opera House Square at Twilight — Emerald Velvet Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れのオデーサのオペラハウス広場、エメラルドのベルベットドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["오데사", "오페라", "하우스", "광장", "AI Original · 룩북ON"],
+        en: ["odessa", "opera", "house", "square", "AI Original · LOOKBOOK ON"],
+        ja: ["オデーサ", "オペラ", "ハウス", "広場", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1581', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "grey", "beige"],
+      palette: ["#2C161D", "#7A7378", "#5F5759", "#9A949A"],
+      title: { ko: "퀘벡 구시가 눈 내린 저녁, 레드 울 코트와 베레모", en: "Quebec Old Town Snowy Evening — Red Wool Coat & Beret", ja: "雪の降る夕方のケベック旧市街、赤いウールコートとベレー帽" },
+      caption: {
+        ko: "퀘벡 구시가 눈 내린 저녁, 레드 울 코트와 베레모를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Quebec Old Town Snowy Evening — Red Wool Coat & Beret. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の降る夕方のケベック旧市街、赤いウールコートとベレー帽を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["퀘벡", "구시가", "눈", "저녁", "AI Original · 룩북ON"],
+        en: ["quebec", "old town", "snow", "evening", "AI Original · LOOKBOOK ON"],
+        ja: ["ケベック", "旧市街", "雪", "夕方", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1582', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#342815", "#877253", "#50472D", "#A49271"],
+      title: { ko: "트빌리시 구시가 발코니 오후, 플로럴 쉬폰 원피스", en: "Tbilisi Old Town Balcony Afternoon — Floral Chiffon Dress", ja: "午後のトビリシ旧市街のバルコニー、花柄シフォンワンピース" },
+      caption: {
+        ko: "트빌리시 구시가 발코니 오후, 플로럴 쉬폰 원피스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Tbilisi Old Town Balcony Afternoon — Floral Chiffon Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "午後のトビリシ旧市街のバルコニー、花柄シフォンワンピースで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["트빌리시", "구시가", "발코니", "오후", "AI Original · 룩북ON"],
+        en: ["tbilisi", "old town", "balcony", "afternoon", "AI Original · LOOKBOOK ON"],
+        ja: ["トビリシ", "旧市街", "バルコニー", "午後", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1583', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#755A42", "#22180E", "#593F29", "#957B61"],
+      title: { ko: "더블린 헌책방, 오트밀 니트와 라운드 안경", en: "Dublin Bookshop — Oatmeal Knit & Round Glasses", ja: "ダブリンの古書店、オートミールのニットと丸眼鏡" },
+      caption: {
+        ko: "더블린 헌책방, 오트밀 니트와 라운드 안경의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Dublin Bookshop — Oatmeal Knit & Round Glasses. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ダブリンの古書店、オートミールのニットと丸眼鏡の雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["더블린", "헌책방", "오트밀", "니트와", "AI Original · 룩북ON"],
+        en: ["dublin", "used bookshop", "oatmeal", "knit &", "AI Original · LOOKBOOK ON"],
+        ja: ["ダブリン", "古本屋", "オートミール", "ニットと", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1584', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "black", "gold", "grey"],
+      palette: ["#372917", "#D5A15E", "#A77F5F", "#896043"],
+      title: { ko: "카르타헤나 식민지 골목 발코니, 옐로 린넨 원피스", en: "Cartagena Colonial Alley Balcony — Yellow Linen Dress", ja: "カルタヘナの植民地時代の路地のバルコニー、黄色いリネンワンピース" },
+      caption: {
+        ko: "카르타헤나 식민지 골목 발코니, 옐로 린넨 원피스를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Cartagena Colonial Alley Balcony — Yellow Linen Dress. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "カルタヘナの植民地時代の路地のバルコニー、黄色いリネンワンピースを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카르타헤나", "식민지", "골목", "발코니", "AI Original · 룩북ON"],
+        en: ["cartagena", "colonial", "alley", "balcony", "AI Original · LOOKBOOK ON"],
+        ja: ["カルタヘナ", "植民地", "路地", "バルコニー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1585', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["brown", "black", "grey", "navy"],
+      palette: ["#958F6B", "#3C3927", "#5E603A", "#786E4D"],
+      title: { ko: "코츠월드 승마장, 올리브 트위드 재킷과 승마모", en: "Cotswolds Riding Ground — Olive Tweed Jacket & Riding Helmet", ja: "コッツウォルズの乗馬場、オリーブのツイードジャケットと乗馬帽" },
+      caption: {
+        ko: "코츠월드 승마장, 올리브 트위드 재킷과 승마모에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Cotswolds Riding Ground — Olive Tweed Jacket & Riding Helmet. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "コッツウォルズの乗馬場、オリーブのツイードジャケットと乗馬帽で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["코츠월드", "승마장", "올리브", "트위드", "AI Original · 룩북ON"],
+        en: ["cotswolds", "equestrian yard", "olive", "tweed", "AI Original · LOOKBOOK ON"],
+        ja: ["コッツウォルズ", "乗馬場", "オリーブ", "ツイード", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1586', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "beige", "ivory"],
+      palette: ["#373835", "#C1BAB8", "#1F2323", "#D8D6D4"],
+      title: { ko: "스튜디오 에디토리얼 차콜 배경, 화이트 셔츠와 골드 네크리스", en: "Charcoal Studio Editorial — White Shirt & Gold Necklace", ja: "チャコール背景のスタジオエディトリアル、白いシャツとゴールドのネックレス" },
+      caption: {
+        ko: "스튜디오 에디토리얼 차콜 배경, 화이트 셔츠와 골드 네크리스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Charcoal Studio Editorial — White Shirt & Gold Necklace. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "チャコール背景のスタジオエディトリアル、白いシャツとゴールドのネックレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "에디토리얼", "차콜", "화이트", "AI Original · 룩북ON"],
+        en: ["studio", "editorial", "charcoal", "white", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "ポートレート", "チャコール", "白", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1587', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "grey"],
+      palette: ["#D1B89F", "#B48C6E", "#6A4735", "#6A4735"],
+      title: { ko: "스튜디오 뷰티 클로즈업 베이지 배경, 내추럴 메이크업", en: "Beige Studio Beauty Close-up — Natural Makeup", ja: "ベージュ背景のスタジオのビューティークローズアップ、ナチュラルメイク" },
+      caption: {
+        ko: "스튜디오 뷰티 클로즈업 베이지 배경, 내추럴 메이크업을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Beige Studio Beauty Close-up — Natural Makeup. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ベージュ背景のスタジオのビューティークローズアップ、ナチュラルメイクを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스튜디오", "뷰티", "클로즈업", "베이지", "AI Original · 룩북ON"],
+        en: ["studio", "beauty", "close-up", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["スタジオ", "ビューティー", "クローズアップ", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1588', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "red", "pink"],
+      palette: ["#663D25", "#A76E4E", "#B3A595", "#D4CCC2"],
+      title: { ko: "마요르카 클리프 리조트 풀사이드 수영복 화보, 테라코타 원피스 수영복과 화이트 린넨 셔츠", en: "Mallorca Cliff Resort Poolside Swim Editorial — Terracotta One-Piece & White Linen Shirt", ja: "マヨルカの崖のリゾートのプールサイドの水着ルック、テラコッタのワンピース水着と白いリネンシャツ" },
+      caption: {
+        ko: "마요르카 클리프 리조트 풀사이드 수영복 화보, 테라코타 원피스 수영복과 화이트 린넨 셔츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Mallorca Cliff Resort Poolside Swim Editorial — Terracotta One-Piece & White Linen Shirt. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "マヨルカの崖のリゾートのプールサイドの水着ルック、テラコッタのワンピース水着と白いリネンシャツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["마요르카", "클리프", "리조트", "풀사이드", "AI Original · 룩북ON"],
+        en: ["mallorca", "cliff", "resort", "poolside", "AI Original · LOOKBOOK ON"],
+        ja: ["マヨルカ", "崖", "リゾート", "プールサイド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1589', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#7B5843", "#DCB89F", "#937D6D", "#937D6D"],
+      title: { ko: "바이런베이 노을 해변 수영복 화보, 올리브 비키니", en: "Byron Bay Sunset Beach Swim Editorial — Olive Bikini", ja: "バイロンベイの夕焼けのビーチの水着ルック、オリーブのビキニ" },
+      caption: {
+        ko: "바이런베이 노을 해변 수영복 화보, 올리브 비키니의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Byron Bay Sunset Beach Swim Editorial — Olive Bikini. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バイロンベイの夕焼けのビーチの水着ルック、オリーブのビキニの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["바이런베이", "노을", "해변", "수영복", "AI Original · 룩북ON"],
+        en: ["byron bay", "sunset", "beach", "swimsuit", "AI Original · LOOKBOOK ON"],
+        ja: ["バイロンベイ", "夕暮れ", "ビーチ", "水着", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1590', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#A1896C", "#4D3823", "#756441", "#BAA287"],
+      title: { ko: "툴룸 비치클럽 골든아워 수영복 화보, 블랙 비키니와 크림 파레오", en: "Tulum Beach Club Golden Hour Swim Editorial — Black Bikini & Cream Pareo", ja: "トゥルムのビーチクラブのゴールデンアワーの水着ルック、黒のビキニとクリームのパレオ" },
+      caption: {
+        ko: "툴룸 비치클럽 골든아워 수영복 화보, 블랙 비키니와 크림 파레오를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Tulum Beach Club Golden Hour Swim Editorial — Black Bikini & Cream Pareo. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "トゥルムのビーチクラブのゴールデンアワーの水着ルック、黒のビキニとクリームのパレオを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["툴룸", "비치클럽", "골든아워", "수영복", "AI Original · 룩북ON"],
+        en: ["tulum", "beach club", "golden hour", "swimsuit", "AI Original · LOOKBOOK ON"],
+        ja: ["トゥルム", "ビーチクラブ", "ゴールデンアワー", "水着", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1591', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["black", "beige", "brown"],
+      palette: ["#3E2F36", "#988D86", "#BDAB9E", "#8E6958"],
+      title: { ko: "케이프타운 호텔 루프탑 인피니티 풀 노을 수영복 화보, 코발트 원피스 수영복", en: "Cape Town Hotel Rooftop Infinity Pool Sunset Swim Editorial — Cobalt One-Piece", ja: "ケープタウンのホテルの屋上のインフィニティプールの夕暮れの水着ルック、コバルトのワンピース水着" },
+      caption: {
+        ko: "케이프타운 호텔 루프탑 인피니티 풀 노을 수영복 화보, 코발트 원피스 수영복에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Cape Town Hotel Rooftop Infinity Pool Sunset Swim Editorial — Cobalt One-Piece. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ケープタウンのホテルの屋上のインフィニティプールの夕暮れの水着ルック、コバルトのワンピース水着で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["케이프타운", "호텔", "루프탑", "인피니티", "AI Original · 룩북ON"],
+        en: ["cape town", "hotel", "rooftop", "infinity", "AI Original · LOOKBOOK ON"],
+        ja: ["ケープタウン", "ホテル", "ルーフトップ", "インフィニティ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1592', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "beige", "navy", "pink", "green"],
+      palette: ["#42372B", "#B1A99F", "#C8C5C0", "#73685A"],
+      title: { ko: "서울 성수동 미니멀 카페 아침, 크림 캐시미어 가디건과 단발 보브", en: "Seoul Seongsu-dong Minimal Cafe Morning — Cream Cashmere Cardigan & Bob Cut", ja: "朝のソウル聖水洞のミニマルカフェ、クリームのカシミアカーディガンとボブカット" },
+      caption: {
+        ko: "서울 성수동 미니멀 카페 아침, 크림 캐시미어 가디건과 단발 보브의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Seoul Seongsu-dong Minimal Cafe Morning — Cream Cashmere Cardigan & Bob Cut. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のソウル聖水洞のミニマルカフェ、クリームのカシミアカーディガンとボブカットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울", "성수동", "미니멀", "카페", "AI Original · 룩북ON"],
+        en: ["seoul", "seongsu-dong", "minimal", "cafe", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウル", "聖水洞", "ミニマル", "カフェ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1593', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["grey", "brown", "black", "beige"],
+      palette: ["#5E5351", "#1F1713", "#3D302B", "#A4ACBB"],
+      title: { ko: "교토 폰토초 골목 노을, 라벤더 꽃무늬 기모노", en: "Kyoto Pontocho Alley Sunset — Lavender Floral Kimono", ja: "夕暮れの京都先斗町の路地、ラベンダーの花柄着物" },
+      caption: {
+        ko: "교토 폰토초 골목 노을, 라벤더 꽃무늬 기모노를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Kyoto Pontocho Alley Sunset — Lavender Floral Kimono. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れの京都先斗町の路地、ラベンダーの花柄着物を舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["교토", "폰토초", "골목", "노을", "AI Original · 룩북ON"],
+        en: ["kyoto", "pontocho", "alley", "sunset", "AI Original · LOOKBOOK ON"],
+        ja: ["京都", "先斗町", "路地", "夕暮れ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1594', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "ivory", "black"],
+      palette: ["#3A2C23", "#6A4F3F", "#846855", "#EFE5D9"],
+      title: { ko: "프로방스 라벤더 밭 골든아워, 화이트 코튼 원피스와 밀짚모자", en: "Provence Lavender Field Golden Hour — White Cotton Dress & Straw Hat", ja: "プロヴァンスのラベンダー畑のゴールデンアワー、白いコットンワンピースと麦わら帽子" },
+      caption: {
+        ko: "프로방스 라벤더 밭 골든아워, 화이트 코튼 원피스와 밀짚모자에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Provence Lavender Field Golden Hour — White Cotton Dress & Straw Hat. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "プロヴァンスのラベンダー畑のゴールデンアワー、白いコットンワンピースと麦わら帽子で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["프로방스", "라벤더", "밭", "골든아워", "AI Original · 룩북ON"],
+        en: ["provence", "lavender", "field", "golden hour", "AI Original · LOOKBOOK ON"],
+        ja: ["プロヴァンス", "ラベンダー", "畑", "ゴールデンアワー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1595', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "grey"],
+      palette: ["#AB9C95", "#53453C", "#7D7879", "#D0C1B6"],
+      title: { ko: "베니스 운하가 카페 아침, 블루 스트라이프 린넨 셔츠", en: "Venice Canal-side Cafe Morning — Blue Striped Linen Shirt", ja: "朝のヴェネツィアの運河沿いのカフェ、ブルーのストライプのリネンシャツ" },
+      caption: {
+        ko: "베니스 운하가 카페 아침, 블루 스트라이프 린넨 셔츠의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Venice Canal-side Cafe Morning — Blue Striped Linen Shirt. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のヴェネツィアの運河沿いのカフェ、ブルーのストライプのリネンシャツの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["베니스", "운하가", "카페", "아침", "AI Original · 룩북ON"],
+        en: ["venice", "canal-side", "cafe", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["ヴェネツィア", "運河沿い", "カフェ", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1596', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "grey"],
+      palette: ["#816C52", "#584533", "#8C8374", "#AD9978"],
+      title: { ko: "상하이 우캉로 가로수길 가을 아침, 캐멀 울 코트와 아이보리 터틀넥", en: "Shanghai Wukang Road Tree-lined Street Autumn Morning — Camel Wool Coat & Ivory Turtleneck", ja: "秋の朝の上海武康路の並木道、キャメルのウールコートとアイボリーのタートルネック" },
+      caption: {
+        ko: "상하이 우캉로 가로수길 가을 아침, 캐멀 울 코트와 아이보리 터틀넥을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Shanghai Wukang Road Tree-lined Street Autumn Morning — Camel Wool Coat & Ivory Turtleneck. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋の朝の上海武康路の並木道、キャメルのウールコートとアイボリーのタートルネックを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["상하이", "우캉로", "가로수길", "가을", "AI Original · 룩북ON"],
+        en: ["shanghai", "wukang road", "tree-lined street", "autumn", "AI Original · LOOKBOOK ON"],
+        ja: ["上海", "武康路", "並木道", "秋", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1597', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "grey", "navy"],
+      palette: ["#161513", "#837369", "#625247", "#43362B"],
+      title: { ko: "런던 비 오는 밤거리, 블랙 레더 트렌치코트와 우산", en: "London Rainy Night Street — Black Leather Trench Coat & Umbrella", ja: "雨のロンドンの夜の街、黒のレザートレンチコートと傘" },
+      caption: {
+        ko: "런던 비 오는 밤거리, 블랙 레더 트렌치코트와 우산에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in London Rainy Night Street — Black Leather Trench Coat & Umbrella. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雨のロンドンの夜の街、黒のレザートレンチコートと傘で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["런던", "비", "밤거리", "블랙", "AI Original · 룩북ON"],
+        en: ["london", "rain", "night street", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["ロンドン", "雨", "夜の街", "黒", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1598', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["grey", "black", "ivory", "beige"],
+      palette: ["#888278", "#4B4943", "#E8EBEE", "#A5A9A9"],
+      title: { ko: "스톡홀름 군도 아침, 크림 케이블 니트 스웨터", en: "Stockholm Archipelago Morning — Cream Cable Knit Sweater", ja: "朝のストックホルム群島、クリームのケーブルニットセーター" },
+      caption: {
+        ko: "스톡홀름 군도 아침, 크림 케이블 니트 스웨터의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Stockholm Archipelago Morning — Cream Cable Knit Sweater. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のストックホルム群島、クリームのケーブルニットセーターの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["스톡홀름", "군도", "아침", "크림", "AI Original · 룩북ON"],
+        en: ["stockholm", "archipelago", "morning", "cream", "AI Original · LOOKBOOK ON"],
+        ja: ["ストックホルム", "群島", "朝", "クリーム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1599', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["black", "brown", "grey"],
+      palette: ["#27231F", "#9C8576", "#4C463C", "#785643"],
+      title: { ko: "뉴욕 웨스트빌리지 브라운스톤 골든아워, 캐멀 트렌치코트", en: "New York West Village Brownstone Golden Hour — Camel Trench Coat", ja: "ゴールデンアワーのニューヨーク・ウェストビレッジのブラウンストーン、キャメルのトレンチコート" },
+      caption: {
+        ko: "뉴욕 웨스트빌리지 브라운스톤 골든아워, 캐멀 트렌치코트를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in New York West Village Brownstone Golden Hour — Camel Trench Coat. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ゴールデンアワーのニューヨーク・ウェストビレッジのブラウンストーン、キャメルのトレンチコートを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["뉴욕", "웨스트빌리지", "브라운스톤", "골든아워", "AI Original · 룩북ON"],
+        en: ["new york", "west village", "brownstone", "golden hour", "AI Original · LOOKBOOK ON"],
+        ja: ["ニューヨーク", "ウェストビレッジ", "ブラウンストーン", "ゴールデンアワー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1600', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "beige", "grey"],
+      palette: ["#B69F8E", "#805E48", "#573926", "#AA866B"],
+      title: { ko: "자이푸르 궁전 중정 아침, 머스터드 골드 쿠르타와 두파타", en: "Jaipur Palace Courtyard Morning — Mustard Gold Kurta & Dupatta", ja: "朝のジャイプルの宮殿の中庭、マスタードゴールドのクルタとドゥパッタ" },
+      caption: {
+        ko: "자이푸르 궁전 중정 아침, 머스터드 골드 쿠르타와 두파타에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Jaipur Palace Courtyard Morning — Mustard Gold Kurta & Dupatta. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のジャイプルの宮殿の中庭、マスタードゴールドのクルタとドゥパッタで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["자이푸르", "궁전", "중정", "아침", "AI Original · 룩북ON"],
+        en: ["jaipur", "palace", "courtyard", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["ジャイプル", "宮殿", "中庭", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1601', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "black", "red"],
+      palette: ["#7F6D62", "#2C2521", "#563028", "#6F4839"],
+      title: { ko: "리스본 루프탑 블루아워, 에메랄드 새틴 슬립드레스", en: "Lisbon Rooftop Blue Hour — Emerald Satin Slip Dress", ja: "リスボンの屋上のブルーアワー、エメラルドのサテンスリップドレス" },
+      caption: {
+        ko: "리스본 루프탑 블루아워, 에메랄드 새틴 슬립드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Lisbon Rooftop Blue Hour — Emerald Satin Slip Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "リスボンの屋上のブルーアワー、エメラルドのサテンスリップドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["리스본", "루프탑", "블루아워", "에메랄드", "AI Original · 룩북ON"],
+        en: ["lisbon", "rooftop", "blue hour", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["リスボン", "ルーフトップ", "ブルーアワー", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1602', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "black", "grey", "ivory"],
+      palette: ["#998D83", "#30302D", "#545555", "#E3EAF2"],
+      title: { ko: "코펜하겐 뉘하운 아침, 그레이 울 코트와 크림 비니", en: "Copenhagen Nyhavn Morning — Grey Wool Coat & Cream Beanie", ja: "朝のコペンハーゲン・ニューハウン、グレーのウールコートとクリームのビーニー" },
+      caption: {
+        ko: "코펜하겐 뉘하운 아침, 그레이 울 코트와 크림 비니를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Copenhagen Nyhavn Morning — Grey Wool Coat & Cream Beanie. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のコペンハーゲン・ニューハウン、グレーのウールコートとクリームのビーニーを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["코펜하겐", "뉘하운", "아침", "그레이", "AI Original · 룩북ON"],
+        en: ["copenhagen", "nyhavn", "morning", "grey", "AI Original · LOOKBOOK ON"],
+        ja: ["コペンハーゲン", "ニューハウン", "朝", "グレー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1603', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "black", "beige"],
+      palette: ["#443225", "#B7A698", "#706051", "#91715D"],
+      title: { ko: "이스탄불 루프탑 노을, 아이보리 린넨 셔츠와 샌드 와이드 팬츠", en: "Istanbul Rooftop Sunset — Ivory Linen Shirt & Sand Wide Pants", ja: "イスタンブールの屋上の夕暮れ、アイボリーのリネンシャツとサンドのワイドパンツ" },
+      caption: {
+        ko: "이스탄불 루프탑 노을, 아이보리 린넨 셔츠와 샌드 와이드 팬츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Istanbul Rooftop Sunset — Ivory Linen Shirt & Sand Wide Pants. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "イスタンブールの屋上の夕暮れ、アイボリーのリネンシャツとサンドのワイドパンツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["이스탄불", "루프탑", "노을", "아이보리", "AI Original · 룩북ON"],
+        en: ["istanbul", "rooftop", "sunset", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["イスタンブール", "ルーフトップ", "夕暮れ", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1604', w: 864, h: 1152, cat: 'street', season: 'spring',
+      colors: ["brown", "grey", "black", "beige"],
+      palette: ["#393125", "#766A52", "#858772", "#BAB296"],
+      title: { ko: "방콕 올드타운 꽃시장 아침, 화이트 코튼 블라우스와 재스민", en: "Bangkok Old Town Flower Market Morning — White Cotton Blouse & Jasmine", ja: "朝のバンコク旧市街の花市場、白いコットンブラウスとジャスミン" },
+      caption: {
+        ko: "방콕 올드타운 꽃시장 아침, 화이트 코튼 블라우스와 재스민의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Bangkok Old Town Flower Market Morning — White Cotton Blouse & Jasmine. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のバンコク旧市街の花市場、白いコットンブラウスとジャスミンの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["방콕", "올드타운", "꽃시장", "아침", "AI Original · 룩북ON"],
+        en: ["bangkok", "old town", "flower market", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["バンコク", "旧市街", "花市場", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1605', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["red", "ivory", "beige", "brown"],
+      palette: ["#591B22", "#DFD6C8", "#C4B1A0", "#8E7361"],
+      title: { ko: "버건디 배경 스튜디오 패션 화보, 아이보리 오버사이즈 블레이저", en: "Burgundy Studio Fashion Editorial — Ivory Oversized Blazer", ja: "バーガンディ背景のスタジオファッションルック、アイボリーのオーバーサイズブレザー" },
+      caption: {
+        ko: "버건디 배경 스튜디오 패션 화보, 아이보리 오버사이즈 블레이저를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Burgundy Studio Fashion Editorial — Ivory Oversized Blazer. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バーガンディ背景のスタジオファッションルック、アイボリーのオーバーサイズブレザーを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["버건디", "스튜디오", "패션", "아이보리", "AI Original · 룩북ON"],
+        en: ["burgundy", "studio", "fashion", "ivory", "AI Original · LOOKBOOK ON"],
+        ja: ["バーガンディ", "スタジオ", "ファッション", "アイボリー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1606', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "blue", "navy", "ivory"],
+      palette: ["#2D1D21", "#6E7E83", "#27575F", "#D4E3F2"],
+      title: { ko: "모레인 레이크 카누 아침, 버건디 플래드 셔츠와 니트 비니", en: "Moraine Lake Canoe Morning — Burgundy Plaid Shirt & Knit Beanie", ja: "朝のモレーン湖のカヌー、バーガンディのチェックシャツとニットビーニー" },
+      caption: {
+        ko: "모레인 레이크 카누 아침, 버건디 플래드 셔츠와 니트 비니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Moraine Lake Canoe Morning — Burgundy Plaid Shirt & Knit Beanie. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のモレーン湖のカヌー、バーガンディのチェックシャツとニットビーニーで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["모레인", "레이크", "카누", "아침", "AI Original · 룩북ON"],
+        en: ["moraine", "lake", "canoe", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["モレーン", "湖", "カヌー", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1607', w: 864, h: 1152, cat: 'fashion', season: 'winter',
+      colors: ["brown", "blue", "grey", "beige"],
+      palette: ["#4B3933", "#A8B4CC", "#67636A", "#CBC4CD"],
+      title: { ko: "상트페테르부르크 눈 덮인 제방 황혼, 캐멀 울 코트와 크림 캐시미어 스카프", en: "Saint Petersburg Snowy Embankment at Dusk — Camel Wool Coat & Cream Cashmere Scarf", ja: "夕暮れのサンクトペテルブルクの雪の堤防、キャメルのウールコートとクリームのカシミアスカーフ" },
+      caption: {
+        ko: "상트페테르부르크 눈 덮인 제방 황혼, 캐멀 울 코트와 크림 캐시미어 스카프의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Saint Petersburg Snowy Embankment at Dusk — Camel Wool Coat & Cream Cashmere Scarf. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夕暮れのサンクトペテルブルクの雪の堤防、キャメルのウールコートとクリームのカシミアスカーフの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["상트페테르부르크", "눈", "덮인", "제방", "AI Original · 룩북ON"],
+        en: ["saint petersburg", "snow", "covered", "embankment", "AI Original · LOOKBOOK ON"],
+        ja: ["サンクトペテルブルク", "雪", "積もる", "堤防", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1608', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "beige", "grey", "red", "pink"],
+      palette: ["#4E412F", "#A0A39B", "#A17354", "#C9C8C5"],
+      title: { ko: "시드니 오션 풀 아침, 블랙 리브드 비키니와 골드 체인", en: "Sydney Ocean Pool Morning — Black Ribbed Bikini & Gold Chain", ja: "朝のシドニーのオーシャンプール、黒のリブビキニとゴールドのチェーン" },
+      caption: {
+        ko: "시드니 오션 풀 아침, 블랙 리브드 비키니와 골드 체인을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Sydney Ocean Pool Morning — Black Ribbed Bikini & Gold Chain. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "朝のシドニーのオーシャンプール、黒のリブビキニとゴールドのチェーンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["시드니", "오션", "풀", "아침", "AI Original · 룩북ON"],
+        en: ["sydney", "ocean", "pool", "morning", "AI Original · LOOKBOOK ON"],
+        ja: ["シドニー", "オーシャン", "プール", "朝", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1609', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["brown", "grey", "beige"],
+      palette: ["#5B4230", "#888D86", "#8D7058", "#A7A297"],
+      title: { ko: "마요르카 절벽 인피니티 풀 골든아워, 번트 오렌지 비키니와 린넨 셔츠", en: "Mallorca Cliff Infinity Pool Golden Hour — Burnt Orange Bikini & Linen Shirt", ja: "ゴールデンアワーのマヨルカの崖のインフィニティプール、バーントオレンジのビキニとリネンシャツ" },
+      caption: {
+        ko: "마요르카 절벽 인피니티 풀 골든아워, 번트 오렌지 비키니와 린넨 셔츠에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Mallorca Cliff Infinity Pool Golden Hour — Burnt Orange Bikini & Linen Shirt. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ゴールデンアワーのマヨルカの崖のインフィニティプール、バーントオレンジのビキニとリネンシャツで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["마요르카", "절벽", "인피니티", "풀", "AI Original · 룩북ON"],
+        en: ["mallorca", "cliff", "infinity", "pool", "AI Original · LOOKBOOK ON"],
+        ja: ["マヨルカ", "崖", "インフィニティ", "プール", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1610', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["ivory", "brown", "beige"],
+      palette: ["#EED5C9", "#705240", "#A0887A", "#D3BBAE"],
+      title: { ko: "카리브해 해변 노을, 올리브 그린 비키니와 화이트 커버업", en: "Caribbean Beach Sunset — Olive Green Bikini & White Cover-up", ja: "カリブ海のビーチの夕焼け、オリーブグリーンのビキニと白いカバーアップ" },
+      caption: {
+        ko: "카리브해 해변 노을, 올리브 그린 비키니와 화이트 커버업의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Caribbean Beach Sunset — Olive Green Bikini & White Cover-up. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "カリブ海のビーチの夕焼け、オリーブグリーンのビキニと白いカバーアップの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["카리브해", "해변", "노을", "올리브", "AI Original · 룩북ON"],
+        en: ["caribbean sea", "beach", "sunset", "olive", "AI Original · LOOKBOOK ON"],
+        ja: ["カリブ海", "ビーチ", "夕暮れ", "オリーブ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1611', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["beige", "brown", "ivory"],
+      palette: ["#AFAEAE", "#6E4E3A", "#AF856A", "#E2E0DC"],
+      title: { ko: "미코노스 비치클럽 파라솔 아래, 화이트 원피스 수영복과 블루 린넨 셔츠", en: "Mykonos Beach Club Under the Parasol — White One-Piece & Blue Linen Shirt", ja: "ミコノスのビーチクラブのパラソルの下、白いワンピース水着とブルーのリネンシャツ" },
+      caption: {
+        ko: "미코노스 비치클럽 파라솔 아래, 화이트 원피스 수영복과 블루 린넨 셔츠를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Mykonos Beach Club Under the Parasol — White One-Piece & Blue Linen Shirt. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ミコノスのビーチクラブのパラソルの下、白いワンピース水着とブルーのリネンシャツを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["미코노스", "비치클럽", "파라솔", "아래", "AI Original · 룩북ON"],
+        en: ["mykonos", "beach club", "parasol", "under", "AI Original · LOOKBOOK ON"],
+        ja: ["ミコノス", "ビーチクラブ", "パラソル", "下", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1612', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "beige", "black", "navy"],
+      palette: ["#2A221A", "#493628", "#CBA589", "#84624C"],
+      title: { ko: "방콕 차이나타운 야시장 밤, 블랙 새틴 슬립 드레스", en: "Bangkok Chinatown Night Market — Black Satin Slip Dress", ja: "バンコクのチャイナタウンの夜市、黒のサテンスリップドレス" },
+      caption: {
+        ko: "방콕 차이나타운 야시장 밤, 블랙 새틴 슬립 드레스에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Bangkok Chinatown Night Market — Black Satin Slip Dress. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バンコクのチャイナタウンの夜市、黒のサテンスリップドレスで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["방콕", "차이나타운", "야시장", "밤", "AI Original · 룩북ON"],
+        en: ["bangkok", "chinatown", "night market", "night", "AI Original · LOOKBOOK ON"],
+        ja: ["バンコク", "チャイナタウン", "夜市", "夜", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1613', w: 864, h: 1152, cat: 'street', season: 'summer',
+      colors: ["black", "grey", "blue"],
+      palette: ["#0F2425", "#8B898C", "#9DB9D5", "#3E4345"],
+      title: { ko: "호치민 루프탑 블루아워, 에메랄드 실크 드레스", en: "Ho Chi Minh Rooftop Blue Hour — Emerald Silk Dress", ja: "ホーチミンの屋上のブルーアワー、エメラルドのシルクドレス" },
+      caption: {
+        ko: "호치민 루프탑 블루아워, 에메랄드 실크 드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Ho Chi Minh Rooftop Blue Hour — Emerald Silk Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ホーチミンの屋上のブルーアワー、エメラルドのシルクドレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["호치민", "루프탑", "블루아워", "에메랄드", "AI Original · 룩북ON"],
+        en: ["ho chi minh", "rooftop", "blue hour", "emerald", "AI Original · LOOKBOOK ON"],
+        ja: ["ホーチミン", "ルーフトップ", "ブルーアワー", "エメラルド", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1614', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "grey", "black"],
+      palette: ["#957E64", "#2F2316", "#AC9A89", "#5C5041"],
+      title: { ko: "타이베이 스페셜티 카페 오후, 그레이 니트 가디건", en: "Taipei Specialty Cafe Afternoon — Grey Knit Cardigan", ja: "午後の台北のスペシャルティカフェ、グレーのニットカーディガン" },
+      caption: {
+        ko: "타이베이 스페셜티 카페 오후, 그레이 니트 가디건을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Taipei Specialty Cafe Afternoon — Grey Knit Cardigan. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "午後の台北のスペシャルティカフェ、グレーのニットカーディガンを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["타이베이", "스페셜티", "카페", "오후", "AI Original · 룩북ON"],
+        en: ["taipei", "specialty", "cafe", "afternoon", "AI Original · LOOKBOOK ON"],
+        ja: ["台北", "スペシャルティ", "カフェ", "午後", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1615', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black"],
+      palette: ["#21180E", "#90725B", "#513A25", "#6D543E"],
+      title: { ko: "도쿄 진보초 헌책방, 크림 터틀넥과 캐멀 코트", en: "Tokyo Jimbocho Bookshop — Cream Turtleneck & Camel Coat", ja: "東京神保町の古書店、クリームのタートルネックとキャメルのコート" },
+      caption: {
+        ko: "도쿄 진보초 헌책방, 크림 터틀넥과 캐멀 코트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Tokyo Jimbocho Bookshop — Cream Turtleneck & Camel Coat. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "東京神保町の古書店、クリームのタートルネックとキャメルのコートで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["도쿄", "진보초", "헌책방", "크림", "AI Original · 룩북ON"],
+        en: ["tokyo", "jimbocho", "used bookshop", "cream", "AI Original · LOOKBOOK ON"],
+        ja: ["東京", "神保町", "古本屋", "クリーム", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1616', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["brown", "ivory", "black", "grey"],
+      palette: ["#756941", "#E2E4E7", "#443121", "#958A5B"],
+      title: { ko: "네덜란드 해안 초원 승마, 네이비 트위드 재킷", en: "Dutch Coastal Meadow Riding — Navy Tweed Jacket", ja: "オランダの海岸の草原で乗馬、ネイビーのツイードジャケット" },
+      caption: {
+        ko: "네덜란드 해안 초원 승마, 네이비 트위드 재킷의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Dutch Coastal Meadow Riding — Navy Tweed Jacket. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "オランダの海岸の草原で乗馬、ネイビーのツイードジャケットの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["네덜란드", "해안", "초원", "승마", "AI Original · 룩북ON"],
+        en: ["netherlands", "coast", "meadow", "horseback riding", "AI Original · LOOKBOOK ON"],
+        ja: ["オランダ", "海岸", "草原", "乗馬", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1617', w: 864, h: 1152, cat: 'fashion', season: 'summer',
+      colors: ["grey", "beige", "black", "ivory"],
+      palette: ["#5E5950", "#A89F9A", "#282724", "#E7EBEF"],
+      title: { ko: "피하 비치 검은 모래 서핑 후, 웻슈트와 서프보드", en: "Piha Beach Black Sand After Surfing — Wetsuit & Surfboard", ja: "ピハビーチの黒砂でサーフィンの後、ウェットスーツとサーフボード" },
+      caption: {
+        ko: "피하 비치 검은 모래 서핑 후, 웻슈트와 서프보드를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Piha Beach Black Sand After Surfing — Wetsuit & Surfboard. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "ピハビーチの黒砂でサーフィンの後、ウェットスーツとサーフボードを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["피하", "비치", "검은", "모래", "AI Original · 룩북ON"],
+        en: ["piha", "beach", "black", "sand", "AI Original · LOOKBOOK ON"],
+        ja: ["ピハ", "ビーチ", "黒", "砂", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1618', w: 864, h: 1152, cat: 'street', season: 'winter',
+      colors: ["beige", "brown", "grey", "ivory"],
+      palette: ["#968785", "#4C372C", "#675B58", "#BFCBDC"],
+      title: { ko: "크라쿠프 눈 내리는 저녁 광장, 캐멀 코트와 베레모", en: "Krakow Snowy Evening Square — Camel Coat & Beret", ja: "雪の降る夕方のクラクフの広場、キャメルのコートとベレー帽" },
+      caption: {
+        ko: "크라쿠프 눈 내리는 저녁 광장, 캐멀 코트와 베레모에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Krakow Snowy Evening Square — Camel Coat & Beret. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "雪の降る夕方のクラクフの広場、キャメルのコートとベレー帽で切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["크라쿠프", "눈", "저녁", "광장", "AI Original · 룩북ON"],
+        en: ["krakow", "snow", "evening", "square", "AI Original · LOOKBOOK ON"],
+        ja: ["クラクフ", "雪", "夕方", "広場", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1619', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "ivory", "black", "pink", "grey"],
+      palette: ["#8C3817", "#582511", "#D9D0C5", "#A48572"],
+      title: { ko: "번트 오렌지 스튜디오 화보, 오프화이트 드레이프 스컬프처 탑과 골드 이어링", en: "Burnt Orange Studio Editorial — Off-White Draped Sculpture Top & Gold Earrings", ja: "バーントオレンジのスタジオルック、オフホワイトのドレープ彫刻トップとゴールドのイヤリング" },
+      caption: {
+        ko: "번트 오렌지 스튜디오 화보, 오프화이트 드레이프 스컬프처 탑과 골드 이어링의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Burnt Orange Studio Editorial — Off-White Draped Sculpture Top & Gold Earrings. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "バーントオレンジのスタジオルック、オフホワイトのドレープ彫刻トップとゴールドのイヤリングの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["번트", "오렌지", "스튜디오", "오프화이트", "AI Original · 룩북ON"],
+        en: ["burnt", "orange", "studio", "off-white", "AI Original · LOOKBOOK ON"],
+        ja: ["バーント", "オレンジ", "スタジオ", "オフホワイト", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1620', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["beige", "brown", "gold", "grey"],
+      palette: ["#ADA7A6", "#C38B6A", "#50392D", "#A17E6A"],
+      title: { ko: "쿨 그레이 스튜디오 뷰티 클로즈업, 내추럴 메이크업", en: "Cool Grey Studio Beauty Close-up — Natural Makeup", ja: "クールグレーのスタジオのビューティークローズアップ、ナチュラルメイク" },
+      caption: {
+        ko: "쿨 그레이 스튜디오 뷰티 클로즈업, 내추럴 메이크업을 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Cool Grey Studio Beauty Close-up — Natural Makeup. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "クールグレーのスタジオのビューティークローズアップ、ナチュラルメイクを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["쿨", "그레이", "스튜디오", "뷰티", "AI Original · 룩북ON"],
+        en: ["cool", "grey", "studio", "beauty", "AI Original · LOOKBOOK ON"],
+        ja: ["クール", "グレー", "スタジオ", "ビューティー", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1621', w: 864, h: 1152, cat: 'street', season: 'autumn',
+      colors: ["brown", "red", "gold"],
+      palette: ["#A38153", "#4E3B1F", "#7B613F", "#BA9769"],
+      title: { ko: "서울숲 가을 산책, 베이지 트렌치코트", en: "Seoul Forest Autumn Walk — Beige Trench Coat", ja: "秋のソウル森の散歩、ベージュのトレンチコート" },
+      caption: {
+        ko: "서울숲 가을 산책, 베이지 트렌치코트에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Seoul Forest Autumn Walk — Beige Trench Coat. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "秋のソウル森の散歩、ベージュのトレンチコートで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["서울숲", "가을", "산책", "베이지", "AI Original · 룩북ON"],
+        en: ["seoul forest", "autumn", "walk", "beige", "AI Original · LOOKBOOK ON"],
+        ja: ["ソウルの森", "秋", "散歩", "ベージュ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1622', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "gold"],
+      palette: ["#362E28", "#1D1618", "#674E38", "#B78666"],
+      title: { ko: "멕시코시티 루프탑 밤, 버건디 벨벳 오프숄더 드레스", en: "Mexico City Rooftop at Night — Burgundy Velvet Off-Shoulder Dress", ja: "夜のメキシコシティの屋上、バーガンディのベルベットのオフショルダードレス" },
+      caption: {
+        ko: "멕시코시티 루프탑 밤, 버건디 벨벳 오프숄더 드레스의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Mexico City Rooftop at Night — Burgundy Velvet Off-Shoulder Dress. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "夜のメキシコシティの屋上、バーガンディのベルベットのオフショルダードレスの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["멕시코시티", "루프탑", "밤", "버건디", "AI Original · 룩북ON"],
+        en: ["mexico city", "rooftop", "night", "burgundy", "AI Original · LOOKBOOK ON"],
+        ja: ["メキシコシティ", "ルーフトップ", "夜", "バーガンディ", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1623', w: 864, h: 1152, cat: 'fashion', season: 'autumn',
+      colors: ["brown", "black", "grey"],
+      palette: ["#362819", "#764E36", "#8F674C", "#B08D72"],
+      title: { ko: "마라케시 리야드 카페 오후, 테라코타 린넨 블라우스와 크림 스카프", en: "Marrakech Riad Cafe Afternoon — Terracotta Linen Blouse & Cream Scarf", ja: "午後のマラケシュのリアドのカフェ、テラコッタのリネンブラウスとクリームのスカーフ" },
+      caption: {
+        ko: "마라케시 리야드 카페 오후, 테라코타 린넨 블라우스와 크림 스카프를 배경으로 한 실사 화보. 자연스러운 시선과 표정이 장면의 공기를 그대로 담아낸다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A photoreal editorial set in Marrakech Riad Cafe Afternoon — Terracotta Linen Blouse & Cream Scarf. The natural gaze and expression carry the atmosphere of the scene. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "午後のマラケシュのリアドのカフェ、テラコッタのリネンブラウスとクリームのスカーフを舞台にした実写ルック。自然な視線と表情がその場の空気をそのまま伝える。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["마라케시", "리야드", "카페", "오후", "AI Original · 룩북ON"],
+        en: ["marrakech", "riad", "cafe", "afternoon", "AI Original · LOOKBOOK ON"],
+        ja: ["マラケシュ", "リアド", "カフェ", "午後", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1624', w: 864, h: 1152, cat: 'street', season: 'all',
+      colors: ["black", "brown", "grey", "ivory"],
+      palette: ["#2C3226", "#595743", "#7E7F73", "#D6DFE7"],
+      title: { ko: "아이슬란드 남부 해안 절벽, 포레스트 그린 파카와 니트 비니", en: "Iceland South Coast Cliff — Forest Green Parka & Knit Beanie", ja: "アイスランド南部の海岸の崖、フォレストグリーンのパーカーとニットビーニー" },
+      caption: {
+        ko: "아이슬란드 남부 해안 절벽, 포레스트 그린 파카와 니트 비니에서 담아낸 한 컷. 빛과 배경, 인물의 조화가 돋보인다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "A single frame captured in Iceland South Coast Cliff — Forest Green Parka & Knit Beanie. The interplay of light, setting and subject stands out. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "アイスランド南部の海岸の崖、フォレストグリーンのパーカーとニットビーニーで切り取った一枚。光と背景、人物の調和が際立つ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["아이슬란드", "남부", "해안", "절벽", "AI Original · 룩북ON"],
+        en: ["iceland", "south", "coast", "cliff", "AI Original · LOOKBOOK ON"],
+        ja: ["アイスランド", "南部", "海岸", "崖", "AI Original · ルックブックON"]
+      }
+    },
+    {
+      id: 'l1625', w: 864, h: 1152, cat: 'fashion', season: 'all',
+      colors: ["black", "brown", "beige", "ivory"],
+      palette: ["#191917", "#AA9C89", "#BCB5A7", "#EDEEEE"],
+      title: { ko: "코펜하겐 미니멀 갤러리, 블랙 슬립 드레스와 롱 카디건", en: "Copenhagen Minimal Gallery — Black Slip Dress & Long Cardigan", ja: "コペンハーゲンのミニマルなギャラリー、黒のスリップドレスとロングカーディガン" },
+      caption: {
+        ko: "코펜하겐 미니멀 갤러리, 블랙 슬립 드레스와 롱 카디건의 분위기를 살린 화보. 편안한 포즈와 표정이 여유로운 공기를 전한다. 룩북ON의 AI 오리지널 실사 화보 (AI Original · 룩북ON).",
+        en: "An editorial that brings out the mood of Copenhagen Minimal Gallery — Black Slip Dress & Long Cardigan. A relaxed pose and expression convey an easygoing air. An AI-original photoreal editorial by LOOKBOOK ON (AI Original · LOOKBOOK ON).",
+        ja: "コペンハーゲンのミニマルなギャラリー、黒のスリップドレスとロングカーディガンの雰囲気を生かしたルック。リラックスしたポーズと表情がゆとりある空気を運ぶ。ルックブックONのAIオリジナル実写ルック（AI Original · ルックブックON）。"
+      },
+      tags: {
+        ko: ["코펜하겐", "미니멀", "갤러리", "블랙", "AI Original · 룩북ON"],
+        en: ["copenhagen", "minimal", "gallery", "black", "AI Original · LOOKBOOK ON"],
+        ja: ["コペンハーゲン", "ミニマル", "ギャラリー", "黒", "AI Original · ルックブックON"]
       }
     },
   ].map(function (l, i) {
